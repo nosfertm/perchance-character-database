@@ -15,6 +15,18 @@
 }
 
 /* NSFW overlay styling */
+.nsfw-locked {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 120px;
+    background: linear-gradient(135deg, #3b1d2a, #1a202c);
+    color: #f7fafc;
+    cursor: pointer;
+}
+
 .nsfw-overlay {
   position: absolute;
   top: 50%;

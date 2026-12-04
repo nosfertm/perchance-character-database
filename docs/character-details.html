@@ -26,13 +26,20 @@
     <div id="app" v-cloak class="d-flex flex-column min-vh-100">
 
         <!-- Login modal component -->
-        <login-modal-component :is-dark-mode="isDarkMode" @login-changed="user = $event"></login-modal-component>
+        <login-modal-component></login-modal-component>
 
         <!-- Navigation bar component -->
         <navbar-component></navbar-component>
 
         <!-- Main Content -->
-        <div v-if="!loadingPage">
+        <!-- Not found -->
+        <div v-if="!loadingPage && !characterData" class="container text-center py-5">
+            <i class="fas fa-ghost fa-4x mb-4 text-muted"></i>
+            <h4 class="mb-3">Character not found</h4>
+            <a href="acc-characters.html" class="btn btn-primary">Back to characters</a>
+        </div>
+
+        <div v-else-if="!loadingPage">
 
             <!-- content -->
             <section class="mt-4">
@@ -42,23 +49,31 @@
                         <!-- Character Image Container -->
                         <aside class="col-lg-6">
                             <div class="img-container border rounded-4 mb-3 d-flex justify-content-center">
-                                <img :src="characterData?.image_url || characterData?.imageUrl" alt="Character Image"
-                                    class="img-fluid w-100 h-100 object-fit-cover"
-                                    :class="{'nsfw-blur': characterData?.is_nsfw && characterData?.blur_nsfw && !show_nsfw}"
+                                <!-- NSFW images are never requested for logged-out users -->
+                                <div v-if="imageLocked" class="nsfw-locked w-100 rounded-4" style="min-height: 300px;"
                                     @click.stop="openImageModal">
-
-                                <!-- NSFW overlay with flame icon -->
-                                <div v-if="characterData?.is_nsfw && characterData?.blur_nsfw && !show_nsfw"
-                                    class="nsfw-overlay" @click.stop="toggleNsfw">
-                                    <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                    <i class="fa-solid fa-fire-flame-curved fa-3x"></i>
+                                    <span v-if="nsfwMode === 'locked'">Log in to view this image</span>
                                 </div>
+                                <template v-else>
+                                    <img :src="imageSrc || 'assets/empty_avatar.png'" alt="Character Image"
+                                        class="img-fluid w-100 h-100 object-fit-cover"
+                                        :class="{ 'nsfw-blur': imageBlurred }"
+                                        onerror="this.onerror=null; this.src='assets/empty_avatar.png'"
+                                        @click.stop="openImageModal">
+
+                                    <!-- NSFW overlay with flame icon -->
+                                    <div v-if="imageBlurred" class="nsfw-overlay" @click.stop="openImageModal">
+                                        <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                    </div>
+                                </template>
                             </div>
                         </aside>
 
                         <!-- Modal for Full Image -->
-                        <div v-if="isModalOpen" class="image-modal" @click="isModalOpen = false">
+                        <div v-if="isModalOpen && imageSrc" class="image-modal" @click="isModalOpen = false">
                             <div class="modal-content" style="border-radius: 15px;">
-                                <img :src="characterData?.image_url || characterData?.imageUrl" alt="Character Image">
+                                <img :src="imageSrc" alt="Character Image">
                             </div>
                         </div>
 
@@ -100,14 +115,14 @@
                                     <div class="text-center">
                                         <p class="stats-label small mb-1">Chats</p>
                                         <i class="fas fa-comments stats-icon"></i>
-                                        <p class="stats-value mb-0">{{ characterData?.global_chat_clicks || characterData?.chat_clicks }}</p>
+                                        <p class="stats-value mb-0">{{ characterData?.chat_clicks || 0 }}</p>
                                     </div>
 
                                     <!-- Download statistics -->
                                     <div class="text-center">
                                         <p class="stats-label small mb-1">Downloads</p>
                                         <i class="fas fa-download stats-icon"></i>
-                                        <p class="stats-value mb-0">{{ characterData?.global_download_clicks || characterData?.download_clicks }}
+                                        <p class="stats-value mb-0">{{ characterData?.download_clicks || 0 }}
                                         </p>
                                     </div>
 
@@ -115,7 +130,7 @@
                                     <div class="text-center">
                                         <p class="stats-label small mb-1">Favorites</p>
                                         <i class="fas fa-heart stats-icon"></i>
-                                        <p class="stats-value mb-0">{{ characterData?.global_favorites_count || characterData?.favorites_count }}
+                                        <p class="stats-value mb-0">{{ characterData?.favorites_count || 0 }}
                                         </p>
                                     </div>
                                 </div>
@@ -135,7 +150,7 @@
                                         <button
                                             :class="characterData?.is_favorited ? 'favorite-btn favorited' : 'favorite-btn not-favorited'"
                                             class="btn border border-secondary shadow-0 btn-icon"
-                                            @click="toggleFavorite(characterData?.id)">
+                                            @click="toggleFavorite">
                                             <i
                                                 :class="characterData?.is_favorited ? 'fa-solid fa-heart' : 'fa-regular fa-heart'"></i>
                                             <span class="d-none d-sm-inline">
@@ -570,17 +585,22 @@
                                         <div v-for="character in otherCharacters" class="d-flex mb-0">
                                             <a :href="'character-details.html?uuid=' + character.id" class="me-3 mb-4">
                                                 <div style="overflow: hidden; position: relative;">
-                                                    <img :src="character?.imageUrl || character?.imageurl || character?.image_url"
-                                                        alt="Character Image"
-                                                        style="min-width: 100px; max-height: 120px;"
-                                                        :style="character?.is_nsfw && character?.blur_nsfw ? 'filter: blur(5px);' : ''"
-                                                        class="img-md img-thumbnail" @click.stop="toggleNsfw">
-
-                                                    <!-- NSFW overlay with flame icon -->
-                                                    <div v-if="character?.is_nsfw && character?.blur_nsfw"
-                                                        class="nsfw-overlay" @click.stop="toggleNsfw">
+                                                    <div v-if="character.is_nsfw && !imageUrl(character)"
+                                                        class="nsfw-locked img-thumbnail" style="width: 100px;">
                                                         <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
                                                     </div>
+                                                    <template v-else>
+                                                        <img :src="imageUrl(character) || 'assets/empty_avatar.png'"
+                                                            alt="Character Image" loading="lazy"
+                                                            style="min-width: 100px; max-height: 120px;"
+                                                            :style="character.is_nsfw && nsfwMode === 'blurred' ? 'filter: blur(5px);' : ''"
+                                                            onerror="this.onerror=null; this.src='assets/empty_avatar.png'"
+                                                            class="img-md img-thumbnail">
+                                                        <div v-if="character.is_nsfw && nsfwMode === 'blurred'"
+                                                            class="nsfw-overlay">
+                                                            <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                                        </div>
+                                                    </template>
                                                 </div>
                                             </a>
 
@@ -641,14 +661,6 @@
                 <!-- Random loading message -->
                 <h5 class="loading-message mb-3">{{ stSite.getMessage() }}</h5>
 
-                <!-- Optional progress indicator -->
-                <div v-if="showProgress" class="progress mb-4 mx-auto" style="max-width: 300px;">
-                    <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar"
-                        :style="{ width: loadingProgress + '%' }" :aria-valuenow="loadingProgress" aria-valuemin="0"
-                        aria-valuemax="100">
-                        {{ loadingProgress }}%
-                    </div>
-                </div>
             </div>
         </div>
 

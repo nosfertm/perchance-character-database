@@ -13,19 +13,24 @@ export const supabase = createClient(supabaseUrl, supabaseKey);
  */
 export const DatabaseService = {
     /**
-   * Fetch the current user's profile data
-   * @returns {Promise} Promise containing user profile data or error
-   */
-    async getUserProfile() {
+     * Fetch the current user's profile data.
+     * The session is read from local storage (no network); only the profile row is fetched.
+     * @param {Object} options
+     * @param {boolean} options.skipProfile - Only resolve the session
+     * @returns {Promise} Promise containing user, profile data or error
+     */
+    async getUserProfile({ skipProfile = false } = {}) {
         try {
-            // Get the current authenticated user
-            const { data: { user } } = await supabase.auth.getUser();
+            const { data: { session } } = await supabase.auth.getSession();
+            const user = session?.user;
 
             if (!user) {
                 return { user: null, data: null, error: 'Not authenticated' };
             }
+            if (skipProfile) {
+                return { user, data: null, error: null };
+            }
 
-            // Get the user's profile from the profiles table
             const { data, error } = await supabase
                 .from('user_profiles')
                 .select('*')
@@ -200,8 +205,6 @@ export const DatabaseService = {
         } catch (error) {
             console.error('Unexpected error during logout:', error);
             return { error: 'An unexpected error occurred during logout.' };
-        } finally {
-            this.loading = false;
         }
     },
 
@@ -297,7 +300,7 @@ export const DatabaseService = {
 
                 // Check if there was an error in the call
                 if (error) {
-                    console.error(`Error calling function ${functionName}:`, error);
+                    console.error(`Error calling function ${functionName}:`, error.message || error, error);
                     return { data: null, error };
                 }
 

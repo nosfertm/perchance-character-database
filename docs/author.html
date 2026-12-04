@@ -175,17 +175,22 @@
                                 <div class="card-content d-flex justify-content-center">
 
                                     <!-- Image container with NSFW blur handling -->
-                                    <div class="card-img-container flex-shrink-0 py-1">
-                                        <img :src="character?.imageUrl || character?.imageurl" alt="Character Image"
-                                            class="img-fluid w-100 h-100 object-fit-cover"
-                                            :class="{'nsfw-blur': character?.is_nsfw && character?.blur_nsfw}"
-                                            @click.stop="handleCharacterClick(character)">
-
-                                        <!-- NSFW overlay with flame icon -->
-                                        <div v-if="character?.is_nsfw && character?.blur_nsfw" class="nsfw-overlay"
-                                            @click.stop="toggleNsfw()">
+                                    <div class="card-img-container flex-shrink-0 py-1"
+                                        @click.stop="handleImageClick(character)">
+                                        <!-- NSFW images are never requested for logged-out users -->
+                                        <div v-if="character.is_nsfw && !imageUrl(character)" class="nsfw-locked w-100 h-100">
                                             <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                            <small v-if="nsfwMode === 'locked'">Log in to view</small>
                                         </div>
+                                        <template v-else>
+                                            <img :src="imageUrl(character) || 'assets/empty_avatar.png'" alt="Character Image"
+                                                loading="lazy" class="img-fluid w-100 h-100 object-fit-cover"
+                                                :class="{ 'nsfw-blur': isBlurred(character) }"
+                                                onerror="this.onerror=null; this.src='assets/empty_avatar.png'">
+                                            <div v-if="isBlurred(character)" class="nsfw-overlay">
+                                                <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                            </div>
+                                        </template>
                                     </div>
 
                                     <!-- Character information section -->
@@ -218,14 +223,14 @@
                                             <div class="text-center">
                                                 <p class="stats-label small text-muted mb-1">Chats</p>
                                                 <i class="fas fa-comments stats-icon"></i>
-                                                <p class="stats-value mb-0">{{ character.chat_clicks }}</p>
+                                                <p class="stats-value mb-0">{{ character.chat_clicks || 0 }}</p>
                                             </div>
 
                                             <!-- Download statistics -->
                                             <div class="text-center">
                                                 <p class="stats-label small text-muted mb-1">Downloads</p>
                                                 <i class="fas fa-download stats-icon"></i>
-                                                <p class="stats-value mb-0">{{ character.download_clicks }}
+                                                <p class="stats-value mb-0">{{ character.download_clicks || 0 }}
                                                 </p>
                                             </div>
 
@@ -233,7 +238,7 @@
                                             <div class="text-center">
                                                 <p class="stats-label small text-muted mb-1">Favorites</p>
                                                 <i class="fas fa-heart stats-icon"></i>
-                                                <p class="stats-value mb-0">{{ character.favorites_count }}
+                                                <p class="stats-value mb-0">{{ character.favorites_count || 0 }}
                                                 </p>
                                             </div>
                                         </div>

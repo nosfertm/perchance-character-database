@@ -58,6 +58,18 @@
     transition: filter 0.3s ease;
 }
 
+/* NSFW placeholder shown instead of the image (logged out / no token) */
+.nsfw-locked {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #3b1d2a, #1a202c);
+    color: #f7fafc;
+}
+
 /* NSFW overlay styling */
 .nsfw-overlay {
     position: absolute;

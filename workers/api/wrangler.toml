@@ -1,0 +1,34 @@
+name = "perchance-db-api"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+
+# Custom domain (the zone must be on the same Cloudflare account).
+# If the domain is ever lost, the site keeps working by pointing
+# docs/js/config.js -> apiBaseUrl to the workers.dev URL below.
+routes = [
+    { pattern = "db.characters.quest", custom_domain = true }
+]
+
+# Domain-independent fallback: https://perchance-db-api.<account-subdomain>.workers.dev
+workers_dev = true
+preview_urls = false
+
+# Refresh the catalog from Supabase every hour.
+# ~380 KB gzip per run -> ~275 MB/month of Supabase egress at most
+# (the KV write is skipped when nothing changed).
+[triggers]
+crons = ["0 * * * *"]
+
+[[kv_namespaces]]
+binding = "CATALOG"
+id = "4c9a7fd9eee9433bb063426e9e5258e4"
+
+[vars]
+SUPABASE_URL = "https://lpnsvjanyqhbknpedraq.supabase.co"
+GITHUB_REPO = "nosfertm/perchance-character-database"
+GITHUB_BRANCH = "main"
+
+# Secrets (npx wrangler secret put <NAME>):
+#   SUPABASE_ANON_KEY   - the same public anon key used by the site
+#   NSFW_TOKEN_SECRET   - any long random string
+#   REFRESH_SECRET      - any long random string, for POST /catalog/refresh

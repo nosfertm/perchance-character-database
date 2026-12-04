@@ -1,0 +1,5 @@
+# Local debug dumps (Supabase logs, notes, secrets)
+docs/debug/
+
+# Local editor/tooling config
+.impeccable/

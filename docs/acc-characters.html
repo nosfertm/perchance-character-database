@@ -19,7 +19,7 @@
     <link href="css/acc-characters.css" rel="stylesheet">
 
     <!-- Vue 3 and Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/vue@3.3.4/dist/vue.global.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.3.4/dist/vue.global.prod.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- Pinia and VueDemi -->
@@ -33,239 +33,23 @@
         <!-- Login modal component -->
         <login-modal-component></login-modal-component>
 
-        <!-- MODAL CHARACTER DETAIL -->
-        <div class="modal fade" id="characterModal" tabindex="-1" aria-labelledby="characterModalLabel"
-            data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel">
-            <div class="modal-dialog modal-dialog-centered modal-xl">
-                <div v-if="selectedCharacter" class="modal-content"
-                    :class="{ 'bg-dark text-light': stTheme.isDarkMode }">
-                    <!-- Title -->
-                    <div class="modal-header" :class="{ 'bg-dark text-white border-secondary': stTheme.isDarkMode }">
-                        <div class="d-flex flex-column" style="max-width: 65%; padding-right: 5px;">
-                            <h5 class="modal-title mb-0" id="characterModalLabel"
-                                :class="{ 'text-white': stTheme.isDarkMode }">
-                                {{decodeText(this.selectedCharacter.name)}}
-                            </h5>
-                            <small class="text-truncate"
-                                :class="{ 'text-secondary': stTheme.isDarkMode, 'text-muted': !stTheme.isDarkMode }">
-                                by {{decodeText(selectedCharacter.author) || 'Anonymous'}}
-                            </small>
-                        </div>
-                        <div class="d-flex gap-2 align-items-center">
-                            <a href="#" @click.prevent="downloadCharacterFile(selectedCharacter.downloadPath)"
-                                class="btn btn-success" target="_blank">
-                                <i class="bi bi-download"></i> <span class="button-text">Download</span>
-                            </a>
-                            <a href="#" @click.prevent="openChat(selectedCharacter.shareUrl)" class="btn btn-primary"
-                                target="_blank">
-                                <i class="bi bi-chat"></i> <span class="button-text">Chat</span>
-                            </a>
-                            <button type="button" class="btn-close" :class="{ 'btn-close-white': stTheme.isDarkMode }"
-                                data-bs-dismiss="modal" aria-label="Close" @click="handleModalClose"></button>
-                        </div>
-                    </div>
-
-                    <!-- Modal Body -->
-                    <div class="modal-body p-0" :class="{ 'bg-dark text-light': stTheme.isDarkMode }">
-                        <div class="container-fluid">
-                            <div class="row g-0">
-                                <!-- Image Column -->
-                                <div class="col-5 modal-image-col">
-                                    <div class="character-image-wrapper">
-                                        <img :src="selectedCharacter.imageUrl" class="character-modal-image"
-                                            :class="{'nsfw-blur': isNsfwCharacter(selectedCharacter.categories?.rating) && !showNsfwImages}"
-                                            :alt="selectedCharacter.name || 'Character Image'"
-                                            @click="handleNsfwImageClick($event)">
-                                        <div v-if="isNsfwCharacter(selectedCharacter.categories?.rating) && !showNsfwImages"
-                                            class="nsfw-overlay">
-                                            <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Content Column -->
-                                <div class="col-7 modal-content-col"
-                                    :class="{ 'bg-dark text-white': stTheme.isDarkMode }">
-                                    <!-- Description -->
-                                    <div class="content-section">
-                                        <h5 class="border-bottom pb-2"
-                                            :class="{ 'border-secondary': stTheme.isDarkMode }">
-                                            Description</h5>
-                                        <p>{{decodeText(this.selectedCharacter.description)}}</p>
-                                    </div>
-
-                                    <!-- Categories -->
-                                    <!-- Categories Section -->
-                                    <div class="content-section">
-                                        <!-- Collapse trigger with no link styling -->
-                                        <a class="d-block text-decoration-none collapse-trigger"
-                                            :class="{ 'collapsed': true, 'disabled': !hasCategoryItems }"
-                                            data-bs-toggle="collapse" href="#categoriesCollapse" role="button"
-                                            :aria-expanded="false" aria-controls="categoriesCollapse"
-                                            @click="!hasCategoryItems && $event.preventDefault()">
-                                            <!-- Section header with chevron icon -->
-                                            <h5 class="border-bottom pb-2 d-flex justify-content-between align-items-center"
-                                                :class="{ 'border-secondary': stTheme.isDarkMode }">
-                                                <div class="d-flex align-items-center">
-                                                    <!-- Chevron icon that rotates based on collapse state -->
-                                                    <i class="bi bi-chevron-right me-2 collapse-icon"></i>
-                                                    <span
-                                                        :class="{ 'text-white': stTheme.isDarkMode, 'text-dark': !stTheme.isDarkMode }">Categories</span>
-                                                </div>
-                                                <span class="badge bg-secondary"
-                                                    :class="{ 'text-white': stTheme.isDarkMode, 'text-dark': !stTheme.isDarkMode }"
-                                                    v-if="categoryCount > 0">({{categoryCount}})</span>
-                                            </h5>
-                                        </a>
-                                        <!-- Collapsible content -->
-                                        <div class="collapse" id="categoriesCollapse">
-                                            <div v-for="(category, categoryName, index) in selectedCharacter.categories"
-                                                class="mb-3 d-flex flex-wrap gap-2">
-                                                <template
-                                                    v-if="Array.isArray(category) ? category.length > 0 : category">
-                                                    <h6 :class="{ 'text-white': stTheme.isDarkMode }">
-                                                        {{categoryName.split(' ').map(word =>
-                                                        word.charAt(0).toUpperCase() +
-                                                        word.slice(1)).join(' ')}}:
-                                                    </h6>
-                                                    <span v-if="categoryName !== 'rating' || Array.isArray(category)"
-                                                        v-for="tag in category" class="badge"
-                                                        :class="isNsfwCharacter(category) ? 'bg-danger' : 'bg-primary'">{{capitalizeWords(tag)}}</span>
-                                                    <span v-else class="badge"
-                                                        :class="isNsfwCharacter(category) ? 'bg-danger' : 'bg-primary'">{{category}}</span>
-                                                </template>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Required Characters Section -->
-                                    <div class="content-section" v-if="selectedCharacter.groupSettings.requires">
-                                        <!-- Collapse trigger with no link styling -->
-                                        <a class="d-block text-decoration-none collapse-trigger"
-                                            :class="{ 'collapsed': true, 'disabled': !hasRequiredCharacters }"
-                                            data-bs-toggle="collapse" href="#requiredCollapse" role="button"
-                                            :aria-expanded="false" aria-controls="requiredCollapse"
-                                            @click="!hasRequiredCharacters && $event.preventDefault()">
-                                            <!-- Section header with chevron icon -->
-                                            <h5 class="border-bottom pb-2 d-flex justify-content-between align-items-center"
-                                                :class="{ 'border-secondary': stTheme.isDarkMode }">
-                                                <div class="d-flex align-items-center">
-                                                    <!-- Chevron icon that rotates based on collapse state -->
-                                                    <i class="bi bi-chevron-right me-2 collapse-icon"></i>
-                                                    <span
-                                                        :class="{ 'text-white': stTheme.isDarkMode, 'text-dark': !stTheme.isDarkMode }">Required
-                                                        Characters</span>
-                                                </div>
-                                                <span class="badge bg-secondary"
-                                                    :class="{ 'text-white': stTheme.isDarkMode, 'text-dark': !stTheme.isDarkMode }"
-                                                    v-if="requiredCharCount > 0">({{requiredCharCount}})</span>
-                                            </h5>
-                                        </a>
-
-                                        <!-- Collapsible content -->
-                                        <div class="collapse" id="requiredCollapse">
-                                            <ol class="list-group list-group-numbered">
-                                                <ul v-for="char in selectedCharacter.groupSettings.requires"
-                                                    class="list-unstyled">
-                                                    <li class="list-group-item d-flex justify-content-between align-items-start"
-                                                        :class="{ 'bg-dark text-white border-secondary': stTheme.isDarkMode }">
-                                                        <div class="ms-2 me-auto">
-                                                            <div class="fw-bold">{{char.name}}</div>
-                                                            Reason: {{char.reason}}
-                                                            <div class="mt-2 d-flex gap-2">
-                                                                <!-- TODO - FIX LINKS -->
-                                                                <a href="google.com" class="btn btn-success btn-sm"
-                                                                    target="_blank">
-                                                                    <i class="bi bi-download"></i> Download
-                                                                </a>
-                                                                <a href="google.com" class="btn btn-primary btn-sm"
-                                                                    target="_blank">
-                                                                    <i class="bi bi-chat"></i> Chat
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <span class="badge rounded-pill"
-                                                            :class="isNsfwCharacter(char.rating) ? 'bg-danger' : 'bg-primary'">{{char.rating}}</span>
-                                                    </li>
-                                                </ul>
-                                            </ol>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Modal Footer -->
-                    <div class="modal-footer" :class="{ 'bg-dark text-white border-secondary': stTheme.isDarkMode }">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
-                            @click="handleModalClose">
-                            Close
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- NSFW CONFIRMATION MODAL -->
-        <div class="modal fade" id="nsfwConfirmModal" tabindex="-1" role="dialog" aria-modal="true"
-            aria-labelledby="nsfwConfirmModalLabel">
-            <div class="modal-dialog modal-dialog-centered" role="document">
-                <div class="modal-content" :class="{ 'bg-dark text-white border-secondary': stTheme.isDarkMode }">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="nsfwConfirmModalLabel">NSFW Content Warning</h5>
-                        <button type="button" data-bs-dismiss="modal" class="btn-close"
-                            :class="{ 'btn-close-white': stTheme.isDarkMode }" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <p>This image contains NSFW content. Would you like to view it?</p>
-                    </div>
-                    <div class="modal-footer">
-                        <div class="container-fluid">
-                            <div class="row g-2">
-                                <div class="col-12 col-sm-4">
-                                    <button type="button" class="btn btn-warning w-100" @click="showSingleNsfw">Show
-                                        this image</button>
-                                </div>
-                                <div class="col-12 col-sm-4">
-                                    <button type="button" class="btn btn-danger w-100" @click="showAllNsfw">Show all
-                                        images</button>
-                                </div>
-                                <div class="col-12 col-sm-4">
-                                    <button type="button" class="btn btn-secondary w-100"
-                                        data-bs-dismiss="modal">Cancel</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- ----------------------------------------------------------------------- -->
-        <!--                                  PAGE                                   -->
-        <!-- ----------------------------------------------------------------------- -->
-
         <!-- Navigation -->
         <navbar-component>
             <!-- Gallery Controls - Outside collapse -->
             <div class="d-flex align-items-center order-lg-last ms-2">
                 <div class="d-flex gap-2 me-2">
                     <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
-                        data-bs-target="#filterPanel" aria-controls="filterPanel"
-                        @click="isFilterPanelOpen = !isFilterPanelOpen">
+                        data-bs-target="#filterPanel" aria-controls="filterPanel">
                         <i class="fas fa-filter"></i> <span class="d-none d-xl-inline">Filter</span>
                     </button>
 
-                    <button class="btn btn-primary" type="button" @click="loadCategories(true), loadCharacters(true)">
-                        <i class="fas fa-sync"></i> <span class="d-none d-xl-inline">Reload</span>
+                    <button class="btn btn-primary" type="button" :disabled="loading" @click="loadData(true)">
+                        <i class="fas fa-sync" :class="{ 'fa-spin': loading }"></i>
+                        <span class="d-none d-xl-inline">Reload</span>
                     </button>
                 </div>
             </div>
         </navbar-component>
-
-
-        <!-- Page content -->
 
         <!-- Filter panel -->
         <div class="offcanvas offcanvas-end offcanvas-push custom-scrollbar" data-bs-scroll="true"
@@ -276,10 +60,9 @@
                 <h5 class="offcanvas-title" id="filterPanelLabel">Filter Panel</h5>
                 <div class="filter-panel-controls">
                     <button v-show="hasActiveFilters" class="btn btn-sm btn-secondary ms-2"
-                        @click="clearFilters(); searchInput = ''">Clear filters</button>
+                        @click="clearFilters">Clear filters</button>
                     <button type="button" class="btn-close" :class="{ 'btn-close-white': stTheme.isDarkMode }"
-                        data-bs-dismiss="offcanvas" aria-label="Close"
-                        @click="isFilterPanelOpen = !isFilterPanelOpen"></button>
+                        data-bs-dismiss="offcanvas" aria-label="Close"></button>
                 </div>
             </div>
 
@@ -289,37 +72,49 @@
                 <div class="filter-panel-fixed">
 
                     <!-- Search bar -->
-                    <div class="input-group" :class="{ 'bg-dark text-white': stTheme.isDarkMode }">
-                        <input type="text" class="form-control" :class="{ 'bg-dark text-white': stTheme.isDarkMode }"
-                            v-model="searchInput" @keyup.enter="selectedFilters.searchText = searchInput"
-                            aria-label="Text input with segmented dropdown button">
-                        <button type="button" class="btn btn-outline-secondary"
-                            :class="{ 'btn-dark': stTheme.isDarkMode }" data-bs-toggle="tooltip"
-                            title="For a full search, click the dropdown on the right."
-                            @click="selectedFilters.searchText = searchInput">
+                    <div class="input-group">
+                        <span class="input-group-text" :class="{ 'bg-dark text-white border-secondary': stTheme.isDarkMode }">
                             <i class="fas fa-search"></i>
-                        </button>
-                        <button type="button" class="btn btn-outline-secondary dropdown-toggle dropdown-toggle-split"
-                            :class="{ 'btn-dark': stTheme.isDarkMode }" data-bs-toggle="dropdown" aria-expanded="false">
-                            <span class="visually-hidden">Toggle Dropdown</span>
-                        </button>
-                        <ul class="dropdown-menu" :class="{ 'dropdown-menu-dark': stTheme.isDarkMode }">
-                            <li><a class="dropdown-item" href="#">Normal Search</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Full search</a></li>
-                        </ul>
+                        </span>
+                        <input type="search" class="form-control" :class="{ 'bg-dark text-white': stTheme.isDarkMode }"
+                            v-model="searchInput" placeholder="Name, description or author"
+                            aria-label="Search characters">
+                    </div>
+
+                    <!-- Sort -->
+                    <div class="input-group mt-2">
+                        <label class="input-group-text" for="sortSelect"
+                            :class="{ 'bg-dark text-white border-secondary': stTheme.isDarkMode }">Sort</label>
+                        <select id="sortSelect" class="form-select" v-model="sortBy"
+                            :class="{ 'bg-dark text-white': stTheme.isDarkMode }">
+                            <option v-for="(option, key) in sortOptions" :key="key" :value="key">{{ option.label }}</option>
+                        </select>
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="d-flex gap-3 mt-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="rating-sfw"
+                                :checked="selectedRatings.includes('sfw')"
+                                @change="toggleRating('sfw', $event.target.checked)">
+                            <label class="form-check-label" for="rating-sfw">SFW ({{ ratingCounts.sfw }})</label>
+                        </div>
+                        <div v-if="nsfwAllowed" class="form-check">
+                            <input class="form-check-input" type="checkbox" id="rating-nsfw"
+                                :checked="selectedRatings.includes('nsfw')"
+                                @change="toggleRating('nsfw', $event.target.checked)">
+                            <label class="form-check-label" for="rating-nsfw">NSFW ({{ ratingCounts.nsfw }})</label>
+                        </div>
                     </div>
 
                     <!-- Filter results count -->
                     <div class="divider-container d-flex align-items-center mt-3">
                         <hr class="divider flex-grow-1 mx-2">
-                        <small v-if="filteredCharactersCount !== totalCharacters">
-                            Showing {{filteredCharactersCount}} of {{totalCharacters}} characters
+                        <small v-if="filteredCharacters.length !== characters.length">
+                            Showing {{ filteredCharacters.length }} of {{ characters.length }} characters
                         </small>
-                        <small v-if="filteredCharactersCount === totalCharacters">
-                            Showing all characters ({{totalCharacters}} total)
+                        <small v-else>
+                            Showing all characters ({{ characters.length }} total)
                         </small>
                         <hr class="divider flex-grow-1 mx-2">
                     </div>
@@ -327,45 +122,39 @@
 
                 <!-- Scrollable categories section -->
                 <div class="filter-panel-scroll">
-                    <!-- Category Accordions Container -->
                     <div class="accordion" id="categoryHeader">
-
-                        <!-- Iterate through categories, showing NSFW ones only if showNsfwTags is true -->
                         <div class="accordion-item" :class="{ 'bg-dark text-white': stTheme.isDarkMode }"
-                            v-for="(category, index) in this.availableCategories" :key="index"
-                            v-show="!category?.nsfw_only || (category?.nsfw_only && showNsfwTags)">
+                            v-for="category in availableCategories" :key="category.key">
 
-                            <!-- Accordion Header -->
-                            <h2 class="accordion-header" :id="'heading' + index">
-                                <button class="accordion-button" :class="{ 'bg-dark text-white': stTheme.isDarkMode }"
-                                    type="button" data-bs-toggle="collapse" :data-bs-target="'#collapse' + index"
-                                    aria-expanded="true" :aria-controls="'collapse' + index">
+                            <h2 class="accordion-header" :id="'heading-' + category.key.replace(/\W/g, '-')">
+                                <button class="accordion-button collapsed"
+                                    :class="{ 'bg-dark text-white': stTheme.isDarkMode }" type="button"
+                                    data-bs-toggle="collapse"
+                                    :data-bs-target="'#collapse-' + category.key.replace(/\W/g, '-')"
+                                    aria-expanded="false">
                                     {{ category.name }}
+                                    <span v-if="category.selectedCount" class="badge bg-primary ms-2">{{ category.selectedCount }}</span>
                                 </button>
                             </h2>
 
-                            <!-- Accordion Content -->
-                            <div :id="'collapse' + index" class="accordion-collapse collapse"
-                                :aria-labelledby="'heading' + index" data-bs-parent="#categoryHeader">
+                            <div :id="'collapse-' + category.key.replace(/\W/g, '-')" class="accordion-collapse collapse">
                                 <div class="accordion-body">
 
-                                    <!-- SFW Tags Section -->
+                                    <!-- General tags -->
                                     <div class="category-block">
-                                        <!-- General tags -->
-                                        <div v-if="!stateLoading" v-for="tag in category.tags.general" :key="tag"
-                                            class="form-check">
-                                            <input class="form-check-input" type="checkbox" :value="tag"
-                                                :id="'tag-' + category.name + '-' + tag"
-                                                :checked="isTagSelected(category.name, tag)"
-                                                @change="handleTagSelection($event, category, tag)">
-                                            <label class="form-check-label" :for="'tag-' + category.name + '-' + tag">
-                                                {{ tag }}
+                                        <div v-for="tag in category.general" :key="tag.key" class="form-check">
+                                            <input class="form-check-input" type="checkbox"
+                                                :id="'tag-' + category.key + '-' + tag.key"
+                                                :checked="isTagSelected(category.key, tag.key)"
+                                                @change="toggleTag(category.key, tag.key, $event.target.checked)">
+                                            <label class="form-check-label" :for="'tag-' + category.key + '-' + tag.key">
+                                                {{ tag.label }} ({{ tag.count }})
                                             </label>
                                         </div>
                                     </div>
 
                                     <!-- Divider -->
-                                    <div v-if="showNsfwTags && category.tags.general.length && category.tags.nsfw.length"
+                                    <div v-if="category.general.length && category.nsfw.length"
                                         class="divider-container d-flex align-items-center">
                                         <hr class="divider flex-grow-1 mx-2">
                                         <small>NSFW</small>
@@ -374,15 +163,13 @@
 
                                     <!-- NSFW tags -->
                                     <div class="category-block">
-                                        <div v-if="showNsfwTags && !stateLoading" v-for="tag in category.tags.nsfw"
-                                            :key="tag" class="form-check">
-                                            <input class="form-check-input" type="checkbox" :value="tag"
-                                                :id="'nsfw-tag-' + category.name + '-' + tag"
-                                                :checked="isTagSelected(category.name, tag, category)"
-                                                @change="handleTagSelection($event, category, tag)">
-                                            <label class="form-check-label"
-                                                :for="'nsfw-tag-' + category.name + '-' + tag">
-                                                {{ tag }}
+                                        <div v-for="tag in category.nsfw" :key="tag.key" class="form-check">
+                                            <input class="form-check-input" type="checkbox"
+                                                :id="'nsfw-tag-' + category.key + '-' + tag.key"
+                                                :checked="isTagSelected(category.key, tag.key)"
+                                                @change="toggleTag(category.key, tag.key, $event.target.checked)">
+                                            <label class="form-check-label" :for="'nsfw-tag-' + category.key + '-' + tag.key">
+                                                {{ tag.label }} ({{ tag.count }})
                                             </label>
                                         </div>
                                     </div>
@@ -399,49 +186,31 @@
         <!-- ----------------------------------------------------------------------- -->
         <!--                                 CONTENT                                 -->
         <!-- ----------------------------------------------------------------------- -->
-        <!-- Characters Grid Section -->
-        <!-- Displays a responsive grid of character cards -->
-        <!-- Each card shows character image, name, and action buttons -->
-        <div class="container-fluid mb-2" :class="{'filter-panel-open': isFilterPanelOpen}">
-
+        <div class="container-fluid mb-2" :class="{ 'filter-panel-open': isFilterPanelOpen }">
 
             <!-- Loading placeholders -->
-            <div v-if="stateLoading" class="character-gallery">
-                <section class="container-fluid py-2" style="flex: 1 !important;">
+            <div v-if="loading" class="character-gallery">
+                <section class="container-fluid py-2">
                     <div class="row g-3">
-                        <!-- Generate placeholder cards -->
                         <div v-for="n in 6" :key="n" class="col-12 col-md-6 col-xl-4">
-                            <!-- Character card placeholder with dynamic theme styling -->
-                            <div class="card h-100" :class="{'dark-theme': stTheme.isDarkMode}" aria-hidden="true">
+                            <div class="card h-100" :class="{ 'dark-theme': stTheme.isDarkMode }" aria-hidden="true">
                                 <div class="card-body d-flex flex-column">
                                     <div class="card-content d-flex justify-content-center">
-
-                                        <!-- Image container placeholder -->
                                         <div class="card-img-container flex-shrink-0 py-1 placeholder-glow">
                                             <span class="placeholder w-100" style="height: 200px;"></span>
                                         </div>
-
-                                        <!-- Character info placeholder -->
                                         <div class="character-info flex-grow-1">
-                                            <!-- Title and favorite icon placeholder -->
-                                            <div
-                                                class="d-flex align-items-center justify-content-between mb-1 placeholder-glow">
+                                            <div class="d-flex align-items-center justify-content-between mb-1 placeholder-glow">
                                                 <span class="placeholder col-8"></span>
                                                 <span class="placeholder col-1"></span>
                                             </div>
-
-                                            <!-- Author info placeholder -->
                                             <div class="author-info text-muted mb-1 text-truncate placeholder-glow">
                                                 <span class="placeholder col-6"></span>
                                             </div>
-
-                                            <!-- Simplified stats box placeholder -->
                                             <div class="character-stats rounded-3 p-2 mb-2 mt-auto placeholder-glow"
                                                 :class="stTheme.isDarkMode ? 'bg-dark' : 'bg-body-tertiary'">
                                                 <span class="placeholder col-12" style="height: 50px;"></span>
                                             </div>
-
-                                            <!-- Action buttons placeholder -->
                                             <div class="character-actions d-flex gap-2 placeholder-glow">
                                                 <span class="placeholder col-6 btn"></span>
                                                 <span class="placeholder col-6 btn"></span>
@@ -455,54 +224,50 @@
                 </section>
             </div>
 
-            <!-- <pre>
-            charactersToDisplay {{charactersToDisplay.length}}
-            filteredCharacters {{filteredCharacters.length}}
-         </pre> -->
-            <!-- Gallery container with cards -->
-            <div v-else-if="charactersToDisplay.length > 0 && !stateLoading" class="character-gallery">
-                <!-- Character cards grid with responsive layout -->
-                <section class="container-fluid py-2" style="flex: 1 !important;">
+            <!-- Gallery -->
+            <div v-else-if="charactersToDisplay.length > 0" class="character-gallery">
+                <section class="container-fluid py-2">
                     <div class="row g-3">
-                        <!-- Loop through filtered characters -->
                         <div v-for="character in charactersToDisplay" :key="character.id"
                             class="col-12 col-md-6 col-xl-4">
 
-                            <!-- Character card with dynamic border style based on NSFW status -->
-                            <div class="card h-100" :class="{'border border-danger': character.is_nsfw, 
+                            <div class="card h-100" :class="{ 'border border-danger': character.is_nsfw,
                                          'border border-success': !character.is_nsfw,
-                                         'dark-theme': stTheme.isDarkMode}" @click="openCharacterPage(character)">
+                                         'dark-theme': stTheme.isDarkMode }" @click="openCharacterPage(character)">
                                 <div class="card-body d-flex flex-column">
                                     <div class="card-content d-flex justify-content-center">
 
-                                        <!-- Image container with NSFW blur handling -->
-                                        <div class="card-img-container flex-shrink-0 py-1">
-                                            <img :src="character.imageUrl || character.imageurl" alt="Character Image"
-                                                class="img-fluid w-100 h-100 object-fit-cover"
-                                                :class="{'nsfw-blur': isNsfwCharacter(character.categories?.rating, character.is_nsfw) && !showNsfwImages}"
-                                                @click.stop="handleCharacterClick(character)">
-
-                                            <!-- NSFW overlay with flame icon -->
-                                            <div v-if="isNsfwCharacter(character.categories?.rating, character.is_nsfw) && !showNsfwImages"
-                                                class="nsfw-overlay" @click.stop="toggleNsfw()">
+                                        <!-- Image (NSFW images are never requested for logged-out users) -->
+                                        <div class="card-img-container flex-shrink-0 py-1"
+                                            @click.stop="handleImageClick(character)">
+                                            <div v-if="isLocked(character)" class="nsfw-locked w-100 h-100">
                                                 <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                                <small v-if="nsfwMode === 'locked'">Log in to view</small>
                                             </div>
+                                            <template v-else>
+                                                <img :src="imageUrl(character) || 'assets/empty_avatar.png'"
+                                                    alt="Character Image" loading="lazy"
+                                                    class="img-fluid w-100 h-100 object-fit-cover"
+                                                    :class="{ 'nsfw-blur': isBlurred(character) }"
+                                                    onerror="this.onerror=null; this.src='assets/empty_avatar.png'">
+                                                <div v-if="isBlurred(character)" class="nsfw-overlay">
+                                                    <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                                </div>
+                                            </template>
                                         </div>
 
-                                        <!-- Character information section -->
+                                        <!-- Character information -->
                                         <div class="character-info flex-grow-1">
-                                            <!-- Title and favorite button row -->
                                             <div class="d-flex align-items-center justify-content-between mb-1">
                                                 <h5 class="card-title text-truncate mb-0">
                                                     {{ decodeText(character.name) || 'Unnamed Character' }}
                                                 </h5>
                                                 <i class="favorite-icon favorite ms-2 fa-lg fa-heart"
-                                                    :class="{'fa-solid active': character.is_favorited, 'fa-regular': !character.is_favorited}"
+                                                    :class="{ 'fa-solid active': character.is_favorited, 'fa-regular': !character.is_favorited }"
                                                     @click.stop="toggleFavorite(character.id)">
                                                 </i>
                                             </div>
 
-                                            <!-- Author information -->
                                             <div class="author-info text-muted mb-1 text-truncate">
                                                 <small class="me-1">by</small>
                                                 <a :href="'author.html?id=' + character.author_id" class="author-link"
@@ -511,48 +276,35 @@
                                                 </a>
                                             </div>
 
-                                            <!-- Statistics section with responsive display -->
                                             <div class="character-stats d-flex justify-content-around align-items-center rounded-3 p-2 mb-2 mt-auto"
                                                 :class="stTheme.isDarkMode ? 'bg-dark' : 'bg-body-tertiary'">
-
-                                                <!-- Chat statistics -->
                                                 <div class="text-center">
                                                     <p class="stats-label small text-muted mb-1">Chats</p>
                                                     <i class="fas fa-comments stats-icon"></i>
-                                                    <p class="stats-value mb-0">{{ character.chat_clicks }}</p>
+                                                    <p class="stats-value mb-0">{{ character.chat_clicks || 0 }}</p>
                                                 </div>
-
-                                                <!-- Download statistics -->
                                                 <div class="text-center">
                                                     <p class="stats-label small text-muted mb-1">Downloads</p>
                                                     <i class="fas fa-download stats-icon"></i>
-                                                    <p class="stats-value mb-0">{{ character.download_clicks }}
-                                                    </p>
+                                                    <p class="stats-value mb-0">{{ character.download_clicks || 0 }}</p>
                                                 </div>
-
-                                                <!-- Favorites statistics -->
                                                 <div class="text-center">
                                                     <p class="stats-label small text-muted mb-1">Favorites</p>
                                                     <i class="fas fa-heart stats-icon"></i>
-                                                    <p class="stats-value mb-0">{{ character.favorites_count }}
-                                                    </p>
+                                                    <p class="stats-value mb-0">{{ character.favorites_count || 0 }}</p>
                                                 </div>
                                             </div>
 
-                                            <!-- Action buttons -->
                                             <div class="character-actions d-flex gap-2">
-                                                <!-- Chat button -->
-                                                <a type="button" class="btn btn-primary flex-grow-1" target="_blank"
-                                                    :class="!character.shareUrl && !character.share_url ? 'disabled' : ''"
-                                                    @click.stop="openChat(character.shareUrl || character.share_url)">
+                                                <button type="button" class="btn btn-primary flex-grow-1"
+                                                    :disabled="!character.share_url"
+                                                    @click.stop="openChat(character.share_url)">
                                                     <span class="button-text">Chat </span>
                                                     <i class="fas fa-comment"></i>
-                                                </a>
-
-                                                <!-- Download button -->
+                                                </button>
                                                 <button type="button" class="btn btn-success flex-grow-1"
-                                                    :class="!character.downloadPath && !character.download_path ? 'disabled' : ''"
-                                                    @click.stop="downloadCharacterFile(character.downloadPath || character.download_path)">
+                                                    :disabled="!character.download_path"
+                                                    @click.stop="downloadCharacterFile(character.download_path)">
                                                     <span class="button-text">Download </span>
                                                     <i class="fas fa-download"></i>
                                                 </button>
@@ -566,113 +318,95 @@
                 </section>
             </div>
 
-            <!-- No favorites found message -->
-            <div v-if="charactersToDisplay.length === 0 && !stateLoading && onlyFavorites" class="text-center py-5"
-                :class="{ 'dark-theme': stTheme.isDarkMode }">
+            <!-- Load error -->
+            <div v-else-if="loadError" class="text-center py-5">
                 <div class="empty-state-container">
-                    <!-- Playful animated icon -->
-                    <i class="fas fa-heart-broken fa-4x mb-4 text-muted animated-pulse"></i>
-
-                    <!-- Catchy heading -->
-                    <h4 class="mb-3">Your Favorites Collection Is Feeling Lonely!</h4>
-
-                    <!-- Playful message with guidance -->
-                    <p class="text-muted mb-4">
-                        Looks like you haven't fallen in love with any characters yet.
-                        <br>
-                        Time to play matchmaker! Find characters that spark joy and click their
-                        <i class="fas fa-heart text-danger animated-beat"></i> to add them here.
-                    </p>
-
-                    <!-- Action button with personality -->
-                    <a href="acc-characters.html" class="btn btn-primary">
-                        <i class="fas fa-compass me-2"></i>Embark on a Character Quest
-                    </a>
-                </div>
-            </div>
-
-            <!-- No characters found message -->
-            <div v-else-if="charactersToDisplay.length === 0 && !stateLoading && !onlyFavorites" class="text-center py-5"
-                :class="{ 'dark-theme': stTheme.isDarkMode }">
-                <div class="empty-state-container">
-                    <!-- Personality-filled icon -->
                     <i class="fas fa-ghost fa-4x mb-4 text-muted animated-bounce"></i>
-
-                    <!-- Catchy heading -->
                     <h4 class="mb-3">Whoops! The Characters Have Vanished!</h4>
-
-                    <!-- Message with personality -->
                     <p class="text-muted mb-4">
-                        It seems our characters have gone on an unexpected adventure!
+                        We couldn't reach the character database.
                         <br>
-                        This could be a glitch in the matrix or just a temporary hiccup.
-                        <br>
-                        Let's try to bring them back, shall we?
+                        <small>{{ loadError }}</small>
                     </p>
-
-                    <!-- Action buttons with better icons and text -->
                     <div class="d-flex justify-content-center gap-3">
-                        <a href="acc-characters.html" class="btn btn-primary">
+                        <button class="btn btn-primary" @click="loadData(true)">
                             <i class="fas fa-sync-alt me-2"></i>Summon Characters Back
-                        </a>
-                        <a href="https://github.com/your-repo/issues/new" target="_blank"
-                            class="btn btn-outline-secondary">
+                        </button>
+                        <a :href="'https://github.com/' + stSite.repo.owner + '/' + stSite.repo.name + '/issues/new'"
+                            target="_blank" class="btn btn-outline-secondary">
                             <i class="fas fa-bug me-2"></i>Report This Mystery
                         </a>
                     </div>
                 </div>
             </div>
 
+            <!-- No favorites -->
+            <div v-else-if="onlyFavorites && !hasActiveFilters" class="text-center py-5">
+                <div class="empty-state-container">
+                    <i class="fas fa-heart-broken fa-4x mb-4 text-muted animated-pulse"></i>
+                    <h4 class="mb-3">Your Favorites Collection Is Feeling Lonely!</h4>
+                    <p class="text-muted mb-4">
+                        Looks like you haven't fallen in love with any characters yet.
+                        <br>
+                        Time to play matchmaker! Find characters that spark joy and click their
+                        <i class="fas fa-heart text-danger animated-beat"></i> to add them here.
+                    </p>
+                    <a href="acc-characters.html" class="btn btn-primary">
+                        <i class="fas fa-compass me-2"></i>Embark on a Character Quest
+                    </a>
+                </div>
+            </div>
 
-
+            <!-- Nothing matches the filters -->
+            <div v-else class="text-center py-5">
+                <div class="empty-state-container">
+                    <i class="fas fa-ghost fa-4x mb-4 text-muted animated-bounce"></i>
+                    <h4 class="mb-3">No characters match these filters</h4>
+                    <p class="text-muted mb-4">Try removing a few tags or changing the search.</p>
+                    <button class="btn btn-primary" @click="clearFilters">
+                        <i class="fas fa-eraser me-2"></i>Clear filters
+                    </button>
+                </div>
+            </div>
         </div>
 
-
-
         <!-- Pagination -->
-        <div v-if="showPagination && charactersToDisplay.length > 0" class="pagination-container py-2" :class="{ 'dark-theme': stTheme.isDarkTheme }">
-            <nav aria-label="Navegação de páginas">
-                <ul class="pagination justify-content-center">
-                    <!-- Botão de página anterior - desabilitado quando estiver na primeira página -->
+        <div v-if="!loading && totalPages > 1" class="pagination-container py-2">
+            <nav aria-label="Pages">
+                <ul class="pagination justify-content-center flex-wrap">
                     <li class="page-item" :class="{ disabled: currentPage === 1 }">
-                        <a class="page-link" href="#" aria-label="Anterior" @click.prevent="goToPreviousPage"
+                        <a class="page-link" href="#" aria-label="Previous" @click.prevent="goToPage(currentPage - 1)"
                             :class="{ 'bg-dark text-light': stTheme.isDarkMode }">
                             <span aria-hidden="true">&laquo;</span>
                         </a>
                     </li>
 
-                    <!-- Botão para ir para a primeira página (exibido quando há muitas páginas) -->
-                    <li v-if="showFirstPageButton" class="page-item" :class="{ active: currentPage === 1 }">
+                    <li v-if="showFirstAndLast" class="page-item" :class="{ active: currentPage === 1 }">
                         <a class="page-link" href="#" @click.prevent="goToPage(1)"
-                            :class="{ 'bg-dark text-light': stTheme.isDarkMode }">1</a>
+                            :class="{ 'bg-dark text-light': stTheme.isDarkMode && currentPage !== 1 }">1</a>
                     </li>
 
-                    <!-- Indicador de páginas omitidas no início -->
                     <li v-if="showLeftEllipsis" class="page-item disabled">
-                        <a class="page-link" href="#" :class="{ 'bg-dark text-light': stTheme.isDarkMode }">...</a>
+                        <span class="page-link" :class="{ 'bg-dark text-light': stTheme.isDarkMode }">...</span>
                     </li>
 
-                    <!-- Páginas do meio (geradas dinamicamente) -->
                     <li v-for="page in displayedPages" :key="page" class="page-item"
                         :class="{ active: currentPage === page }">
                         <a class="page-link" href="#" @click.prevent="goToPage(page)"
-                            :class="{ 'bg-dark text-light': stTheme.isDarkMode }">{{ page }}</a>
+                            :class="{ 'bg-dark text-light': stTheme.isDarkMode && currentPage !== page }">{{ page }}</a>
                     </li>
 
-                    <!-- Indicador de páginas omitidas no final -->
                     <li v-if="showRightEllipsis" class="page-item disabled">
-                        <a class="page-link" href="#" :class="{ 'bg-dark text-light': stTheme.isDarkMode }">...</a>
+                        <span class="page-link" :class="{ 'bg-dark text-light': stTheme.isDarkMode }">...</span>
                     </li>
 
-                    <!-- Botão para ir para a última página (exibido quando há muitas páginas) -->
-                    <li v-if="showLastPageButton" class="page-item" :class="{ active: currentPage === totalPages }">
+                    <li v-if="showFirstAndLast" class="page-item" :class="{ active: currentPage === totalPages }">
                         <a class="page-link" href="#" @click.prevent="goToPage(totalPages)"
-                            :class="{ 'bg-dark text-light': stTheme.isDarkMode }">{{ totalPages }}</a>
+                            :class="{ 'bg-dark text-light': stTheme.isDarkMode && currentPage !== totalPages }">{{ totalPages }}</a>
                     </li>
 
-                    <!-- Botão de próxima página - desabilitado quando estiver na última página -->
                     <li class="page-item" :class="{ disabled: currentPage === totalPages }">
-                        <a class="page-link" href="#" aria-label="Próximo" @click.prevent="goToNextPage"
+                        <a class="page-link" href="#" aria-label="Next" @click.prevent="goToPage(currentPage + 1)"
                             :class="{ 'bg-dark text-light': stTheme.isDarkMode }">
                             <span aria-hidden="true">&raquo;</span>
                         </a>
@@ -686,7 +420,6 @@
 
     </div>
 
-    <!-- Script inclusions -->
     <script type="module" src="js/acc-characters.js"></script>
 </body>
 
