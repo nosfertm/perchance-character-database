@@ -41,6 +41,22 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     const params = new URLSearchParams(window.location.search);
 
+    // Tags travel as repeated "tag=category:tagKey" params; unknown keys are pruned after loading
+    const tagsFromUrl = () => {
+        const selected = {};
+        for (const value of params.getAll('tag')) {
+            const split = value.indexOf(':');
+            if (split <= 0 || split === value.length - 1) continue;
+            const key = value.slice(0, split);
+            selected[key] = [...new Set([...(selected[key] || []), value.slice(split + 1)])];
+        }
+        return selected;
+    };
+    const ratingsFromUrl = () => {
+        const ratings = (params.get('rating') || '').split(',').filter(rating => rating === 'sfw' || rating === 'nsfw');
+        return ratings.length ? [...new Set(ratings)] : ['sfw'];
+    };
+
     const app = createApp({
         setup() {
             return {
@@ -68,8 +84,8 @@ document.addEventListener('DOMContentLoaded', async () => {
                 // Filters
                 searchInput: params.get('q') || '',
                 searchText: params.get('q') || '',
-                selectedRatings: ['sfw'],
-                selectedTags: {},               // { categoryKey: [tagKey, ...] }
+                selectedRatings: ratingsFromUrl(),
+                selectedTags: tagsFromUrl(),    // { categoryKey: [tagKey, ...] }
                 sortBy: SORT_OPTIONS[params.get('sort')] ? params.get('sort') : 'alphabetical',
                 sortOptions: SORT_OPTIONS,
                 onlyFavorites: params.get('favorites') === 'true',
@@ -365,6 +381,31 @@ document.addEventListener('DOMContentLoaded', async () => {
                 this.selectedTags = { ...this.selectedTags, [category]: [...current] };
             },
 
+            // Drops tags restored from the URL that no character (or the current rating) has
+            pruneSelectedTags() {
+                const known = new Map(); // categoryKey -> Set(tagKey)
+                for (const character of this.characters) {
+                    for (const [rawKey, value] of Object.entries(character.categories || {})) {
+                        const key = categoryKey(rawKey);
+                        const set = known.get(key) || new Set();
+                        (Array.isArray(value) ? value : [value]).forEach(tag => typeof tag === 'string' && set.add(tag));
+                        known.set(key, set);
+                    }
+                }
+
+                const showNsfw = this.showNsfwTags;
+                let changed = false;
+                const pruned = {};
+                for (const [key, tags] of Object.entries(this.selectedTags)) {
+                    const meta = this.categories.find(c => c.key === key);
+                    const kept = tags.filter(tag => known.get(key)?.has(tag)
+                        && (showNsfw || (!meta?.nsfwOnly && !meta?.nsfwTags.has(tag))));
+                    if (kept.length !== tags.length) changed = true;
+                    if (kept.length) pruned[key] = kept;
+                }
+                if (changed) this.selectedTags = pruned;
+            },
+
             clearFilters() {
                 this.searchInput = '';
                 this.searchText = '';
@@ -390,6 +431,12 @@ document.addEventListener('DOMContentLoaded', async () => {
                 if (this.onlyFavorites) query.set('favorites', 'true');
                 if (this.searchText) query.set('q', this.searchText);
                 if (this.sortBy !== 'alphabetical') query.set('sort', this.sortBy);
+                if (this.selectedRatings.length !== 1 || this.selectedRatings[0] !== 'sfw') {
+                    query.set('rating', this.selectedRatings.join(','));
+                }
+                for (const [key, tags] of Object.entries(this.selectedTags)) {
+                    tags.forEach(tag => query.append('tag', `${key}:${tag}`));
+                }
                 window.history.replaceState({}, '', `${window.location.pathname}?${query}`);
             },
 
@@ -543,6 +590,11 @@ document.addEventListener('DOMContentLoaded', async () => {
             const userReady = this.stUser.getUser();
             await this.loadData();
             await userReady;
+            // Restored from the URL: NSFW may be hidden for this user, and tags must exist
+            if (!this.nsfwAllowed && this.selectedRatings.includes('nsfw')) this.toggleRating('nsfw', false);
+            if (!this.loadError) this.pruneSelectedTags();
+            // The totalPages watcher misses a page from the URL when the filtered count stays at one page
+            if (this.currentPage > this.totalPages) this.currentPage = this.totalPages;
             if (this.stUser.userIsLoggedIn) this.loadFavorites();
             this.refreshNsfwToken();
 
