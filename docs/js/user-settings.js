@@ -1,28 +1,11 @@
 // Import necessary modules
 import { piniaUser, piniaTheme, piniaSiteConfig } from './store.js';
+import { mountPage } from './app-shell.js';
 import { ToastUtils } from './utils.js';
-import LoginModalComponent from '../components/modal-login.js';
 import { DatabaseService } from './supabase.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
-    // Vue 3 application initialization
-    const { createApp } = Vue;
-
-    // Pinia initialization
-    const pinia = Pinia.createPinia();
-
-    // Function to load external templates
-    async function loadTemplate(url) {
-        const response = await fetch(url);
-        return await response.text();
-    }
-
-    // Load templates before starting VUE
-    const navbarTemplate = await loadTemplate('components/navbar.html');
-    const footerTemplate = await loadTemplate('components/footer.html');
-    const modalLoginTemplate = await loadTemplate('components/modal-login.html');
-
-    const app = createApp({
+    await mountPage({
         setup() {
             return {
                 stTheme: piniaTheme(),
@@ -30,16 +13,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                 stUser: piniaUser()
             }
         },
-        async beforeMount() {
-            // Initiate the theme
+        created() {
             piniaTheme().initTheme();
-
-            // Define piniaUser and call the getter
-            const piniaUSer = piniaUser();
-            piniaUSer.getUserData;
-
-            // We get the user again
-            await piniaUSer.getUser();
+        },
+        async mounted() {
+            await this.stUser.getUser();
         },
         data() {
             return {
@@ -55,12 +33,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             // Get form values and update profile data
             getFormValues() {
-                piniaUser().userData.nickname = document.querySelector('input[name="nickname"]').value || piniaUser().userData.nickname;
-                piniaUser().userData.email = document.querySelector('input[name="email"]').value || piniaUser().userData.email;
-                piniaUser().userData.bio = document.querySelector('textarea[name="bio"]').value || piniaUser().userData.bio;
-                piniaUser().userData.public_profile = document.querySelector('input[name="public_profile"]:checked').value === 'true';
-                piniaUser().userData.show_nsfw = document.querySelector('input[name="showNSFW"]:checked').value === 'true';
-                piniaUser().userData.blur_nsfw = document.querySelector('input[name="blurNSFW"]:checked').value === 'true';
+                this.stUser.userData.nickname = document.querySelector('input[name="nickname"]').value || this.stUser.userData.nickname;
+                this.stUser.userData.email = document.querySelector('input[name="email"]').value || this.stUser.userData.email;
+                this.stUser.userData.bio = document.querySelector('textarea[name="bio"]').value || this.stUser.userData.bio;
+                this.stUser.userData.public_profile = document.querySelector('input[name="public_profile"]:checked').value === 'true';
+                this.stUser.userData.show_nsfw = document.querySelector('input[name="showNSFW"]:checked').value === 'true';
+                this.stUser.userData.blur_nsfw = document.querySelector('input[name="blurNSFW"]:checked').value === 'true';
             },
 
             // This method is called when the user clicks the button to upload an avatar.
@@ -134,7 +112,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     }
 
                     // Return the avatar URL
-                    const avatar = await piniaUser().fetchAndCacheAvatar(data);
+                    const avatar = await this.stUser.fetchAndCacheAvatar(data);
                     return avatar;
                 } catch (error) {
                     console.error('Error in uploadAvatar:', error);
@@ -158,7 +136,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     if (this.avatarFile) {
                         const avatarUrl = await this.uploadAvatar();
                         if (avatarUrl) {
-                            piniaUser().userData.avatar_url = avatarUrl;
+                            this.stUser.userData.avatar_url = avatarUrl;
                         }
                     }
 
@@ -177,11 +155,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                     const { error } = await DatabaseService.update(
                         'user_profiles',
                         {
-                            nickname: piniaUser().userData.nickname,
-                            bio: piniaUser().userData.bio,
-                            public_profile: piniaUser().userData.public_profile,
-                            show_nsfw: piniaUser().userData.show_nsfw,
-                            blur_nsfw: piniaUser().userData.blur_nsfw
+                            nickname: this.stUser.userData.nickname,
+                            bio: this.stUser.userData.bio,
+                            public_profile: this.stUser.userData.public_profile,
+                            show_nsfw: this.stUser.userData.show_nsfw,
+                            blur_nsfw: this.stUser.userData.blur_nsfw
                         }
                     );
 
@@ -194,11 +172,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                     const cachedUserData = JSON.parse(localStorage.getItem('user_basic_info')) || {};
                     const updatedUserData = {
                         ...cachedUserData,
-                        ...(piniaUser().userData.nickname ? { nickname: piniaUser().userData.nickname } : {}),
-                        ...(piniaUser().userData.bio ? { bio: piniaUser().userData.bio } : {}),
-                        ...(piniaUser().userData.public_profile !== undefined ? { public_profile: piniaUser().userData.public_profile } : {}),
-                        ...(piniaUser().userData.show_nsfw !== undefined ? { show_nsfw: piniaUser().userData.show_nsfw } : {}),
-                        ...(piniaUser().userData.blur_nsfw !== undefined ? { blur_nsfw: piniaUser().userData.blur_nsfw } : {})
+                        ...(this.stUser.userData.nickname ? { nickname: this.stUser.userData.nickname } : {}),
+                        ...(this.stUser.userData.bio ? { bio: this.stUser.userData.bio } : {}),
+                        ...(this.stUser.userData.public_profile !== undefined ? { public_profile: this.stUser.userData.public_profile } : {}),
+                        ...(this.stUser.userData.show_nsfw !== undefined ? { show_nsfw: this.stUser.userData.show_nsfw } : {}),
+                        ...(this.stUser.userData.blur_nsfw !== undefined ? { blur_nsfw: this.stUser.userData.blur_nsfw } : {})
                     };
 
                     localStorage.setItem('user_basic_info', JSON.stringify(updatedUserData));
@@ -235,7 +213,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     }
 
                     // Same cleanup as logout: cached profile, catalog and NSFW token
-                    piniaUser().clearUser();
+                    this.stUser.clearUser();
 
                     // Redirect to homepage after successful deletion
                     alert('Your account has been deleted.');
@@ -249,44 +227,4 @@ document.addEventListener('DOMContentLoaded', async () => {
             }
         }
     });
-
-    /* --------------------------- Register components -------------------------- */
-
-    // Register the navbar component
-    app.component('navbar-component', {
-        template: navbarTemplate,
-        setup() {
-            return {
-                stTheme: piniaTheme(),
-                stSite: piniaSiteConfig(),
-                stUser: piniaUser()
-            }
-        }
-    });
-
-    // Register the footer component
-    app.component('footer-component', {
-        template: footerTemplate
-    });
-
-    // Register the login modal component
-    app.component('login-modal-component', {
-        // Use the HTML template
-        template: modalLoginTemplate,
-        setup() {
-            return {
-                stTheme: piniaTheme(),
-                stSite: piniaSiteConfig(),
-                stUser: piniaUser()
-            }
-        },
-        // Spread all properties from the imported component
-        ...LoginModalComponent
-    });
-
-    /* -------------------------------- Mount APP ------------------------------- */
-    app.use(pinia);
-
-    // Mount app at #app
-    app.mount('#app');
 });

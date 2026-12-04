@@ -1,6 +1,6 @@
 import { piniaUser, piniaTheme, piniaSiteConfig } from './store.js';
+import { mountPage } from './app-shell.js';
 import { ToastUtils } from './utils.js';
-import LoginModalComponent from '../components/modal-login.js';
 import {
     loadCatalog, loadCategories, loadFavoriteIds, toggleFavorite, categoryKey,
     nsfwMode, getNsfwToken, imageUrlFor, isNsfwContent, loadProtectedImage, downloadRepoFile
@@ -25,20 +25,6 @@ const capitalizeWords = str => String(str || '').replace(/\b\w/g, c => c.toUpper
 
 // ACC Characters Vue.js Application
 document.addEventListener('DOMContentLoaded', async () => {
-    const { createApp } = Vue;
-    const pinia = Pinia.createPinia();
-
-    async function loadTemplate(url) {
-        const response = await fetch(url);
-        return await response.text();
-    }
-
-    const [navbarTemplate, footerTemplate, modalLoginTemplate] = await Promise.all([
-        loadTemplate('components/navbar.html'),
-        loadTemplate('components/footer.html'),
-        loadTemplate('components/modal-login.html')
-    ]);
-
     const params = new URLSearchParams(window.location.search);
 
     // Tags travel as repeated "tag=category:tagKey" params; unknown keys are pruned after loading
@@ -57,7 +43,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         return ratings.length ? [...new Set(ratings)] : ['sfw'];
     };
 
-    const app = createApp({
+    await mountPage({
         setup() {
             return {
                 stTheme: piniaTheme(),
@@ -604,27 +590,4 @@ document.addEventListener('DOMContentLoaded', async () => {
             window.removeEventListener('resize', this.resizeHandler);
         }
     });
-
-    /* --------------------------- Register components -------------------------- */
-    app.component('navbar-component', {
-        template: navbarTemplate,
-        setup() {
-            return { stTheme: piniaTheme(), stSite: piniaSiteConfig(), stUser: piniaUser() };
-        }
-    });
-
-    app.component('footer-component', {
-        template: footerTemplate
-    });
-
-    app.component('login-modal-component', {
-        template: modalLoginTemplate,
-        setup() {
-            return { stTheme: piniaTheme(), stSite: piniaSiteConfig(), stUser: piniaUser() };
-        },
-        ...LoginModalComponent
-    });
-
-    app.use(pinia);
-    app.mount('#app');
 });

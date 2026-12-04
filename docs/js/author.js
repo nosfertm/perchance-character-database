@@ -1,28 +1,14 @@
 import { piniaUser, piniaTheme, piniaSiteConfig } from './store.js';
+import { mountPage } from './app-shell.js';
 import { supabase } from './supabase.js';
 import { ToastUtils } from './utils.js';
-import LoginModalComponent from '../components/modal-login.js';
 import {
     loadCatalog, loadFavoriteIds, toggleFavorite, nsfwMode, getNsfwToken, imageUrlFor,
     isNsfwContent, loadProtectedImage, downloadRepoFile
 } from './catalog.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
-    const { createApp } = Vue;
-    const pinia = Pinia.createPinia();
-
-    async function loadTemplate(url) {
-        const response = await fetch(url);
-        return await response.text();
-    }
-
-    const [navbarTemplate, footerTemplate, modalLoginTemplate] = await Promise.all([
-        loadTemplate('components/navbar.html'),
-        loadTemplate('components/footer.html'),
-        loadTemplate('components/modal-login.html')
-    ]);
-
-    const app = createApp({
+    await mountPage({
         setup() {
             return {
                 stTheme: piniaTheme(),
@@ -229,27 +215,4 @@ document.addEventListener('DOMContentLoaded', async () => {
             if (this.stUser.userIsLoggedIn) this.favoriteIds = await loadFavoriteIds();
         }
     });
-
-    /* --------------------------- Register components -------------------------- */
-    app.component('navbar-component', {
-        template: navbarTemplate,
-        setup() {
-            return { stTheme: piniaTheme(), stSite: piniaSiteConfig(), stUser: piniaUser() };
-        }
-    });
-
-    app.component('footer-component', {
-        template: footerTemplate
-    });
-
-    app.component('login-modal-component', {
-        template: modalLoginTemplate,
-        setup() {
-            return { stTheme: piniaTheme(), stSite: piniaSiteConfig(), stUser: piniaUser() };
-        },
-        ...LoginModalComponent
-    });
-
-    app.use(pinia);
-    app.mount('#app');
 });
