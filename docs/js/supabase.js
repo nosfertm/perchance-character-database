@@ -31,15 +31,12 @@ export const DatabaseService = {
                 return { user, data: null, error: null };
             }
 
-            const { data, error } = await supabase
-                .from('user_profiles')
-                .select('*')
-                .eq('id', user.id)
-                .single();
+            // Private fields (show_nsfw, blur_nsfw...) are only readable through this function
+            const { data, error } = await supabase.rpc('get_my_profile');
 
-            if (error) {
-                console.error('Error fetching profile:', error);
-                return { user, data: null, error };
+            if (error || !data) {
+                console.error('Error fetching profile:', error || 'Profile not found');
+                return { user, data: null, error: error || 'Profile not found' };
             }
 
             return { user, data, error: null };

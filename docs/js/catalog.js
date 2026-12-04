@@ -206,9 +206,9 @@ export async function loadFavoriteIds() {
  * @param {string} characterId
  */
 export async function toggleFavorite(userId, characterId) {
-    const { data, error } = await supabase.rpc('toggle_favorite', {
-        user_id: userId,
-        character_id: characterId
+    // The database uses the logged-in user's id; userId is not sent
+    const { data, error } = await supabase.rpc('toggle_my_favorite', {
+        p_character_id: characterId
     });
     if (error || data?.error) throw new Error(error?.message || data?.error || 'toggle_favorite failed');
     return data;

@@ -76,7 +76,8 @@ document.addEventListener('DOMContentLoaded', async () => {
 
                 const { data, error } = await supabase
                     .from('user_profiles')
-                    .select('*')
+                    // Visitors may only read these columns (column-level grant)
+                    .select('id, nickname, bio, avatar_url, public_profile, enable_giscus')
                     .eq('id', authorID)
                     .maybeSingle();
 
