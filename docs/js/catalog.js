@@ -4,7 +4,7 @@ import { supabase } from './supabase.js';
 /**
  * Character catalog access shared by every page.
  *
- * The full public catalog (~1k characters) is fetched once from the Cloudflare
+ * The full catalog (~1k characters) is fetched once from the Cloudflare
  * Worker, cached in IndexedDB and re-validated with ETag, so browsing, filtering
  * and paginating never touch Supabase. Supabase is only used for per-user data.
  */
@@ -57,6 +57,8 @@ async function cacheSet(key, value) {
 
 const minutes = n => n * 60 * 1000;
 
+const TOKEN_HEADER = 'X-Content-Token';
+
 /* --------------------------------- Catalog -------------------------------- */
 
 // Lowercase category keys and values so filters and templates can compare directly
@@ -69,25 +71,26 @@ function normalizeCharacter(character) {
     return { ...character, categories };
 }
 
-async function fetchCatalogFromWorker(etag) {
-    const response = await fetch(`${AppConfig.apiBaseUrl}/catalog`, {
-        headers: etag ? { 'If-None-Match': etag } : {}
-    });
+async function fetchCatalog(etag, token) {
+    const headers = {};
+    if (etag) headers['If-None-Match'] = etag;
+    if (token) headers[TOKEN_HEADER] = token;
+
+    const response = await fetch(`${AppConfig.apiBaseUrl}/catalog`, { headers });
     if (response.status === 304) return { notModified: true };
     if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
-    return { data: await response.json(), etag: response.headers.get('ETag') };
-}
-
-async function fetchCatalogFromSupabase() {
-    const { data, error } = await supabase.rpc('get_catalog');
-    if (error) throw new Error(error.message || 'get_catalog failed');
-    return { data, etag: null };
+    return {
+        data: await response.json(),
+        etag: response.headers.get('ETag'),
+        variant: response.headers.get('X-Catalog-Variant') || 'public'
+    };
 }
 
 let catalogPromise = null;
 
 /**
- * Returns every public character.
+ * Returns every public character. Logged-in users get the full variant, with
+ * NSFW content; everyone else gets NSFW characters without their content.
  * @param {Object} options
  * @param {boolean} options.force - Ignore the freshness window and re-validate now
  * @returns {Promise<Array>}
@@ -103,35 +106,25 @@ export function loadCatalog({ force = false } = {}) {
 }
 
 async function loadCatalogUncached(force) {
-    const cached = await cacheGet('catalog');
+    const token = await getNsfwToken();
+    const wantedVariant = token ? 'full' : 'public';
+
+    // A cached copy of the other variant (login/logout since then) is not reused
+    let cached = await cacheGet('catalog');
+    if (cached && cached.variant !== wantedVariant) cached = null;
+
     const isFresh = cached && Date.now() - cached.fetchedAt < minutes(AppConfig.cache.catalogMinutes);
     if (cached && isFresh && !force) return cached.characters;
 
     try {
-        let result;
-        if (AppConfig.apiBaseUrl) {
-            try {
-                result = await fetchCatalogFromWorker(cached?.etag);
-            } catch (workerError) {
-                // A stale copy is better than hitting Supabase from every browser
-                if (cached) {
-                    console.warn('Worker unavailable, using cached catalog:', workerError);
-                    return cached.characters;
-                }
-                console.warn('Worker unavailable, falling back to Supabase:', workerError);
-                result = await fetchCatalogFromSupabase();
-            }
-        } else {
-            result = await fetchCatalogFromSupabase();
-        }
-
+        const result = await fetchCatalog(cached?.etag, token);
         if (result.notModified) {
             await cacheSet('catalog', { ...cached, fetchedAt: Date.now() });
             return cached.characters;
         }
 
         const characters = (result.data?.characters || []).map(normalizeCharacter);
-        await cacheSet('catalog', { characters, etag: result.etag, fetchedAt: Date.now() });
+        await cacheSet('catalog', { characters, etag: result.etag, variant: result.variant, fetchedAt: Date.now() });
         return characters;
     } catch (error) {
         if (cached) {
@@ -272,37 +265,99 @@ export function clearNsfwToken() {
     sessionStorage.removeItem(NSFW_TOKEN_KEY);
 }
 
+/** Forget everything that depends on the session (called on logout). */
+export async function clearSessionCache() {
+    clearNsfwToken();
+    catalogPromise = null;
+    await cacheSet('catalog', null);
+}
+
 /* ---------------------------------- URLs ---------------------------------- */
 
 const encodePath = path => path.split('/').map(encodeURIComponent).join('/');
 
 /**
- * Image URL for a character, or null when the image must not be loaded.
- * @param {Object} character
- * @param {Object} options
- * @param {string} options.mode - Result of nsfwMode()
- * @param {string|null} options.token - Result of getNsfwToken()
+ * Whether the character's content is NSFW-gated.
+ * Some characters flagged SFW still keep their files in the nsfw folder (the worker gates by folder).
  */
-export function imageUrlFor(character, { mode = 'locked', token = null } = {}) {
-    const path = character?.image_path;
-    if (!path) return null;
-    if (/^https?:\/\//.test(path)) return path;
-
-    // Some characters flagged SFW still keep their image in the nsfw folder; the worker gates by folder
-    if (character.is_nsfw || path.includes('/nsfw/')) {
-        if (mode === 'locked') return null;
-        // Without the worker there is no gate: fall back to the public file
-        if (!AppConfig.apiBaseUrl) return AppConfig.rawContentBase + encodePath(path);
-        if (!token) return null;
-        return `${AppConfig.apiBaseUrl}/img/${encodePath(path)}?t=${encodeURIComponent(token)}`;
-    }
-
-    return AppConfig.apiBaseUrl
-        ? `${AppConfig.apiBaseUrl}/img/${encodePath(path)}`
-        : AppConfig.rawContentBase + encodePath(path);
+export function isNsfwContent(character) {
+    return !!character && (character.is_nsfw === true || character.content_locked === true
+        || String(character.image_path || '').includes('/nsfw/')
+        || String(character.download_path || '').includes('/nsfw/'));
 }
 
-/** Raw GitHub URL for repository files (character downloads, prompt files). */
-export function rawFileUrl(path) {
-    return AppConfig.rawContentBase + encodePath(path);
+/**
+ * Plain URL for a SFW image, or null for NSFW images (use loadProtectedImage).
+ * @param {Object} character
+ */
+export function imageUrlFor(character) {
+    const path = character?.image_path;
+    if (!path || isNsfwContent(character)) return null;
+    if (/^https?:\/\//.test(path)) return path;
+    return `${AppConfig.apiBaseUrl}/img/${encodePath(path)}`;
+}
+
+const protectedImages = new Map(); // path -> Promise<string|null> (object URL)
+
+/**
+ * Downloads an NSFW image with the content token in a header and returns a
+ * page-local object URL, so the image cannot be opened from a copied link.
+ * @param {Object} character
+ * @param {string|null} token - Result of getNsfwToken()
+ * @returns {Promise<string|null>}
+ */
+export function loadProtectedImage(character, token) {
+    const path = character?.image_path;
+    if (!path || !token) return Promise.resolve(null);
+
+    if (!protectedImages.has(path)) {
+        const request = fetch(`${AppConfig.apiBaseUrl}/img/${encodePath(path)}`, { headers: { [TOKEN_HEADER]: token } })
+            .then(response => (response.ok ? response.blob() : null))
+            .then(blob => (blob ? URL.createObjectURL(blob) : null))
+            .catch(error => {
+                console.warn('Could not load protected image:', error);
+                return null;
+            });
+        protectedImages.set(path, request);
+        // Allow a retry later if it failed
+        request.then(url => { if (!url) protectedImages.delete(path); });
+    }
+    return protectedImages.get(path);
+}
+
+/**
+ * Fetches a repository text file (prompt, initial messages...). NSFW paths need the token.
+ * @param {string} path
+ * @param {string|null} token
+ * @returns {Promise<string>}
+ */
+export async function fetchRepoFile(path, token = null) {
+    const headers = token ? { [TOKEN_HEADER]: token } : {};
+    const response = await fetch(`${AppConfig.apiBaseUrl}/file/${encodePath(path)}`, { headers });
+    if (response.status === 403) throw new Error('Login required');
+    if (!response.ok) throw new Error(`Failed to fetch file (${response.status})`);
+    return response.text();
+}
+
+/**
+ * Downloads a character file. NSFW files go through the worker with the token.
+ * @param {string} path
+ * @param {string|null} token
+ */
+export async function downloadRepoFile(path, token = null) {
+    if (!path) return;
+    if (!path.includes('/nsfw/')) {
+        window.open(AppConfig.rawContentBase + encodePath(path), '_blank');
+        return;
+    }
+
+    const response = await fetch(`${AppConfig.apiBaseUrl}/file/${encodePath(path)}`, { headers: { [TOKEN_HEADER]: token || '' } });
+    if (!response.ok) throw new Error(response.status === 403 ? 'Login required' : `Download failed (${response.status})`);
+
+    const url = URL.createObjectURL(await response.blob());
+    const link = Object.assign(document.createElement('a'), { href: url, download: path.split('/').pop() });
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
 }

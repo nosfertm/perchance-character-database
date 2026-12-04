@@ -1,4 +1,5 @@
 import { DatabaseService } from './supabase.js';
+import { clearSessionCache } from './catalog.js';
 
 // General Site configuration
 export const piniaSiteConfig = Pinia.defineStore('configManager', {
@@ -243,7 +244,8 @@ export const piniaUser = Pinia.defineStore('userManager', {
             localStorage.setItem('user_logged_in', 'false');
             localStorage.removeItem('user_basic_info');
             localStorage.removeItem('user_profile_cached_at');
-            sessionStorage.removeItem('nsfw_image_token');
+            // The cached catalog may hold NSFW content unlocked by the session
+            clearSessionCache();
         },
 
         async signOut() {

@@ -178,9 +178,9 @@
                                     <div class="card-img-container flex-shrink-0 py-1"
                                         @click.stop="handleImageClick(character)">
                                         <!-- NSFW images are never requested for logged-out users -->
-                                        <div v-if="character.is_nsfw && !imageUrl(character)" class="nsfw-locked w-100 h-100">
+                                        <div v-if="isNsfwContent(character) && !imageUrl(character)" class="nsfw-locked w-100 h-100">
                                             <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
-                                            <small v-if="nsfwMode === 'locked'">Log in to view</small>
+                                            <small v-if="needsLogin(character)">Log in to view</small>
                                         </div>
                                         <template v-else>
                                             <img :src="imageUrl(character) || 'assets/empty_avatar.png'" alt="Character Image"
@@ -246,17 +246,17 @@
                                         <!-- Action buttons -->
                                         <div class="character-actions d-flex gap-2">
                                             <!-- Chat button -->
-                                            <a type="button" class="btn btn-primary flex-grow-1" target="_blank"
-                                                :class="!character?.shareUrl && !character?.share_url ? 'disabled' : ''"
-                                                @click.stop="openChat(character?.shareUrl || character?.share_url)">
+                                            <a type="button" class="btn btn-primary flex-grow-1"
+                                                :class="!character.share_url && !needsLogin(character) ? 'disabled' : ''"
+                                                @click.stop="chat(character)">
                                                 <span class="button-text">Chat </span>
                                                 <i class="fas fa-comment"></i>
                                             </a>
 
                                             <!-- Download button -->
                                             <button type="button" class="btn btn-success flex-grow-1"
-                                                :class="!character?.downloadPath && !character?.download_path ? 'disabled' : ''"
-                                                @click.stop="downloadCharacterFile(character.downloadPath || character?.download_path)">
+                                                :class="!character.download_path && !needsLogin(character) ? 'disabled' : ''"
+                                                @click.stop="download(character)">
                                                 <span class="button-text">Download </span>
                                                 <i class="fas fa-download"></i>
                                             </button>

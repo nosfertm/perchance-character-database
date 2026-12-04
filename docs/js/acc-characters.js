@@ -3,7 +3,7 @@ import { ToastUtils } from './utils.js';
 import LoginModalComponent from '../components/modal-login.js';
 import {
     loadCatalog, loadCategories, loadFavoriteIds, toggleFavorite, categoryKey,
-    nsfwMode, getNsfwToken, imageUrlFor, rawFileUrl
+    nsfwMode, getNsfwToken, imageUrlFor, isNsfwContent, loadProtectedImage, downloadRepoFile
 } from './catalog.js';
 
 // Store scroll position before leaving, restored when the user comes back
@@ -62,6 +62,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
                 // NSFW
                 nsfwToken: null,
+                nsfwImages: {},                 // image_path -> object URL
                 revealedIds: new Set(),
 
                 // Filters
@@ -247,6 +248,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             charactersToDisplay() {
                 this.$nextTick(() => this.processCardStyles());
+                this.loadVisibleNsfwImages();
+            },
+
+            // Logging in unlocks the full catalog (NSFW descriptions, images, links)
+            nsfwToken(token, previous) {
+                if (token && !previous && !this.loading) this.loadData(true);
+                this.loadVisibleNsfwImages();
             }
         },
         methods: {
@@ -284,6 +292,19 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             async refreshNsfwToken() {
                 this.nsfwToken = this.nsfwMode === 'locked' ? null : await getNsfwToken();
+            },
+
+            // NSFW images are fetched with the token in a header (no shareable URL)
+            loadVisibleNsfwImages() {
+                if (!this.nsfwToken) return;
+                for (const character of this.charactersToDisplay) {
+                    const path = character.image_path;
+                    if (!path || !isNsfwContent(character) || path in this.nsfwImages) continue;
+                    this.nsfwImages = { ...this.nsfwImages, [path]: null };
+                    loadProtectedImage(character, this.nsfwToken).then(url => {
+                        this.nsfwImages = { ...this.nsfwImages, [path]: url };
+                    });
+                }
             },
 
             /* ------------------------------- Filters ------------------------------- */
@@ -373,20 +394,27 @@ document.addEventListener('DOMContentLoaded', async () => {
             },
 
             /* --------------------------------- NSFW -------------------------------- */
+            isNsfwContent,
+
             imageUrl(character) {
-                return imageUrlFor(character, { mode: this.nsfwMode, token: this.nsfwToken });
+                return isNsfwContent(character) ? this.nsfwImages[character.image_path] || null : imageUrlFor(character);
             },
 
             isBlurred(character) {
-                return character.is_nsfw && this.nsfwMode === 'blurred' && !this.revealedIds.has(character.id);
+                return isNsfwContent(character) && this.nsfwMode === 'blurred' && !this.revealedIds.has(character.id);
             },
 
             isLocked(character) {
-                return character.is_nsfw && (this.nsfwMode === 'locked' || !this.imageUrl(character));
+                return isNsfwContent(character) && !this.imageUrl(character);
+            },
+
+            // NSFW content of logged-out visitors: every action asks for login
+            needsLogin(character) {
+                return isNsfwContent(character) && this.nsfwMode === 'locked';
             },
 
             handleImageClick(character) {
-                if (character.is_nsfw && this.nsfwMode === 'locked') {
+                if (this.needsLogin(character)) {
                     this.openLogin();
                 } else if (this.isBlurred(character)) {
                     this.revealedIds = new Set([...this.revealedIds, character.id]);
@@ -413,6 +441,21 @@ document.addEventListener('DOMContentLoaded', async () => {
                 window.location.href = `character-details.html?uuid=${character.id}`;
             },
 
+            chat(character) {
+                if (this.needsLogin(character)) return this.openLogin();
+                this.openChat(character.share_url);
+            },
+
+            async download(character) {
+                if (this.needsLogin(character)) return this.openLogin();
+                try {
+                    await downloadRepoFile(character.download_path, this.nsfwToken);
+                } catch (error) {
+                    console.error('Download failed:', error);
+                    ToastUtils.showToast('Download failed.', 'Error', 'error');
+                }
+            },
+
             openChat(link) {
                 if (!link) return;
                 // Inside the Perchance iframe, let the parent page open the chat
@@ -421,10 +464,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                     return;
                 }
                 window.open(link, '_blank');
-            },
-
-            downloadCharacterFile(filePath) {
-                if (filePath) window.open(rawFileUrl(filePath), '_blank');
             },
 
             async toggleFavorite(characterId) {

@@ -242,7 +242,7 @@
                                             @click.stop="handleImageClick(character)">
                                             <div v-if="isLocked(character)" class="nsfw-locked w-100 h-100">
                                                 <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
-                                                <small v-if="nsfwMode === 'locked'">Log in to view</small>
+                                                <small v-if="needsLogin(character)">Log in to view</small>
                                             </div>
                                             <template v-else>
                                                 <img :src="imageUrl(character) || 'assets/empty_avatar.png'"
@@ -297,14 +297,14 @@
 
                                             <div class="character-actions d-flex gap-2">
                                                 <button type="button" class="btn btn-primary flex-grow-1"
-                                                    :disabled="!character.share_url"
-                                                    @click.stop="openChat(character.share_url)">
+                                                    :disabled="!character.share_url && !needsLogin(character)"
+                                                    @click.stop="chat(character)">
                                                     <span class="button-text">Chat </span>
                                                     <i class="fas fa-comment"></i>
                                                 </button>
                                                 <button type="button" class="btn btn-success flex-grow-1"
-                                                    :disabled="!character.download_path"
-                                                    @click.stop="downloadCharacterFile(character.download_path)">
+                                                    :disabled="!character.download_path && !needsLogin(character)"
+                                                    @click.stop="download(character)">
                                                     <span class="button-text">Download </span>
                                                     <i class="fas fa-download"></i>
                                                 </button>

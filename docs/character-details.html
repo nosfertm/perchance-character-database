@@ -102,7 +102,11 @@
 
                                 <div class="mb-4">
                                     <span class="h5 mb-1">Description:</span>
-                                    <p>
+                                    <p v-if="contentLocked" class="text-muted">
+                                        <i class="fa-solid fa-lock me-1"></i>
+                                        <a href="#" @click.prevent="openLogin">Log in</a> to read the description of NSFW characters.
+                                    </p>
+                                    <p v-else>
                                         {{characterData?.description}}
                                     </p>
                                 </div>
@@ -139,11 +143,11 @@
                                     <!-- Main action buttons -->
                                     <div>
                                         <button class="btn btn-primary shadow-0 me-2 btn-icon"
-                                            @click="openChat(characterData?.share_url)">
+                                            @click="chat">
                                             <i class="fa fa-comments"></i> <span class="d-none d-sm-inline">Chat</span>
                                         </button>
                                         <button class="btn btn-success shadow-0 me-2 btn-icon"
-                                            @click="downloadCharacterFile(characterData?.download_path)">
+                                            @click="download">
                                             <i class="fa fa-download"></i> <span
                                                 class="d-none d-sm-inline">Download</span>
                                         </button>
@@ -458,8 +462,16 @@
                                             :key="index" v-show="activeTab === tab.key" class="tab-pane fade"
                                             :class="activeTab === tab.key ? 'show active' : ''">
 
+                                            <!-- NSFW prompt files require login -->
+                                            <div v-if="contentLocked && tab.fetch" class="text-center text-muted py-4">
+                                                <i class="fa-solid fa-lock fa-2x mb-2"></i>
+                                                <p class="mb-0">
+                                                    <a href="#" @click.prevent="openLogin">Log in</a> to view this content.
+                                                </p>
+                                            </div>
+
                                             <!-- Show loading spinner while charConfig is null -->
-                                            <div v-if="loadingConfig" class="d-flex justify-content-center py-4">
+                                            <div v-else-if="loadingConfig" class="d-flex justify-content-center py-4">
                                                 <div class="spinner-border" role="status">
                                                     <span class="visually-hidden">Loading...</span>
                                                 </div>
@@ -585,7 +597,7 @@
                                         <div v-for="character in otherCharacters" class="d-flex mb-0">
                                             <a :href="'character-details.html?uuid=' + character.id" class="me-3 mb-4">
                                                 <div style="overflow: hidden; position: relative;">
-                                                    <div v-if="character.is_nsfw && !imageUrl(character)"
+                                                    <div v-if="isNsfwContent(character) && !imageUrl(character)"
                                                         class="nsfw-locked img-thumbnail" style="width: 100px;">
                                                         <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
                                                     </div>
@@ -593,10 +605,10 @@
                                                         <img :src="imageUrl(character) || 'assets/empty_avatar.png'"
                                                             alt="Character Image" loading="lazy"
                                                             style="min-width: 100px; max-height: 120px;"
-                                                            :style="character.is_nsfw && nsfwMode === 'blurred' ? 'filter: blur(5px);' : ''"
+                                                            :style="isNsfwContent(character) && nsfwMode === 'blurred' ? 'filter: blur(5px);' : ''"
                                                             onerror="this.onerror=null; this.src='assets/empty_avatar.png'"
                                                             class="img-md img-thumbnail">
-                                                        <div v-if="character.is_nsfw && nsfwMode === 'blurred'"
+                                                        <div v-if="isNsfwContent(character) && nsfwMode === 'blurred'"
                                                             class="nsfw-overlay">
                                                             <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
                                                         </div>

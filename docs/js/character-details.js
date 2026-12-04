@@ -2,7 +2,8 @@ import { piniaUser, piniaTheme, piniaSiteConfig } from './store.js';
 import { ToastUtils } from './utils.js';
 import LoginModalComponent from '../components/modal-login.js';
 import {
-    loadCatalog, loadFavoriteIds, toggleFavorite, nsfwMode, getNsfwToken, imageUrlFor, rawFileUrl
+    loadCatalog, loadFavoriteIds, toggleFavorite, nsfwMode, getNsfwToken, imageUrlFor,
+    isNsfwContent, loadProtectedImage, fetchRepoFile, downloadRepoFile
 } from './catalog.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -39,6 +40,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 activeTab: 'features',
                 isModalOpen: false,
                 nsfwToken: null,
+                nsfwImages: {},         // image_path -> object URL
                 revealed: false,
             };
         },
@@ -49,12 +51,15 @@ document.addEventListener('DOMContentLoaded', async () => {
             imageSrc() {
                 return this.imageUrl(this.characterData);
             },
-            // NSFW images are never requested for logged-out users
+            // NSFW content (image, description, prompt files, links) requires login
+            contentLocked() {
+                return isNsfwContent(this.characterData) && this.nsfwMode === 'locked';
+            },
             imageLocked() {
-                return !!this.characterData?.is_nsfw && !this.imageSrc;
+                return isNsfwContent(this.characterData) && !this.imageSrc;
             },
             imageBlurred() {
-                return !!this.characterData?.is_nsfw && this.nsfwMode === 'blurred' && !this.revealed;
+                return isNsfwContent(this.characterData) && this.nsfwMode === 'blurred' && !this.revealed;
             },
             /**
             * Checks if current content is in JSON format
@@ -185,7 +190,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             /**
              * Loads the character from the shared catalog (cached, no Supabase request)
              */
-            async loadCharacter() {
+            async loadCharacter(force = false) {
                 const uuid = new URLSearchParams(window.location.search).get('uuid');
                 if (!uuid) {
                     window.location.href = 'acc-characters.html';
@@ -194,7 +199,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 this.characterID = uuid;
 
                 try {
-                    const catalog = await loadCatalog();
+                    const catalog = await loadCatalog({ force });
                     let character = catalog.find(item => item.id === uuid);
 
                     // Maybe added after our cached copy: re-validate once
@@ -224,6 +229,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             async loadUserState() {
                 this.nsfwToken = this.nsfwMode === 'locked' ? null : await getNsfwToken();
+
+                // The public catalog has no NSFW content; reload the full variant once logged in
+                if (this.nsfwToken && this.characterData?.content_locked) await this.loadCharacter(true);
+                this.loadNsfwImages();
                 if (this.characterData && this.stUser.userIsLoggedIn) {
                     const favorites = await loadFavoriteIds();
                     this.characterData.is_favorited = favorites.has(this.characterData.id);
@@ -234,8 +243,24 @@ document.addEventListener('DOMContentLoaded', async () => {
             /*                         CHARACTER CARD INTERACTION                         */
             /* -------------------------------------------------------------------------- */
 
+            isNsfwContent,
+
             imageUrl(character) {
-                return imageUrlFor(character, { mode: this.nsfwMode, token: this.nsfwToken });
+                if (!character) return null;
+                return isNsfwContent(character) ? this.nsfwImages[character.image_path] || null : imageUrlFor(character);
+            },
+
+            // NSFW images are fetched with the token in a header (no shareable URL)
+            loadNsfwImages() {
+                if (!this.nsfwToken) return;
+                for (const character of [this.characterData, ...this.otherCharacters]) {
+                    const path = character?.image_path;
+                    if (!path || !isNsfwContent(character) || path in this.nsfwImages) continue;
+                    this.nsfwImages = { ...this.nsfwImages, [path]: null };
+                    loadProtectedImage(character, this.nsfwToken).then(url => {
+                        this.nsfwImages = { ...this.nsfwImages, [path]: url };
+                    });
+                }
             },
 
             openLogin() {
@@ -253,6 +278,21 @@ document.addEventListener('DOMContentLoaded', async () => {
                 }
             },
 
+            chat() {
+                if (this.contentLocked) return this.openLogin();
+                this.openChat(this.characterData?.share_url);
+            },
+
+            async download() {
+                if (this.contentLocked) return this.openLogin();
+                try {
+                    await downloadRepoFile(this.characterData?.download_path, this.nsfwToken);
+                } catch (error) {
+                    console.error('Download failed:', error);
+                    ToastUtils.showToast('Download failed.', 'Error', 'error');
+                }
+            },
+
             openChat(link) {
                 if (!link) return;
                 // Inside the Perchance iframe, let the parent page open the chat
@@ -261,10 +301,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                     return;
                 }
                 window.open(link, '_blank');
-            },
-
-            downloadCharacterFile(filePath) {
-                if (filePath) window.open(rawFileUrl(filePath), '_blank');
             },
 
             async toggleFavorite() {
@@ -307,6 +343,13 @@ document.addEventListener('DOMContentLoaded', async () => {
                     return;
                 }
 
+                // NSFW prompt files require login; the tab shows a login prompt instead
+                if (this.contentLocked) {
+                    this.charConfig = null;
+                    this.activeTab = tab;
+                    return;
+                }
+
                 // Ensure `download_path` is defined
                 const path = this.characterData?.download_path;
                 if (!path) {
@@ -317,9 +360,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                 // Construct the full file path
                 const dir = path.substring(0, path.lastIndexOf("/"));
                 const fileDir = `${dir}/${tabInfo.file}`;
-
-                // jsDelivr refuses this repository (over 50 MB), so read from raw GitHub
-                const contentUrl = rawFileUrl(fileDir);
 
                 // Control fetch status
                 let fetching
@@ -336,21 +376,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                         }
                     }, 200);
 
-                    // Fetch file content
-                    const response = await fetch(contentUrl);
-
-                    if (!response.ok) {
-                        throw new Error(`Failed to fetch file: ${response.statusText}`);
-                    }
+                    // Fetch file content (NSFW files need the content token)
+                    const text = await fetchRepoFile(fileDir, isNsfwContent(this.characterData) ? this.nsfwToken : null);
 
                     // Process response based on output format
-                    let data;
-                    if (tabInfo.outputFormat === "decodeBase64") {
-                        const text = await response.text();
-                        data = atob(text); // Decode Base64 content
-                    } else {
-                        data = await response.text(); // Fetch as plain text
-                    }
+                    const data = tabInfo.outputFormat === "decodeBase64" ? atob(text) : text;
 
                     // Update charConfig with fetched data
                     this.charConfig = data;
