@@ -234,7 +234,8 @@ export const DatabaseService = {
 
 
     /**
-     * Delete user account and related data
+     * Delete the user's account and related data (favorites, profile, avatar, auth user)
+     * The deletion itself runs in delete_my_account() (supabase/2026-12-04e_delete_my_account.sql)
      * @returns {Promise} Promise containing result of account deletion
      */
     async deleteAccount() {
@@ -246,32 +247,30 @@ export const DatabaseService = {
                 return { error: 'Not authenticated' };
             }
 
-            // First, delete the user's profile
-            const { error: profileError } = await supabase
-                .from('profiles')
-                .delete()
-                .eq('id', user.id);
-
-            if (profileError) {
-                console.error('Error deleting profile:', profileError);
-                return { error: profileError };
-            }
-
-            // Delete any avatars from storage
-            // Note: In a real application, you might want to list files first
+            // Remove the avatar through the Storage API so the file itself is deleted.
+            // Errors are ignored: there may be no avatar, and the SQL function cleans up too.
             const { error: storageError } = await supabase
                 .storage
-                .from('avatars')
-                .remove([`avatars/${user.id}`]);
+                .from('user-avatars')
+                .remove([`${user.id}/avatar.png`]);
 
-            // Finally delete the user account from auth
-            // Note: In Supabase, this typically requires admin rights or a server-side function
-            // Here we're signing out instead as a client-side alternative
-            const { error: signOutError } = await supabase.auth.signOut();
+            if (storageError) {
+                console.warn('Could not remove avatar before deletion:', storageError);
+            }
+
+            // Delete favorites, profile and auth user on the server
+            const { error: deleteError } = await supabase.rpc('delete_my_account');
+
+            if (deleteError) {
+                console.error('Error deleting account:', deleteError);
+                return { error: deleteError };
+            }
+
+            // The auth user no longer exists, so only clear the local session
+            const { error: signOutError } = await supabase.auth.signOut({ scope: 'local' });
 
             if (signOutError) {
-                console.error('Error signing out after deletion:', signOutError);
-                return { error: signOutError };
+                console.warn('Error clearing session after deletion:', signOutError);
             }
 
             return { success: true };

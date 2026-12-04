@@ -230,9 +230,12 @@ document.addEventListener('DOMContentLoaded', async () => {
                     const { error } = await DatabaseService.deleteAccount();
 
                     if (error) {
-                        alert('Failed to delete account: ' + error.message);
+                        alert('Failed to delete account: ' + (error.message || error));
                         return;
                     }
+
+                    // Same cleanup as logout: cached profile, catalog and NSFW token
+                    piniaUser().clearUser();
 
                     // Redirect to homepage after successful deletion
                     alert('Your account has been deleted.');
