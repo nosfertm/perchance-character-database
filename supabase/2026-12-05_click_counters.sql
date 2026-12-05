@@ -1,5 +1,6 @@
 -- ---------------------------------------------------------------------------
--- Chat / download counters (characters.chat_clicks, characters.download_clicks)
+-- Chat / download counters (characters.global_chat_clicks / global_download_clicks,
+-- exposed by get_characters as chat_clicks / download_clicks)
 --
 -- The browser never writes here. Clicks go to the Cloudflare Worker (POST
 -- /click), which de-duplicates them per visitor and day, sums them in a Durable
@@ -43,8 +44,8 @@ as $$
     ),
     updated as (
         update public.characters ch
-        set chat_clicks     = coalesce(ch.chat_clicks, 0)     + coalesce(t.chat, 0),
-            download_clicks = coalesce(ch.download_clicks, 0) + coalesce(t.download, 0)
+        set global_chat_clicks     = coalesce(ch.global_chat_clicks, 0)     + coalesce(t.chat, 0),
+            global_download_clicks = coalesce(ch.global_download_clicks, 0) + coalesce(t.download, 0)
         from totals t
         where ch.id = t.id
         returning 1
@@ -74,7 +75,7 @@ begin
         raise exception 'CHECK FAILED: an empty batch updated something';
     end if;
 
-    select id, coalesce(chat_clicks, 0) as chat, coalesce(download_clicks, 0) as download
+    select id, coalesce(global_chat_clicks, 0) as chat, coalesce(global_download_clicks, 0) as download
     into target
     from public.characters
     limit 1;
@@ -95,7 +96,7 @@ begin
             '"garbage"'::jsonb
         ));
 
-        select coalesce(chat_clicks, 0) as chat, coalesce(download_clicks, 0) as download
+        select coalesce(global_chat_clicks, 0) as chat, coalesce(global_download_clicks, 0) as download
         into after
         from public.characters
         where id = target.id;
