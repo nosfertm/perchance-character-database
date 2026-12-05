@@ -10,6 +10,7 @@ export const AppConfig = {
 
     cache: {
         catalogMinutes: 10,        // Re-validate the catalog after this (cheap 304 when unchanged)
+        statsMinutes: 2,           // Counters (chat, download, favorites) change more often
         categoriesMinutes: 24 * 60
     }
 };

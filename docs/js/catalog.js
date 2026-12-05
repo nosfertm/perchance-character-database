@@ -106,6 +106,13 @@ export function loadCatalog({ force = false } = {}) {
 }
 
 async function loadCatalogUncached(force) {
+    const [characters, stats] = await Promise.all([loadCatalogContent(force), loadStats(force)]);
+    applyStats(characters, stats);
+    applyClickBoosts(characters);
+    return characters;
+}
+
+async function loadCatalogContent(force) {
     const token = await getNsfwToken();
     const wantedVariant = token ? 'full' : 'public';
 
@@ -133,6 +140,132 @@ async function loadCatalogUncached(force) {
         }
         throw error;
     }
+}
+
+/* ---------------------------------- Stats --------------------------------- */
+
+// The catalog only changes with its content; the counters come from /stats
+const STAT_FIELDS = ['chat_clicks', 'download_clicks', 'favorites_count', 'trend_score'];
+
+/**
+ * Current counters ({ id: [chat, download, favorites, trend] }), or null.
+ * @param {boolean} force
+ */
+async function loadStats(force) {
+    const cached = await cacheGet('stats');
+    if (cached && !force && Date.now() - cached.fetchedAt < minutes(AppConfig.cache.statsMinutes)) return cached.stats;
+
+    try {
+        const headers = cached?.etag ? { 'If-None-Match': cached.etag } : {};
+        const response = await fetch(`${AppConfig.apiBaseUrl}/stats`, { headers });
+        if (response.status === 304) {
+            await cacheSet('stats', { ...cached, fetchedAt: Date.now() });
+            return cached.stats;
+        }
+        if (!response.ok) throw new Error(`Stats request failed (${response.status})`);
+
+        const { stats } = await response.json();
+        await cacheSet('stats', { stats, etag: response.headers.get('ETag'), fetchedAt: Date.now() });
+        return stats;
+    } catch (error) {
+        console.warn('Stats refresh failed, using the catalog counters:', error);
+        return cached?.stats || null;
+    }
+}
+
+function applyStats(characters, stats) {
+    if (!stats) return;
+    for (const character of characters) {
+        const values = stats[character.id];
+        if (values) STAT_FIELDS.forEach((field, index) => { character[field] = values[index]; });
+    }
+}
+
+/* ------------------------------ Click counters ---------------------------- */
+
+const CLICK_FIELDS = { chat: 'chat_clicks', download: 'download_clicks' };
+// Same limits as the worker: clicks past them are not counted anywhere
+const CLICK_LIMITS = { chat: 3, download: 1 };
+const CLICK_BOOSTS_KEY = 'click_boosts';
+const CLICK_BOOST_TTL = minutes(30);
+
+const today = () => new Date().toISOString().slice(0, 10);
+
+// { "<id>:<kind>": { day, sent, base, n, at } }: clicks sent today, and the ones
+// the counters do not show yet (displayed as base + n)
+function readClickBoosts() {
+    try {
+        return JSON.parse(localStorage.getItem(CLICK_BOOSTS_KEY) || '{}') || {};
+    } catch {
+        return {};
+    }
+}
+
+function writeClickBoosts(boosts) {
+    try {
+        localStorage.setItem(CLICK_BOOSTS_KEY, JSON.stringify(boosts));
+    } catch { /* storage unavailable: the boost just lasts until reload */ }
+}
+
+/**
+ * Shows the user's own recent clicks until the counters include them (or the
+ * TTL expires). Expects the counters just loaded from the server.
+ */
+function applyClickBoosts(characters) {
+    const boosts = readClickBoosts();
+    const byId = new Map(characters.map(character => [character.id, character]));
+
+    for (const [key, entry] of Object.entries(boosts)) {
+        const [id, kind] = key.split(':');
+        const character = byId.get(id);
+        const field = CLICK_FIELDS[kind];
+
+        if (entry.n > 0 && character && field) {
+            const server = character[field] || 0;
+            if (server >= entry.base + entry.n || Date.now() - entry.at > CLICK_BOOST_TTL) {
+                entry.n = 0;
+            } else {
+                character[field] = entry.base + entry.n;
+            }
+        }
+        if (!entry.n && entry.day !== today()) delete boosts[key];
+    }
+    writeClickBoosts(boosts);
+}
+
+/**
+ * Counts a chat or download click and shows it right away. Fire-and-forget:
+ * the worker de-duplicates and batches them.
+ * @param {Object} character - The displayed (reactive) character; its counter is updated
+ * @param {'chat'|'download'} kind
+ * @param {string|null} userId - Logged-in user; clicks on their own characters are not counted
+ */
+export function trackClick(character, kind, userId = null) {
+    if (!AppConfig.apiBaseUrl || !character?.id || !CLICK_FIELDS[kind]) return;
+    if (userId && character.author_id === userId) return;
+
+    const boosts = readClickBoosts();
+    const key = `${character.id}:${kind}`;
+    let entry = boosts[key];
+    if (!entry || entry.day !== today()) entry = { day: today(), sent: 0, base: 0, n: 0, at: 0 };
+    if (entry.sent >= CLICK_LIMITS[kind]) return;
+
+    const field = CLICK_FIELDS[kind];
+    if (!entry.n) entry.base = character[field] || 0;
+    entry.sent += 1;
+    entry.n += 1;
+    entry.at = Date.now();
+    boosts[key] = entry;
+    writeClickBoosts(boosts);
+    character[field] = entry.base + entry.n;
+
+    const url = `${AppConfig.apiBaseUrl}/click`;
+    // A string body is sent as text/plain, which needs no CORS preflight
+    const body = JSON.stringify({ id: character.id, kind });
+    try {
+        if (navigator.sendBeacon?.(url, body)) return;
+    } catch { /* fall back to fetch */ }
+    fetch(url, { method: 'POST', body, keepalive: true }).catch(() => {});
 }
 
 /* ------------------------------- Categories ------------------------------- */
@@ -337,23 +470,6 @@ export async function fetchRepoFile(path, token = null) {
     if (response.status === 403) throw new Error('Login required');
     if (!response.ok) throw new Error(`Failed to fetch file (${response.status})`);
     return response.text();
-}
-
-/**
- * Counts a chat or download click. Fire-and-forget: the worker de-duplicates
- * and batches them, and the totals show up after the next catalog refresh.
- * @param {string} characterId
- * @param {'chat'|'download'} kind
- */
-export function trackClick(characterId, kind) {
-    if (!AppConfig.apiBaseUrl || !characterId) return;
-    const url = `${AppConfig.apiBaseUrl}/click`;
-    // A string body is sent as text/plain, which needs no CORS preflight
-    const body = JSON.stringify({ id: characterId, kind });
-    try {
-        if (navigator.sendBeacon?.(url, body)) return;
-    } catch { /* fall back to fetch */ }
-    fetch(url, { method: 'POST', body, keepalive: true }).catch(() => {});
 }
 
 /**

@@ -267,7 +267,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             chat() {
                 if (this.contentLocked) return this.openLogin();
                 if (!this.characterData?.share_url) return;
-                trackClick(this.characterData.id, 'chat');
+                trackClick(this.characterData, 'chat', this.stUser.userData?.id);
                 this.openChat(this.characterData.share_url);
             },
 
@@ -276,7 +276,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 try {
                     if (!this.characterData?.download_path) return;
                     await downloadRepoFile(this.characterData.download_path, this.nsfwToken);
-                    trackClick(this.characterData.id, 'download');
+                    trackClick(this.characterData, 'download', this.stUser.userData?.id);
                 } catch (error) {
                     console.error('Download failed:', error);
                     ToastUtils.showToast('Download failed.', 'Error', 'error');

@@ -6,7 +6,10 @@
  *                          queried by the cron trigger. Without a valid content
  *                          token, NSFW characters are stripped of their content
  *                          (description, image, chat link, download path).
- *   POST /catalog/refresh  Force a KV refresh (header X-Refresh-Secret).
+ *                          Its counters are only as fresh as the last content
+ *                          change; the site overlays them with /stats.
+ *   GET  /stats            Current counters: { id: [chat, download, favorites, trend] }.
+ *   POST /catalog/refresh  Force a full refresh (header X-Refresh-Secret).
  *   GET  /img/<path>       Repository images proxied from GitHub with long cache.
  *   GET  /file/<path>      Repository text/character files (.txt, .json, .gz).
  *   GET  /nsfw-token       Exchanges a Supabase access token for a short-lived
@@ -29,8 +32,15 @@ const SFW_BROWSER_TTL = 60 * 60 * 24 * 7;
 const CONTENT_TOKEN_TTL = 60 * 60 * 12;   // 12 hours
 const TOKEN_HEADER = 'X-Content-Token';
 
-const CLICK_KINDS = ['chat', 'download'];
-const CLICK_FLUSH_INTERVAL = 10 * 60 * 1000; // ms between batches sent to Supabase
+const STATS_KEY = 'stats';
+const STATS_EDGE_TTL = 60;
+const STATS_OVERLAP = 2 * 60 * 1000;      // re-read changes this far back (transactions committed late)
+const FULL_REFRESH_UTC_HOUR = 3;          // daily full download, in case a change was not tracked
+
+// Clicks counted per visitor (IP, or IPv6 /64) and character per day, and per visitor per day
+const CLICK_LIMITS = { chat: 3, download: 1 };
+const CLICKS_PER_VISITOR_PER_DAY = 100;
+const CLICK_FLUSH_INTERVAL = 3 * 60 * 1000; // ms between batches sent to Supabase
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 // Fields of an NSFW character that reveal its content
@@ -60,8 +70,11 @@ export default {
                 if (!env.REFRESH_SECRET || request.headers.get('X-Refresh-Secret') !== env.REFRESH_SECRET) {
                     return cors(json({ error: 'Unauthorized' }, 401));
                 }
-                const meta = await refreshCatalog(env);
+                const meta = await syncCatalog(env, { full: true });
                 return cors(json({ ok: true, ...meta }));
+            }
+            if (url.pathname === '/stats' && request.method === 'GET') {
+                return cors(await serveStats(request, env, ctx));
             }
             const assetKind = url.pathname.split('/')[1];
             if (ASSETS[assetKind] && request.method === 'GET') {
@@ -80,9 +93,11 @@ export default {
         }
     },
 
-    // Cron trigger: the only place that reads the catalog from Supabase
+    // Cron trigger (every 5 minutes): the only place that reads the catalog from Supabase
     async scheduled(event, env, ctx) {
-        ctx.waitUntil(refreshCatalog(env));
+        const now = new Date(event.scheduledTime);
+        const full = now.getUTCHours() === FULL_REFRESH_UTC_HOUR && now.getUTCMinutes() < 5;
+        ctx.waitUntil(syncCatalog(env, { full }));
     }
 };
 
@@ -94,6 +109,51 @@ function supabaseServiceHeaders(env) {
     const headers = { apikey: key, Accept: 'application/json' };
     if (!key.startsWith('sb_')) headers.Authorization = `Bearer ${key}`;
     return headers;
+}
+
+async function supabaseRpc(env, name, params) {
+    const response = await fetch(`${env.SUPABASE_URL}/rest/v1/rpc/${name}`, {
+        method: 'POST',
+        headers: { ...supabaseServiceHeaders(env), 'Content-Type': 'application/json' },
+        body: JSON.stringify(params)
+    });
+    if (!response.ok) throw new Error(`${name} failed: ${response.status} ${await response.text()}`);
+    return response;
+}
+
+/**
+ * Downloads only what changed: the counters changed since the last run, and the
+ * full catalog only when its content version moved (or once a day).
+ */
+async function syncCatalog(env, { full = false } = {}) {
+    const stored = await env.CATALOG.getWithMetadata(STATS_KEY, { type: 'json' });
+    const meta = stored.metadata || {};
+    const incremental = !full && stored.value !== null && !!meta.generatedAt;
+    const since = incremental ? new Date(Date.parse(meta.generatedAt) - STATS_OVERLAP).toISOString() : null;
+
+    const result = await (await supabaseRpc(env, 'get_catalog_stats', { p_since: since })).json();
+
+    let catalog = null;
+    if (full || result.content_version !== meta.contentVersion) {
+        catalog = await refreshCatalog(env);
+    }
+
+    const changed = Object.keys(result.stats || {}).length;
+    if (incremental && !changed && result.content_version === meta.contentVersion) {
+        return { catalog, stats: { changed } };
+    }
+
+    // Values are absolute, so re-reading the overlap window is harmless
+    const stats = incremental ? { ...stored.value, ...result.stats } : result.stats;
+    const body = JSON.stringify(stats);
+    await env.CATALOG.put(STATS_KEY, body, {
+        metadata: {
+            etag: `"${await sha256(body)}"`,
+            generatedAt: result.generated_at,
+            contentVersion: result.content_version
+        }
+    });
+    return { catalog, stats: { changed, full: !incremental } };
 }
 
 async function refreshCatalog(env) {
@@ -182,6 +242,35 @@ async function serveCatalog(request, env, ctx) {
     return new Response(response.body, { status: response.status, headers });
 }
 
+async function serveStats(request, env, ctx) {
+    const cache = caches.default;
+    const cacheKey = new Request(new URL('/stats', request.url).toString(), { method: 'GET' });
+
+    let response = await cache.match(cacheKey);
+    if (!response) {
+        let { value, metadata } = await env.CATALOG.getWithMetadata(STATS_KEY);
+        if (value === null) {
+            await syncCatalog(env);
+            ({ value, metadata } = await env.CATALOG.getWithMetadata(STATS_KEY));
+        }
+        response = new Response(`{"generated_at":${JSON.stringify(metadata?.generatedAt || null)},"stats":${value}}`, {
+            headers: {
+                'Content-Type': 'application/json; charset=utf-8',
+                'Cache-Control': `public, max-age=${STATS_EDGE_TTL}`,
+                ETag: metadata?.etag || ''
+            }
+        });
+        ctx.waitUntil(cache.put(cacheKey, response.clone()));
+    }
+
+    const weakless = tag => (tag || '').replace(/^W\//, '');
+    const etag = response.headers.get('ETag');
+    if (etag && weakless(request.headers.get('If-None-Match')) === weakless(etag)) {
+        return new Response(null, { status: 304, headers: response.headers });
+    }
+    return response;
+}
+
 /* ------------------------------ Images / files ---------------------------- */
 
 async function serveAsset(request, url, kind, env) {
@@ -231,17 +320,29 @@ async function recordClick(request, env, ctx) {
     } catch {
         return json({ error: 'Bad request' }, 400);
     }
-    if (!UUID_PATTERN.test(click?.id || '') || !CLICK_KINDS.includes(click?.kind)) {
+    if (!UUID_PATTERN.test(click?.id || '') || !Object.hasOwn(CLICK_LIMITS, click?.kind)) {
         return json({ error: 'Bad request' }, 400);
     }
 
-    // One click per visitor, character and kind per day; the IP is only kept hashed
+    // The IP is only kept hashed, and only until the next day
     const day = new Date().toISOString().slice(0, 10);
-    const visitor = await sha256(`${day}:${request.headers.get('CF-Connecting-IP') || ''}`);
+    const visitor = await sha256(`${day}:${visitorNetwork(request.headers.get('CF-Connecting-IP') || '')}`);
 
     const counter = env.CLICKS.get(env.CLICKS.idFromName('global'));
     ctx.waitUntil(counter.record(click.id.toLowerCase(), click.kind, visitor, day));
     return new Response(null, { status: 204 });
+}
+
+// IPv6 devices rotate addresses inside their /64, so the /64 is the visitor
+function visitorNetwork(ip) {
+    if (!ip.includes(':')) return ip;
+    const [head, tail] = ip.split('::');
+    const left = head ? head.split(':') : [];
+    const right = tail ? tail.split(':') : [];
+    const groups = tail === undefined
+        ? left
+        : [...left, ...Array(Math.max(0, 8 - left.length - right.length)).fill('0'), ...right];
+    return `${groups.slice(0, 4).map(group => parseInt(group, 16).toString(16)).join(':')}::/64`;
 }
 
 /**
@@ -253,7 +354,9 @@ export class ClickCounter extends DurableObject {
         super(ctx, env);
         this.sql = ctx.storage.sql;
         this.sql.exec(`
-            CREATE TABLE IF NOT EXISTS seen (key TEXT PRIMARY KEY, day TEXT NOT NULL);
+            DROP TABLE IF EXISTS seen;
+            CREATE TABLE IF NOT EXISTS daily_clicks (key TEXT PRIMARY KEY, day TEXT NOT NULL, n INTEGER NOT NULL);
+            CREATE TABLE IF NOT EXISTS daily_visitors (visitor TEXT PRIMARY KEY, day TEXT NOT NULL, n INTEGER NOT NULL);
             CREATE TABLE IF NOT EXISTS pending (
                 character_id TEXT NOT NULL,
                 kind TEXT NOT NULL,
@@ -265,9 +368,21 @@ export class ClickCounter extends DurableObject {
 
     async record(characterId, kind, visitor, day) {
         const key = `${visitor}:${characterId}:${kind}`;
-        if (this.sql.exec('SELECT 1 FROM seen WHERE key = ?', key).toArray().length) return;
+        const count = (table, column, value) =>
+            this.sql.exec(`SELECT n FROM ${table} WHERE ${column} = ?`, value).toArray()[0]?.n || 0;
+        if (count('daily_clicks', 'key', key) >= CLICK_LIMITS[kind]) return;
+        if (count('daily_visitors', 'visitor', visitor) >= CLICKS_PER_VISITOR_PER_DAY) return;
 
-        this.sql.exec('INSERT INTO seen (key, day) VALUES (?, ?)', key, day);
+        this.sql.exec(
+            `INSERT INTO daily_clicks (key, day, n) VALUES (?, ?, 1)
+             ON CONFLICT (key) DO UPDATE SET n = n + 1`,
+            key, day
+        );
+        this.sql.exec(
+            `INSERT INTO daily_visitors (visitor, day, n) VALUES (?, ?, 1)
+             ON CONFLICT (visitor) DO UPDATE SET n = n + 1`,
+            visitor, day
+        );
         this.sql.exec(
             `INSERT INTO pending (character_id, kind, n) VALUES (?, ?, 1)
              ON CONFLICT (character_id, kind) DO UPDATE SET n = n + 1`,
@@ -280,18 +395,14 @@ export class ClickCounter extends DurableObject {
 
     async alarm() {
         const today = new Date().toISOString().slice(0, 10);
-        this.sql.exec('DELETE FROM seen WHERE day < ?', today);
+        this.sql.exec('DELETE FROM daily_clicks WHERE day < ?', today);
+        this.sql.exec('DELETE FROM daily_visitors WHERE day < ?', today);
 
         const batch = this.sql.exec('SELECT character_id AS id, kind, n FROM pending').toArray();
         if (!batch.length) return;
 
         try {
-            const response = await fetch(`${this.env.SUPABASE_URL}/rest/v1/rpc/add_character_clicks`, {
-                method: 'POST',
-                headers: { ...supabaseServiceHeaders(this.env), 'Content-Type': 'application/json' },
-                body: JSON.stringify({ p_clicks: batch })
-            });
-            if (!response.ok) throw new Error(`add_character_clicks failed: ${response.status} ${await response.text()}`);
+            await supabaseRpc(this.env, 'add_character_clicks', { p_clicks: batch });
         } catch (error) {
             // Keep the clicks and try again with the next batch
             console.error(error);

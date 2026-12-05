@@ -13,11 +13,12 @@ routes = [
 workers_dev = true
 preview_urls = false
 
-# Refresh the catalog from Supabase every hour.
-# ~380 KB gzip per run -> ~275 MB/month of Supabase egress at most
-# (the KV write is skipped when nothing changed).
+# Sync with Supabase every 5 minutes (supabase/2026-12-05b_catalog_changes.sql):
+# only the counters changed since the last run (a few KB), plus the full catalog
+# (~380 KB gzip) when its content changed and once a day at 03:00 UTC.
+# KV writes only when something changed (free tier: 1000 writes/day).
 [triggers]
-crons = ["0 * * * *"]
+crons = ["*/5 * * * *"]
 
 [[kv_namespaces]]
 binding = "CATALOG"
@@ -34,7 +35,7 @@ GITHUB_BRANCH = "main"
 #   REFRESH_SECRET      - any long random string, for POST /catalog/refresh
 #   SUPABASE_SERVICE_KEY - secret key (service_role): get_catalog and add_character_clicks
 
-# Chat/download click counters: summed here and sent to Supabase every 10 minutes
+# Chat/download click counters: summed here and sent to Supabase every 3 minutes
 # (supabase/2026-12-05_click_counters.sql must be applied first).
 [[durable_objects.bindings]]
 name = "CLICKS"

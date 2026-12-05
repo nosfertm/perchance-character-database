@@ -1,7 +1,9 @@
 # Edge API (Cloudflare Worker)
 
 Serves the public catalog and repository images from Cloudflare so that browsing the
-site does not consume Supabase egress. Supabase is queried only by the hourly cron.
+site does not consume Supabase egress. Supabase is queried only by the cron (every
+5 min), which downloads the counters that changed and, only when its content changed,
+the full catalog.
 
 | Route | Purpose |
 | --- | --- |
@@ -9,11 +11,12 @@ site does not consume Supabase egress. Supabase is queried only by the hourly cr
 | `POST /catalog/refresh` | Refresh now (header `X-Refresh-Secret`) |
 | `GET /img/<repo path>` | Images from GitHub, cached 30 days at the edge; `/nsfw/` requires `?t=` |
 | `GET /nsfw-token` | Supabase access token -> 12h image token |
-| `POST /click` | Chat/download click `{ id, kind }`; de-duplicated per visitor/day, sent to Supabase every 10 min |
+| `GET /stats` | Current counters `{ id: [chat, download, favorites, trend] }` (KV + 60 s edge cache) |
+| `POST /click` | Chat/download click `{ id, kind }`; per visitor (IP or IPv6 /64) and day: 3 chats and 1 download per character, 100 clicks in total; sent to Supabase every 3 min |
 
 ## Deploy
 
-Requires `supabase/2026-12-04_catalog.sql` and `supabase/2026-12-05_click_counters.sql` to be applied first.
+Requires `supabase/2026-12-04_catalog.sql`, `supabase/2026-12-05_click_counters.sql` and `supabase/2026-12-05b_catalog_changes.sql` to be applied first.
 
 ```sh
 cd workers/api
