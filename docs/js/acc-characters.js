@@ -11,9 +11,19 @@ window.addEventListener('beforeunload', () => {
     sessionStorage.setItem('scrollY', window.scrollY);
 });
 
+const DEFAULT_SORT = 'trending';
+const PAGE_TARGET = 24;
+
+const activityScore = character =>
+    (character.chat_clicks || 0) + 2 * (character.download_clicks || 0) + 3 * (character.favorites_count || 0);
+
 const SORT_OPTIONS = {
     alphabetical: { label: 'A-Z', compare: (a, b) => (a.name || '').localeCompare(b.name || '') },
-    trending: { label: 'Trending', compare: (a, b) => (b.trend_score || 0) - (a.trend_score || 0) },
+    // Nothing fills trend_score yet, so ties fall back to overall activity
+    trending: {
+        label: 'Trending',
+        compare: (a, b) => (b.trend_score || 0) - (a.trend_score || 0) || activityScore(b) - activityScore(a)
+    },
     favorites: { label: 'Most favorited', compare: (a, b) => (b.favorites_count || 0) - (a.favorites_count || 0) },
     newest: { label: 'Newest', compare: (a, b) => String(b.created_at || '').localeCompare(String(a.created_at || '')) }
 };
@@ -72,13 +82,13 @@ document.addEventListener('DOMContentLoaded', async () => {
                 searchText: params.get('q') || '',
                 selectedRatings: ratingsFromUrl(),
                 selectedTags: tagsFromUrl(),    // { categoryKey: [tagKey, ...] }
-                sortBy: SORT_OPTIONS[params.get('sort')] ? params.get('sort') : 'alphabetical',
+                sortBy: SORT_OPTIONS[params.get('sort')] ? params.get('sort') : DEFAULT_SORT,
                 sortOptions: SORT_OPTIONS,
                 onlyFavorites: params.get('favorites') === 'true',
 
                 // Pagination
                 currentPage: Math.max(1, parseInt(params.get('page'), 10) || 1),
-                charactersPerPage: 24
+                gridColumns: 4
             };
         },
         computed: {
@@ -119,6 +129,17 @@ document.addEventListener('DOMContentLoaded', async () => {
                 return this.baseCharacters
                     .filter(character => this.matchesRating(character) && this.matchesTags(character))
                     .sort(SORT_OPTIONS[this.sortBy].compare);
+            },
+
+            // Whole rows only: about PAGE_TARGET cards, rounded up to the column count
+            charactersPerPage() {
+                return this.gridColumns * Math.ceil(PAGE_TARGET / this.gridColumns);
+            },
+
+            // Changes whenever a different set of cards is shown, so the grid animates in again
+            pageKey() {
+                return [this.currentPage, this.sortBy, this.searchText, this.selectedRatings.join(),
+                    JSON.stringify(this.selectedTags)].join('|');
             },
 
             totalPages() {
@@ -245,6 +266,13 @@ document.addEventListener('DOMContentLoaded', async () => {
             },
 
             currentPage() { this.syncUrl(); },
+
+            // Keeps the first visible card on screen when the page size changes
+            charactersPerPage(perPage, previous) {
+                if (this.loading) return; // a page restored from the URL stays as it is
+                const firstIndex = (this.currentPage - 1) * previous;
+                this.currentPage = Math.floor(firstIndex / perPage) + 1;
+            },
 
             // Re-check once the session is known (login, logout, profile loaded)
             nsfwMode: { handler() { this.refreshNsfwToken(); } },
@@ -420,7 +448,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 query.set('page', this.currentPage);
                 if (this.onlyFavorites) query.set('favorites', 'true');
                 if (this.searchText) query.set('q', this.searchText);
-                if (this.sortBy !== 'alphabetical') query.set('sort', this.sortBy);
+                if (this.sortBy !== DEFAULT_SORT) query.set('sort', this.sortBy);
                 if (this.selectedRatings.length !== 1 || this.selectedRatings[0] !== 'sfw') {
                     query.set('rating', this.selectedRatings.join(','));
                 }
@@ -534,6 +562,14 @@ document.addEventListener('DOMContentLoaded', async () => {
                 }
             },
 
+            // Column count of the rendered grid (auto-fill, so it depends on the width)
+            measureGrid() {
+                const grid = this.$refs.grid;
+                if (!grid) return;
+                const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length;
+                if (columns && columns !== this.gridColumns) this.gridColumns = columns;
+            },
+
             restoreScrollPosition() {
                 const [navigation] = performance.getEntriesByType('navigation');
                 if (navigation?.type !== 'back_forward') return;
@@ -555,6 +591,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                 this.isFilterPanelOpen = false;
                 document.body.classList.remove('offcanvas-open');
             });
+
+            // The page size follows the grid width (window, filter panel)
+            this.measureGrid();
+            this.gridObserver = new ResizeObserver(() => this.measureGrid());
+            this.gridObserver.observe(document.querySelector('.page-main'));
 
             // Session, catalog and favorites load in parallel
             const userReady = this.stUser.getUser();

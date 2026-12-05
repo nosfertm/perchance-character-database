@@ -138,7 +138,7 @@
     width: 100%;
     max-width: 1680px;
     margin-inline: auto;
-    padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 3vw, 2rem) 0;
+    padding: clamp(1rem, 2vw, 1.5rem) clamp(1rem, 3vw, 2rem) 0;
 }
 
 .page-title {

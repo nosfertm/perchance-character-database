@@ -3,10 +3,31 @@
 .page-head {
     display: flex;
     flex-wrap: wrap;
-    align-items: flex-end;
+    align-items: center;
     justify-content: space-between;
-    gap: 1rem 2rem;
-    margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+    gap: 0.75rem 2rem;
+    margin-bottom: clamp(1rem, 2vw, 1.5rem);
+}
+
+.page-head .page-subtitle {
+    margin: 0;
+}
+
+.page-head .page-title + .page-subtitle {
+    margin-top: 0.3rem;
+}
+
+/* Cards come in with a short stagger whenever a new set is shown */
+.character-gallery .char-card {
+    animation: card-in 0.45s var(--ease-out) both;
+    animation-delay: calc(min(var(--i, 0), 14) * 28ms);
+}
+
+@keyframes card-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
 }
 
 .page-head-tools {
@@ -172,7 +193,7 @@
     background: var(--line);
 }
 
-/* Filter count on the navbar button */
+/* Selected tag count on the Filters button */
 .filter-count {
     position: absolute;
     top: -0.4rem;

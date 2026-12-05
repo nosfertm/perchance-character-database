@@ -45,13 +45,7 @@
         <login-modal-component></login-modal-component>
 
         <!-- Navigation -->
-        <navbar-component>
-            <button class="btn btn-ghost position-relative" type="button" data-bs-toggle="offcanvas"
-                data-bs-target="#filterPanel" aria-controls="filterPanel">
-                <i class="fas fa-sliders"></i><span class="d-none d-xl-inline ms-2">Filters</span>
-                <span v-if="selectedTagCount" class="filter-count">{{ selectedTagCount }}</span>
-            </button>
-        </navbar-component>
+        <navbar-component></navbar-component>
 
         <!-- Filter panel -->
         <div class="offcanvas offcanvas-end filter-panel" data-bs-scroll="true" data-bs-backdrop="false"
@@ -159,8 +153,8 @@
         <main class="page-main" :class="{ 'filter-panel-open': isFilterPanelOpen }">
 
             <header class="page-head">
-                <div>
-                    <h1 class="page-title">{{ onlyFavorites ? 'My favorites' : 'Characters' }}</h1>
+                <div class="page-head-info">
+                    <h1 class="page-title" :class="{ 'visually-hidden': !onlyFavorites }">{{ onlyFavorites ? 'My favorites' : 'Characters' }}</h1>
                     <p v-if="!loading && !loadError" class="page-subtitle">
                         {{ filteredCharacters.length }} {{ filteredCharacters.length === 1 ? 'character' : 'characters' }}<template
                             v-if="hasActiveFilters"> match your filters</template><template
@@ -176,6 +170,12 @@
                     <select class="form-select" v-model="sortBy" aria-label="Sort characters">
                         <option v-for="(option, key) in sortOptions" :key="key" :value="key">{{ option.label }}</option>
                     </select>
+                    <button class="btn btn-ghost position-relative" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#filterPanel" aria-controls="filterPanel"
+                        :class="{ active: isFilterPanelOpen }">
+                        <i class="fas fa-sliders"></i><span class="d-none d-sm-inline ms-2">Filters</span>
+                        <span v-if="selectedTagCount" class="filter-count">{{ selectedTagCount }}</span>
+                    </button>
                     <button class="btn btn-ghost btn-icon-square" type="button" :disabled="loading"
                         @click="loadData(true)" aria-label="Reload characters" title="Reload">
                         <i class="fas fa-rotate" :class="{ 'fa-spin': loading }"></i>
@@ -184,8 +184,8 @@
             </header>
 
             <!-- Loading placeholders -->
-            <div v-if="loading" class="char-grid" aria-hidden="true">
-                <div v-for="n in 12" :key="n" class="char-card is-skeleton">
+            <div v-if="loading" ref="grid" class="char-grid" aria-hidden="true">
+                <div v-for="n in charactersPerPage" :key="n" class="char-card is-skeleton">
                     <div class="char-media"></div>
                     <div class="char-body placeholder-glow">
                         <span class="placeholder col-8"></span>
@@ -196,9 +196,9 @@
             </div>
 
             <!-- Gallery -->
-            <div v-else-if="charactersToDisplay.length > 0" class="char-grid character-gallery">
-                <article v-for="character in charactersToDisplay" :key="character.id" class="char-card"
-                    @click="openCharacterPage(character)">
+            <div v-else-if="charactersToDisplay.length > 0" ref="grid" :key="pageKey" class="char-grid character-gallery">
+                <article v-for="(character, index) in charactersToDisplay" :key="character.id" class="char-card"
+                    :style="{ '--i': index }" @click="openCharacterPage(character)">
 
                     <!-- Image (NSFW images are never requested for logged-out users) -->
                     <div class="char-media" @click.stop="handleImageClick(character)">
