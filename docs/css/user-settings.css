@@ -1,74 +1,137 @@
-.wrapper{
-    padding: 30px 30px;
-    border: 1px solid #ddd;
-    border-radius: 15px;
-    margin: 30px auto;
-    width: 600px;
-    background-color: var(--bs-dark);
-}
+/* Settings page */
 
-.avatar{
-    max-width: 15vw;
-    max-height: 30vh;
-    border-radius: 6px;
-    object-fit: cover;
-}
-
-#img-section p,#deactivate p{
-    font-size: 12px;
-    color: var(--text-primary);
-    margin-bottom: 10px;
-    text-align: justify;
-}
-
-#img-section b,#img-section button,#deactivate b{
-    font-size: 14px; 
-}
-
-/* label{
-    margin-bottom: 0.5rem;
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--text-primary);
-    padding-left: 3px;
-} */
-
-
-textarea[placeholder],input[placeholder]{
-    font-weight: 500;
-    color: var(--text-primary);
-}
-
-textarea::placeholder,input::placeholder {
-    color: var(--text-muted) !important;
-    font-weight: 500;
-    font-size: 14px;
-}
-
-
-.form-control:focus{
-    box-shadow: none;
-    border: 1.5px solid var(--accent-color) !important;
-}
-
-select{
-    display: block;
+.settings {
     width: 100%;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    height: 40px;
-    padding: 5px 10px;
-    /* -webkit-appearance: none; */
+    max-width: 760px;
+    margin: 0 auto;
+    padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 4vw, 1.5rem) 0;
 }
 
-select:focus{
-    outline: none;
+.settings-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
 }
-@media(max-width:576px){
-    .wrapper{
-        padding: 25px 20px;
-    }
-    #deactivate{
-        line-height: 18px;
-    }
+
+.settings-group {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.1rem, 3vw, 1.75rem);
+    margin-bottom: 1rem;
+}
+
+.settings-head .btn {
+    white-space: nowrap;
+}
+
+.settings-group-title {
+    font-family: var(--font-ui);
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+}
+
+.settings-hint {
+    color: var(--ink-muted);
+    font-size: 0.875rem;
+}
+
+.settings .form-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+
+.avatar-row {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.avatar {
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: var(--radius);
+    object-fit: cover;
+    background: var(--surface-2);
+    flex-shrink: 0;
+}
+
+/* Two-option choices rendered as a segmented control */
+/* A legend notches a fieldset border, so the divider is drawn with a shadow */
+.choice-row {
+    padding: 1.1rem 0;
+    box-shadow: inset 0 1px 0 var(--line);
+}
+
+.choice-row:first-of-type {
+    box-shadow: none;
+    padding-top: 0;
+}
+
+.choice-row:last-child {
+    padding-bottom: 0;
+}
+
+.choice-row legend {
+    float: left;
+    width: 100%;
+    margin: 0 0 0.65rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.choice-row legend + * {
+    clear: left;
+}
+
+.choice-row legend small {
+    display: block;
+    font-weight: 400;
+    color: var(--ink-muted);
+    font-size: 0.85rem;
+    margin-top: 0.15rem;
+}
+
+.choice-options {
+    display: inline-flex;
+    padding: 0.25rem;
+    gap: 0.25rem;
+    border-radius: calc(var(--radius-sm) + 0.25rem);
+    background: var(--surface-2);
+}
+
+.choice-options .btn {
+    --bs-btn-border-color: transparent;
+    --bs-btn-padding-y: 0.4rem;
+    --bs-btn-font-size: 0.9rem;
+    min-width: 6.5rem;
+}
+
+.btn-check:checked + .btn-ghost {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.danger-zone {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-color: color-mix(in srgb, var(--nsfw) 30%, transparent);
+}
+
+/* Inline login form for logged-out visitors (components/modal-login.html) */
+.wrapper {
+    width: 100%;
+    max-width: 500px;
+    margin: clamp(2rem, 6vw, 4rem) auto;
+    padding: 0 1rem;
 }

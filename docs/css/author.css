@@ -1,111 +1,66 @@
-.bsb-author-2 .card {
-  cursor: default !important;
+/* Author page. Character cards come from css/main.css. */
+
+.author-head {
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(1rem, 3vw, 2rem);
+    margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
 }
 
 .author-avatar {
-  max-width: 100%;
+    width: clamp(5rem, 12vw, 8rem);
+    height: clamp(5rem, 12vw, 8rem);
+    flex-shrink: 0;
+    border-radius: var(--radius-lg);
+    object-fit: cover;
+    background: var(--surface-2);
+    box-shadow: var(--shadow);
 }
 
-.formatted-text {
-  white-space: pre-wrap;
-  word-wrap: break-word;
-  padding: 15px;
-  border-radius: 5px;
-  background-color: rgba(0, 0, 0, 0.05);
-  font-family: monospace;
+.author-meta {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-top: 0.35rem;
 }
 
+.author-meta .page-title {
+    overflow-wrap: anywhere;
+}
+
+.author-bio {
+    margin-top: 1rem;
+    max-width: 65ch;
+    line-height: 1.6;
+    white-space: pre-line;
+}
 
 .bio-toggle-btn {
-  color: var(--text-muted-strong);
-  transition: color 0.2s ease-in-out;
+    margin-top: 0.4rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--link);
 }
 
 .bio-toggle-btn:hover {
-  color: var(--text-primary);
+    color: var(--link-hover);
 }
 
-
-.callout {
-  border-left-width: 4px;
-  background-color: rgba(250, 205, 114, 0.729);
-  color: var(--text-primary);
-  margin: 0.8rem;
+/* Inline notice (private profile) */
+.notice {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.85rem 1.1rem;
+    border-radius: var(--radius);
+    background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    color: var(--ink);
+    font-size: 0.95rem;
 }
 
-.dark-theme .callout {
-  background-color: rgba(244, 185, 66, 0.671); /* Tom mais escuro para o modo dark */
+.notice > i {
+    color: var(--accent);
 }
-
-
-
-
- .bsb-hover-pull {
-  transform: scaleX(1);
-  transform-style: preserve-3d;
-  transition: all .5s
-}
-
-.bsb-hover-pull:hover {
-  transform: scale3d(1.02, 1.02, 1.02)
-}
-
-.bsb-hover-push {
-  transform: scaleX(1);
-  transform-style: preserve-3d;
-  transition: all .5s
-}
-
-.bsb-hover-push:hover {
-  transform: scale3d(.98, .98, .98)
-}
-
-.bsb-hover-image .bsb-scale {
-  --bsb-scale: 1
-}
-
-.bsb-hover-image .bsb-scale,
-.bsb-hover-image .bsb-scale-up {
-  transform: scale3d(var(--bsb-scale), var(--bsb-scale), var(--bsb-scale));
-  transform-style: preserve-3d;
-  transition: transform .5s
-}
-
-.bsb-hover-image .bsb-scale-up {
-  --bsb-scale: 1.2
-}
-
-.bsb-hover-image:hover .bsb-hover-scale {
-  --bsb-scale-hover: 1
-}
-
-.bsb-hover-image:hover .bsb-hover-scale,
-.bsb-hover-image:hover .bsb-hover-scale-up {
-  transform: scale3d(var(--bsb-scale-hover), var(--bsb-scale-hover), var(--bsb-scale-hover))
-}
-
-.bsb-hover-image:hover .bsb-hover-scale-up {
-  --bsb-scale-hover: 1.2
-}
-.bsb-author-2 .bsb-social-media .nav-btn{
-  align-items: center;
-  background-color: #f5f5f5;
-  border-radius: 5px;
-  display: flex;
-  justify-content: center;
-  padding: 10px;
-  transition: background-color .3s ease-in-out;
-  height: 40px;
-}
- .bsb-author-2 .bsb-social-media .nav-item {
-  margin-right: .8rem
-  
-}
-
-.bsb-author-2 .bsb-social-media .nav-link {
-  width: 40px
-}
-
-.bsb-author-2 .bsb-social-media .nav-link:hover {
-  background-color: transparent
-} 

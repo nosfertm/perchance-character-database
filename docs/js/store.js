@@ -108,33 +108,20 @@ export const piniaTheme = Pinia.defineStore('themeManager', {
     actions: {
         // Toggle between light and dark themes
         toggleTheme(theme) {
-            console.log('Toggling theme:', theme);
-            const currentTheme = localStorage.getItem('siteTheme') || this.currentTheme;
+            this.applyTheme(theme === 'light' ? 'light' : 'dark');
+        },
 
-            // Toggle logic
-            if (currentTheme !== theme) {
-                theme = currentTheme === 'light' ? 'dark' : 'light';
-                document.body.classList.toggle('dark-theme');
-            }
+        // Initialize theme on page load (js/theme-boot.js already set it before paint)
+        initTheme() {
+            this.applyTheme(localStorage.getItem('siteTheme') === 'light' ? 'light' : 'dark');
+        },
 
-            // Update theme
+        // Bootstrap reads data-bs-theme, so every component follows it
+        applyTheme(theme) {
+            document.documentElement.setAttribute('data-bs-theme', theme);
             localStorage.setItem('siteTheme', theme);
             this.isDarkMode = theme === 'dark';
             this.currentTheme = theme;
-        },
-
-
-        // Initialize theme on page load
-        initTheme() {
-            const savedTheme = localStorage.getItem('siteTheme') || 'dark';
-            if (savedTheme === 'dark') {
-                document.body.classList.add('dark-theme');
-            }
-            this.isDarkMode = savedTheme === 'dark';
-            this.currentTheme = savedTheme;
-
-            // Save the theme to the local storage
-            localStorage.setItem('siteTheme', savedTheme);
         }
     },
 

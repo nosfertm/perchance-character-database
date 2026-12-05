@@ -4,7 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perchance DB</title>
+    <title>Character · Perchance DB</title>
+
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Apply the saved theme before the first paint -->
+    <script src="js/theme-boot.js"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -16,9 +26,9 @@
     <!-- Custom CSS -->
     <link href="css/main.css" rel="stylesheet">
     <link href="css/theme.css" rel="stylesheet">
+    <link href="css/auth.css" rel="stylesheet">
     <link href="css/character-details.css" rel="stylesheet">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 </head>
 
 <body>
@@ -33,154 +43,105 @@
 
         <!-- Main Content -->
         <!-- Not found -->
-        <div v-if="!loadingPage && !characterData" class="container text-center py-5">
-            <i class="fas fa-ghost fa-4x mb-4 text-muted"></i>
-            <h4 class="mb-3">Character not found</h4>
+        <div v-if="!loadingPage && !characterData" class="empty-state">
+            <i class="fas fa-ghost empty-icon"></i>
+            <h2>Character not found</h2>
+            <p>It may have been removed, or the link is incomplete.</p>
             <a href="acc-characters.html" class="btn btn-primary">Back to characters</a>
         </div>
 
         <div v-else-if="!loadingPage">
 
             <!-- content -->
-            <section class="mt-4">
+            <section class="detail-hero">
                 <div class="container">
-                    <div class="row gx-5">
+                    <a href="acc-characters.html" class="detail-back"><i class="fas fa-arrow-left me-2"></i>All characters</a>
+                    <div class="row gx-lg-5 gy-4">
 
                         <!-- Character Image Container -->
-                        <aside class="col-lg-6">
-                            <div class="img-container border rounded-4 mb-3 d-flex justify-content-center">
+                        <aside class="col-lg-5">
+                            <div class="detail-media">
                                 <!-- NSFW images are never requested for logged-out users -->
-                                <div v-if="imageLocked" class="nsfw-locked w-100 rounded-4" style="min-height: 300px;"
-                                    @click.stop="openImageModal">
+                                <div v-if="imageLocked" class="nsfw-locked" @click.stop="openImageModal">
                                     <i class="fa-solid fa-fire-flame-curved fa-3x"></i>
                                     <span v-if="nsfwMode === 'locked'">Log in to view this image</span>
                                 </div>
                                 <template v-else>
-                                    <img :src="imageSrc || 'assets/empty_avatar.png'" alt="Character Image"
-                                        class="img-fluid w-100 h-100 object-fit-cover"
+                                    <img :src="imageSrc || 'assets/empty_avatar.png'" :alt="characterData?.name"
                                         :class="{ 'nsfw-blur': imageBlurred }"
                                         onerror="this.onerror=null; this.src='assets/empty_avatar.png'"
                                         @click.stop="openImageModal">
 
-                                    <!-- NSFW overlay with flame icon -->
                                     <div v-if="imageBlurred" class="nsfw-overlay" @click.stop="openImageModal">
-                                        <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
+                                        <i class="fa-solid fa-eye fa-lg"></i><span>Reveal</span>
                                     </div>
                                 </template>
+                                <span v-if="characterData?.is_nsfw" class="char-flag">NSFW</span>
                             </div>
                         </aside>
 
                         <!-- Modal for Full Image -->
                         <div v-if="isModalOpen && imageSrc" class="image-modal" @click="isModalOpen = false">
-                            <div class="modal-content" style="border-radius: 15px;">
-                                <img :src="imageSrc" alt="Character Image">
-                            </div>
+                            <img :src="imageSrc" :alt="characterData?.name">
                         </div>
 
+                        <main class="col-lg-7">
+                            <div class="detail-info">
+                                <h1 class="detail-name">{{ characterData?.name }}</h1>
+                                <p class="detail-author">
+                                    by <a :href="'author.html?id=' + characterData?.author_id">{{ characterData?.author }}</a>
+                                </p>
 
-                        <main class="col-lg-6">
-                            <div class="ps-lg-3">
-                                <h4 class="h4 mb-0">
-                                    {{characterData?.name}}
-                                </h4>
-                                <div class="mb-3 align-items-center">
-                                    <!-- <div class="text-warning mb-1 me-2">
-                                        <i class="fa fa-star"></i>
-                                        <i class="fa fa-star"></i>
-                                        <i class="fa fa-star"></i>
-                                        <i class="fa fa-star"></i>
-                                        <i class="fas fa-star-half-alt"></i>
-                                        <span class="ms-1">
-                                            4.5
-                                        </span>
-                                    </div> -->
-                                    <small class="me-1" style="color: var(--text-muted-strong);">by</small>
-                                    <a class="mb-2" style="color: var(--text-muted-strong)"
-                                        :href="'author.html?id=' + characterData?.author_id" class="author-link">
-                                        {{characterData?.author}}</a>
-                                </div>
+                                <p v-if="contentLocked" class="detail-description text-muted">
+                                    <i class="fa-solid fa-lock me-1"></i>
+                                    <a href="#" @click.prevent="openLogin">Log in</a> to read the description of NSFW characters.
+                                </p>
+                                <p v-else-if="characterData?.description" class="detail-description">
+                                    {{ characterData?.description }}
+                                </p>
 
-                                <div class="mb-4">
-                                    <span class="h5 mb-1">Description:</span>
-                                    <p v-if="contentLocked" class="text-muted">
-                                        <i class="fa-solid fa-lock me-1"></i>
-                                        <a href="#" @click.prevent="openLogin">Log in</a> to read the description of NSFW characters.
-                                    </p>
-                                    <p v-else>
-                                        {{characterData?.description}}
-                                    </p>
-                                </div>
-
-                                <!-- Statistics section with responsive display -->
-                                <div class="character-stats d-flex justify-content-around align-items-center rounded-3 p-2 mb-4 mt-auto"
-                                    :class="stTheme.isDarkMode ? 'bg-dark' : 'bg-body-tertiary'">
-
-                                    <!-- Chat statistics -->
-                                    <div class="text-center">
-                                        <p class="stats-label small mb-1">Chats</p>
-                                        <i class="fas fa-comments stats-icon"></i>
-                                        <p class="stats-value mb-0">{{ characterData?.chat_clicks || 0 }}</p>
-                                    </div>
-
-                                    <!-- Download statistics -->
-                                    <div class="text-center">
-                                        <p class="stats-label small mb-1">Downloads</p>
-                                        <i class="fas fa-download stats-icon"></i>
-                                        <p class="stats-value mb-0">{{ characterData?.download_clicks || 0 }}
-                                        </p>
-                                    </div>
-
-                                    <!-- Favorites statistics -->
-                                    <div class="text-center">
-                                        <p class="stats-label small mb-1">Favorites</p>
-                                        <i class="fas fa-heart stats-icon"></i>
-                                        <p class="stats-value mb-0">{{ characterData?.favorites_count || 0 }}
-                                        </p>
-                                    </div>
-                                </div>
-
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <!-- Main action buttons -->
+                                <dl class="detail-stats">
                                     <div>
-                                        <button class="btn btn-primary shadow-0 me-2 btn-icon"
-                                            @click="chat">
-                                            <i class="fa fa-comments"></i> <span class="d-none d-sm-inline">Chat</span>
-                                        </button>
-                                        <button class="btn btn-success shadow-0 me-2 btn-icon"
-                                            @click="download">
-                                            <i class="fa fa-download"></i> <span
-                                                class="d-none d-sm-inline">Download</span>
-                                        </button>
-                                        <button
-                                            :class="characterData?.is_favorited ? 'favorite-btn favorited' : 'favorite-btn not-favorited'"
-                                            class="btn border border-secondary shadow-0 btn-icon"
-                                            @click="toggleFavorite">
-                                            <i
-                                                :class="characterData?.is_favorited ? 'fa-solid fa-heart' : 'fa-regular fa-heart'"></i>
-                                            <span class="d-none d-sm-inline">
-                                                {{ characterData?.is_favorited ? ' Remove' : ' Add' }}
-                                            </span>
-                                        </button>
+                                        <dt>Chats</dt>
+                                        <dd>{{ characterData?.chat_clicks || 0 }}</dd>
                                     </div>
+                                    <div>
+                                        <dt>Downloads</dt>
+                                        <dd>{{ characterData?.download_clicks || 0 }}</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Favorites</dt>
+                                        <dd>{{ characterData?.favorites_count || 0 }}</dd>
+                                    </div>
+                                </dl>
+
+                                <div class="detail-actions">
+                                    <button class="btn btn-primary btn-lg" @click="chat">
+                                        <i class="fa fa-comments me-2"></i>Chat
+                                    </button>
+                                    <button class="btn btn-tonal btn-lg" @click="download">
+                                        <i class="fa fa-download me-2"></i>Download
+                                    </button>
+                                    <button class="btn btn-ghost btn-lg favorite-btn"
+                                        :class="{ favorited: characterData?.is_favorited }"
+                                        :aria-pressed="!!characterData?.is_favorited" @click="toggleFavorite">
+                                        <i :class="characterData?.is_favorited ? 'fa-solid fa-heart' : 'fa-regular fa-heart'"></i>
+                                        <span class="ms-2 d-none d-sm-inline">{{ characterData?.is_favorited ? 'Favorited' : 'Favorite' }}</span>
+                                    </button>
 
                                     <!-- Report dropdown -->
-                                    <div class="dropdown">
-                                        <button class="btn btn-danger shadow-0 btn-icon" data-bs-toggle="dropdown">
-                                            <i class="fa fa-exclamation-triangle"></i> <span
-                                                class="d-none d-sm-inline">Report</span>
+                                    <div class="dropdown ms-auto">
+                                        <button class="btn btn-ghost btn-lg" data-bs-toggle="dropdown" aria-expanded="false"
+                                            aria-label="Report" title="Report">
+                                            <i class="fa fa-flag"></i>
                                         </button>
-                                        <ul class="dropdown-menu">
-                                            <li><a class="dropdown-item disabled" href="#">Implementing soon...</a></li>
-                                            <li><a class="dropdown-item disabled" href="#">Wrong Rating (Disabled)</a>
-                                            </li>
-                                            <li><a class="dropdown-item disabled" href="#">Missing Avatar (Disabled)</a>
-                                            </li>
+                                        <ul class="dropdown-menu dropdown-menu-end">
+                                            <li><h6 class="dropdown-header">Reporting is coming soon</h6></li>
+                                            <li><a class="dropdown-item disabled" href="#">Wrong rating</a></li>
+                                            <li><a class="dropdown-item disabled" href="#">Missing avatar</a></li>
                                         </ul>
                                     </div>
                                 </div>
-
-
-
                             </div>
                         </main>
                     </div>
@@ -188,16 +149,16 @@
             </section>
             <!-- content -->
 
-            <section class="py-4">
+            <section class="detail-sections">
                 <div class="container">
-                    <div class="row gx-4">
-                        <div class="mb-4" :class="otherCharacters?.length > 0 ? 'col-lg-8' : 'col-12'">
-                            <div class="border rounded-2 px-3 py-2" :class="stTheme.isDarkMode ? 'bg-secondary' : ''">
+                    <div class="row gx-lg-5 gy-4">
+                        <div :class="otherCharacters?.length > 0 ? 'col-lg-8' : 'col-12'">
+                            <div class="detail-panel">
 
                                 <!-- Pills navs -->
-                                <div class="container mt-4">
-                                    <!-- Pills dinâmicos baseados nas configurações disponíveis -->
-                                    <ul class="nav nav-pills nav-justified mb-3">
+                                <div>
+                                    <!-- Tabs for the parts this character has -->
+                                    <ul class="nav nav-pills detail-tabs mb-3">
                                         <li v-for="(tab, index) in featureTabs" :key="index" class="nav-item d-flex"
                                             role="presentation">
                                             <button v-if="tab.show"
@@ -213,8 +174,7 @@
                                         <!-- Conteúdo para features (mantido como estava) -->
                                         <div v-show="activeTab === 'features'" class="tab-pane fade"
                                             :class="activeTab === 'features' ? 'show active' : ''">
-                                            <table class="table border mt-3 mb-2"
-                                                :class="stTheme.isDarkMode ? 'table-dark' : ''">
+                                            <table class="table detail-table mb-0">
                                                 <tbody>
                                                     <tr v-show="characterData?.categories?.features_custom_code">
                                                         <th>
@@ -416,7 +376,7 @@
                                                         </th>
                                                         <td>
                                                             <span
-                                                                :class="characterData?.categories?.features_usercharacter ? 'badge bg-success' : 'badge bg-danger'">
+                                                                :class="characterData?.categories?.features_usercharacter ? 'flag flag-yes' : 'flag flag-no'">
                                                                 {{extractFromArray(characterData?.categories?.features_usercharacter) ? 'Yes' : 'No' }}
                                                             </span>
                                                         </td>
@@ -432,7 +392,7 @@
                                                         </th>
                                                         <td>
                                                             <span
-                                                                :class="characterData?.categories?.features_systemcharacter ? 'badge bg-success' : 'badge bg-danger'">
+                                                                :class="characterData?.categories?.features_systemcharacter ? 'flag flag-yes' : 'flag flag-no'">
                                                                 {{extractFromArray(characterData?.categories?.features_systemcharacter) ? 'Yes' : 'No' }}
                                                             </span>
                                                         </td>
@@ -448,7 +408,7 @@
                                                         </th>
                                                         <td>
                                                             <span
-                                                                :class="characterData?.categories?.features_avatar ? 'badge bg-success' : 'badge bg-danger'">
+                                                                :class="characterData?.categories?.features_avatar ? 'flag flag-yes' : 'flag flag-no'">
                                                                 {{extractFromArray(characterData?.categories?.features_avatar) ? 'Yes' : 'No' }}
                                                             </span>
                                                         </td>
@@ -498,7 +458,7 @@
                                                     class="mb-3 d-flex flex-wrap gap-2 align-items-center">
                                                     <template
                                                         v-if="Array.isArray(category) ? category.length > 0 : category">
-                                                        <h6 :class="{ 'text-white': stTheme.isDarkMode }"
+                                                        <h6
                                                             class="mb-0 me-2">
                                                             {{categoryName.split(' ').map(word =>
                                                             word.charAt(0).toUpperCase() +
@@ -517,12 +477,15 @@
 
                                             <!-- userCharacter section -->
                                             <div v-else-if="tab.key === 'userCharacter'" class="character-card">
-                                                <pre>{{charConfig}}</pre>
+                                                <details class="raw-data mb-3">
+                                                    <summary>Raw data</summary>
+                                                    <pre class="formatted-text">{{charConfig}}</pre>
+                                                </details>
 
                                                 <div class="card character-profile">
                                                     <!-- Character avatar with dynamic size and shape -->
                                                     <div class="avatar-container text-center mb-3">
-                                                        <img :src="parsedJsonContent.avatar?.url || 'path/to/default-avatar.png'"
+                                                        <img :src="parsedJsonContent.avatar?.url || 'assets/empty_avatar.png'"
                                                             :class="[
                                                             'character-avatar',
                                                             `size-${parsedJsonContent.avatar?.size || 3}`,
@@ -587,55 +550,34 @@
                         </div>
 
                         <!-- Sidebar for other characters by the same author -->
-                        <div v-if="otherCharacters?.length > 0" class="col-lg-4">
-                            <div class="px-0 border rounded-2 shadow-0">
-                                <div class="card">
-                                    <div class="card-body"
-                                        :class="stTheme.isDarkMode ? 'bg-dark text-white' : 'bg-body-tertiary'">
-                                        <h5 class="card-title mb-3">More by this author:</h5>
-
-                                        <div v-for="character in otherCharacters" class="d-flex mb-0">
-                                            <a :href="'character-details.html?uuid=' + character.id" class="me-3 mb-4">
-                                                <div style="overflow: hidden; position: relative;">
-                                                    <div v-if="isNsfwContent(character) && !imageUrl(character)"
-                                                        class="nsfw-locked img-thumbnail" style="width: 100px;">
-                                                        <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
-                                                    </div>
-                                                    <template v-else>
-                                                        <img :src="imageUrl(character) || 'assets/empty_avatar.png'"
-                                                            alt="Character Image" loading="lazy"
-                                                            style="min-width: 100px; max-height: 120px;"
-                                                            :style="isNsfwContent(character) && nsfwMode === 'blurred' ? 'filter: blur(5px);' : ''"
-                                                            onerror="this.onerror=null; this.src='assets/empty_avatar.png'"
-                                                            class="img-md img-thumbnail">
-                                                        <div v-if="isNsfwContent(character) && nsfwMode === 'blurred'"
-                                                            class="nsfw-overlay">
-                                                            <i class="fa-solid fa-fire-flame-curved fa-2x"></i>
-                                                        </div>
-                                                    </template>
-                                                </div>
-                                            </a>
-
-                                            <div class="info">
-                                                <a :href="'character-details.html?uuid=' + character.id"
-                                                    class="nav-link mb-1">
-                                                    {{character?.name}}
-                                                </a>
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-                                </div>
+                        <aside v-if="otherCharacters?.length > 0" class="col-lg-4">
+                            <div class="detail-panel">
+                                <h2 class="detail-panel-title">More by {{ characterData?.author || 'this author' }}</h2>
+                                <ul class="more-list">
+                                    <li v-for="character in otherCharacters" :key="character.id">
+                                        <a :href="'character-details.html?uuid=' + character.id" class="more-item">
+                                            <span class="more-thumb">
+                                                <span v-if="isNsfwContent(character) && !imageUrl(character)" class="nsfw-locked">
+                                                    <i class="fa-solid fa-fire-flame-curved"></i>
+                                                </span>
+                                                <img v-else :src="imageUrl(character) || 'assets/empty_avatar.png'" alt=""
+                                                    loading="lazy"
+                                                    :class="{ 'nsfw-blur': isNsfwContent(character) && nsfwMode === 'blurred' }"
+                                                    onerror="this.onerror=null; this.src='assets/empty_avatar.png'">
+                                            </span>
+                                            <span class="more-name">{{ character?.name }}</span>
+                                        </a>
+                                    </li>
+                                </ul>
                             </div>
-                        </div>
+                        </aside>
                     </div>
                 </div>
             </section>
 
             
-            <section v-if="characterID" class="container col-12">
-                <hr>
+            <section v-if="characterID" class="container comments-section">
+                <h2>Comments</h2>
                 <giscus-widget
                     id="comments"
                     :repo="(stSite.giscus.pages?.characterDetail?.repo ?? (stSite.repo.owner + '/' + stSite.repo.name))"
@@ -661,17 +603,17 @@
         </div>
 
         <!-- Dynamic Loading Component (Vertically Centered) -->
-        <div v-else class="loading-container-fullpage" :class="{ 'dark-theme': stTheme.isDarkMode }">
+        <div v-else class="loading-container-fullpage">
             <div class="loading-content text-center">
                 <!-- Animated loading spinner -->
-                <div class="spinner-container mb-4">
-                    <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
+                <div class="mb-4">
+                    <div class="spinner-border text-primary" role="status" style="width: 2.5rem; height: 2.5rem;">
                         <span class="visually-hidden">Loading...</span>
                     </div>
                 </div>
 
                 <!-- Random loading message -->
-                <h5 class="loading-message mb-3">{{ stSite.getMessage() }}</h5>
+                <p class="loading-message mb-0">{{ stSite.getMessage() }}</p>
 
             </div>
         </div>

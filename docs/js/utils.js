@@ -27,10 +27,6 @@ const ToastUtils = {
     },
 
 
-    isDarkMode() {
-        return localStorage.getItem('siteTheme') === 'dark';
-    },
-
     getIconForType(type) {
         const icons = {
             success: 'check-circle',
@@ -51,18 +47,17 @@ const ToastUtils = {
         this.initToastContainer();
 
         const toastId = 'toast_' + Date.now();
-        const darkMode = this.isDarkMode();
         const icon = this.getIconForType(type);
 
         const toastHTML = `
-            <div id="${toastId}" class="toast ${darkMode ? 'bg-dark' : ''}" role="alert" aria-live="assertive" aria-atomic="true">
-                <div class="toast-header ${darkMode ? 'bg-dark text-white border-secondary' : ''}">
+            <div id="${toastId}" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="toast-header">
                     <i class="bi bi-${icon} me-2"></i>
                     <strong class="me-auto">${title}</strong>
-                    <small class="${darkMode ? 'text-white-50' : ''}"">just now</small>
-                    <button type="button" class="btn-close ${darkMode ? 'btn-close-white' : ''}" data-bs-dismiss="toast" aria-label="Close"></button>
+                    <small class="text-muted">just now</small>
+                    <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
                 </div>
-                <div class="toast-body ${darkMode ? 'text-white' : ''}">
+                <div class="toast-body">
                     ${message}
                 </div>
             </div>

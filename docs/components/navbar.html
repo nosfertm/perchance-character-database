@@ -1,150 +1,102 @@
-<!-- working -->
 <!-- components/navbar.html -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
     <div class="container-fluid">
 
-        <!-- Logo placeholder -->
-        <a class="navbar-brand d-flex align-items-center" href="index.html">
-            <img src="assets/logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
-            <span class="d-none d-lg-block"> {{ stSite.site.pageTitle }}</span>
+        <a class="navbar-brand site-brand" href="index.html">
+            <img src="assets/logo.png" alt="" width="28" height="28">
+            <span class="d-none d-sm-inline">{{ stSite.site.pageTitle }}</span>
         </a>
 
         <!-- Navbar items that will collapse -->
-        <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="collapse navbar-collapse order-last order-lg-0" id="navbarNav">
             <ul class="navbar-nav me-auto">
-                <!-- Home menu -->
                 <li class="nav-item">
-                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="index.html"
+                        :class="{ active: /index\.html$|\/$/.test(stSite.currentPath) }">Home</a>
                 </li>
 
                 <!-- Dynamic menu links -->
                 <li v-for="section in stSite.site.featuredSections" :key="section.title" class="nav-item">
-                    <a class="nav-link" :class="section.link ? '': 'disabled'" :href="section.link">
-                        {{section.title }}
+                    <a v-if="section.link" class="nav-link" :href="section.link"
+                        :class="{ active: stSite.currentPath.endsWith(section.link) }">
+                        {{ section.title }}
                     </a>
+                    <span v-else class="nav-link disabled" aria-disabled="true">
+                        {{ section.title }} <small class="nav-soon">soon</small>
+                    </span>
                 </li>
             </ul>
 
-            <!-- Theme toggle dropdown in collapsed menu - mobile only -->
-            <div class="dropdown d-lg-none mb-2">
-                <button class="btn dropdown-toggle btn-outline-light" type="button" data-bs-toggle="dropdown"
-                    aria-expanded="false">
-                    <i :class="stTheme.themeIcon"></i> Theme
+            <!-- Theme switch in the collapsed menu - mobile only -->
+            <div class="d-lg-none py-2">
+                <button class="btn btn-ghost w-100" type="button"
+                    @click="stTheme.toggleTheme(stTheme.isDarkMode ? 'light' : 'dark')">
+                    <i :class="stTheme.isDarkMode ? 'fas fa-sun' : 'fas fa-moon'" class="me-2"></i>
+                    {{ stTheme.isDarkMode ? 'Light theme' : 'Dark theme' }}
                 </button>
-                <ul class="dropdown-menu dropdown-menu-end" :class="{ 'dropdown-menu-dark': stTheme.isDarkMode }">
-                    <li>
-                        <a class="dropdown-item" href="#" @click.prevent="stTheme.toggleTheme('light')">
-                            <i class="fas fa-sun"></i> Light
-                        </a>
-                    </li>
-                    <li>
-                        <a class="dropdown-item" href="#" @click.prevent="stTheme.toggleTheme('dark')">
-                            <i class="fas fa-moon"></i> Dark
-                        </a>
-                    </li>
-                    <!-- <li>
-                        <a class="dropdown-item" href="#" @click.prevent="setTheme('auto')">
-                            <i class="fas fa-circle-half-stroke"></i> Auto
-                        </a>
-                    </li> -->
-                </ul>
             </div>
         </div>
 
         <!-- Right-aligned items that stay outside the collapse -->
-        <div class="d-flex ms-auto">
+        <div class="d-flex align-items-center gap-2 ms-auto">
 
-            <!-- Using flex-row-reverse on large screens to invert the visual order -->
-            <div class="d-flex align-items-center flex-row flex-lg-row-reverse ms-auto">
+            <!-- Flexible slot to add items -->
+            <slot></slot>
 
-                <!-- Flexible slot to add items -->
-                <slot></slot>
+            <!-- Login button -->
+            <button v-if="!stUser.userIsLoggedIn && !stSite.hideLoginButton" class="btn btn-primary" type="button"
+                data-bs-toggle="modal" data-bs-target="#loginModal" aria-controls="loginModal"
+                @click="isLoginModalOpen = !isLoginModalOpen">
+                <i class="fas fa-arrow-right-to-bracket"></i>
+                <span class="d-none d-md-inline ms-1">Log in</span>
+            </button>
 
-                <!-- Login button -->
-                <button v-if="!stUser.userIsLoggedIn && !stSite.hideLoginButton" class="btn btn-primary me-2 gap-2" type="button" data-bs-toggle="modal"
-                    data-bs-target="#loginModal" aria-controls="loginModal"
-                    @click="isLoginModalOpen = !isLoginModalOpen">
-                    <i class="fas fa-sign-in-alt"></i>
-                    <span class="d-none d-lg-inline"> Login</span>
+            <!-- Profile menu (when user is authenticated) -->
+            <div v-if="stUser.userIsLoggedIn && !stSite.hideLoginButton" class="dropdown">
+                <button class="btn btn-ghost profile-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    <img :src="stUser.userData?.avatar_url" alt="" onerror="this.src='assets/empty_avatar.png'"
+                        class="rounded-circle" width="24" height="24">
+                    <span class="d-none d-md-inline text-truncate">{{ stUser.userData?.nickname }}</span>
                 </button>
-
-                <!-- Profile button (when user is authenticated) -->
-                <div v-if="stUser.userIsLoggedIn && !stSite.hideLoginButton" class="dropdown">
-                    <!-- Profile Button -->
-                    <button class="btn dropdown-toggle btn-outline-light"
-                            type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                        <img :src="stUser.userData?.avatar_url" alt="Avatar" onerror="this.src='assets/empty_avatar.png'"
-                        class="rounded-circle me-2"  style="width: 25px; height: 25px; object-fit: cover;">
-                        <span>{{ stUser.userData?.nickname }}</span>
-                    </button>
-                    <!-- Dropdown menu items -->
-                    <ul class="dropdown-menu dropdown-menu-end" :class="{ 'dropdown-menu-dark': stTheme.isDarkMode }">
-                        <li class="px-3 py-2 text-center">
-                            <img :src="stUser.userData?.avatar_url" alt="Avatar" onerror="this.src='assets/empty_avatar.png'"
-                            class="rounded-circle mb-2" style="width: 80px; height: 80px; object-fit: cover;">
-                            <div><strong>{{ stUser.userData?.nickname }}</strong></div>
-                            <small :class="stTheme.isDarkMode ? 'text-light' : 'text-muted'" style="font-style: italic;">{{ stUser.userData?.email }}</small>
-                        </li>
-                    
-                        <li><hr :class="stTheme.isDarkMode ? 'border-light' : 'border-dark'"></li>
-                        <li><a class="dropdown-item" :href="'author.html?id=' + stUser.userData?.id"><i class="fa-solid fa-user me-2"></i> My Profile</a></li>
-                        <li><a class="dropdown-item" href="acc-characters.html?favorites=true"><i class="fa-solid fa-heart me-2"></i> My favorites</a></li>
-                        <li><a class="dropdown-item" href="user-settings.html"><i class="fa-solid fa-cog me-2"></i> Settings</a></li>
-
-                        <li><hr :class="stTheme.isDarkMode ? 'border-light' : 'border-dark'"></li>
-                        <li>
-                            <a 
-                              class="dropdown-item text-danger" 
-                              href="#" 
-                              @click.prevent="stUser.signOut" 
-                              :disabled="stUser.loading" 
-                              :class="{'disabled': stUser.loading}"
-                            >
-                              <span v-if="stUser.loading" class="spinner-border spinner-border-sm me-2"></span>
-                              <span v-else><i class="fa-solid fa-sign-out-alt me-2"></i></span>
-                              <span v-if="stUser.loading">Signing out...</span>
-                              <span v-else>Logout</span>
-                            </a>
-                          </li>
-                    </ul>
-                </div>
-
-
-
-            </div>
-
-            <!-- Theme toggle dropdown - desktop only -->
-            <div class="dropdown d-none d-lg-block ms-2">
-                <button class="btn dropdown-toggle btn-outline-light" type="button" id="themeToggleDropdown"
-                    data-bs-toggle="dropdown" aria-expanded="false">
-                    <i :class="stTheme.themeIcon"></i>
-                </button>
-                <ul class="dropdown-menu dropdown-menu-end" :class="{ 'dropdown-menu-dark': stTheme.isDarkMode }"
-                    aria-labelledby="themeToggleDropdown">
+                <ul class="dropdown-menu dropdown-menu-end profile-menu">
+                    <li class="profile-menu-head">
+                        <img :src="stUser.userData?.avatar_url" alt="" onerror="this.src='assets/empty_avatar.png'"
+                            class="rounded-circle" width="44" height="44">
+                        <div class="min-w-0">
+                            <strong class="d-block text-truncate">{{ stUser.userData?.nickname }}</strong>
+                            <small class="d-block text-muted text-truncate">{{ stUser.userData?.email }}</small>
+                        </div>
+                    </li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" :href="'author.html?id=' + stUser.userData?.id"><i class="fa-solid fa-user fa-fw me-2"></i>My profile</a></li>
+                    <li><a class="dropdown-item" href="acc-characters.html?favorites=true"><i class="fa-solid fa-heart fa-fw me-2"></i>My favorites</a></li>
+                    <li><a class="dropdown-item" href="user-settings.html"><i class="fa-solid fa-gear fa-fw me-2"></i>Settings</a></li>
+                    <li><hr class="dropdown-divider"></li>
                     <li>
-                        <a class="dropdown-item" href="#" @click.prevent="stTheme.toggleTheme('light')">
-                            <i class="fas fa-sun"></i> Light
+                        <a class="dropdown-item text-danger" href="#" @click.prevent="stUser.signOut"
+                            :class="{ 'disabled': stUser.loading }">
+                            <span v-if="stUser.loading" class="spinner-border spinner-border-sm me-2"></span>
+                            <i v-else class="fa-solid fa-arrow-right-from-bracket fa-fw me-2"></i>
+                            {{ stUser.loading ? 'Signing out...' : 'Log out' }}
                         </a>
                     </li>
-                    <li>
-                        <a class="dropdown-item" href="#" @click.prevent="stTheme.toggleTheme('dark')">
-                            <i class="fas fa-moon"></i> Dark
-                        </a>
-                    </li>
-                    <!-- <li>
-                        <a class="dropdown-item" href="#" @click.prevent="setTheme('auto')">
-                            <i class="fas fa-circle-half-stroke"></i> Auto
-                        </a>
-                    </li> -->
                 </ul>
             </div>
 
-
-            <!-- Navbar toggler button - only visible on small screens -->
-            <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+            <!-- Theme switch - desktop only -->
+            <button class="btn btn-ghost btn-icon-square d-none d-lg-inline-flex" type="button"
+                :aria-label="stTheme.isDarkMode ? 'Switch to light theme' : 'Switch to dark theme'"
+                :title="stTheme.isDarkMode ? 'Light theme' : 'Dark theme'"
+                @click="stTheme.toggleTheme(stTheme.isDarkMode ? 'light' : 'dark')">
+                <i :class="stTheme.isDarkMode ? 'fas fa-sun' : 'fas fa-moon'"></i>
             </button>
 
+            <!-- Navbar toggler button - only visible on small screens -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </div>
 </nav>

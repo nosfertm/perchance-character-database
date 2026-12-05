@@ -27,6 +27,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 revealedIds: new Set(),
                 maxLength: 250, // Set max characters before truncation
                 showFullBio: false,
+                loading: true
             };
         },
         computed: {
@@ -49,6 +50,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             needsTruncation() {
                 return (this.author_data?.bio || '').length > this.maxLength;
+            },
+
+            // Scraped authors have no profile: their name comes from the characters
+            authorName() {
+                return this.author_data?.nickname || this.decodeText(this.allCharacters[0]?.author || '') || 'Unknown author';
+            },
+
+            showProfile() {
+                return !!this.author_data && (this.author_data.public_profile || this.isProfileOwner);
             },
 
             isProfileOwner() {
@@ -200,13 +210,17 @@ document.addEventListener('DOMContentLoaded', async () => {
             piniaTheme().initTheme();
         },
         async mounted() {
-            if (!this.author_id) return;
+            if (!this.author_id) {
+                this.loading = false;
+                return;
+            }
 
             await Promise.all([
                 this.stUser.getUser(),
                 this.getAuthorCharacters(this.author_id),
                 this.getAuthorData(this.author_id)
             ]);
+            this.loading = false;
 
             this.nsfwToken = this.nsfwMode === 'locked' ? null : await getNsfwToken();
 

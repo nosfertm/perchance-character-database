@@ -5,12 +5,6 @@
   display: none;
 }
 
-/* Dark mode styling */
-.dark-mode {
-  background-color: #121212;
-  color: #f8f9fa;
-}
-
 /* Animation for fade transition */
 .fade-enter-active,
 .fade-leave-active {
@@ -40,4 +34,24 @@
 
 .small-links {
   font-size: 0.85rem; 
+}
+
+/* Login card (modal and the inline form on the settings page) */
+.login-card .modal-body {
+    padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+.login-card h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+.login-card .form-floating > .form-control {
+    border-radius: var(--radius-sm);
+}
+
+.login-card .btn-lg {
+    border-radius: var(--radius);
 }

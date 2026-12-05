@@ -196,6 +196,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                     .filter(Boolean);
             },
 
+            // Tags picked in the filter panel, shown as a badge on its button
+            selectedTagCount() {
+                return Object.values(this.selectedTags).reduce((total, tags) => total + tags.length, 0);
+            },
+
             hasActiveFilters() {
                 return !!this.searchText
                     || this.selectedRatings.length !== 1 || this.selectedRatings[0] !== 'sfw'
@@ -249,7 +254,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             },
 
             charactersToDisplay() {
-                this.$nextTick(() => this.processCardStyles());
                 this.loadVisibleNsfwImages();
             },
 
@@ -530,24 +534,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                 }
             },
 
-            /* --------------------------- Responsive cards -------------------------- */
-            // Narrow cards stack the image on top of the content
-            processCardStyles() {
-                document.querySelectorAll('.character-gallery .card').forEach(card => {
-                    const narrow = card.offsetWidth < 430;
-                    card.querySelector('.card-img-container')?.classList.toggle('collapsed', narrow);
-                    card.querySelector('.card-content')?.classList.toggle('wrap', narrow);
-                });
-
-                // Hide button labels when the buttons get squeezed onto two lines
-                document.querySelectorAll('.character-actions .btn').forEach(button => {
-                    const label = button.querySelector('.button-text');
-                    if (!label) return;
-                    label.classList.remove('d-none');
-                    if (button.offsetHeight > 43) label.classList.add('d-none');
-                });
-            },
-
             restoreScrollPosition() {
                 const [navigation] = performance.getEntriesByType('navigation');
                 if (navigation?.type !== 'back_forward') return;
@@ -560,12 +546,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             this.syncUrl();
         },
         async mounted() {
-            this.resizeHandler = () => {
-                clearTimeout(this.resizeTimer);
-                this.resizeTimer = setTimeout(() => this.processCardStyles(), 200);
-            };
-            window.addEventListener('resize', this.resizeHandler);
-
             const filterPanel = document.getElementById('filterPanel');
             filterPanel.addEventListener('show.bs.offcanvas', () => {
                 this.isFilterPanelOpen = true;
@@ -589,9 +569,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             this.refreshNsfwToken();
 
             this.restoreScrollPosition();
-        },
-        beforeUnmount() {
-            window.removeEventListener('resize', this.resizeHandler);
         }
     });
 });
