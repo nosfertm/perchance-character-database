@@ -9,10 +9,11 @@ site does not consume Supabase egress. Supabase is queried only by the hourly cr
 | `POST /catalog/refresh` | Refresh now (header `X-Refresh-Secret`) |
 | `GET /img/<repo path>` | Images from GitHub, cached 30 days at the edge; `/nsfw/` requires `?t=` |
 | `GET /nsfw-token` | Supabase access token -> 12h image token |
+| `POST /click` | Chat/download click `{ id, kind }`; de-duplicated per visitor/day, sent to Supabase every 10 min |
 
 ## Deploy
 
-Requires `supabase/2026-12-04_catalog.sql` to be applied first.
+Requires `supabase/2026-12-04_catalog.sql` and `supabase/2026-12-05_click_counters.sql` to be applied first.
 
 ```sh
 cd workers/api

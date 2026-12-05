@@ -3,7 +3,7 @@ import { mountPage } from './app-shell.js';
 import { ToastUtils } from './utils.js';
 import {
     loadCatalog, loadCategories, loadFavoriteIds, toggleFavorite, categoryKey,
-    nsfwMode, getNsfwToken, imageUrlFor, isNsfwContent, loadProtectedImage, downloadRepoFile
+    nsfwMode, getNsfwToken, imageUrlFor, isNsfwContent, loadProtectedImage, downloadRepoFile, trackClick
 } from './catalog.js';
 
 // Store scroll position before leaving, restored when the user comes back
@@ -476,13 +476,17 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             chat(character) {
                 if (this.needsLogin(character)) return this.openLogin();
+                if (!character.share_url) return;
+                trackClick(character.id, 'chat');
                 this.openChat(character.share_url);
             },
 
             async download(character) {
                 if (this.needsLogin(character)) return this.openLogin();
                 try {
+                    if (!character.download_path) return;
                     await downloadRepoFile(character.download_path, this.nsfwToken);
+                    trackClick(character.id, 'download');
                 } catch (error) {
                     console.error('Download failed:', error);
                     ToastUtils.showToast('Download failed.', 'Error', 'error');

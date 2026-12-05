@@ -32,3 +32,14 @@ GITHUB_BRANCH = "main"
 #   SUPABASE_ANON_KEY   - the same public anon key used by the site
 #   NSFW_TOKEN_SECRET   - any long random string
 #   REFRESH_SECRET      - any long random string, for POST /catalog/refresh
+#   SUPABASE_SERVICE_KEY - secret key (service_role): get_catalog and add_character_clicks
+
+# Chat/download click counters: summed here and sent to Supabase every 10 minutes
+# (supabase/2026-12-05_click_counters.sql must be applied first).
+[[durable_objects.bindings]]
+name = "CLICKS"
+class_name = "ClickCounter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ClickCounter"]

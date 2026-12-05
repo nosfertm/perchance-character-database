@@ -11,11 +11,16 @@
  *   GET  /file/<path>      Repository text/character files (.txt, .json, .gz).
  *   GET  /nsfw-token       Exchanges a Supabase access token for a short-lived
  *                          content token (Authorization: Bearer <access_token>).
+ *   POST /click            Counts a chat or download click ({ id, kind }). Clicks
+ *                          are summed in the ClickCounter Durable Object and sent
+ *                          to Supabase in batches.
  *
  * NSFW content (catalog fields and any path under /nsfw/) requires the content
  * token in the X-Content-Token header. It is never accepted in the URL, so a
  * copied link does not work outside the page that fetched it.
  */
+
+import { DurableObject } from 'cloudflare:workers';
 
 const CATALOG_KEYS = { full: 'catalog', public: 'catalog_public' };
 const CATALOG_EDGE_TTL = 300;             // seconds the edge keeps the catalog before re-reading KV
@@ -23,6 +28,10 @@ const ASSET_EDGE_TTL = 60 * 60 * 24 * 30; // 30 days
 const SFW_BROWSER_TTL = 60 * 60 * 24 * 7;
 const CONTENT_TOKEN_TTL = 60 * 60 * 12;   // 12 hours
 const TOKEN_HEADER = 'X-Content-Token';
+
+const CLICK_KINDS = ['chat', 'download'];
+const CLICK_FLUSH_INTERVAL = 10 * 60 * 1000; // ms between batches sent to Supabase
+const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 // Fields of an NSFW character that reveal its content
 const NSFW_PRIVATE_FIELDS = ['description', 'image_path', 'share_url', 'download_path'];
@@ -60,6 +69,9 @@ export default {
             }
             if (url.pathname === '/nsfw-token' && request.method === 'GET') {
                 return cors(await issueContentToken(request, env));
+            }
+            if (url.pathname === '/click' && request.method === 'POST') {
+                return cors(await recordClick(request, env, ctx));
             }
             return cors(json({ error: 'Not found' }, 404));
         } catch (error) {
@@ -207,6 +219,95 @@ async function serveAsset(request, url, kind, env) {
     });
     if (isNsfw) headers.set('Vary', TOKEN_HEADER);
     return new Response(origin.body, { status: 200, headers });
+}
+
+/* --------------------------------- Clicks --------------------------------- */
+
+// Sent with navigator.sendBeacon (text/plain body, no CORS preflight)
+async function recordClick(request, env, ctx) {
+    let click;
+    try {
+        click = JSON.parse(await request.text());
+    } catch {
+        return json({ error: 'Bad request' }, 400);
+    }
+    if (!UUID_PATTERN.test(click?.id || '') || !CLICK_KINDS.includes(click?.kind)) {
+        return json({ error: 'Bad request' }, 400);
+    }
+
+    // One click per visitor, character and kind per day; the IP is only kept hashed
+    const day = new Date().toISOString().slice(0, 10);
+    const visitor = await sha256(`${day}:${request.headers.get('CF-Connecting-IP') || ''}`);
+
+    const counter = env.CLICKS.get(env.CLICKS.idFromName('global'));
+    ctx.waitUntil(counter.record(click.id.toLowerCase(), click.kind, visitor, day));
+    return new Response(null, { status: 204 });
+}
+
+/**
+ * Single instance that de-duplicates clicks and sums them until the next
+ * alarm, which sends everything to Supabase in one request.
+ */
+export class ClickCounter extends DurableObject {
+    constructor(ctx, env) {
+        super(ctx, env);
+        this.sql = ctx.storage.sql;
+        this.sql.exec(`
+            CREATE TABLE IF NOT EXISTS seen (key TEXT PRIMARY KEY, day TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS pending (
+                character_id TEXT NOT NULL,
+                kind TEXT NOT NULL,
+                n INTEGER NOT NULL,
+                PRIMARY KEY (character_id, kind)
+            );
+        `);
+    }
+
+    async record(characterId, kind, visitor, day) {
+        const key = `${visitor}:${characterId}:${kind}`;
+        if (this.sql.exec('SELECT 1 FROM seen WHERE key = ?', key).toArray().length) return;
+
+        this.sql.exec('INSERT INTO seen (key, day) VALUES (?, ?)', key, day);
+        this.sql.exec(
+            `INSERT INTO pending (character_id, kind, n) VALUES (?, ?, 1)
+             ON CONFLICT (character_id, kind) DO UPDATE SET n = n + 1`,
+            characterId, kind
+        );
+        if ((await this.ctx.storage.getAlarm()) === null) {
+            await this.ctx.storage.setAlarm(Date.now() + CLICK_FLUSH_INTERVAL);
+        }
+    }
+
+    async alarm() {
+        const today = new Date().toISOString().slice(0, 10);
+        this.sql.exec('DELETE FROM seen WHERE day < ?', today);
+
+        const batch = this.sql.exec('SELECT character_id AS id, kind, n FROM pending').toArray();
+        if (!batch.length) return;
+
+        try {
+            const response = await fetch(`${this.env.SUPABASE_URL}/rest/v1/rpc/add_character_clicks`, {
+                method: 'POST',
+                headers: { ...supabaseServiceHeaders(this.env), 'Content-Type': 'application/json' },
+                body: JSON.stringify({ p_clicks: batch })
+            });
+            if (!response.ok) throw new Error(`add_character_clicks failed: ${response.status} ${await response.text()}`);
+        } catch (error) {
+            // Keep the clicks and try again with the next batch
+            console.error(error);
+            await this.ctx.storage.setAlarm(Date.now() + CLICK_FLUSH_INTERVAL);
+            return;
+        }
+
+        // Clicks recorded while the request was in flight stay for the next batch
+        for (const { id, kind, n } of batch) {
+            this.sql.exec('UPDATE pending SET n = n - ? WHERE character_id = ? AND kind = ?', n, id, kind);
+        }
+        this.sql.exec('DELETE FROM pending WHERE n <= 0');
+        if (this.sql.exec('SELECT 1 FROM pending LIMIT 1').toArray().length) {
+            await this.ctx.storage.setAlarm(Date.now() + CLICK_FLUSH_INTERVAL);
+        }
+    }
 }
 
 /* ------------------------------ Content token ----------------------------- */

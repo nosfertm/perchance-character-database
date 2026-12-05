@@ -3,7 +3,7 @@ import { mountPage } from './app-shell.js';
 import { ToastUtils } from './utils.js';
 import {
     loadCatalog, loadFavoriteIds, toggleFavorite, nsfwMode, getNsfwToken, imageUrlFor,
-    isNsfwContent, loadProtectedImage, fetchRepoFile, downloadRepoFile
+    isNsfwContent, loadProtectedImage, fetchRepoFile, downloadRepoFile, trackClick
 } from './catalog.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -266,13 +266,17 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             chat() {
                 if (this.contentLocked) return this.openLogin();
-                this.openChat(this.characterData?.share_url);
+                if (!this.characterData?.share_url) return;
+                trackClick(this.characterData.id, 'chat');
+                this.openChat(this.characterData.share_url);
             },
 
             async download() {
                 if (this.contentLocked) return this.openLogin();
                 try {
-                    await downloadRepoFile(this.characterData?.download_path, this.nsfwToken);
+                    if (!this.characterData?.download_path) return;
+                    await downloadRepoFile(this.characterData.download_path, this.nsfwToken);
+                    trackClick(this.characterData.id, 'download');
                 } catch (error) {
                     console.error('Download failed:', error);
                     ToastUtils.showToast('Download failed.', 'Error', 'error');

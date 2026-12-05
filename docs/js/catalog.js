@@ -340,6 +340,23 @@ export async function fetchRepoFile(path, token = null) {
 }
 
 /**
+ * Counts a chat or download click. Fire-and-forget: the worker de-duplicates
+ * and batches them, and the totals show up after the next catalog refresh.
+ * @param {string} characterId
+ * @param {'chat'|'download'} kind
+ */
+export function trackClick(characterId, kind) {
+    if (!AppConfig.apiBaseUrl || !characterId) return;
+    const url = `${AppConfig.apiBaseUrl}/click`;
+    // A string body is sent as text/plain, which needs no CORS preflight
+    const body = JSON.stringify({ id: characterId, kind });
+    try {
+        if (navigator.sendBeacon?.(url, body)) return;
+    } catch { /* fall back to fetch */ }
+    fetch(url, { method: 'POST', body, keepalive: true }).catch(() => {});
+}
+
+/**
  * Downloads a character file. NSFW files go through the worker with the token.
  * @param {string} path
  * @param {string|null} token
