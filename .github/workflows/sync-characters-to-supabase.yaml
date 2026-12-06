@@ -1,0 +1,96 @@
+# Publishes character folders to Supabase (characters, tags, character_tags).
+#
+# The repository is the source of truth for character content; Supabase is the
+# index the Worker and the site read. Only content columns are written, and only
+# when they differ, so counters, favorites, is_approved and the catalog deltas
+# (characters.updated_at) are left alone. Deleted folders never delete rows.
+#
+# push              only the folders changed by the push
+# workflow_dispatch every folder (or only the last commit), dry run by default
+#
+# Repository secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY
+# Script: .github/scripts/sync-characters.mjs
+
+name: Sync characters to Supabase
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'ai-character-chat/characters/**'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'All folders (unchecked: only the last commit)'
+        type: boolean
+        default: true
+      dry_run:
+        description: 'Dry run: only build the report, write nothing'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+# One sync at a time, in order
+concurrency:
+  group: sync-characters-to-supabase
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            .github
+            ai-character-chat/characters
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # git diff only needs both trees, not the history between them
+      - name: Pick the folders to sync
+        id: range
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          FULL: ${{ inputs.full }}
+        run: |
+          if [ "$EVENT" = "push" ]; then
+            if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] \
+               && git fetch --no-tags --depth=1 origin "$BEFORE"; then
+              echo "args=--base=$BEFORE --head=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+            else
+              echo "Previous commit not available: syncing every folder"
+              echo "args=--full" >> "$GITHUB_OUTPUT"
+            fi
+          elif [ "$FULL" = "true" ]; then
+            echo "args=--full" >> "$GITHUB_OUTPUT"
+          else
+            echo "args=--base=HEAD~1 --head=HEAD" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Sync
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
+        run: node .github/scripts/sync-characters.mjs ${{ steps.range.outputs.args }} $DRY_RUN --report=sync-report.md
+
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-report
+          path: sync-report.md
+          if-no-files-found: ignore
+          retention-days: 30
