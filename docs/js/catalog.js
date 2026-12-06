@@ -5,8 +5,9 @@ import { supabase } from './supabase.js';
  * Character catalog access shared by every page.
  *
  * The full catalog (~1k characters) is fetched once from the Cloudflare
- * Worker, cached in IndexedDB and re-validated with ETag, so browsing, filtering
- * and paginating never touch Supabase. Supabase is only used for per-user data.
+ * Worker and cached in IndexedDB; after that only the changes since the cached
+ * version are fetched. Browsing, filtering and paginating never touch Supabase,
+ * which is only used for per-user data.
  */
 
 /* ------------------------------ IndexedDB KV ------------------------------ */
@@ -71,17 +72,22 @@ function normalizeCharacter(character) {
     return { ...character, categories };
 }
 
-async function fetchCatalog(etag, token) {
-    const headers = {};
-    if (etag) headers['If-None-Match'] = etag;
-    if (token) headers[TOKEN_HEADER] = token;
+/**
+ * Full catalog, or only the changes after `since` (a version from a previous answer).
+ * @returns {Promise<{version, delta, characters, removed, variant}>}
+ */
+async function fetchCatalog(since, token) {
+    const headers = token ? { [TOKEN_HEADER]: token } : {};
+    const query = since ? `?since=${encodeURIComponent(since)}` : '';
 
-    const response = await fetch(`${AppConfig.apiBaseUrl}/catalog`, { headers });
-    if (response.status === 304) return { notModified: true };
+    const response = await fetch(`${AppConfig.apiBaseUrl}/catalog${query}`, { headers });
     if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
+    const data = await response.json();
     return {
-        data: await response.json(),
-        etag: response.headers.get('ETag'),
+        version: data.version,
+        delta: data.delta === true,
+        characters: data.characters || [],
+        removed: data.removed || [],
         variant: response.headers.get('X-Catalog-Variant') || 'public'
     };
 }
@@ -106,8 +112,7 @@ export function loadCatalog({ force = false } = {}) {
 }
 
 async function loadCatalogUncached(force) {
-    const [characters, stats] = await Promise.all([loadCatalogContent(force), loadStats(force)]);
-    applyStats(characters, stats);
+    const characters = await loadCatalogContent(force);
     applyClickBoosts(characters);
     return characters;
 }
@@ -116,22 +121,28 @@ async function loadCatalogContent(force) {
     const token = await getNsfwToken();
     const wantedVariant = token ? 'full' : 'public';
 
-    // A cached copy of the other variant (login/logout since then) is not reused
+    // A cached copy of the other variant (login/logout since then), or from before versions, is not reused
     let cached = await cacheGet('catalog');
-    if (cached && cached.variant !== wantedVariant) cached = null;
+    if (cached && (cached.variant !== wantedVariant || !cached.version)) cached = null;
 
     const isFresh = cached && Date.now() - cached.fetchedAt < minutes(AppConfig.cache.catalogMinutes);
     if (cached && isFresh && !force) return cached.characters;
 
     try {
-        const result = await fetchCatalog(cached?.etag, token);
-        if (result.notModified) {
-            await cacheSet('catalog', { ...cached, fetchedAt: Date.now() });
-            return cached.characters;
+        // With a cached copy, only what changed since its version
+        const result = await fetchCatalog(cached?.version, token);
+
+        let characters;
+        if (result.delta) {
+            const byId = new Map(cached.characters.map(character => [character.id, character]));
+            result.removed.forEach(id => byId.delete(id));
+            result.characters.forEach(character => byId.set(character.id, normalizeCharacter(character)));
+            characters = [...byId.values()];
+        } else {
+            characters = result.characters.map(normalizeCharacter);
         }
 
-        const characters = (result.data?.characters || []).map(normalizeCharacter);
-        await cacheSet('catalog', { characters, etag: result.etag, variant: result.variant, fetchedAt: Date.now() });
+        await cacheSet('catalog', { characters, version: result.version, variant: result.variant, fetchedAt: Date.now() });
         return characters;
     } catch (error) {
         if (cached) {
@@ -139,45 +150,6 @@ async function loadCatalogContent(force) {
             return cached.characters;
         }
         throw error;
-    }
-}
-
-/* ---------------------------------- Stats --------------------------------- */
-
-// The catalog only changes with its content; the counters come from /stats
-const STAT_FIELDS = ['chat_clicks', 'download_clicks', 'favorites_count', 'trend_score'];
-
-/**
- * Current counters ({ id: [chat, download, favorites, trend] }), or null.
- * @param {boolean} force
- */
-async function loadStats(force) {
-    const cached = await cacheGet('stats');
-    if (cached && !force && Date.now() - cached.fetchedAt < minutes(AppConfig.cache.statsMinutes)) return cached.stats;
-
-    try {
-        const headers = cached?.etag ? { 'If-None-Match': cached.etag } : {};
-        const response = await fetch(`${AppConfig.apiBaseUrl}/stats`, { headers });
-        if (response.status === 304) {
-            await cacheSet('stats', { ...cached, fetchedAt: Date.now() });
-            return cached.stats;
-        }
-        if (!response.ok) throw new Error(`Stats request failed (${response.status})`);
-
-        const { stats } = await response.json();
-        await cacheSet('stats', { stats, etag: response.headers.get('ETag'), fetchedAt: Date.now() });
-        return stats;
-    } catch (error) {
-        console.warn('Stats refresh failed, using the catalog counters:', error);
-        return cached?.stats || null;
-    }
-}
-
-function applyStats(characters, stats) {
-    if (!stats) return;
-    for (const character of characters) {
-        const values = stats[character.id];
-        if (values) STAT_FIELDS.forEach((field, index) => { character[field] = values[index]; });
     }
 }
 

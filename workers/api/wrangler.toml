@@ -13,16 +13,10 @@ routes = [
 workers_dev = true
 preview_urls = false
 
-# Sync with Supabase every 5 minutes (supabase/2026-12-05c_catalog_changes_updated_at.sql):
-# only the characters whose updated_at moved (a few KB), plus the full catalog
-# (~380 KB gzip) when their content changed, one was added/removed, and daily at 03:00 UTC.
-# KV writes only when something changed (free tier: 1000 writes/day).
+# Sync with Supabase every 5 minutes (supabase/2026-12-05d_catalog_deltas.sql):
+# only the characters whose updated_at moved since the previous run.
 [triggers]
 crons = ["*/5 * * * *"]
-
-[[kv_namespaces]]
-binding = "CATALOG"
-id = "4c9a7fd9eee9433bb063426e9e5258e4"
 
 [vars]
 SUPABASE_URL = "https://lpnsvjanyqhbknpedraq.supabase.co"
@@ -33,7 +27,7 @@ GITHUB_BRANCH = "main"
 #   SUPABASE_ANON_KEY   - the same public anon key used by the site
 #   NSFW_TOKEN_SECRET   - any long random string
 #   REFRESH_SECRET      - any long random string, for POST /catalog/refresh
-#   SUPABASE_SERVICE_KEY - secret key (service_role): get_catalog and add_character_clicks
+#   SUPABASE_SERVICE_KEY - secret key (service_role): get_catalog_changes, get_catalog_ids and add_character_clicks
 
 # Chat/download click counters: summed here and sent to Supabase every 3 minutes
 # (supabase/2026-12-05_click_counters.sql must be applied first).
@@ -41,6 +35,15 @@ GITHUB_BRANCH = "main"
 name = "CLICKS"
 class_name = "ClickCounter"
 
+# The catalog, one row per character (see CatalogStore in src/index.js)
+[[durable_objects.bindings]]
+name = "CATALOG_STORE"
+class_name = "CatalogStore"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["ClickCounter"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["CatalogStore"]

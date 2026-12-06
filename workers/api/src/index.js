@@ -2,14 +2,14 @@
  * Perchance Character Database - edge API (Cloudflare Worker)
  *
  * Routes:
- *   GET  /catalog          Catalog served from KV + edge cache. Supabase is only
- *                          queried by the cron trigger. Without a valid content
- *                          token, NSFW characters are stripped of their content
- *                          (description, image, chat link, download path).
- *                          Its counters are only as fresh as the last content
- *                          change; the site overlays them with /stats.
- *   GET  /stats            Current counters: { id: [chat, download, favorites, trend] }.
- *   POST /catalog/refresh  Force a full refresh (header X-Refresh-Secret).
+ *   GET  /catalog          Catalog from the CatalogStore Durable Object + edge
+ *                          cache. Without a valid content token, NSFW characters
+ *                          are stripped of their content (description, image,
+ *                          chat link, download path).
+ *                          ?since=<version> returns only what changed after that
+ *                          version: { version, delta: true, characters, removed }.
+ *   POST /catalog/refresh  Re-read every character from Supabase (header
+ *                          X-Refresh-Secret). Only needed if something was missed.
  *   GET  /img/<path>       Repository images proxied from GitHub with long cache.
  *   GET  /file/<path>      Repository text/character files (.txt, .json, .gz).
  *   GET  /nsfw-token       Exchanges a Supabase access token for a short-lived
@@ -18,6 +18,9 @@
  *                          are summed in the ClickCounter Durable Object and sent
  *                          to Supabase in batches.
  *
+ * Supabase is only read by the cron (every 5 minutes), and only for the
+ * characters whose updated_at moved since the previous run.
+ *
  * NSFW content (catalog fields and any path under /nsfw/) requires the content
  * token in the X-Content-Token header. It is never accepted in the URL, so a
  * copied link does not work outside the page that fetched it.
@@ -25,18 +28,13 @@
 
 import { DurableObject } from 'cloudflare:workers';
 
-const CATALOG_KEYS = { full: 'catalog', public: 'catalog_public' };
-const CATALOG_EDGE_TTL = 300;             // seconds the edge keeps the catalog before re-reading KV
+const CATALOG_EDGE_TTL = 60;              // seconds the edge keeps a catalog response
+const SYNC_OVERLAP = 2 * 60 * 1000;       // re-read changes this far back (transactions committed late)
+const VERSION_PATTERN = /^[0-9a-f-]{36}\.\d+$/;
 const ASSET_EDGE_TTL = 60 * 60 * 24 * 30; // 30 days
 const SFW_BROWSER_TTL = 60 * 60 * 24 * 7;
 const CONTENT_TOKEN_TTL = 60 * 60 * 12;   // 12 hours
 const TOKEN_HEADER = 'X-Content-Token';
-
-const STATS_KEY = 'stats';
-const CONTENT_HASHES_KEY = 'content_hashes'; // { id: md5 of the row's content } as of the last full refresh
-const STATS_EDGE_TTL = 60;
-const STATS_OVERLAP = 2 * 60 * 1000;      // re-read changes this far back (transactions committed late)
-const FULL_REFRESH_UTC_HOUR = 3;          // daily full download, in case a change was not tracked
 
 // Clicks counted per visitor (IP, or IPv6 /64) and character per day, and per visitor per day
 const CLICK_LIMITS = { chat: 3, download: 1 };
@@ -65,17 +63,14 @@ export default {
         const url = new URL(request.url);
         try {
             if (url.pathname === '/catalog' && request.method === 'GET') {
-                return cors(await serveCatalog(request, env, ctx));
+                return cors(await serveCatalog(request, url, env, ctx));
             }
             if (url.pathname === '/catalog/refresh' && request.method === 'POST') {
                 if (!env.REFRESH_SECRET || request.headers.get('X-Refresh-Secret') !== env.REFRESH_SECRET) {
                     return cors(json({ error: 'Unauthorized' }, 401));
                 }
-                const meta = await syncCatalog(env, { full: true });
-                return cors(json({ ok: true, ...meta }));
-            }
-            if (url.pathname === '/stats' && request.method === 'GET') {
-                return cors(await serveStats(request, env, ctx));
+                const result = await catalogStore(env).sync({ full: true });
+                return cors(json({ ok: true, ...result }));
             }
             const assetKind = url.pathname.split('/')[1];
             if (ASSETS[assetKind] && request.method === 'GET') {
@@ -96,15 +91,13 @@ export default {
 
     // Cron trigger (every 5 minutes): the only place that reads the catalog from Supabase
     async scheduled(event, env, ctx) {
-        const now = new Date(event.scheduledTime);
-        const full = now.getUTCHours() === FULL_REFRESH_UTC_HOUR && now.getUTCMinutes() < 5;
-        ctx.waitUntil(syncCatalog(env, { full }));
+        ctx.waitUntil(catalogStore(env).sync());
     }
 };
 
-/* --------------------------------- Catalog -------------------------------- */
+/* --------------------------------- Supabase -------------------------------- */
 
-// get_catalog is restricted to the service role; new-style keys (sb_secret_...) go only in `apikey`
+// The catalog functions are restricted to the service role; new-style keys (sb_secret_...) go only in `apikey`
 function supabaseServiceHeaders(env) {
     const key = env.SUPABASE_SERVICE_KEY || env.SUPABASE_ANON_KEY;
     const headers = { apikey: key, Accept: 'application/json' };
@@ -112,100 +105,19 @@ function supabaseServiceHeaders(env) {
     return headers;
 }
 
-async function supabaseRpc(env, name, params) {
+async function supabaseRpc(env, name, params = {}) {
     const response = await fetch(`${env.SUPABASE_URL}/rest/v1/rpc/${name}`, {
         method: 'POST',
         headers: { ...supabaseServiceHeaders(env), 'Content-Type': 'application/json' },
         body: JSON.stringify(params)
     });
     if (!response.ok) throw new Error(`${name} failed: ${response.status} ${await response.text()}`);
-    return response;
+    return response.json();
 }
 
-// get_catalog_changes: { generated_at, total, changes: { id: [chat, download, favorites, trend, content_md5] } }
-const getCatalogChanges = async (env, since) =>
-    (await supabaseRpc(env, 'get_catalog_changes', { p_since: since })).json();
+/* --------------------------------- Catalog -------------------------------- */
 
-const mapValues = (object, fn) => Object.fromEntries(Object.entries(object).map(([key, value]) => [key, fn(value)]));
-
-/**
- * Downloads only the characters whose updated_at moved since the last run. The
- * full catalog is downloaded only when their content changed, a character was
- * added or removed, or once a day.
- */
-async function syncCatalog(env, { full = false } = {}) {
-    const stored = await env.CATALOG.getWithMetadata(STATS_KEY, { type: 'json' });
-    const meta = stored.metadata || {};
-    const incremental = !full && stored.value !== null && !!meta.generatedAt;
-    const since = incremental ? new Date(Date.parse(meta.generatedAt) - STATS_OVERLAP).toISOString() : null;
-
-    let result = await getCatalogChanges(env, since);
-    const changed = Object.keys(result.changes || {});
-
-    let contentChanged = !incremental || result.total !== meta.total;
-    if (!contentChanged && changed.length) {
-        const hashes = (await env.CATALOG.get(CONTENT_HASHES_KEY, { type: 'json' })) || {};
-        contentChanged = changed.some(id => hashes[id] !== result.changes[id][4]);
-    }
-    if (!contentChanged && !changed.length) return { catalog: null, changed: 0 };
-
-    let catalog = null;
-    let stats;
-    if (contentChanged) {
-        catalog = await refreshCatalog(env);
-        if (incremental) result = await getCatalogChanges(env, null);
-        await env.CATALOG.put(CONTENT_HASHES_KEY, JSON.stringify(mapValues(result.changes, values => values[4])));
-        stats = mapValues(result.changes, values => values.slice(0, 4));
-    } else {
-        // Values are absolute, so re-reading the overlap window is harmless
-        stats = { ...stored.value, ...mapValues(result.changes, values => values.slice(0, 4)) };
-    }
-
-    const body = JSON.stringify(stats);
-    await env.CATALOG.put(STATS_KEY, body, {
-        metadata: { etag: `"${await sha256(body)}"`, generatedAt: result.generated_at, total: result.total }
-    });
-    return { catalog, changed: changed.length, full: contentChanged };
-}
-
-async function refreshCatalog(env) {
-    const response = await fetch(`${env.SUPABASE_URL}/rest/v1/rpc/get_catalog`, {
-        headers: supabaseServiceHeaders(env)
-    });
-    if (!response.ok) {
-        throw new Error(`get_catalog failed: ${response.status} ${await response.text()}`);
-    }
-
-    const fullBody = await response.text();
-    const etag = `"${await sha256(fullBody)}"`;
-    const updatedAt = new Date().toISOString();
-
-    // Skip the KV writes when nothing changed (KV free tier: 1000 writes/day)
-    const current = await env.CATALOG.getWithMetadata(CATALOG_KEYS.public, { type: 'stream' });
-    await current.value?.cancel();
-    if (current.metadata?.sourceEtag === etag) {
-        return { etag, updatedAt, size: fullBody.length, changed: false };
-    }
-
-    const catalog = JSON.parse(fullBody);
-    const publicBody = JSON.stringify({
-        ...catalog,
-        characters: (catalog.characters || []).map(character => {
-            if (!isNsfwCharacter(character)) return character;
-            const stripped = { ...character, content_locked: true };
-            NSFW_PRIVATE_FIELDS.forEach(field => delete stripped[field]);
-            return stripped;
-        })
-    });
-
-    await env.CATALOG.put(CATALOG_KEYS.full, fullBody, {
-        metadata: { etag, sourceEtag: etag, updatedAt }
-    });
-    await env.CATALOG.put(CATALOG_KEYS.public, publicBody, {
-        metadata: { etag: `"${await sha256(publicBody)}"`, sourceEtag: etag, updatedAt }
-    });
-    return { etag, updatedAt, size: fullBody.length, changed: true };
-}
+const catalogStore = env => env.CATALOG_STORE.get(env.CATALOG_STORE.idFromName('global'));
 
 // Some characters flagged SFW keep their files in the nsfw folder
 function isNsfwCharacter(character) {
@@ -213,27 +125,32 @@ function isNsfwCharacter(character) {
         || String(character.image_path || '').includes('/nsfw/');
 }
 
-async function serveCatalog(request, env, ctx) {
+function publicEntry(character) {
+    if (!isNsfwCharacter(character)) return character;
+    const stripped = { ...character, content_locked: true };
+    NSFW_PRIVATE_FIELDS.forEach(field => delete stripped[field]);
+    return stripped;
+}
+
+async function serveCatalog(request, url, env, ctx) {
     const variant = (await verifyContentToken(request.headers.get(TOKEN_HEADER), env)) ? 'full' : 'public';
+    const since = url.searchParams.get('since');
+    if (since && !VERSION_PATTERN.test(since)) return json({ error: 'Bad version' }, 400);
+
     const cache = caches.default;
-    const cacheKey = new Request(new URL(`/catalog?variant=${variant}`, request.url).toString(), { method: 'GET' });
+    const cacheUrl = new URL('/catalog', request.url);
+    cacheUrl.searchParams.set('variant', variant);
+    if (since) cacheUrl.searchParams.set('since', since);
+    const cacheKey = new Request(cacheUrl.toString(), { method: 'GET' });
 
     let response = await cache.match(cacheKey);
     if (!response) {
-        let { value, metadata } = await env.CATALOG.getWithMetadata(CATALOG_KEYS[variant]);
-
-        // First request after deploy, before the cron ran
-        if (value === null) {
-            await refreshCatalog(env);
-            ({ value, metadata } = await env.CATALOG.getWithMetadata(CATALOG_KEYS[variant]));
-        }
-
-        response = new Response(value, {
+        const { body, version } = await catalogStore(env).read(variant, since);
+        response = new Response(body, {
             headers: {
                 'Content-Type': 'application/json; charset=utf-8',
                 'Cache-Control': `public, max-age=${CATALOG_EDGE_TTL}`,
-                ETag: metadata?.etag || '',
-                'Last-Modified': new Date(metadata?.updatedAt || Date.now()).toUTCString()
+                ETag: `"${version}-${variant}"`
             }
         });
         ctx.waitUntil(cache.put(cacheKey, response.clone()));
@@ -241,46 +158,179 @@ async function serveCatalog(request, env, ctx) {
 
     // The full variant must never be stored by shared caches outside the worker
     const headers = new Headers(response.headers);
-    headers.set('Cache-Control', variant === 'full' ? 'private, no-store' : 'public, max-age=60');
+    headers.set('Cache-Control', variant === 'full' ? 'private, no-store' : `public, max-age=${CATALOG_EDGE_TTL}`);
     headers.set('Vary', TOKEN_HEADER);
     headers.set('X-Catalog-Variant', variant);
 
     // Cloudflare weakens the ETag (W/"...") when it compresses the response
     const weakless = tag => (tag || '').replace(/^W\//, '');
     const etag = headers.get('ETag');
-    if (etag && weakless(request.headers.get('If-None-Match')) === weakless(etag)) {
+    if (!since && etag && weakless(request.headers.get('If-None-Match')) === weakless(etag)) {
         return new Response(null, { status: 304, headers });
     }
     return new Response(response.body, { status: response.status, headers });
 }
 
-async function serveStats(request, env, ctx) {
-    const cache = caches.default;
-    const cacheKey = new Request(new URL('/stats', request.url).toString(), { method: 'GET' });
-
-    let response = await cache.match(cacheKey);
-    if (!response) {
-        let { value, metadata } = await env.CATALOG.getWithMetadata(STATS_KEY);
-        if (value === null) {
-            await syncCatalog(env);
-            ({ value, metadata } = await env.CATALOG.getWithMetadata(STATS_KEY));
+/**
+ * The catalog, one row per character, kept up to date from Supabase deltas.
+ *
+ * Each change bumps the version; rows remember the version that last changed
+ * them, and removed ids are kept, so a client can ask for just what changed
+ * after the version it has. The version is "<epoch>.<n>": if this storage is
+ * ever reset, the epoch changes and clients get the full catalog again.
+ */
+export class CatalogStore extends DurableObject {
+    constructor(ctx, env) {
+        super(ctx, env);
+        this.sql = ctx.storage.sql;
+        this.sql.exec(`
+            CREATE TABLE IF NOT EXISTS entries (
+                id TEXT PRIMARY KEY,
+                sort_name TEXT NOT NULL,
+                version INTEGER NOT NULL,
+                full_body TEXT NOT NULL,
+                public_body TEXT NOT NULL
+            );
+            CREATE INDEX IF NOT EXISTS entries_version ON entries (version);
+            CREATE TABLE IF NOT EXISTS removed (id TEXT PRIMARY KEY, version INTEGER NOT NULL);
+            CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+        `);
+        if (!this.meta('epoch')) {
+            this.setMeta('epoch', crypto.randomUUID());
+            this.setMeta('version', '0');
         }
-        response = new Response(`{"generated_at":${JSON.stringify(metadata?.generatedAt || null)},"stats":${value}}`, {
-            headers: {
-                'Content-Type': 'application/json; charset=utf-8',
-                'Cache-Control': `public, max-age=${STATS_EDGE_TTL}`,
-                ETag: metadata?.etag || ''
-            }
-        });
-        ctx.waitUntil(cache.put(cacheKey, response.clone()));
+        this.built = {}; // variant -> full catalog body for the current version
     }
 
-    const weakless = tag => (tag || '').replace(/^W\//, '');
-    const etag = response.headers.get('ETag');
-    if (etag && weakless(request.headers.get('If-None-Match')) === weakless(etag)) {
-        return new Response(null, { status: 304, headers: response.headers });
+    meta(key) {
+        return this.sql.exec('SELECT value FROM meta WHERE key = ?', key).toArray()[0]?.value ?? null;
     }
-    return response;
+
+    setMeta(key, value) {
+        this.sql.exec('INSERT INTO meta (key, value) VALUES (?, ?) ON CONFLICT (key) DO UPDATE SET value = excluded.value', key, String(value));
+    }
+
+    get version() {
+        return Number(this.meta('version'));
+    }
+
+    get count() {
+        return this.sql.exec('SELECT COUNT(*) AS n FROM entries').one().n;
+    }
+
+    // Returns true when the row actually changed
+    upsert(character, version) {
+        const fullBody = JSON.stringify(character);
+        const current = this.sql.exec('SELECT full_body FROM entries WHERE id = ?', character.id).toArray()[0];
+        if (current?.full_body === fullBody) return false;
+
+        this.sql.exec(
+            `INSERT INTO entries (id, sort_name, version, full_body, public_body) VALUES (?, ?, ?, ?, ?)
+             ON CONFLICT (id) DO UPDATE SET sort_name = excluded.sort_name, version = excluded.version,
+                 full_body = excluded.full_body, public_body = excluded.public_body`,
+            character.id, String(character.name || '').toLowerCase(), version, fullBody, JSON.stringify(publicEntry(character))
+        );
+        this.sql.exec('DELETE FROM removed WHERE id = ?', character.id);
+        return true;
+    }
+
+    remove(id, version) {
+        if (!this.sql.exec('SELECT 1 FROM entries WHERE id = ?', id).toArray().length) return false;
+        this.sql.exec('DELETE FROM entries WHERE id = ?', id);
+        this.sql.exec(
+            'INSERT INTO removed (id, version) VALUES (?, ?) ON CONFLICT (id) DO UPDATE SET version = excluded.version',
+            id, version
+        );
+        return true;
+    }
+
+    // Applies a batch of changes as one new version (synchronous: no request sees half of it)
+    apply(characters, removedIds, keepOnly = null) {
+        const version = this.version + 1;
+        let changed = 0;
+        for (const character of characters) if (this.upsert(character, version)) changed++;
+        for (const id of removedIds) if (this.remove(id, version)) changed++;
+        if (keepOnly) {
+            for (const { id } of this.sql.exec('SELECT id FROM entries').toArray()) {
+                if (!keepOnly.has(id) && this.remove(id, version)) changed++;
+            }
+        }
+        if (changed) {
+            this.setMeta('version', version);
+            this.built = {};
+        }
+        return changed;
+    }
+
+    /**
+     * Reads the characters changed since the last sync (all of them with
+     * full: true) and, if the visible ids no longer match, drops the deleted ones.
+     */
+    async sync({ full = false } = {}) {
+        const lastSync = this.meta('generated_at');
+        const incremental = !full && !!lastSync && this.count > 0;
+        const since = incremental ? new Date(Date.parse(lastSync) - SYNC_OVERLAP).toISOString() : null;
+
+        const result = await supabaseRpc(this.env, 'get_catalog_changes', { p_since: since });
+        const characters = result.characters || [];
+        let changed = this.apply(characters, result.removed || [], incremental ? null : new Set(characters.map(c => c.id)));
+
+        // Deleted characters only show up as a different count/hash of the ids
+        if (incremental && (result.total !== this.count || result.ids_hash !== await this.idsHash())) {
+            const ids = new Set(await supabaseRpc(this.env, 'get_catalog_ids'));
+            const known = this.sql.exec('SELECT id FROM entries').toArray().map(row => row.id);
+            const knownSet = new Set(known);
+            const missing = [...ids].filter(id => !knownSet.has(id));
+            if (missing.length) return this.sync({ full: true }); // a change slipped through: re-read everything
+            changed += this.apply([], known.filter(id => !ids.has(id)));
+        }
+
+        this.setMeta('generated_at', result.generated_at);
+        return { version: this.token(), changed, total: this.count, incremental };
+    }
+
+    async idsHash() {
+        const ids = this.sql.exec('SELECT id FROM entries').toArray().map(row => row.id).sort();
+        const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ids.join(',')));
+        return [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    token() {
+        return `${this.meta('epoch')}.${this.version}`;
+    }
+
+    /**
+     * The catalog for a variant ('full' | 'public'), or only what changed after
+     * `since` when it is a version of this same storage.
+     */
+    async read(variant, since = null) {
+        if (!this.count) await this.sync();
+
+        const column = variant === 'full' ? 'full_body' : 'public_body';
+        const version = this.token();
+        const [epoch, from] = (since || '').split('.');
+
+        if (since && epoch === this.meta('epoch') && Number(from) <= this.version) {
+            const characters = this.sql.exec(`SELECT ${column} AS body FROM entries WHERE version > ?`, Number(from))
+                .toArray().map(row => row.body);
+            const removed = this.sql.exec('SELECT id FROM removed WHERE version > ?', Number(from))
+                .toArray().map(row => row.id);
+            return {
+                version,
+                body: `{"version":${JSON.stringify(version)},"delta":true,"characters":[${characters.join(',')}],"removed":${JSON.stringify(removed)}}`
+            };
+        }
+
+        if (this.built[variant]?.version !== version) {
+            const characters = this.sql.exec(`SELECT ${column} AS body FROM entries ORDER BY sort_name`)
+                .toArray().map(row => row.body);
+            this.built[variant] = {
+                version,
+                body: `{"version":${JSON.stringify(version)},"characters":[${characters.join(',')}]}`
+            };
+        }
+        return this.built[variant];
+    }
 }
 
 /* ------------------------------ Images / files ---------------------------- */
