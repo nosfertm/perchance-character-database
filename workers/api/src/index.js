@@ -33,6 +33,7 @@ const CONTENT_TOKEN_TTL = 60 * 60 * 12;   // 12 hours
 const TOKEN_HEADER = 'X-Content-Token';
 
 const STATS_KEY = 'stats';
+const CONTENT_HASHES_KEY = 'content_hashes'; // { id: md5 of the row's content } as of the last full refresh
 const STATS_EDGE_TTL = 60;
 const STATS_OVERLAP = 2 * 60 * 1000;      // re-read changes this far back (transactions committed late)
 const FULL_REFRESH_UTC_HOUR = 3;          // daily full download, in case a change was not tracked
@@ -121,9 +122,16 @@ async function supabaseRpc(env, name, params) {
     return response;
 }
 
+// get_catalog_changes: { generated_at, total, changes: { id: [chat, download, favorites, trend, content_md5] } }
+const getCatalogChanges = async (env, since) =>
+    (await supabaseRpc(env, 'get_catalog_changes', { p_since: since })).json();
+
+const mapValues = (object, fn) => Object.fromEntries(Object.entries(object).map(([key, value]) => [key, fn(value)]));
+
 /**
- * Downloads only what changed: the counters changed since the last run, and the
- * full catalog only when its content version moved (or once a day).
+ * Downloads only the characters whose updated_at moved since the last run. The
+ * full catalog is downloaded only when their content changed, a character was
+ * added or removed, or once a day.
  */
 async function syncCatalog(env, { full = false } = {}) {
     const stored = await env.CATALOG.getWithMetadata(STATS_KEY, { type: 'json' });
@@ -131,29 +139,33 @@ async function syncCatalog(env, { full = false } = {}) {
     const incremental = !full && stored.value !== null && !!meta.generatedAt;
     const since = incremental ? new Date(Date.parse(meta.generatedAt) - STATS_OVERLAP).toISOString() : null;
 
-    const result = await (await supabaseRpc(env, 'get_catalog_stats', { p_since: since })).json();
+    let result = await getCatalogChanges(env, since);
+    const changed = Object.keys(result.changes || {});
+
+    let contentChanged = !incremental || result.total !== meta.total;
+    if (!contentChanged && changed.length) {
+        const hashes = (await env.CATALOG.get(CONTENT_HASHES_KEY, { type: 'json' })) || {};
+        contentChanged = changed.some(id => hashes[id] !== result.changes[id][4]);
+    }
+    if (!contentChanged && !changed.length) return { catalog: null, changed: 0 };
 
     let catalog = null;
-    if (full || result.content_version !== meta.contentVersion) {
+    let stats;
+    if (contentChanged) {
         catalog = await refreshCatalog(env);
+        if (incremental) result = await getCatalogChanges(env, null);
+        await env.CATALOG.put(CONTENT_HASHES_KEY, JSON.stringify(mapValues(result.changes, values => values[4])));
+        stats = mapValues(result.changes, values => values.slice(0, 4));
+    } else {
+        // Values are absolute, so re-reading the overlap window is harmless
+        stats = { ...stored.value, ...mapValues(result.changes, values => values.slice(0, 4)) };
     }
 
-    const changed = Object.keys(result.stats || {}).length;
-    if (incremental && !changed && result.content_version === meta.contentVersion) {
-        return { catalog, stats: { changed } };
-    }
-
-    // Values are absolute, so re-reading the overlap window is harmless
-    const stats = incremental ? { ...stored.value, ...result.stats } : result.stats;
     const body = JSON.stringify(stats);
     await env.CATALOG.put(STATS_KEY, body, {
-        metadata: {
-            etag: `"${await sha256(body)}"`,
-            generatedAt: result.generated_at,
-            contentVersion: result.content_version
-        }
+        metadata: { etag: `"${await sha256(body)}"`, generatedAt: result.generated_at, total: result.total }
     });
-    return { catalog, stats: { changed, full: !incremental } };
+    return { catalog, changed: changed.length, full: contentChanged };
 }
 
 async function refreshCatalog(env) {

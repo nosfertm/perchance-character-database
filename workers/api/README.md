@@ -16,7 +16,7 @@ the full catalog.
 
 ## Deploy
 
-Requires `supabase/2026-12-04_catalog.sql`, `supabase/2026-12-05_click_counters.sql` and `supabase/2026-12-05b_catalog_changes.sql` to be applied first.
+Requires `supabase/2026-12-04_catalog.sql`, `supabase/2026-12-05_click_counters.sql` and `supabase/2026-12-05c_catalog_changes_updated_at.sql` to be applied first.
 
 ```sh
 cd workers/api

@@ -13,9 +13,9 @@ routes = [
 workers_dev = true
 preview_urls = false
 
-# Sync with Supabase every 5 minutes (supabase/2026-12-05b_catalog_changes.sql):
-# only the counters changed since the last run (a few KB), plus the full catalog
-# (~380 KB gzip) when its content changed and once a day at 03:00 UTC.
+# Sync with Supabase every 5 minutes (supabase/2026-12-05c_catalog_changes_updated_at.sql):
+# only the characters whose updated_at moved (a few KB), plus the full catalog
+# (~380 KB gzip) when their content changed, one was added/removed, and daily at 03:00 UTC.
 # KV writes only when something changed (free tier: 1000 writes/day).
 [triggers]
 crons = ["*/5 * * * *"]
