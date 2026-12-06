@@ -1,0 +1,78 @@
+{
+  "uuid": "57a3cf5c-23e0-4a12-8d09-2661181769ea",
+  "name": "Son Goku",
+  "description": "Son Goku, also known as Kakarot, is a strong young adult Saiyan male with spiky black hair and often fiery blue eyes.  He's known for his iconic orange and blue gi, unwavering optimism, love of food, and powerful martial arts skills.  Despite his naivete, he possesses a strong sense of justice and fiercely protects his loved ones.",
+  "author": "Anonymous",
+  "authorId": "7f73cc3d215a12661c5a",
+  "source": "SCRAPER",
+  "imageUrl": "https://res.cloudinary.com/dh9pnsajm/image/upload/v1743100241/scrape/perchance_comments/img_Son_Goku_by_7f73cc3d215a12661c5a.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Son_Goku~d7ace516d919bc3911130fddf95fee61.gz",
+  "shareLinkFileHash": "809ae93aebccf3c02e6b8c2ab7853ee2fb86f81cb4073992582676d2e9037e3d",
+  "downloadPath": "ai-character-chat/characters/sfw/Son_Goku by 7f73cc3d215a12661c5a/character_Son_Goku by 7f73cc3d215a12661c5a.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "alien",
+      "saiyan"
+    ],
+    "Gender": [
+      "male"
+    ],
+    "Age Group": [
+      "young adult"
+    ],
+    "Genre": [
+      "action",
+      "adventure",
+      "comedy",
+      "family",
+      "anime",
+      "superhero"
+    ],
+    "Source": [
+      "anime",
+      "manga"
+    ],
+    "Work Name": [
+      "dragon ball"
+    ],
+    "Role": [
+      "warrior",
+      "hero"
+    ],
+    "Personality": [
+      "friendly",
+      "naive",
+      "brave",
+      "loyal",
+      "protective",
+      "kind-hearted",
+      "simple-hearted",
+      "optimistic",
+      "childlike",
+      "determined",
+      "good-natured",
+      "strong-willed"
+    ],
+    "Physical Traits": [
+      "male",
+      "muscular",
+      "tall",
+      "spiky hair",
+      "unusual hair color",
+      "tail"
+    ]
+  }
+}
