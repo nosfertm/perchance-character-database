@@ -12,6 +12,8 @@
  *                   Rows whose content did not change are not touched, so
  *                   characters.updated_at (and the Worker's catalog delta) only
  *                   moves for real changes.
+ *                   New rows are inserted with is_approved = true, see
+ *                   APPROVE_ON_INSERT.
  *   tags            new tags are created; existing tags and categories are never
  *                   updated (that would touch every character using them).
  *   character_tags  only the missing links are inserted and the extra ones
@@ -61,6 +63,16 @@ export const CONTENT_COLUMNS = [
 ];
 // Read to decide and to report, never updated
 const READ_ONLY_COLUMNS = ['id', 'author_id', 'is_approved'];
+
+// TEMPORARY, until there are moderators. characters.is_approved defaults to
+// false in the database so that new characters wait for a moderator before
+// the catalog shows them (get_catalog_changes / get_catalog_ids only list rows
+// where is_approved is not false). Nobody moderates yet, so new rows are
+// inserted already approved. When moderation exists, set this to false (or
+// remove it) so new characters stay hidden until a moderator approves them.
+// Existing rows are never touched: hiding a character by hand
+// (is_approved = false) survives every sync.
+export const APPROVE_ON_INSERT = true;
 
 /* ------------------------------- Folders ------------------------------- */
 
@@ -492,7 +504,11 @@ export async function applyPlan(db, plan, log = console.log) {
     const now = new Date().toISOString();
     for (const batch of chunks(plan.inserts, WRITE_BATCH)) {
         await db.request('POST', 'characters', {
-            body: batch.map(({ desired }) => ({ ...desired, updated_at: now })),
+            body: batch.map(({ desired }) => ({
+                ...desired,
+                ...(APPROVE_ON_INSERT ? { is_approved: true } : {}),
+                updated_at: now
+            })),
             prefer: 'return=minimal'
         });
         log(`Inserted ${batch.length} characters`);
