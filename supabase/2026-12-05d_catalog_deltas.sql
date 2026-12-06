@@ -233,14 +233,18 @@ begin
         raise exception 'CHECK FAILED: the browser roles can call the catalog functions';
     end if;
 
-    -- Same characters as today's catalog (is_approved filter included)
+    -- Same characters as today's catalog, minus the ones with is_approved = false
+    -- (get_catalog never filtered on it; they leave the site from now on)
+    raise notice 'Hidden from now on (is_approved = false): %',
+        coalesce((select string_agg(name || ' [' || id || ']', ', ') from public.characters where is_approved = false), 'none');
+
     result    := public.get_catalog_changes(null);
-    old_count := jsonb_array_length(public.get_catalog() -> 'characters');
+    old_count := jsonb_array_length(public.get_catalog() -> 'characters')
+                 - (select count(*) from public.characters where is_approved = false);
     if jsonb_array_length(result -> 'characters') <> old_count or (result ->> 'total')::int <> old_count
        or jsonb_array_length(public.get_catalog_ids()) <> old_count then
-        raise exception 'CHECK FAILED: % characters now, % in get_catalog (is_approved = false: %)',
-            jsonb_array_length(result -> 'characters'), old_count,
-            (select count(*) from public.characters where is_approved = false);
+        raise exception 'CHECK FAILED: % characters now, % expected',
+            jsonb_array_length(result -> 'characters'), old_count;
     end if;
 
     -- Same entries, field by field (tag order inside a category may differ)
