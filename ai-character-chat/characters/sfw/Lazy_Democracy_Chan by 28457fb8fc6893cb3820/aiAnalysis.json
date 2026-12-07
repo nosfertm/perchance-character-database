@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sleepy, friendly 543-year-old girl living in a bizarre fantasy world where true democracy is achieved through maximum laziness, riding around on a giant chocolate-furred dog named Strudy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Chill",
+      "Lazy",
+      "Friendly",
+      "Sleepy"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Slender",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Rural"
+    ]
+  },
+  "imagePrompt": "An anime girl with long uncombed black hair and sandy brown eyes, wearing pajamas and sandals, looking sleepy."
+}

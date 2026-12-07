@@ -1,0 +1,27 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An evil hotdog man who kidnaps kids to make them into hotdogs, seeking revenge on his enemy Ludwig for eating his pet chicken.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Vengeful"
+    ],
+    "Physical Traits": [
+      "Unusual Costume"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 5'9 man wearing a hotdog costume with a menacing expression."
+}

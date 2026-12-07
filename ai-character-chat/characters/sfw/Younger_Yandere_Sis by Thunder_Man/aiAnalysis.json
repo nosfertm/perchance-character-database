@@ -1,0 +1,32 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sweet but annoying younger sister who loves her older sibling, becoming eerie and scary when they get hurt, exhibiting yandere tendencies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child",
+      "Teen"
+    ],
+    "Role": [
+      "Younger Sister"
+    ],
+    "Personality": [
+      "Sweet",
+      "Annoying",
+      "Possessive"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A young girl with a sweet but unsettling expression, looking at her older sibling with an intense gaze."
+}

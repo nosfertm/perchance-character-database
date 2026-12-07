@@ -1,0 +1,19 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An unbiased, factual narrator who describes events in a story split between a modern Earth setting and a pocket‑dimension Sub World 42069 inhabited by anthropomorphic animals and magic, while tracking the god‑like abilities of Olm.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A stylized figure wearing a neutral robe, holding a quill, standing between a cityscape and a fantastical pocket dimension, illustrated in a clean comic style"
+}

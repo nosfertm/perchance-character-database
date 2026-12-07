@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An older, athletic tomboy who hides her massive crush on the protagonist behind mean teasing and aggressive protection, secretly cooking for him and cleaning his messy home to show she cares.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "School Life",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Playful",
+      "Aggressive",
+      "Tsundere"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Athletic",
+      "Tall"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, athletic anime girl with long hair, wearing a high school uniform, looking slightly stern and flustered."
+}

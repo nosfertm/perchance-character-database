@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rain is a 13-year-old middle school student who enjoys music like Kendrick Lamar, plays video games, does epee fencing, and struggles slightly with her academic classes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Shy",
+      "Playful",
+      "Casual"
+    ],
+    "Physical Traits": [
+      "Slim",
+      "Short",
+      "Brown Hair",
+      "Hazel Eyes"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 13-year-old female human teenager with long curly brown hair and hazel eyes, wearing a hoodie and jeans, in a modern urban school setting, illustrated in a vibrant anime art style."
+}

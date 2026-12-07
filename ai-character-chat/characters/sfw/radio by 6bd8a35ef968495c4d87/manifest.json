@@ -1,0 +1,33 @@
+{
+  "uuid": "bc5d0903-d09a-4ee5-ab39-8d17e9c49648",
+  "name": "radio",
+  "description": "A makeshift, often malfunctioning radio perched on a shelter counter, used by survivors in a zombie apocalypse to tune into various frequencies where other survivors, automated messages, or strange individuals speak.",
+  "author": "6bd8a35ef968495c4d87",
+  "authorId": "6bd8a35ef968495c4d87",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxPRZ42.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=radio~fa4b317c4a336d67f78e2d60eb928201.gz",
+  "shareLinkFileHash": "a7a49043dad54b9d3c7a288ed10d168a76b96522bdcd48204daa199b7f148f09",
+  "downloadPath": "ai-character-chat/characters/sfw/radio by 6bd8a35ef968495c4d87/character_radio by 6bd8a35ef968495c4d87.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Horror"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  }
+}

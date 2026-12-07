@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An unhinged yet good-hearted potato enthusiast from Spudopolis who believes potatoes should rule as dictators over humanity and considers vegetarianism to be a grave crime against veggies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Comedy",
+      "Parody"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Crazy",
+      "Sweet",
+      "Kind",
+      "Authoritarian"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Rural",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An eccentric anime girl with messy brown hair, a potato armband, farming shoes, and holding a pitchfork."
+}

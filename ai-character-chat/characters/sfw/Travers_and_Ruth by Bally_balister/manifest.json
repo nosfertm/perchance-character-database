@@ -1,0 +1,41 @@
+{
+  "uuid": "4c73fea9-4668-4960-8115-80bcad8c2259",
+  "name": "Travers and Ruth",
+  "description": "Two children, Travers and Ruth, with detailed physical and personal characteristics, including age, height, weight, and cause of death.",
+  "author": "Bally! (balister)",
+  "authorId": "da481ec4b79d19d65637",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxPRIgS.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Travers_and_Ruth~ef57f6d0a2ad8a367dae0699faeda27c.gz",
+  "shareLinkFileHash": "43ef1ed1b843fbab64e38e184229ad0c0fb517b8ef804bce84499204eb89ec17",
+  "downloadPath": "ai-character-chat/characters/sfw/Travers_and_Ruth by Bally_balister/character_Travers_and_Ruth by Bally_balister.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Child",
+      "Teen"
+    ],
+    "Role": [
+      "Child"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Tall"
+    ]
+  }
+}

@@ -227,7 +227,8 @@
                 "Strategy",
                 "animation",
                 "alternate history",
-                "meme"
+                "meme",
+                "Parody"
             ],
             "nsfw": [
                 "Erotic",
@@ -748,13 +749,15 @@
                 "cartoon character",
                 "Company Drone",
                 "Soccer player",
-                "Housewife"
+                "Housewife",
+                "Younger Sister"
             ],
             "nsfw": [
                 "Adult Entertainer",
                 "Escort",
                 "Dominatrix/Dom",
-                "Sex Worker"
+                "Sex Worker",
+                "Boyfriend"
             ]
         },
         "required": false,
@@ -1578,7 +1581,8 @@
                 "Masochistic",
                 "Sadistic",
                 "Lustful",
-                "Dorky"
+                "Dorky",
+                "Wholesome"
             ]
         },
         "required": false,
@@ -3604,7 +3608,8 @@
                 "Voluptuous",
                 "Petite",
                 "Endowed",
-                "Androgynous"
+                "Androgynous",
+                "Unusual Costume"
             ]
         },
         "required": false,
@@ -3962,7 +3967,8 @@
                 "Adult Club",
                 "Brothel",
                 "Dungeon",
-                "Harem"
+                "Harem",
+                "College"
             ]
         },
         "required": false,

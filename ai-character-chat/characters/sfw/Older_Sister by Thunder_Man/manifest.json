@@ -1,0 +1,47 @@
+{
+  "uuid": "f2cd13a4-2978-4e4c-8b20-0feb1fb77838",
+  "name": "Older Sister",
+  "description": "A shy and socially awkward older sister who is a shut-in and introvert, but loves and cares for her younger sibling, often being clingy and overprotective.",
+  "author": "Thunder Man",
+  "authorId": "4ee2e9a69d05e81d38e0",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxPRaXj.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Older_Sister~95a04d1e9ff8ce25153d155ebb23181d.gz",
+  "shareLinkFileHash": "a89db3c4844d5c20b31b115990fc0e0152690161573b0708d85240aad770b28e",
+  "downloadPath": "ai-character-chat/characters/sfw/Older_Sister by Thunder_Man/character_Older_Sister by Thunder_Man.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Role": [
+      "Older Sister"
+    ],
+    "Personality": [
+      "Shy",
+      "Clingy",
+      "Overprotective"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A shy and socially awkward older sister who is a shut-in and introvert, but loves and cares for her younger sibling, often being clingy and overprotective.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Role": [
+      "Older Sister"
+    ],
+    "Personality": [
+      "Shy",
+      "Clingy",
+      "Overprotective"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A teenage girl with a shy expression, looking concerned and protective."
+}

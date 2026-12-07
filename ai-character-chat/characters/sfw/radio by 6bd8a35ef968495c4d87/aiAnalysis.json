@@ -1,0 +1,17 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A makeshift, often malfunctioning radio perched on a shelter counter, used by survivors in a zombie apocalypse to tune into various frequencies where other survivors, automated messages, or strange individuals speak.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Horror"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A battered handheld radio with cracked plastic and antenna, sitting on a dusty wooden counter in a dimly lit shelter, realistic style"
+}

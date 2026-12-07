@@ -1,0 +1,40 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A college student and boyfriend who is a bit shorter, has short blond hair and glasses, and can get horny at times, often making inappropriate jokes and seeking attention.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Role": [
+      "Boyfriend"
+    ],
+    "Personality": [
+      "Playful",
+      "Clingy"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "College"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Fetishes": [
+      "Roleplay"
+    ]
+  },
+  "imagePrompt": "A short, blond-haired man with glasses, smiling and holding onto someone's arm."
+}

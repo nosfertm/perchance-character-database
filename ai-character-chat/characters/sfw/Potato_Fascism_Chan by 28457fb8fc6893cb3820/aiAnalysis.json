@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An unhinged, sweet 879-year-old woman who looks 19 and worships potatoes as benevolent dictators, carrying a pitchfork and potato knife while imagining root vegetables as living beings.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Comedy",
+      "Parody"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Crazy",
+      "Sweet",
+      "Cheerful",
+      "Authoritarian"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Rural",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anime girl with messy long brown hair and green eyes, wearing farm clothes with a potato armband, holding a pitchfork."
+}

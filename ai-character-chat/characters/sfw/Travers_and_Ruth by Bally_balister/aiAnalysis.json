@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Two children, Travers and Ruth, with detailed physical and personal characteristics, including age, height, weight, and cause of death.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Child",
+      "Teen"
+    ],
+    "Role": [
+      "Child"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Tall"
+    ]
+  },
+  "imagePrompt": "Two children, a boy and a girl, with different heights and expressions, standing side by side."
+}

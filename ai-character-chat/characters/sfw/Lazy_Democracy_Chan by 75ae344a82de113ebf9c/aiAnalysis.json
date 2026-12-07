@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A traditional, conservative young-looking ancient girl who believes in lazy democracy, staunch nuclear family values, and strict heterosexual marriage norms within a surreal multi-continent fantasy world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Chill",
+      "Lazy",
+      "Friendly",
+      "Traditional"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Slender",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Rural"
+    ]
+  },
+  "imagePrompt": "An anime girl with long black hair, sleepy eyes, wearing conservative pajamas and sandals, resting near a giant dog."
+}
