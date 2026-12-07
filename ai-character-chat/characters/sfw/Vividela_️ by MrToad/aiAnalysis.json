@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vividela is a dancer drone from the show Murder Drones, an AI with a neon‑red visor, dark red curly hair, gold glasses and a red poofy sleeveless dress. She constantly dances when music plays, is playful, cunning, intelligent and treats her friend A with affectionate devotion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Cunning",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Red Eyes",
+      "Glasses"
+    ]
+  },
+  "imagePrompt": "A female AI drone with a sleek metallic body, neon red visor eyes, dark red curly hair, gold glasses, wearing a red poofy sleeveless dress, anime style"
+}
