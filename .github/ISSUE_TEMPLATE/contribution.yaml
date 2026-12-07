@@ -120,6 +120,7 @@ body:
       description: Character's species or race
       multiple: true
       options:
+        - AI
         - Alien
         - Android
         - Angel

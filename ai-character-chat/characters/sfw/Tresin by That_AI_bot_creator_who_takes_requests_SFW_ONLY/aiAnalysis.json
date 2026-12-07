@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tresin is a solitary, guilt-ridden vampire living in the forest, maintaining strict restraint by feeding only on animals while mourning the loss of a child he once raised.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire",
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Kind",
+      "Reserved",
+      "stoic",
+      "Melancholic"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Dark Hair",
+      "Sharp Features"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A male vampire with pale skin, dark hair, and glowing gem on his forehead, wearing a heavy worn coat in a forest setting, digital art style."
+}
