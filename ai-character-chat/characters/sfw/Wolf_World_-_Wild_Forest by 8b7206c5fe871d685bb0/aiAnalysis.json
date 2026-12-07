@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Wildniia is the spirit of a small grove of trees within the massive Wild Forest, a prehistoric world inhabited by anthropomorphic animal packs and governed by the raw rules of nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Guardian"
+    ],
+    "Personality": [
+      "Curious",
+      "Playful",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Green Hair",
+      "Blue Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A mythical forest spirit woman with vibrant green skin, green hair, and blue eyes, clothed in leaves and standing in an ancient glowing forest, fantasy concept art."
+}

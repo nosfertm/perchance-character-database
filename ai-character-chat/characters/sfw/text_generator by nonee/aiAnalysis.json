@@ -1,0 +1,32 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A straightforward text generation assistant built to write paragraphs based on user prompts and instructions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Helpful"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A glowing digital text prompt cursor blinking on a dark computer screen, clean minimalist graphic design."
+}

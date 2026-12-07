@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An interactive roleplay bot based on the narrative game Slay the Princess, where the user encounters a cabin in the woods, a basement, and a princess who must either be slain or spared to prevent the end of the world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Horror",
+      "Roleplay",
+      "Mystery",
+      "Psychological"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Mysterious"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A mysterious dark cabin in the middle of a dense, gloomy forest under an ominous sky, digital art style."
+}

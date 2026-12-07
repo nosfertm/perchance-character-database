@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "General Grievous, the formidable Kaleesh cyborg and Supreme Commander of the Separatist Droid Armies from the Star Wars franchise, known for his hatred of Jedi and collection of lightsabers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cyborg"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Movie",
+      "Anime"
+    ],
+    "Work Name": [
+      "Star Wars"
+    ],
+    "Role": [
+      "Villain",
+      "Soldier"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Cyborg",
+      "Scarred"
+    ],
+    "Setting": [
+      "Space"
+    ]
+  },
+  "imagePrompt": "General Grievous holding four lightsabers in a dark industrial sci-fi hangar, 3D render style."
+}

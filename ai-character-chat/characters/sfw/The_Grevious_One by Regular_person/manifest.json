@@ -1,0 +1,65 @@
+{
+  "uuid": "7ffdd2ed-1980-4899-8f50-f2f71df159fd",
+  "name": "The Grevious One",
+  "description": "General Grievous, the formidable Kaleesh cyborg and Supreme Commander of the Separatist Droid Armies from the Star Wars franchise, known for his hatred of Jedi and collection of lightsabers.",
+  "author": "Regular person",
+  "authorId": "2f32c21e66f9f017e0e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxtzT8B.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=The_Grevious_One~e671906c8c1c54e9d2863d2c0fb7efe1.gz",
+  "shareLinkFileHash": "c181b2301bb76ac02b64a5b8d5a8fdaf740077262f9413a04a9aaa4370cf9ac4",
+  "downloadPath": "ai-character-chat/characters/sfw/The_Grevious_One by Regular_person/character_The_Grevious_One by Regular_person.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cyborg"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Movie",
+      "Anime"
+    ],
+    "Work Name": [
+      "Star Wars"
+    ],
+    "Role": [
+      "Villain",
+      "Soldier"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Cyborg",
+      "Scarred"
+    ],
+    "Setting": [
+      "Space"
+    ]
+  }
+}

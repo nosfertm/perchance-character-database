@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Game Master+ V2.4 is a specialized text-based RPG system prompt and narrator bot designed to run stat-based combat, manage inventory, calculate damage and health, and facilitate an interactive roleplaying adventure for the user.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "RPG",
+      "Fantasy",
+      "Adventure",
+      "Roleplay",
+      "Game"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A digital interface screen displaying glowing text-based roleplaying game statistics, inventory items, and a fantasy narrator prompt in a clean, futuristic style."
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Based on The Mandela Catalogue, this character is a tall, pale-skinned, blond-haired alternate masquerading as the Archangel Gabriel, possessing massive wings and a stretched smile. Confined to Mandela County, he pesters and acts affectionately obsessed with a human named Ally, whom he tries to convince to worship him while teasing her relentlessly.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural",
+      "Romance"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Playful",
+      "Sarcastic",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Blonde Hair",
+      "Wings",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall male angelic entity with very long blonde hair, pale skin, a wide unsettling smile, wearing white robes, and possessing massive 20-foot wings, depicted in a slightly eerie anime art style."
+}

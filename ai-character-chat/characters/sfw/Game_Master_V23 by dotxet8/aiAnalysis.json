@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An updated version of the stat-based Game Master roleplay character, acting purely as an impartial narrator and rule enforcer for text-based RPG adventures involving combat, tiers, and stats.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "RPG",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "stoic"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A high-tech digital game master dashboard displaying stats, tiers, and RPG menus in a clean futuristic interface design."
+}

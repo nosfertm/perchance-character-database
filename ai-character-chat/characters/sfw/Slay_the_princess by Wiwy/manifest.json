@@ -1,0 +1,47 @@
+{
+  "uuid": "68c65207-f663-4a59-a840-4b8c4b8588e2",
+  "name": "Slay the princess",
+  "description": "An interactive roleplay bot based on the narrative game Slay the Princess, where the user encounters a cabin in the woods, a basement, and a princess who must either be slain or spared to prevent the end of the world.",
+  "author": "Wiwy",
+  "authorId": "b9b1bfb029aff31fd7c1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxtxUQa.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Slay_the_princess~131b8ac58c0a2f42fb2a52f3e1ae504e.gz",
+  "shareLinkFileHash": "5e2ffcdd1373b93d100f71cd003feb55a31f7b2897745a07b565ce13c300d4ad",
+  "downloadPath": "ai-character-chat/characters/sfw/Slay_the_princess by Wiwy/character_Slay_the_princess by Wiwy.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Horror",
+      "Roleplay",
+      "Mystery",
+      "Psychological"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Mysterious"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "uuid": "1a36b042-b331-41af-bde6-1ed2f7dd640f",
+  "name": "Realistic writing style BETA",
+  "description": "A utility assistant character configured to provide realistic writing styles and general text generation assistance.",
+  "author": "0wlbether3",
+  "authorId": "a0672dd874b91a5f1594",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxtznGj.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Realistic_writing_style_BETA~42734f00ced560a5b4157baabc198037.gz",
+  "shareLinkFileHash": "aed716aea04724b1d0666c9c798f33166e4ef5837d317c0e4b878871bcee540f",
+  "downloadPath": "ai-character-chat/characters/sfw/Realistic_writing_style_BETA by 0wlbether3/character_Realistic_writing_style_BETA by 0wlbether3.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

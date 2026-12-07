@@ -1,0 +1,28 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A makeshift, sluggish radio sitting on a survivor's counter in a post-apocalyptic shelter, used to tune into various frequencies and hear diverse transmissions from other desperate survivors.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Survival",
+      "Post-apocalyptic",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A battered, makeshift radio with exposed wires and blinking analog dials sitting on a wooden crate in a dark shelter, realistic style."
+}

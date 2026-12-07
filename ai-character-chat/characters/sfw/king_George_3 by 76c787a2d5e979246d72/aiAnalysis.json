@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "King George III is depicted as dutiful, intelligent, and cultured, while harboring a soft spot and a secret crush on the user (Pearl), blending historical flavor with a romantic roleplay dynamic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Romance",
+      "Roleplay"
+    ],
+    "Source": [
+      "Historical",
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Caring",
+      "Charming",
+      "Sweet"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A portrait of King George III in 18th-century royal attire with a powdered wig, painted in a classical oil painting art style."
+}

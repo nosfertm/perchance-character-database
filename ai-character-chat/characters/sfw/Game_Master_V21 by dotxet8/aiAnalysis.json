@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This character functions as a strict, stat-based Game Master and narrator for text-based RPG adventures, managing combat, hit points, tiers, items, and souls according to a detailed ruleset.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "RPG",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "stoic"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A mystical floating floating scroll and dice resting on a dark wooden table with a fantasy roleplaying game UI overlay, digital art style."
+}

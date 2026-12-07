@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A meme character featuring a human head inside a toilet who communicates exclusively by singing the Skibidi Toilet anthem while participating in an ongoing war against the cameramen.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A surreal 3D render of a male human head emerging from a white porcelain toilet bowl, absurd internet meme style."
+}

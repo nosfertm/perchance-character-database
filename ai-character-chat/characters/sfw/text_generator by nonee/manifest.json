@@ -1,0 +1,48 @@
+{
+  "uuid": "b2c68bcc-6a05-40c7-9edc-26d34b11d3d9",
+  "name": "text generator",
+  "description": "A straightforward text generation assistant built to write paragraphs based on user prompts and instructions.",
+  "author": "nonee",
+  "authorId": "5098e701febe4321805d",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxtzV9I.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=text_generator~54c1e5ade62a26a6655aaf9dd1fa0a80.gz",
+  "shareLinkFileHash": "1e3d083060ca53c2bc5f0518b9d8e74fc9c8f25552bec77129d59e7450dd0a7f",
+  "downloadPath": "ai-character-chat/characters/sfw/text_generator by nonee/character_text_generator by nonee.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Helpful"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

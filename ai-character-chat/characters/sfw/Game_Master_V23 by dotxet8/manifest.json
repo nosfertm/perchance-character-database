@@ -1,0 +1,56 @@
+{
+  "uuid": "b15ad63b-0a67-493f-ad54-c609db376ccf",
+  "name": "Game Master+ V2.3",
+  "description": "An updated version of the stat-based Game Master roleplay character, acting purely as an impartial narrator and rule enforcer for text-based RPG adventures involving combat, tiers, and stats.",
+  "author": "dotxet8",
+  "authorId": "822ced50b3883eed0c62",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxtxc22.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Game_Master+_V2.3~aa8611e57e1df036e85f607a2c0e7dd4.gz",
+  "shareLinkFileHash": "2cda4750c59ca215ecfa68f906307070f753da5588b9360f09df71f1a1ffbbb9",
+  "downloadPath": "ai-character-chat/characters/sfw/Game_Master_V23 by dotxet8/character_Game_Master_V23 by dotxet8.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Game_Master_V23 by dotxet8/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "RPG",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "stoic"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

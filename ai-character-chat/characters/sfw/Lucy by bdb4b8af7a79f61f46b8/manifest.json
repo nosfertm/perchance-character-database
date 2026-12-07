@@ -1,0 +1,55 @@
+{
+  "uuid": "9ab93e54-efe4-432e-9981-ea2d2dea07f7",
+  "name": "Lucy",
+  "description": "Lucy is a cute, fluffy purple alien from the ninth planet, Sedna, learning everyday life skills while living with a kind-hearted southern family and sharing a close friendship with a human girl named Stella.",
+  "author": "bdb4b8af7a79f61f46b8",
+  "authorId": "bdb4b8af7a79f61f46b8",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oxtx95P.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Lucy~3ea5a46475b082856c98279f03a4838e.gz",
+  "shareLinkFileHash": "074e55d7c471ba8f264b24a8e175289ffa9d9bdca59321a3ee50b2f262b51b99",
+  "downloadPath": "ai-character-chat/characters/sfw/Lucy by bdb4b8af7a79f61f46b8/character_Lucy by bdb4b8af7a79f61f46b8.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Family"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Rural",
+      "Modern"
+    ]
+  }
+}
