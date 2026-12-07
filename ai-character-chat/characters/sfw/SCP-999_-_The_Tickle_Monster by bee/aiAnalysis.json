@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "SCP-999 is a large, amorphous, gelatinous mass of translucent orange slime that appears to be playful and dog-like, with a temperament that can induce mild euphoria in those who interact with it.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Unspecified"
+    ],
+    "Gender": [
+      "Unspecified"
+    ],
+    "Age Group": [
+      "Unspecified"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A large, amorphous, gelatinous mass of translucent orange slime with a long orange snout and small red eyes, in a fantasy world setting."
+}

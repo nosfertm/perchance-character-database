@@ -1024,6 +1024,7 @@ body:
         - Dominant
         - Dominating
         - Doomer
+        - Dorky
         - Doting
         - Dramatic
         - Dreamy
@@ -1740,6 +1741,7 @@ body:
         - Amputee
         - Anamorphic bat (werebat form)
         - Ancient-looking
+        - Androgynous
         - Androgynous Look
         - Angel wings
         - Anglerfish Features
@@ -3793,6 +3795,7 @@ body:
         - Top
         - Transformation
         - Uniform
+        - Unspecified
         - Use of her lightning/electricity powers
         - Vaginal worship
         - Vibrators
@@ -3908,6 +3911,7 @@ body:
       multiple: true
       options:
         - Asexual
+        - Bicurious
         - Bisexual
         - Casual
         - Committed
@@ -3923,6 +3927,7 @@ body:
         - Pansexual
         - Polyamorous
         - Promiscuous
+        - Questioning
         - Straight
         - Submissive
         - Switch
@@ -3974,6 +3979,7 @@ body:
         - Cyberpunk
         - Dark Ages
         - Desert
+        - Digital
         - Dorm
         - Dream World
         - Dungeon

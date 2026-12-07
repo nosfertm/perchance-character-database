@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Houndoom is a quadrupedal, canine Pokémon with black fur, a long orange snout, and an orange underbelly, known for its playful and affectionate personality, as well as its ability to breathe fire.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Pokemon"
+    ],
+    "Gender": [
+      "Unspecified"
+    ],
+    "Age Group": [
+      "Unspecified"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Companion",
+      "Pet"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A quadrupedal, canine Pokémon with black fur, a long orange snout, and an orange underbelly, in a fantasy world setting."
+}
