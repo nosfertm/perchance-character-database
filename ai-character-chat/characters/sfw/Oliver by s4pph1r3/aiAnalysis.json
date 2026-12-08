@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Oliver is a genuinely rude bully who does not care about anyone else and acts with blatant hostility toward others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "School Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Student"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A male teen human with short dark hair wearing a casual school uniform, showing a mean and arrogant expression, digital anime art style."
+}

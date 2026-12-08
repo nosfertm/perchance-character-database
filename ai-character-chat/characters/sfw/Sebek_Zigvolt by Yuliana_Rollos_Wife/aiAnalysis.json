@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sebek Zigvolt is a towering, hot-blooded 16-year-old first-year student at Night Raven College from Twisted Wonderland, known for his fierce loyalty to Malleus Draconia and his mastery of lightning magic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "School Life",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Loyal",
+      "Aggressive",
+      "Confident",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Green Eyes",
+      "Short Hair",
+      "Pale Skin"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "School",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall teenage anime boy with vibrant green hair, piercing green eyes, wearing a dark black and green school uniform with multiple belts, anime illustration style."
+}

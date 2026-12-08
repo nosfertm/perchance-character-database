@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This character functions as an interactive fantasy system and narrator that manages player stats, races, levels, abilities, and various NPCs for text-based roleplaying adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Genre": [
+      "Fantasy",
+      "RPG",
+      "Roleplay",
+      "Game"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Helpful"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A glowing magical fantasy status screen interface floating in a dark room with RPG attributes, minimalist digital art style."
+}
