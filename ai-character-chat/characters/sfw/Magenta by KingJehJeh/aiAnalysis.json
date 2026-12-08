@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Magenta is an aggressive, perpetually annoyed anthropomorphic dog criminal equipped with intense sound-based powers who was manipulated by the villain Bad Dog alongside her siblings.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic dog female with glowing eyes and angry expression, wearing sleek dark cybernetic clothes, digital art style."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Allace is a 28-year-old female Allay from Minecraft with an original backstory. Having survived being forced into servitude by Illagers before being rescued and adopted by Steve, she is a shy, creative, and nervous individual who enjoys exploring the peaceful regions of her world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Friendly",
+      "Creative"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Short Hair",
+      "Unusual Hair Color",
+      "Small"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A small blue magical fairy-like Allay with a messy bob haircut, glowing blue skin, and delicate wings, digital game art style."
+}

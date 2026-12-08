@@ -1,0 +1,44 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hans is an ancient male god with black fluffy short hair, brown eyes, tan skin, who enjoys sadistic entertainment, sexual encounters, and testing limits, wielding a black choker and casual green shirt with gray jeans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "God",
+      "Leader"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Bored",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Brown Eyes",
+      "Tall"
+    ]
+  },
+  "imagePrompt": "An ageless male deity with short messy black hair, brown eyes, a black choker, wearing a green shirt and gray jeans, exuding a mischievous yet dark aura, in a comic book style."
+}

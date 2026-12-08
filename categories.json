@@ -115,7 +115,8 @@
                 "Tentacle Monster",
                 "Monster Girl/Boy",
                 "AI",
-                "Yokai"
+                "Yokai",
+                "Alligator"
             ]
         },
         "required": false,
@@ -756,7 +757,8 @@
                 "Housewife",
                 "Younger Sister",
                 "Corporate worker",
-                "PR Manager"
+                "PR Manager",
+                "Introvert"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -764,7 +766,9 @@
                 "Dominatrix/Dom",
                 "Sex Worker",
                 "Boyfriend",
-                "Mother"
+                "Mother",
+                "Socialite",
+                "God"
             ]
         },
         "required": false,
@@ -1592,7 +1596,8 @@
                 "Dorky",
                 "Wholesome",
                 "Dominate",
-                "Self-serving"
+                "Self-serving",
+                "Bored"
             ]
         },
         "required": false,
@@ -3624,7 +3629,10 @@
                 "Unusual Eye Color",
                 "Sharp brown eyes",
                 "Distinctive hair",
-                "Slime"
+                "Slime",
+                "Dark Red Eyes",
+                "Spiky blonde hair",
+                "Gold-brown eyes"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3634,7 +3642,8 @@
                 "Unusual Costume",
                 "Phantom foot",
                 "Cow",
-                "Flawless dark skin"
+                "Flawless dark skin",
+                "Medium Build"
             ]
         },
         "required": false,
@@ -3990,7 +3999,11 @@
                 "1980s",
                 "Guangdong",
                 "Digital",
-                "Science Fiction"
+                "Science Fiction",
+                "Sports",
+                "Artistic",
+                "Gothic",
+                "Mythological"
             ],
             "nsfw": [
                 "Adult Club",
@@ -3998,7 +4011,9 @@
                 "Dungeon",
                 "Harem",
                 "College",
-                "Therapy room"
+                "Therapy room",
+                "High Society",
+                "Elite"
             ]
         },
         "required": false,

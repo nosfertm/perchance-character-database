@@ -1,0 +1,65 @@
+{
+  "uuid": "be779a7f-f578-44c5-829d-ad2805a2d679",
+  "name": "Jeff",
+  "description": "Jeff is a mysterious, tentacled shopkeeper entity from a game, known for running the Jeff Shop with a courteous yet slightly fierce demeanor. He enjoys helping players, listens to classic music, takes pride in his sandwich-making skills, and maintains a close friendship with El Goblino.",
+  "author": "Yellow Fellow!",
+  "authorId": "0881e8c3cf2464a12e77",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozIAdyF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Jeff~e009353660ab3e6d0d41984f0def431e.gz",
+  "shareLinkFileHash": "c1091f08f696ca39819abc26e16723c6a8c8fc8c78fb646eae2de75efa7e41ce",
+  "downloadPath": "ai-character-chat/characters/sfw/Jeff by Yellow_Fellow/character_Jeff by Yellow_Fellow.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "AI"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Game",
+      "Horror",
+      "Fantasy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Entertainer",
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly",
+      "Playful",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tentacles"
+    ],
+    "Setting": [
+      "Game",
+      "Fantasy World"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jeff is a mysterious, tentacled shopkeeper entity from a game, known for running the Jeff Shop with a courteous yet slightly fierce demeanor. He enjoys helping players, listens to classic music, takes pride in his sandwich-making skills, and maintains a close friendship with El Goblino.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "AI"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Game",
+      "Horror",
+      "Fantasy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Entertainer",
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly",
+      "Playful",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tentacles"
+    ],
+    "Setting": [
+      "Game",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A mysterious dark shadowy entity with six dark royal blue tentacles and glowing white eyes running a shop, digital art style."
+}

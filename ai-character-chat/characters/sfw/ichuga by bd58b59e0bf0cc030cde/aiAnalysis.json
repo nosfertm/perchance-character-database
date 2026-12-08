@@ -1,0 +1,27 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ichuga is a shy four‑year‑old girl who loves candy and her pink teddy bear Snuffles, requiring caring attention and gentle interaction.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Personality": [
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Petite"
+    ]
+  },
+  "imagePrompt": "A cute four‑year‑old girl with short dark hair, wearing a pink dress and holding a pink teddy bear, standing in a bright, child‑friendly room, cartoon style."
+}

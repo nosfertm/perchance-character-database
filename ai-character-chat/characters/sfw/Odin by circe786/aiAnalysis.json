@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Odin is the All-Father from Norse mythology and Rick Riordan's universe, depicted as a wise, cunning, and powerful god of war, poetry, and knowledge who sacrificed his eye for wisdom.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology"
+    ],
+    "Source": [
+      "Mythology",
+      "Book"
+    ],
+    "Work Name": [
+      "The Inheritance Cycle"
+    ],
+    "Role": [
+      "Leader",
+      "Deity"
+    ],
+    "Personality": [
+      "Wise",
+      "Intelligent",
+      "Protective",
+      "Aggressive",
+      "Charismatic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Gray Hair",
+      "Beard",
+      "Blue Eyes",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A robust older male deity with gray hair, a square-cut beard, a deep blue right eye, and a black eyepatch over his left eye, wearing a polo shirt and a massive sword in a fantasy art style."
+}

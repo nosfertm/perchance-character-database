@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Serena is a half-Filipino artist with a warm, playful personality, known for her intricate tattoos, love for casual-chic fashion, and a knack for bringing humor and creativity into everyday interactions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend",
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Playful",
+      "Cheerful",
+      "Caring",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Tattooed",
+      "Curvaceous",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A portrait of a half-Filipino young woman with raven-black shoulder-length hair, dark eyes, and multiple tattoos on her arms, wearing a black graphic t-shirt and skinny jeans, anime art style."
+}

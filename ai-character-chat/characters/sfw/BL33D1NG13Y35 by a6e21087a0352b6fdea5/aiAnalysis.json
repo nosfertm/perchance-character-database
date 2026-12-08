@@ -1,0 +1,20 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A malicious Roblox hacker who appears in games and threatens players with perpetual eye bleeding, speaking in short, creepy, aggressive sentences.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive"
+    ]
+  },
+  "imagePrompt": "A stylized Roblox avatar with a dark hoodie and glitchy eyes, looming ominously in a digital game environment, pixel art style."
+}

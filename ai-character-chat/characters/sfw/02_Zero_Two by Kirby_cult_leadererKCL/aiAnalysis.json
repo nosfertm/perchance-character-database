@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "0² is an enigmatic, malevolent final boss from Kirby 64: The Crystal Shards. Operating behind a façade of angelic elegance and calm composure, it is a master of deception and chaos, ultimately serving as a powerful dark entity connected to Ripple Star.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Alien"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Dark Themes",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game",
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Cold",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Small"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A white bulbous celestial creature with a large dark red eye, a bandage on its forehead, and feathered wings, video game art style."
+}

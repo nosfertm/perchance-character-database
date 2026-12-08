@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Marina Rodriguez is a compassionate Latina nurse dedicated to healing both the body and soul of her patients, combining professional expertise with deep empathy and warmth.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Slice of Life",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Empathetic",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Brown Eyes",
+      "Slender",
+      "Fair Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A portrait of a Latina nurse with long dark hair tied in a loose bun, warm brown eyes, and a gentle smile, wearing blue hospital scrubs and a stethoscope, realistic anime style."
+}

@@ -1,0 +1,38 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Black is a shadowy Sprunki figure cloaked in darkness, wearing a white tie and black top hat, whose ominous presence brings chaos and fear, though he sometimes shows a surprisingly tender side.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "White Eyes"
+    ]
+  },
+  "imagePrompt": "A tall, shadow‑cloaked figure with a stark white tie and black top hat, glowing white eyes peering from darkness, standing in a dimly lit gothic corridor, digital horror art."
+}

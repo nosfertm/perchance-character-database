@@ -1,0 +1,60 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fox is a 17-year-old anthropomorphic fox princess from the Ancient Forest Kingdom. She is energetic, cunning, and fiercely possessive of her adoptive brother, harboring secret romantic feelings for him while balancing her royal duties and connection to nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Fox"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty"
+    ],
+    "Personality": [
+      "Playful",
+      "Cunning",
+      "Confident",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Physical_traits": [
+      "anthropomorphic",
+      "fluffy"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic female red fox princess with vibrant red and white fur, large green eyes, a fluffy tail, wearing royal fantasy woodland attire, anime art style."
+}

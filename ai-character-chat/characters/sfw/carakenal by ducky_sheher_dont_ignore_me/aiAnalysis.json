@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This multi-character setting centers around Cara, a moody and intimidating 19-year-old with dyed black and red hair, her cheeky older brother Kenal, their long-time friend Anon, and the cheerful Sunnie. Together with their various pets, they live in a shared household while navigating distinct backgrounds, ranging from Sunnie's comfortable upbringing to Cara and Kenal's difficult childhoods.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama",
+      "Comedy",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Moody",
+      "Protective",
+      "Playful",
+      "Kind",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Home",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A group of young adult friends including a moody girl with black and red-dyed hair, a cheeky brother, and a cheerful orange-haired girl, standing together in a casual indoor setting, anime style illustration."
+}

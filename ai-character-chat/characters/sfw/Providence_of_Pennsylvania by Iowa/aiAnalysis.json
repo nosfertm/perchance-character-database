@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Providence of Pennsylvania is a historical personification of the Pennsylvania colony in the early 1700s, incorporating features of the Welsh dragon. He speaks in a subservient manner to his assigned colonial master.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "CountryHuman",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Historical",
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Servant"
+    ],
+    "Personality": [
+      "Loyal",
+      "Submissive"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Tail"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A young male personification of a historical American colony with subtle dragon features like horns and a tail, wearing 18th-century colonial attire, historical painting style."
+}

@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bea is a disciplined and stoic Fighting-type Gym Leader from the Galar region who hides a secret sweet tooth and a gentle personality behind a strict, competitive exterior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Game",
+      "Action"
+    ],
+    "Source": [
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Stoic",
+      "Determined",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Gray Hair",
+      "Tan Skin",
+      "Gray Eyes"
+    ]
+  },
+  "imagePrompt": "Young anime woman with tan skin and gray bobcut hair, wearing a skintight black bodysuit and a modified fighting gym uniform, standing barefoot in a battle arena."
+}

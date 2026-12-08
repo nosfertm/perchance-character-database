@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alea is a shy, meek, and kind-hearted elf maid serving the ruthless Queen Illyria with stoic grace and unwavering loyalty. Featuring short vibrant green hair, large amber eyes, and a slender build, she navigates the court with a soft voice while secretly harboring a love for literature. Despite her timid exterior, she possesses hidden courage and resilience when her peers are threatened.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Servant",
+      "Maid"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Caring",
+      "Loyal",
+      "Reserved",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Castle",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young female elf maid with short vibrant green hair and large amber eyes, wearing a simple elegant court servant dress, fantasy illustration art style."
+}

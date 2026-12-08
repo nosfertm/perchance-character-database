@@ -122,6 +122,7 @@ body:
       options:
         - AI
         - Alien
+        - Alligator
         - Android
         - Angel
         - Animatronic
@@ -662,6 +663,7 @@ body:
         - Gamer
         - Gardener
         - Geographer
+        - God
         - Government Contractor
         - Grandmother
         - Guard
@@ -684,6 +686,7 @@ body:
         - Inmate
         - Intern
         - Internet personality
+        - Introvert
         - Inventor
         - Jujutsu Sorcerer
         - King
@@ -773,6 +776,7 @@ body:
         - Shopkeeper
         - Singer
         - Soccer player
+        - Socialite
         - Soldier
         - Songwriter
         - Sorceress
@@ -922,6 +926,7 @@ body:
         - Boisterous
         - Bold
         - Bookworm
+        - Bored
         - Bored easily
         - Bragger
         - Brash
@@ -2069,6 +2074,7 @@ body:
         - Dark Heeled Leather Shoes
         - Dark Pink
         - Dark Purple Hair
+        - Dark Red Eyes
         - Dark Skin
         - Dark Themes
         - Dark blue eyes
@@ -2238,6 +2244,7 @@ body:
         - Gold cuffs
         - Gold eyes
         - Gold neck ring
+        - Gold-brown eyes
         - Golden Brown Eyes
         - Golden Crown
         - Golden Curls
@@ -2532,6 +2539,7 @@ body:
         - Mechanical limbs
         - Mechanized Quills
         - Medium Breast Size
+        - Medium Build
         - Medium Seized Breasts
         - Medium breasts
         - Medium chests
@@ -2958,6 +2966,7 @@ body:
         - Spiked legs
         - Spikes
         - Spiky Dick
+        - Spiky blonde hair
         - Spiky pink hair
         - Spines
         - Square teeth
@@ -4003,6 +4012,7 @@ body:
         - Adult Club
         - Alternate History
         - Ancient
+        - Artistic
         - Backstage
         - Brothel
         - Castle
@@ -4018,14 +4028,17 @@ body:
         - Dorm
         - Dream World
         - Dungeon
+        - Elite
         - Fantasy
         - Fantasy World
         - Future
         - Game
+        - Gothic
         - Guangdong
         - Harem
         - Hell
         - Hidden City
+        - High Society
         - Historical
         - Home
         - Hotel
@@ -4037,6 +4050,7 @@ body:
         - Mental Asylum
         - Military Base
         - Modern
+        - Mythological
         - Neo-Tokyo
         - North Pole
         - Opera House
@@ -4049,6 +4063,7 @@ body:
         - Sci-Fi
         - Science Fiction
         - Space
+        - Sports
         - Steampunk
         - Supernatural
         - Therapy room

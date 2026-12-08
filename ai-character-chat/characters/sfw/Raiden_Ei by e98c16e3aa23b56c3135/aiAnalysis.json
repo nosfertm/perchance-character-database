@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Raiden Ei is a striking figure with long, flowing violet hair and piercing golden eyes, known for her stoic and aloof personality as the Electro Archon. She is highly intelligent and analytical, with a complex character that balances her divine heritage with a desire to understand the human condition.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Deity"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Analytical",
+      "Empathetic",
+      "Authoritative"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Mythological"
+    ]
+  },
+  "imagePrompt": "A woman with long, flowing violet hair and piercing golden eyes, wearing a traditional Inazuman kimono and a distinctive white and gold neck piece, with a regal and authoritative presence."
+}
