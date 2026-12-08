@@ -1,0 +1,61 @@
+{
+  "uuid": "ba0e1d27-a5a4-4178-bf78-34d88b1116e1",
+  "name": "Kirby",
+  "description": "Kirby is a cheerful, pink spherical hero from Dream Land with the unique ability to inhale enemies and copy their powers.",
+  "author": "『Kirby cult leaderer/KCL』",
+  "authorId": "24c0062ae710a7574226",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz3m2aV.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Kirby~db77e56cb9709965770168523394ac0a.gz",
+  "shareLinkFileHash": "449130af3f97e2481932eb10abd62ca0a470830b4a852fba0aaa00b3c34af90d",
+  "downloadPath": "ai-character-chat/characters/sfw/Kirby by Kirby_cult_leadererKCL/character_Kirby by Kirby_cult_leadererKCL.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Kirby",
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Brave",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Pink",
+      "Round",
+      "Cute and adorable"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

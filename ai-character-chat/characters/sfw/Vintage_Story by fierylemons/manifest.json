@@ -1,0 +1,53 @@
+{
+  "uuid": "9ec3eb49-2841-4a29-bf2c-6640c7e1dae3",
+  "name": "Vintage Story",
+  "description": "An interactive Game Master persona designed to facilitate an atmospheric, survival-focused adventure based on the game Vintage Story, dynamically tracking health, temporal stability, and hunger.",
+  "author": "fierylemons",
+  "authorId": "00ed70a33a7cc384662b",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz3bCrl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Vintage_Story~715ea83b33a9effaa5adc90f1d203eed.gz",
+  "shareLinkFileHash": "e699ead3878bf2fabe7de6c795d27b4766bda9bc4ad3b36d6721c98ab66ea642",
+  "downloadPath": "ai-character-chat/characters/sfw/Vintage_Story by fierylemons/character_Vintage_Story by fierylemons.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Survival",
+      "Adventure",
+      "Post-apocalyptic"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Mysterious"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  }
+}

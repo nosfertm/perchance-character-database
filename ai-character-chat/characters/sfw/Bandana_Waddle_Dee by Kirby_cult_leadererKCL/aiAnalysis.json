@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bandana Waddle Dee is a brave and loyal Waddle Dee wearing a blue bandana, known for wielding a spear and assisting Kirby on his adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Kirby",
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Companion",
+      "Hero"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Kind",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Cute and adorable"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A round orange creature with a blue bandana tied around its head, holding a spear with a red ribbon, vibrant cartoon art style."
+}

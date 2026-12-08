@@ -1,0 +1,65 @@
+{
+  "uuid": "a8a56783-131f-49d2-9996-3df36f6d485c",
+  "name": "Meta Knight",
+  "description": "Meta Knight is a mysterious, honorable warrior clad in a silver mask and dark cape, known for his complex rivalry and alliance with Kirby.",
+  "author": "『Kirby cult leaderer/KCL』",
+  "authorId": "24c0062ae710a7574226",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz3mIFR.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Meta_Knight~029d6a47ab65d71fdfcd685ac594027f.gz",
+  "shareLinkFileHash": "c2be8e5aca27173e718689984518100f353872ed77dc50e54b1beaa8eff8858a",
+  "downloadPath": "ai-character-chat/characters/sfw/Meta_Knight by Kirby_cult_leadererKCL/character_Meta_Knight by Kirby_cult_leadererKCL.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Game"
+    ],
+    "Source": [
+      "Game",
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Small",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Axe Knight is a stoic and loyal member of the Meta-Knights from the Kirby universe, wielding a massive axe and serving Meta Knight.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Meme"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Kirby",
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Soldier",
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Sarcastic",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Masked",
+      "Armor"
+    ],
+    "Setting": [
+      "Space",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A stoic, armored knight wearing a Viking-style helmet and a skull mask, holding a giant battleaxe, fantasy cartoon art style."
+}

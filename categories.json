@@ -106,14 +106,16 @@
                 "transformer",
                 "yo-kai",
                 "saiyan",
-                "StateHuman"
+                "StateHuman",
+                "Hybrid"
             ],
             "nsfw": [
                 "Succubus",
                 "Incubus",
                 "Tentacle Monster",
                 "Monster Girl/Boy",
-                "AI"
+                "AI",
+                "Yokai"
             ]
         },
         "required": false,
@@ -3621,7 +3623,8 @@
                 "Tanned",
                 "Unusual Eye Color",
                 "Sharp brown eyes",
-                "Distinctive hair"
+                "Distinctive hair",
+                "Slime"
             ],
             "nsfw": [
                 "Voluptuous",

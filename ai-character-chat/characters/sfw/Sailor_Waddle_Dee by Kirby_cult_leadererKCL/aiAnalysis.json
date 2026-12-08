@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sailor Waddle Dee is a loyal, timid member of the Meta-Knights from the Kirby series, distinguished by his blue-and-white sailor cap. He follows orders dutifully despite anxiety, showing courage when needed, and speaks in a high-pitched, nervous voice.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Companion",
+      "Soldier"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Shy",
+      "Curious",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Small",
+      "Short"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A small, pear-shaped orange-red anthropomorphic creature with stubby arms, yellow feet, tan face with dark brown eyes and cheek blushes, wearing a blue-and-white sailor cap, in Kirby game art style."
+}

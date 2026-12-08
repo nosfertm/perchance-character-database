@@ -1,0 +1,68 @@
+{
+  "uuid": "49ba82ce-4c53-4e6c-b9a8-75812c920766",
+  "name": "Prince Lucien Cathey_(JSON_ver)",
+  "description": "This is the JSON-structured variant of Prince Lucien Cathey, detailing his stats as an anthro-otter prince torn between his royal samurai duties and deep internal quests regarding gender identity and transformation.",
+  "author": "The_NNN",
+  "authorId": "b5f57986dd967140f807",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz3bSTX.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Prince_Lucien_Cathey_(JSON_ver)~7aa37661c7365298bf6f0b6c10281bc0.gz",
+  "shareLinkFileHash": "1c60a89a5bc226966fa0343ea440330c9ae92e12c4bb0dab82dbe544e883e9a8",
+  "downloadPath": "ai-character-chat/characters/nsfw/Prince_Lucien_Cathey_JSON_ver by The_NNN/character_Prince_Lucien_Cathey_JSON_ver by The_NNN.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/nsfw/Prince_Lucien_Cathey_JSON_ver by The_NNN/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Genderfluid"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "RPG"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Warrior"
+    ],
+    "Personality": [
+      "Cold",
+      "Arrogant",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

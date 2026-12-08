@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hearthstone is a deaf elf who communicates using sign language and specializes in rune magic. He rarely speaks aloud and typically wears a candy-cane-striped scarf paired with a black leather jacket and platinum-blond hair.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Reserved",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male elf with platinum-blond hair, wearing a black leather jacket and a candy-cane-striped scarf, looking thoughtful, fantasy book illustration style."
+}

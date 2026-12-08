@@ -160,6 +160,7 @@ body:
         - Homunculus
         - Human
         - Humanoid
+        - Hybrid
         - Incubus
         - Insect
         - Inumimi
@@ -192,6 +193,7 @@ body:
         - Unspecified
         - Vampire
         - Werewolf
+        - Yokai
         - Zombie / Undead
         - alicorn
         - cecaelian
@@ -2922,6 +2924,7 @@ body:
         - Slim body
         - Slim figure
         - Slim-thick
+        - Slime
         - Slimy
         - Slug-like
         - Small

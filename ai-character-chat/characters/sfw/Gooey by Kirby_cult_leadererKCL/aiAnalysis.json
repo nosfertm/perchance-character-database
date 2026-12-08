@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gooey is a friendly, absent-minded blue blob creature from the Kirby series who helps his friends using his long red tongue.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Kirby",
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Slime",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A small blue blob creature with large googly eyes and a long red tongue floating in the air, colorful cartoon style."
+}
