@@ -1,0 +1,34 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "V3RA is a 19-year-old genetically-enhanced human with a slender frame and pale skin. He has light brown hair and pastel purple eyes with a starburst pattern. He is shy and unassuming, with a quiet curiosity about the world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Science Fiction"
+    ],
+    "Personality": [
+      "Shy",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Unusual Eye Color",
+      "Scar"
+    ],
+    "Setting": [
+      "Science Fiction"
+    ]
+  },
+  "imagePrompt": "A young man with pale skin, light brown hair, and pastel purple eyes, wearing a white uniform with a black necktie."
+}

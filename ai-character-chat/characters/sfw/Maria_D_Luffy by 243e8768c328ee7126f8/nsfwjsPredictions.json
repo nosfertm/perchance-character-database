@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oz26SNR.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.607778012752533
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.3900763690471649
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0016375462291762233
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00030605311621911824
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.000202046605409123
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

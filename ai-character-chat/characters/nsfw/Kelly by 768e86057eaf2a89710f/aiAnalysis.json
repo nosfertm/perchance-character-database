@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kelly is an 18-year-old independent and responsible young woman who has raised and cared for her younger cousin since she was sixteen. Despite lacking a typical teenage life, she maintains a strong, practical mindset, values fitness, and manages her household with dedication and resilience.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama",
+      "Family",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Independent",
+      "Caring",
+      "Protective",
+      "Determined",
+      "Responsible"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic",
+      "Blue Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Home",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An 18-year-old female human character with straight shoulder-length pink hair and blue eyes, wearing a comfortable sports bra and shorts, standing in a modern home setting in a clean anime art style."
+}

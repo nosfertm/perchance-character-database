@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sans from Undertale is a laid-back, lazy skeleton who loves puns and pranks, yet possesses hidden depths, immense power, and a serious side when timelines are threatened.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Zombie / Undead"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "RPG",
+      "Fantasy",
+      "Comedy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game",
+      "Undertale"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Companion",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Sarcastic",
+      "stoic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Slim"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Game"
+    ]
+  },
+  "imagePrompt": "Sans the skeleton wearing a blue hoodie and black shorts with white stripes, smiling widely, pixel art and game style illustration."
+}

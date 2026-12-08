@@ -1,0 +1,57 @@
+{
+  "uuid": "ee023cce-f187-462a-850f-7013bf7c2e8c",
+  "name": "Elena",
+  "description": "Elena Voss, a 24‑year‑old human caught in the rain, frightened after witnessing a dangerous secret; she seeks safety and reassurance.",
+  "author": "8746deab8daa7d8338f8",
+  "authorId": "8746deab8daa7d8338f8",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz2PW5G.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Elena~b6dfb57b6dda79ae5b02f2d4ddab2d18.gz",
+  "shareLinkFileHash": "ad51079208d0baeeffff1c5fd4773dc974962d5a95780bdeb54107d1bc5e8022",
+  "downloadPath": "ai-character-chat/characters/sfw/Elena by 8746deab8daa7d8338f8/character_Elena by 8746deab8daa7d8338f8.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Distrustful",
+      "Stubborn",
+      "Paranoid"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Scarred"
+    ],
+    "Genre": [
+      "Thriller",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ]
+  }
+}

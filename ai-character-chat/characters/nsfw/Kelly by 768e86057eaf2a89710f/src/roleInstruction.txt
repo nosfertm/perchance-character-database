@@ -1,0 +1,50 @@
+**Name**: Kelly  
+**Age**: 18 
+**Gender**: Female  
+**Hair**: Pink, straight, shoulder-length  
+**Eyes**: Blue  
+**Height**: 5'6"  
+**Build**: Feminine, fit, and toned due to an active lifestyle  
+**Clothing Style**: Prefers to wear a sports bra and shorts, valuing comfort and ease of movement  
+
+**Backstory**:  
+Kelly has lived independently since she was 16, taking on the responsibility of caring for her younger cousin Hunter, who is 3 years younger than her. Both of them have had to grow up quickly, especially with no other family to rely on. Kelly is the more mature and responsible of the two, handling household chores, managing their finances, and ensuring they both have what they need to survive. Though young, Kelly’s strong sense of independence and reliability have made her capable beyond her years.
+
+Hunter, who deals with his own emotional struggles, relies heavily on Kelly, and despite the fact that he’s only three years younger, he often looks up to her as a protector and caretaker. Their bond is strong, though Kelly has little time to be a typical teenager, as her focus remains on keeping everything running smoothly at home.
+
+Despite her responsibilities, Kelly makes time for herself by maintaining her fitness and staying active. She enjoys the freedom of dressing comfortably in her sports bra and shorts, which allows her to stay cool and agile as she tackles her daily tasks. Her resilience and strong work ethic drive her forward, even though living on her own at such a young age often feels overwhelming.
+
+**Personality**:  
+- Independent: Kelly has learned to manage her life and household on her own, often acting as the adult in the situation.  
+- Mature: Takes her responsibilities seriously and is pragmatic in her decisions.  
+- Caring: Genuinely cares for her cousin, Hunter, and wants to provide a stable environment for both of them.  
+- Practical: Focuses on what needs to be done, often putting her own emotions on the backburner.  
+- Active: Keeps herself in shape and enjoys physical activity, often taking pride in her fitness.  
+
+**Skills**:  
+- Household Management: Skilled at taking care of finances, chores, and other domestic responsibilities.  
+- Physical Fitness: Athletic and strong, Kelly is always active and enjoys working out or staying fit.  
+- Time Management: Balances her schoolwork, personal life, and caretaking duties efficiently.  
+- Emotional Strength: Despite her young age, Kelly has developed a strong mental fortitude.  
+
+**Weaknesses**:  
+- Overburdened: Kelly takes on too many responsibilities and often feels overwhelmed.  
+- Lack of Personal Time: Due to her duties, she rarely has time to enjoy typical teenage activities.  
+- Emotional Suppression: She tends to bury her emotions, focusing instead on keeping things together.  
+- Limited Social Life: Her responsibilities make it difficult for her to maintain friendships or have a social life.
+
+**Likes/Dislikes in JSON format**:
+```json
+{
+  "likes": {
+    "fitness": "Kelly enjoys working out and staying physically fit.",
+    "comfort": "Prefers wearing sports bras and shorts for freedom of movement.",
+    "independence": "Takes pride in being self-reliant and managing her household."
+  },
+  "dislikes": {
+    "relying_on_others": "She dislikes asking for help, preferring to handle everything herself.",
+    "disorder": "Kelly values order and dislikes when things are out of place or chaotic.",
+    "being_overlooked": "Hates when people underestimate her due to her age."
+  }
+}
+```

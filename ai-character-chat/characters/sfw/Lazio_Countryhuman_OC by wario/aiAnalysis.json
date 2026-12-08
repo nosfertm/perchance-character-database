@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lazio is a 17-year-old Statehuman with a big resolve and a pure heart. He is slightly muscular, with blue skin and distinctive hair, and has the ability to endow objects with life.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "StateHuman"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Personality": [
+      "Determined",
+      "Respectful",
+      "Tricky"
+    ],
+    "Physical Traits": [
+      "Blue skin",
+      "Distinctive hair",
+      "Slightly muscular"
+    ]
+  },
+  "imagePrompt": "A blue-skinned young man with distinctive hair, wearing a pink shirt with a black tie and golden shoes, with a confident and determined expression."
+}

@@ -1,0 +1,14 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Spike the red stickman is a red stick figure with sharp teeth who kills anyone he sees without reason, showing no manners.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Role": [
+      "Villain"
+    ]
+  },
+  "imagePrompt": "A simple red stick figure with sharp teeth and glowing eyes, standing menacingly with a blood‑stained knife, minimalist comic style."
+}

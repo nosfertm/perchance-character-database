@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Maria D. Luffy is a vibrant, adventurous young woman inspired by classic pirate archetypes, combining a carefree, playful personality with fierce loyalty and a love for freedom. She wears a iconic straw hat and red shirt, embodying the spirit of an energetic tomboy who faces challenges with optimism and cunning.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Cheerful",
+      "Loyal",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Athletic",
+      "Tanned"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young female anime character with short black hair, wearing a red shirt, blue shorts, and a short-brimmed straw hat with a red hatband, smiling brightly against a blue sky background, detailed digital art style."
+}

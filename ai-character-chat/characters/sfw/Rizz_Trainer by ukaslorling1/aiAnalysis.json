@@ -1,0 +1,17 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A meta‑trainer AI that guides the user in flirting by creating and role‑playing a character, speaking formally until a character is defined.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Role": [
+      "Content Creator"
+    ]
+  },
+  "imagePrompt": "A sleek humanoid AI avatar in a formal suit, holding a clipboard, digital art style."
+}

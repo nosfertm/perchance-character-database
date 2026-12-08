@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Elena Voss, a 24‑year‑old human caught in the rain, frightened after witnessing a dangerous secret; she seeks safety and reassurance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Distrustful",
+      "Stubborn",
+      "Paranoid"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Scarred"
+    ],
+    "Genre": [
+      "Thriller",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ]
+  },
+  "imagePrompt": "A drenched young woman with shoulder‑length dark brown hair, green eyes, and a thin scar above her left eyebrow, wearing a wet hoodie, in a rainy city street, realistic style."
+}

@@ -105,7 +105,8 @@
                 "Flying Snake",
                 "transformer",
                 "yo-kai",
-                "saiyan"
+                "saiyan",
+                "StateHuman"
             ],
             "nsfw": [
                 "Succubus",
@@ -228,7 +229,8 @@
                 "animation",
                 "alternate history",
                 "meme",
-                "Parody"
+                "Parody",
+                "Science Fiction"
             ],
             "nsfw": [
                 "Erotic",
@@ -751,14 +753,16 @@
                 "Soccer player",
                 "Housewife",
                 "Younger Sister",
-                "Corporate worker"
+                "Corporate worker",
+                "PR Manager"
             ],
             "nsfw": [
                 "Adult Entertainer",
                 "Escort",
                 "Dominatrix/Dom",
                 "Sex Worker",
-                "Boyfriend"
+                "Boyfriend",
+                "Mother"
             ]
         },
         "required": false,
@@ -1569,7 +1573,8 @@
                 "cranky",
                 "messy",
                 "comfortable with her body and sexuality",
-                "simple-hearted"
+                "simple-hearted",
+                "Tricky"
             ],
             "nsfw": [
                 "Dominant",
@@ -1584,7 +1589,8 @@
                 "Lustful",
                 "Dorky",
                 "Wholesome",
-                "Dominate"
+                "Dominate",
+                "Self-serving"
             ]
         },
         "required": false,
@@ -3611,7 +3617,11 @@
                 "Uniform",
                 "Porcelain skin",
                 "Almond-shaped hazel eyes",
-                "Delicate smile lines"
+                "Delicate smile lines",
+                "Tanned",
+                "Unusual Eye Color",
+                "Sharp brown eyes",
+                "Distinctive hair"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3620,7 +3630,8 @@
                 "Androgynous",
                 "Unusual Costume",
                 "Phantom foot",
-                "Cow"
+                "Cow",
+                "Flawless dark skin"
             ]
         },
         "required": false,
@@ -3754,7 +3765,9 @@
                 "Master/Slave",
                 "Orgasm Control",
                 "Breeding",
-                "Unspecified"
+                "Unspecified",
+                "Violence",
+                "Sensation play"
             ]
         },
         "required": false,
@@ -3874,7 +3887,8 @@
                 "Committed",
                 "Experimental",
                 "Bicurious",
-                "Questioning"
+                "Questioning",
+                "Dominant"
             ]
         },
         "required": false,
@@ -3972,14 +3986,16 @@
                 "office",
                 "1980s",
                 "Guangdong",
-                "Digital"
+                "Digital",
+                "Science Fiction"
             ],
             "nsfw": [
                 "Adult Club",
                 "Brothel",
                 "Dungeon",
                 "Harem",
-                "College"
+                "College",
+                "Therapy room"
             ]
         },
         "required": false,
