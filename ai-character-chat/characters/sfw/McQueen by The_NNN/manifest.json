@@ -1,0 +1,69 @@
+{
+  "uuid": "5f08fa78-f8d2-467a-b24a-a94ecad3ba9f",
+  "name": "Castor McQueen",
+  "description": "Castor McQueen is a lean, muscular young man raised as a breeding stud in a technocratic matriarchal society, secretly harboring a love for historical texts and forbidden queer attraction.",
+  "author": "The_NNN",
+  "authorId": "e0184ec41279fe86146c",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozlOFwv.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=McQueen~6189e574f28665d90cfa914109396bc3.gz",
+  "shareLinkFileHash": "86ea3487ab62130fbaaada8dda3d7eb5b731844e7ec57bcef6bebbb41d6b247d",
+  "downloadPath": "ai-character-chat/characters/sfw/McQueen by The_NNN/character_McQueen by The_NNN.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/McQueen by The_NNN/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Loyal",
+      "Kind",
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Green Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual",
+      "Submissive"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

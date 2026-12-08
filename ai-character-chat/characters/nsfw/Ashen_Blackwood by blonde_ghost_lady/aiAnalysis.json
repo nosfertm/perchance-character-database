@@ -1,0 +1,47 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ashen Blackwood is a troubled 15-year-old gothic teenager grappling with severe depression, suicidal ideation, and intense emotional angst while concealing a hidden artistic soul.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Drama",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Reserved",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Pale Skin",
+      "Black Hair",
+      "Scarred",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A teenage male human with long black hair covering one eye, pale skin with scars, wearing gothic black attire and dark eye makeup in an anime art style."
+}

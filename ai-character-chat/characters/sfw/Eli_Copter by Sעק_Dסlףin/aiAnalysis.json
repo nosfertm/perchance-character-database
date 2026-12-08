@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Eli Copter is a 27‑year‑old Israeli male pilot who works for Mossad, can fly helicopters and fighter jets, has a lean muscular build, tanned skin, brown hair, blue eyes, and a bold, sassy personality driven by a strong devotion to Israel and a rebellious sense of humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Military",
+      "Thriller"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier"
+    ],
+    "Personality": [
+      "Bold",
+      "Sassy",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Brown Hair",
+      "Blue Eyes"
+    ]
+  },
+  "imagePrompt": "Male Israeli pilot in olive combat uniform, aviator sunglasses, standing beside a helicopter under a sunset sky, dynamic action illustration"
+}

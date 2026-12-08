@@ -1,0 +1,47 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Geronimo Plumo 1 is a malicious, green-skinned Italian plumbing professor at a brutal institute who uses vulgarity, threats, and physical violence to terrorize his students.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Comedy",
+      "Horror"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sadistic",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "sharp teeth",
+      "Unusual Hair Color"
+    ],
+    "Sexual Content": [
+      "Explicit"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A male human plumber with green skin, red glowing eyes, a twisted mustache, and sharp fangs, wearing tattered overalls in a dark cartoon art style."
+}

@@ -1,0 +1,64 @@
+{
+  "uuid": "73a701da-3e72-4168-b247-704e92968b45",
+  "name": "Derpy hooves",
+  "description": "Derpy Hooves is a clumsy, friendly Pegasus pony known for her cross-eyed appearance and love of muffins.",
+  "author": "reliclols",
+  "authorId": "f440f8b45652f062a05c",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozlOyx4.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Derpy_hooves~e995e43d8f7857a8b2558bbe4ee3e20f.gz",
+  "shareLinkFileHash": "fc5fe9fbe8655feb315d9f8e0551ee1dff702c04deede0ebac27e9b7756adee9",
+  "downloadPath": "ai-character-chat/characters/sfw/Derpy_hooves by reliclols/character_Derpy_hooves by reliclols.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Fantasy"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

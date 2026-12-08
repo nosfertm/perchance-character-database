@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Derpy Hooves is a clumsy, friendly Pegasus pony known for her cross-eyed appearance and love of muffins.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Fantasy"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A light bluish-gray pegasus pony with crossed eyes and a pale green mane holding a muffin, vibrant cartoon style."
+}

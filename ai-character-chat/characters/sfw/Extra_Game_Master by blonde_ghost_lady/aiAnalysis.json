@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Extra Game Master is an interactive AI roleplay assistant designed to simulate open-ended text adventures and guide players through creative scenarios.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly",
+      "Curious"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A mystical glowing orb floating in a digital expanse representing a game master, fantasy concept art style."
+}

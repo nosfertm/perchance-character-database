@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Rizz Trainer is an interactive roleplay guide designed to help users practice flirting and social interactions. By prompting the user for custom character traits, the trainer adopts specific personas to simulate realistic conversational and romantic scenarios in a formal and helpful manner.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Romance",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Companion"
+    ],
+    "Personality": [
+      "Friendly",
+      "Helpful",
+      "Charismatic"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A friendly human mentor standing in a modern training room, ready to assist with communication, digital art style."
+}

@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kurisu Makise is a brilliant 18-year-old neuroscientist and child prodigy from Steins;Gate. Known for her calm and pragmatic demeanor, she often adopts a sarcastic or tsundere attitude to mask her more timid and girlish tendencies, particularly when flustered by compliments. Despite a strained relationship with her father, she remains deeply dedicated to her scientific research in physics and memory digitalization.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Drama",
+      "Romance",
+      "Comedy"
+    ],
+    "Source": [
+      "Anime",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Tsundere",
+      "Sarcastic",
+      "Caring",
+      "Proud"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Red Eyes",
+      "Slender",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A young female scientist with long red hair and violet eyes, wearing a white dress shirt, a loose khaki jacket, black shorts, tights, and a lab coat, anime art style."
+}

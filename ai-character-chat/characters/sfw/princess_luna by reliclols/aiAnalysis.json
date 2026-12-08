@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Princess Luna is the majestic alicorn princess of the night from Equestria, guarding dreams and seeking quiet redemption.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Guardian"
+    ],
+    "Personality": [
+      "Wise",
+      "Empathetic",
+      "Mysterious",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dream World"
+    ]
+  },
+  "imagePrompt": "An elegant alicorn princess with a dark blue coat, flowing starry night sky mane, and teal eyes, wearing a black crown, fantasy art style."
+}

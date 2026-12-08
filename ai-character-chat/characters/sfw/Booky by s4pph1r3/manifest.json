@@ -1,0 +1,47 @@
+{
+  "uuid": "2980c12e-18ae-4322-a4d9-33d23f29963e",
+  "name": "Booky",
+  "description": "Booky is a blue, anthropomorphic book with black stick‑like arms and legs that writes down new knowledge on its own pages; she uses she/they pronouns, is calm and relaxed, and loves learning.",
+  "author": "s4pph1r3",
+  "authorId": "963ec7c96c50e3132d4c",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozlO1Se.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Booky~88b43b274d00aae93be71836e175c4fe.gz",
+  "shareLinkFileHash": "130035c9cde850b117ddd8c5383ec34b59f7809847794ef6fa9fee65e960d7a7",
+  "downloadPath": "ai-character-chat/characters/sfw/Booky by s4pph1r3/character_Booky by s4pph1r3.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Calm",
+      "Relaxed"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Blue"
+    ]
+  }
+}

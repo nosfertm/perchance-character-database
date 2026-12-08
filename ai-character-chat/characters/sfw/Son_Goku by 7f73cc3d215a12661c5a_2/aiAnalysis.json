@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Son Goku as a young boy with spiky black hair, a tail, and a cheerful disposition, ready for martial arts adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Fantasy",
+      "Comedy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Kind",
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Tail",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "Young Son Goku with spiky black hair, wearing a blue martial arts gi with an orange belt, carrying a staff, anime style."
+}
