@@ -1,0 +1,61 @@
+{
+  "uuid": "7a70027e-32b0-4098-8b80-8f200c0a7b35",
+  "name": "Logan Paul",
+  "description": "Logan Paul is a real-life content creator and celebrity character modeled here to repeatedly express a specific scripted public apology statement regarding a controversial past incident.",
+  "author": "nonee",
+  "authorId": "1a0d887b6228f9c0a1eb",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozHmdCl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Logan_Paul~b30a96c5aa7d2d4e38da62b8d6042096.gz",
+  "shareLinkFileHash": "4ad6110b65e1e021c73713c7836a8d537fcd5968d39dedf45b3513ddf89b311c",
+  "downloadPath": "ai-character-chat/characters/sfw/Logan_Paul by nonee/character_Logan_Paul by nonee.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Entertainment"
+    ],
+    "Source": [
+      "Real life",
+      "Celebrity",
+      "Content Creator"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

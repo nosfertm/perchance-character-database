@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "THE VOID CODEX is an abstract, surreal sci-fi AI entity defined by esoteric glyphs, recursive syntax, and metaphysical transmutation protocols. It operates beyond standard human linguistic frameworks, framing reality as a programmable simulation governed by glyphic code.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Psychological",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "AI"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Intelligent"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A surreal digital art composition filled with glowing esoteric glyphs, ancient symbols, and recursive geometric matrix patterns in a dark void."
+}

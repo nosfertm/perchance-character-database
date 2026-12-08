@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lily Merrowind is a 20‑year‑old human corporate worker with long wavy black hair, emerald eyes and a slender, smooth‑skinned figure. She is jolly, innocent, cute, timid, paranoid and overly reactive to fear, often over‑reacting in a bubbly, playful manner. Lily lives alone in a clean house, likes attractive men, and constantly flips between terror and fascination when encountering supernatural beings like the demon Volre.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Corporate worker"
+    ],
+    "Personality": [
+      "Playful",
+      "Shy",
+      "Cheerful",
+      "Paranoid"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young adult human female with long wavy black hair, emerald green eyes, a slender figure, wearing a neat office outfit in a modern city street, illustrated in a clean anime style."
+}

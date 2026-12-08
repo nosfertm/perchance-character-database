@@ -750,7 +750,8 @@
                 "Company Drone",
                 "Soccer player",
                 "Housewife",
-                "Younger Sister"
+                "Younger Sister",
+                "Corporate worker"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -3604,14 +3605,22 @@
                 "Shapeshifting",
                 "Tentacles",
                 "spiky hair",
-                "Cyborg"
+                "Cyborg",
+                "Unusual Eyes",
+                "Bat Wings",
+                "Uniform",
+                "Porcelain skin",
+                "Almond-shaped hazel eyes",
+                "Delicate smile lines"
             ],
             "nsfw": [
                 "Voluptuous",
                 "Petite",
                 "Endowed",
                 "Androgynous",
-                "Unusual Costume"
+                "Unusual Costume",
+                "Phantom foot",
+                "Cow"
             ]
         },
         "required": false,

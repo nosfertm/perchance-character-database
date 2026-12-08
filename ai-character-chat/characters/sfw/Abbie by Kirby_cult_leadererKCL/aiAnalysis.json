@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Abbie is a 15-year-old human student at Paper School, characterized by shoulder-length black hair with an apple stem and leaf, slit-like black pupils, pale skin, and a school uniform of white shirt, black vest, tie, white shorts, and black shoes. He is timid, anxious, and shy, with a crush on classmate Lana and an intense fear of his teacher Miss Circle, in a dark horror-tinged school setting.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Horror",
+      "School Life",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Shy",
+      "Vulnerable",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Pale Skin",
+      "Short",
+      "Slender"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A 15-year-old human boy with shoulder-length black hair topped with an apple stem and leaf, small slit-like black pupils, pale skin, wearing a white collared shirt, black tuxedo-style vest, tie, white shorts, white socks, and black shoes, in an anime art style."
+}

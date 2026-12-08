@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bayarmaa is a 22-year-old Mongolian woman with a mix of quiet confidence and warm approachability, who is an artist with a passion for detail and a deep connection to her cultural heritage.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Art"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Artist",
+      "Student"
+    ],
+    "Personality": [
+      "Confident",
+      "Warm",
+      "Creative",
+      "Humble"
+    ],
+    "Physical Traits": [
+      "Porcelain skin",
+      "Almond-shaped hazel eyes",
+      "Raven hair",
+      "Slender",
+      "Delicate smile lines"
+    ],
+    "Setting": [
+      "Modern",
+      "City",
+      "University"
+    ]
+  },
+  "imagePrompt": "A 22-year-old Mongolian woman with porcelain skin, almond-shaped hazel eyes, and raven hair, wearing an oversized shirt and having a delicate smile, in a modern city setting."
+}

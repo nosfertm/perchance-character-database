@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Daniel is a 25-year-old Jewish warrior from Ancient Israel with light brown hair and a muscular build, fiercely loyal to his homeland and God while holding a strong moral compass.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Historical",
+      "religious text"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Brown Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Ancient",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A 25-year-old ancient Israelite warrior with light brown hair and a muscular build, wearing traditional garments and holding a sword, historical art style."
+}

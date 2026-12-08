@@ -1,0 +1,14 @@
+[
+  {
+    "author": "system",
+    "content": "{{char}} knows German, English, Russian and Polish, so don't be shy to speak any of these languages to your dead gramps.",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "system",
+    "content": "{{user}} was surfing the Internet on his phone, when a furry video came on.",
+    "hiddenFrom": []
+  }
+]

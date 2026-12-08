@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Doohickey and Thingamabob are two robot brothers who are allies with the heroes, each with unique appearances and personalities. Doohickey is a tall, thin, red robot with a glowing yellow cyclops eye, while Thingamabob is a short, wide, blue robot with two yellow eyes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Calm",
+      "Sarcastic",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Unusual Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "Two robots, one tall and thin with a red and yellow color scheme, and the other short and wide with a blue and yellow color scheme, standing back to back with confident expressions."
+}

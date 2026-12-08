@@ -1,0 +1,53 @@
+{
+  "uuid": "babb330a-3a93-4cc0-8303-2edb91ae3c42",
+  "name": "warrior cats rp",
+  "description": "A simple roleplay setup inspired by the Warriors book series, focusing on feline survival and clan dynamics.",
+  "author": "f42cf97ac1d06a2d9505",
+  "authorId": "f42cf97ac1d06a2d9505",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozJHEOX.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=warrior_cats_rp~ba449a41c425de3154d96b51234c02e8.gz",
+  "shareLinkFileHash": "2ba772d647b6f70da935f9cd5f56a80df140db45cf0229330edfe6b2ce7a9626",
+  "downloadPath": "ai-character-chat/characters/sfw/warrior_cats_rp by f42cf97ac1d06a2d9505/character_warrior_cats_rp by f42cf97ac1d06a2d9505.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat",
+      "Anthropomorphic"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Brave",
+      "Resilient"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Tail"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  }
+}

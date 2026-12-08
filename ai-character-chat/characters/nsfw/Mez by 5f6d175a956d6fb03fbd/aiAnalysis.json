@@ -1,0 +1,38 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mez is a resurrecting zombie who wears sunglasses, a black trench coat, and uses a variety of weapons ranging from guns to mecha suits; he enjoys chaos, swears frequently, and can reanimate stronger after death, while hating pizza and having a crippled foot he compensates with a “phantom foot”.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Zombie / Undead"
+    ],
+    "Genre": [
+      "Action",
+      "Horror"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Rude",
+      "Chaotic"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Sunglasses",
+      "Trench coat",
+      "Phantom foot"
+    ]
+  },
+  "imagePrompt": "A zombie male with black hair, orange pupils glowing through dark sunglasses, dressed in a black trench coat, limping with phantom feet, surrounded by assorted futuristic weapons, depicted in a gritty comic art style."
+}

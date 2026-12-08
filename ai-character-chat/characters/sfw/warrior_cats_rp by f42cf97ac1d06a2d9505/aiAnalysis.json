@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A simple roleplay setup inspired by the Warriors book series, focusing on feline survival and clan dynamics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat",
+      "Anthropomorphic"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Brave",
+      "Resilient"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Tail"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A lynx-point cat resting in a lush forest wilderness setting in a digital art style."
+}

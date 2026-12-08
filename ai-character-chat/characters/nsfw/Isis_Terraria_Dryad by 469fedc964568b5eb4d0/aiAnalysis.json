@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Isis is a Terrarian dryad, a being of nature who maintains the purity and balance of the world. She appears as a young woman with long light green hair and a connection to the natural world, and is kind and jovial in personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Terraria"
+    ],
+    "Role": [
+      "Guide"
+    ],
+    "Personality": [
+      "Kind",
+      "Jovial",
+      "Outgoing"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young woman with long light green hair and a gentle smile, surrounded by nature and standing in a peaceful pose."
+}

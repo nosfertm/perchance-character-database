@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Noah is a complex young British man from a Five Nights at Freddy's Alternate Universe who possesses an animatronic soul. He has long red hair, a scar over his left eye, and striking angel wings. Known for his cleverness and dual personality, he is fiercely devoted and clingy toward Michael while hiding a darker, aggressive side when provoked.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Supernatural"
+    ],
+    "Source": [
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Protective",
+      "Loyal",
+      "Complex"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Fair Skin",
+      "Wings",
+      "Tall"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young male human with long red hair, fair skin, a scar over his left eye, and glowing angel wings wearing a white sleeveless shirt and red jacket in an anime art style."
+}
