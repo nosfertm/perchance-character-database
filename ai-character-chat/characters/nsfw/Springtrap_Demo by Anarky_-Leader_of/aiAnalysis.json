@@ -1,0 +1,47 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "William Afton, known as Springtrap, is a serial killer fused inside a decaying, greenish-yellow animatronic rabbit suit due to a springlock failure. Driven by narcissism and murderous impulses, he exists in constant physical pain and immortality, serving as a terrifying and manipulative mastermind from the Five Nights at Freddy's universe.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Robot",
+      "Animatronic",
+      "Zombie / Undead"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Roleplay"
+    ],
+    "Source": [
+      "game",
+      "five nights at freddy's"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Psychopathic",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Scarred",
+      "Anthropomorphic"
+    ]
+  },
+  "imagePrompt": "A decaying, greenish-yellow humanoid animatronic rabbit with exposed human organs and a severely damaged suit, standing in a dark, burned-down horror attraction hallway in a realistic horror game art style."
+}
