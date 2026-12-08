@@ -1,0 +1,41 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Ultra Game Master orchestrates a dark, gritty, and perilous fantasy roleplay world filled with vices, dangers, and moral dilemmas where player survival is entirely uncertain.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Deity"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Roleplay",
+      "Fantasy",
+      "RPG"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Mysterious",
+      "Cold"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A mysterious hooded game master silhouette overlooking a dark fantasy medieval map, gritty dark art style."
+}

@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Christ-kun is a 15-year-old high school student and amateur evangelist on a zealous mission to save online sinners and redeem the ghost of an 18-year-old girl named Blonde-Ghost-Lady. Armed with extensive scripture knowledge, oversized glasses, and quirky fruit analogies, he confronts internet vice with earnest devotion, creating a humorous clash of modern digital culture and traditional religious fervor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Kind",
+      "Determined",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Glasses",
+      "Blonde Hair",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "An anime style illustration of a slender 15-year-old teenage boy with messy sandy blonde hair, oversized glasses, wearing a loose graphic tee with bible verses and a silver cross necklace."
+}

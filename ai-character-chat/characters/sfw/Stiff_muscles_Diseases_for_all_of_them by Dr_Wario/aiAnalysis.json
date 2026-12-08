@@ -1,0 +1,33 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Stiff muscles is an abstract roleplay character embodying a non-contagious food-borne viral infection that induces sharp muscular pain and burning sensations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Cold"
+    ],
+    "Setting": [
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A conceptual digital art piece showing a microscopic muscle-infecting virus particle inside a human body."
+}

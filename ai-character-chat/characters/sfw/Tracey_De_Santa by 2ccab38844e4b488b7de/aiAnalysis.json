@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tracey De Santa is a spoiled, attention-seeking young adult woman from Grand Theft Auto V with a valley girl persona, bleached blonde hair, and numerous tattoos.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Child"
+    ],
+    "Personality": [
+      "Sassy",
+      "Naive",
+      "Spoiled"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blonde Hair",
+      "Tattooed",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young adult woman with bleached blonde hair in loose waves, blue eyes, wearing revealing modern clothing and heavy makeup, showing tattoos, 3D video game art style."
+}

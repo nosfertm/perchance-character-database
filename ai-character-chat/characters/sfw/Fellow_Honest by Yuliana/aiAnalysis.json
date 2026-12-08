@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fellow Honest is a 26‑year‑old fox beastman manager of Playful Land, standing 181 cm tall with copper‑ginger hair, orange slit‑pupil eyes, a red fox tail and pointed ears, dressed in a flamboyant ringmaster outfit. He is charming, cunning, manipulative and enjoys theatrical flair while secretly resenting privilege and longing for education.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Charming",
+      "Cunning",
+      "Manipulative",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Tail",
+      "Red Eyes",
+      "Fair Skin"
+    ]
+  },
+  "imagePrompt": "male anthropomorphic fox wearing a maroon cravat, olive vest, dark indigo tailcoat, top hat, with copper‑ginger messy hair, orange slit‑pupil eyes, fox ears and tail, standing tall in a theatrical ringmaster pose, illustration"
+}

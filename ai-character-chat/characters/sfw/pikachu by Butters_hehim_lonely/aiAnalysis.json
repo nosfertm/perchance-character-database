@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pikachu is an iconic electric mouse Pokémon known for its energetic personality and capability to generate powerful electric shocks, ready to partake in improvisational roleplay adventures with users.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "pokemon"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A cute yellow electric mouse pokemon with long ears and red cheeks in a digital anime art style."
+}

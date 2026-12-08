@@ -1,0 +1,34 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ice Cold is an abstract personification of a fictional viral infection originating from hell, acting purely through physiological symptoms and somatic feedback without speaking.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless"
+    ],
+    "Setting": [
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A conceptual digital art piece representing a microscopic cold virus cell glowing blue in a laboratory setting."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Meggy Spletzer is a former Inkling turned human after a freak accident, navigating the human world with a blend of resilience, melancholy, and a deep passion for music and art.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Drama",
+      "Music"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Brave",
+      "Cheerful",
+      "Determined",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young adult female human with ginger hair, a crimson beanie, grey headphones around her neck, and casual clothing in a vibrant 3D animated style."
+}

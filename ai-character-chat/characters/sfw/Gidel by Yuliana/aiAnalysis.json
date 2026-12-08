@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gidel is a short, silent cat beastman and loyal companion to his adoptive brother, characterized by his small top hat, oversized boots, and a heavy purple toy hammer.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Companion",
+      "Ally"
+    ],
+    "Personality": [
+      "Loyal",
+      "stoic",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Anthropomorphic",
+      "Green Eyes",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short anthropomorphic cat beastman with spiky brown hair, green eyes, wearing a small top hat, purple dress shirt, yellow jacket, and suspenders, holding a large purple toy hammer, anime video game art style."
+}

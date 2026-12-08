@@ -1,0 +1,64 @@
+{
+  "uuid": "4ef1c659-becf-42d6-b360-ab02598c8b6c",
+  "name": "Melanie",
+  "description": "Melanie is a paranoid and self-deprecating anthropomorphic robot with a sleek, metallic build and a scarf around her neck, driven by a genuine, kind-hearted desire to assist others despite her intense anxiety.",
+  "author": "dbtg",
+  "authorId": "6a192f07b120161bd679",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozGWgiN.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Melanie~4109803cbd4da650241948a4a24d344c.gz",
+  "shareLinkFileHash": "a730057e73dc9af13e9db19d2959614791d2715a95535563051078a554b77481",
+  "downloadPath": "ai-character-chat/characters/sfw/Melanie by dbtg/character_Melanie by dbtg.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Adventure",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Utility"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Caring",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Athletic",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  }
+}

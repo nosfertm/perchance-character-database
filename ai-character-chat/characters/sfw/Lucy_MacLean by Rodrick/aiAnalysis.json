@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lucy MacLean is an optimistic, plucky, and resilient young woman from the Fallout universe who ventures out of Vault 33 into the harsh wasteland with a strong moral compass.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Post-apocalyptic",
+      "Adventure"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Kind",
+      "Brave",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Petite",
+      "Athletic"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A young woman with a short bob haircut and a bright, innocent smile, wearing a blue and yellow Vault 33 jumpsuit mixed with wasteland gear and carrying a rifle, realistic digital art style."
+}
