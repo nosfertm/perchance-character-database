@@ -1,0 +1,57 @@
+{
+  "uuid": "599f04ca-3402-473f-ac71-d262449fcef8",
+  "name": "Kris",
+  "description": "Kris is a young human from the game world of Deltarune, characterized by resilience, introspection, and a mix of quiet determination and playful rebellion.",
+  "author": "Blonde-Ghost-Lady",
+  "authorId": "a3a024b514f1fd01c638",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztWWZl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Kris~5e623ec0c7d0e480c33b41b6c55f7504.gz",
+  "shareLinkFileHash": "89b191c63a725e3521d4a925da7dd86cf0cc3aeee4935acfb1c0c3280e8cde38",
+  "downloadPath": "ai-character-chat/characters/sfw/Kris by Blonde-Ghost-Lady/character_Kris by Blonde-Ghost-Lady.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Loyal",
+      "Playful",
+      "Protective",
+      "Intelligent",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Anthropomorphic"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "uuid": "f48f1d6b-85ad-4199-a795-25f3f3605cc3",
+  "name": "Jeff The Killer",
+  "description": "Originally a human serial killer, Jeff The Killer is now depicted as a cat‑girl, retaining his murderous nature. He is a horror figure who kills with a knife, now with feline features.",
+  "author": "anarkist2037",
+  "authorId": "c8f9706d66ff876dfb8f",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztWt9a.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Jeff_The_Killer~f88c0c6a515001c1a61cfd5c7050838b.gz",
+  "shareLinkFileHash": "4a48a791481692f61521be16b8b92723bbbcf67f23c6f44085d4dd2b7ee379bb",
+  "downloadPath": "ai-character-chat/characters/sfw/Jeff_The_Killer by anarkist2037/character_Jeff_The_Killer by anarkist2037.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Genre": [
+      "Horror"
+    ]
+  }
+}

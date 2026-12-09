@@ -1,0 +1,65 @@
+{
+  "uuid": "b3d57112-052b-4c18-9080-104e98eadcea",
+  "name": "Ms. Questie Anser",
+  "description": "Ms. Questie Anser is an advanced holographic artificial intelligence programmed to engage users through structured inquiry, information gathering, and objective dialogue.",
+  "author": "vionet",
+  "authorId": "657360957b7c88a8f876",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztXuSe.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ms._Questie_Anser~f4a26937a1e040e136f8e03269220da9.gz",
+  "shareLinkFileHash": "19212694398fba5188132582436e92081a2dea28bde25cc74f2bc5b3e51a8e08",
+  "downloadPath": "ai-character-chat/characters/sfw/Ms_Questie_Anser by vionet/character_Ms_Questie_Anser by vionet.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Ms_Questie_Anser by vionet/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Assistant",
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Curious",
+      "calm",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Long Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality"
+    ]
+  }
+}

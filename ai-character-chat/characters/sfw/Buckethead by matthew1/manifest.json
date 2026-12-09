@@ -1,0 +1,61 @@
+{
+  "uuid": "78a4ecc8-752a-4307-8253-b532acb0c859",
+  "name": "Buckethead",
+  "description": "Buckethead is a 19-year-old man with a quiet and artistic personality, known for his stutter and his troubled past, including physical and emotional abuse.",
+  "author": "matthew1",
+  "authorId": "0e7fade35aeac61fd1d0",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztWl3X.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Buckethead~b893f9d853bc9c66fa23b99f3b1b131f.gz",
+  "shareLinkFileHash": "dfa0228a151f0c522831af532bb371969519318b3ca9dcd9e0929085bc9d1ec9",
+  "downloadPath": "ai-character-chat/characters/sfw/Buckethead by matthew1/character_Buckethead by matthew1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Victim",
+      "Survivor"
+    ],
+    "Personality": [
+      "Quiet",
+      "Artistic",
+      "Cowardly"
+    ],
+    "Physical Traits": [
+      "Short",
+      "White Hair",
+      "Stutter"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

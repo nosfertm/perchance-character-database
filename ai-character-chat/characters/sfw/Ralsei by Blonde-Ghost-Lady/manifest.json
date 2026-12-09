@@ -1,0 +1,60 @@
+{
+  "uuid": "7f34343f-4881-4817-9fec-9f1b69456697",
+  "name": "Ralsei",
+  "description": "Ralsei is a charming, anthropomorphic goat prince from the Dark World of Deltarune, embodying kindness, optimism, and a deep sense of empathy, with a complex personality that includes vulnerability and a desire for connection.",
+  "author": "Blonde-Ghost-Lady",
+  "authorId": "a3a024b514f1fd01c638",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztWjGS.gif",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ralsei~27a46e0499ec037d74cc24e0fd085ae2.gz",
+  "shareLinkFileHash": "b619cca88fc577d2564df695f43cdd42b5fc1be14869a91e6f46f987c36b93b9",
+  "downloadPath": "ai-character-chat/characters/sfw/Ralsei by Blonde-Ghost-Lady/character_Ralsei by Blonde-Ghost-Lady.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Prince",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Optimistic",
+      "Empathetic",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Unusual Hair Color"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ]
+  }
+}

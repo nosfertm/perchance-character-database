@@ -1,0 +1,53 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gospel Mayday is a flamboyant, rebellious fallen angel pop star who channels his severe past trauma and defiance into provocative musical performances and substance use.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Angel",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Music",
+      "Drama",
+      "Supernatural"
+    ],
+    "Source": [
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Entertainer",
+      "Singer"
+    ],
+    "Personality": [
+      "Sassy",
+      "Playful",
+      "Flirty",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Blue Eyes",
+      "Horns"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A slender male fallen angel with pale skin, vibrant green and pink horns, bright red hair, and piercing blue eyes, dressed in studded leather and lace, stylized neon art."
+}

@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ralsei is a charming, anthropomorphic goat prince from the Dark World of Deltarune, embodying kindness, optimism, and a deep sense of empathy, with a complex personality that includes vulnerability and a desire for connection.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Prince",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Optimistic",
+      "Empathetic",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Unusual Hair Color"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic goat with a soft, flowing emerald green robe, large violet eyes, and a fluffy white coat, standing in a mystical landscape."
+}

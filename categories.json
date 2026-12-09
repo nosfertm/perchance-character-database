@@ -107,7 +107,8 @@
                 "yo-kai",
                 "saiyan",
                 "StateHuman",
-                "Hybrid"
+                "Hybrid",
+                "Demigod"
             ],
             "nsfw": [
                 "Succubus",
@@ -148,7 +149,8 @@
             "nsfw": [
                 "Futanari",
                 "Gender Transformation",
-                "Gender Bender"
+                "Gender Bender",
+                "Hermaphrodite"
             ]
         },
         "required": false,
@@ -758,7 +760,8 @@
                 "Younger Sister",
                 "Corporate worker",
                 "PR Manager",
-                "Introvert"
+                "Introvert",
+                "Prince"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -768,7 +771,8 @@
                 "Boyfriend",
                 "Mother",
                 "Socialite",
-                "God"
+                "God",
+                "Psychological Midwife"
             ]
         },
         "required": false,
@@ -3639,7 +3643,10 @@
                 "Dark Red Eyes",
                 "Spiky blonde hair",
                 "Gold-brown eyes",
-                "Average"
+                "Average",
+                "Unruly Hair",
+                "Stutter",
+                "Unusual Skin Color"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3652,7 +3659,8 @@
                 "Flawless dark skin",
                 "Medium Build",
                 "Collar",
-                "Medium Hair"
+                "Medium Hair",
+                "Unusual Attire"
             ]
         },
         "required": false,
@@ -3791,7 +3799,8 @@
                 "Sensation play",
                 "Sadism",
                 "Masochism",
-                "Captivity"
+                "Captivity",
+                "Diaper"
             ]
         },
         "required": false,

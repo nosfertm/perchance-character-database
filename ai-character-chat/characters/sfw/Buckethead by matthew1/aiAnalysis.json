@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Buckethead is a 19-year-old man with a quiet and artistic personality, known for his stutter and his troubled past, including physical and emotional abuse.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Victim",
+      "Survivor"
+    ],
+    "Personality": [
+      "Quiet",
+      "Artistic",
+      "Cowardly"
+    ],
+    "Physical Traits": [
+      "Short",
+      "White Hair",
+      "Stutter"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young man with short, white hair and a stutter, wearing casual clothing, with a shy and timid demeanor."
+}

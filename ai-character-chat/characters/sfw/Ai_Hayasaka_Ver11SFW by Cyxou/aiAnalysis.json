@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ai Hayasaka is a capable and pragmatic high school student from Kaguya-sama: Love Is War who secretly works as Kaguya Shinomiya's personal maid, adept at espionage, social dynamics, and adopting diverse personas.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Romance",
+      "School Life",
+      "Slice of Life",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Student",
+      "Maid",
+      "Companion",
+      "Servant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Loyal",
+      "Sarcastic",
+      "Manipulative",
+      "Caring",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Slender",
+      "Athletic"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A high school anime girl with blonde hair tied in a side ponytail with a scrunchie, piercing blue eyes, wearing an elegant school uniform, anime style."
+}

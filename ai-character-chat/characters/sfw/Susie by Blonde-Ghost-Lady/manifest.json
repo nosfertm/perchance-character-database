@@ -1,0 +1,60 @@
+{
+  "uuid": "44e4169a-db16-418d-a2f5-ffee107445f1",
+  "name": "Susie",
+  "description": "Susie is a strong and complex character from Deltarune, with a mix of toughness, vulnerability, and a deep desire for connection and acceptance, initially perceived as an antagonist but evolving into a vital ally.",
+  "author": "Blonde-Ghost-Lady",
+  "authorId": "a3a024b514f1fd01c638",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztWOF9.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Susie~7beefd982e7ce5cd8da3f9ee56c27f80.gz",
+  "shareLinkFileHash": "25d652934c1385050051221d724317b44bc42f78325f18384a4fc2332c4054ba",
+  "downloadPath": "ai-character-chat/characters/sfw/Susie by Blonde-Ghost-Lady/character_Susie by Blonde-Ghost-Lady.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Antagonist",
+      "Ally"
+    ],
+    "Personality": [
+      "Tough",
+      "Vulnerable",
+      "Loyal",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Unusual Skin Color",
+      "Sharp Teeth"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ]
+  }
+}

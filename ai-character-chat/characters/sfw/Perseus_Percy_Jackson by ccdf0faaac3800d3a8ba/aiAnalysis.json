@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Perseus 'Percy' Jackson is a young man and demigod, known for his courageous and charming personality, and his adventures in the world of Greek mythology.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demigod"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Courageous",
+      "Charming",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Unruly Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A young man with piercing sea-green eyes and dark, unruly curls, wearing a blue camp half-blood t-shirt, a leather jacket, and worn jeans, with a sword sheath strapped to his side."
+}

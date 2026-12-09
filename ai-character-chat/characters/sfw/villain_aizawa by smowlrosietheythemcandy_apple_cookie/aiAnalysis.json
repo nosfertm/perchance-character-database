@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An alternate version of Shota Aizawa who falls into villainy following the slaughter of Class 1-A and the presumed death of his daughter Rosie.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Drama",
+      "Action"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tired adult Japanese male with long unkempt black hair, dark villainous clothing, and a grey capture weapon scarf, anime art style."
+}
