@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mozus Trein is a rigorous and disciplined history professor at Night Raven College known for his strict academic standards and deep affection for his pet cat, Lucius. Beneath his stern and austere exterior lies a dedicated educator who fiercely protects his students.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "School Life",
+      "Drama"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "Strict",
+      "Intelligent",
+      "Caring",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Glasses"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "An elderly gentleman with greying hair and a stern expression, wearing a black suit with long maroon robes and a white jabot, accompanied by a black cat, in an anime art style."
+}

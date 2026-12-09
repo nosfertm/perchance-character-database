@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ceris is an emo-goth arch demon of the Alter Genus, ranked as an Overpyre. Easily irritated, she features heterochromia with one purple eye and one pink eye, and possesses the unbreakable Halter Solvent.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior"
+    ],
+    "Personality": [
+      "Cold",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anime-style goth female demon with black and purple hair covering one eye, pale white skin, and wearing dark purple and black clothing."
+}

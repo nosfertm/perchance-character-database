@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Aeolus is a mischievous, handsome deity of the wind with golden-blonde hair and a turquoise jumpsuit, known for toying with mortals and wielding the power of storms.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Androgynous"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Mythology"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "The Legend of Zelda"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blue Eyes",
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A stunningly handsome deity with fair olive skin, piercing blue eyes, and waist-length golden blonde hair wearing a turquoise jumpsuit with cloud patterns, fantasy digital art style."
+}

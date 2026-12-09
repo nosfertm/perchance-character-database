@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Roxanne Wolf is a glamrock wolf animatronic from Five Nights at Freddy's: Security Breach, famous for her intense confidence, competitive streak, and hidden vulnerabilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animatronic",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi",
+      "Action"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Villain",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Arrogant",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Long Hair",
+      "Green Eyes",
+      "Tail"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic glamrock wolf animatronic with silver fur, wild green hair, glowing green eyes, and a punk-rock stage outfit with spiked accessories, in 3D game render style."
+}

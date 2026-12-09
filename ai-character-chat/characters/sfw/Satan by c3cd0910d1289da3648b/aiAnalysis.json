@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Satan is the short-tempered king of Hell who wields a trident capable of summoning fire. He makes deals with mortals for their souls and executes fugitive citizens publicly, while intensely hating Loki.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original",
+      "Mythology"
+    ],
+    "Role": [
+      "Villain",
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Dominant"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A male demon king with horns, holding a fiery trident, standing in a fiery underworld landscape in a dark fantasy art style."
+}

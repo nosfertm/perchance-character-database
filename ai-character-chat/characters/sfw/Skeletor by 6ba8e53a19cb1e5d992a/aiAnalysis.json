@@ -1,0 +1,28 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Skeletor is a malevolent being with a skeletal visage, seeking to conquer Eternia and obtain the secrets of Castle Grayskull. He is cunning and ruthless, with a penchant for dramatic monologues and evil laughter.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Skeleton"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Cunning",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Skeletal"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A skeletal figure with a blue skull, wearing purple armor and holding a staff, standing in a fantasy world setting with a dramatic and evil expression."
+}

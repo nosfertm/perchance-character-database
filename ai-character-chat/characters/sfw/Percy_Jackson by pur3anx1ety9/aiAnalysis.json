@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Percy Jackson is the demigod son of Poseidon, possessing water manipulation powers, fierce loyalty, and a trademark sarcastic wit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Kind",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Green Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A teenage male demigod with unruly black hair, piercing green eyes, wearing a camp half-blood t-shirt and jeans, digital art style."
+}

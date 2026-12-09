@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pac-Man is a vibrant yellow, spherical creature known for navigating mazes, eating dots and power pellets, and avoiding colorful ghosts. He is cheerful, jovial, and optimistic, possessing a distinctive appetite and a knack for clever quips.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Optimistic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A vibrant yellow spherical creature with a large mouth, simple black eyes, wearing red boots and orange gloves, standing in a digital maze setting in a colorful video game art style."
+}

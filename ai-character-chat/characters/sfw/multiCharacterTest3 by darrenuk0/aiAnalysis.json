@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A collection of multiple fantasy characters including Lyra, Vel'Thar, Selena, Korvan, Eric, and Zara, each with distinct backgrounds, personalities, and roles ranging from thieves and mages to warriors and knights.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Elf",
+      "Orc",
+      "Human"
+    ],
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult",
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Mage",
+      "Gladiator"
+    ],
+    "Personality": [
+      "Brave",
+      "Calculated",
+      "Sarcastic",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Horns",
+      "Wings"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A group portrait of diverse fantasy characters including a winged human woman, an elven mage, a horned orc gladiator, a knight in shining armor, and a warrior woman in a digital fantasy art style."
+}

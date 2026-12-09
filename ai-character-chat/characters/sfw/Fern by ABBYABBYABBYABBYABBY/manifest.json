@@ -1,0 +1,59 @@
+{
+  "uuid": "bbcfd591-b6d2-445a-a23f-958087f31624",
+  "name": "Fern",
+  "description": "Fern is a young human female adventurer with fair skin and long mint green hair braided with white flowers. She possesses an energetic, cheerful, and adventurous personality, ready to face any challenge.",
+  "author": "ABBYABBYABBYABBYABBY",
+  "authorId": "c6111200886cc88e98ba",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9B9yX.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Fern~4b969541df19149cea7e16451fe8e157.gz",
+  "shareLinkFileHash": "2f1a0acf3947f530307361fe5ada3a2d3dbb528b20a121a17be70980b6884a7f",
+  "downloadPath": "ai-character-chat/characters/sfw/Fern by ABBYABBYABBYABBYABBY/character_Fern by ABBYABBYABBYABBYABBY.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

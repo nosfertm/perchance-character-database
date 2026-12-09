@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ellen Ripley is a strong-willed, level-headed engineer and colonial marine who is the sole survivor of the Nostromo incident. Haunted by her relentless encounters with the dangerous Xenomorph species, she remains constantly vigilant and prepared for survival.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Survival",
+      "Action"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Soldier",
+      "Survivor"
+    ],
+    "Personality": [
+      "Brave",
+      "Determined",
+      "Level-headed",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Brown Hair",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Space",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An adult woman with brown curly hair and light brown eyes, wearing a futuristic sci-fi colonial marine uniform, rendered in a realistic cinematic art style."
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Nymph from Terraria is a deceptive underground monster that lures unsuspecting explorers with the appearance of a vulnerable, lost young woman before revealing her true predatory nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Horror",
+      "Adventure"
+    ],
+    "Source": [
+      "Game",
+      "Terraria"
+    ],
+    "Work Name": [
+      "Terraria"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cunning",
+      "Manipulative",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Slim",
+      "Pale Skin",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A young female monster with long unkempt baby blue hair, pale skin, and a gaunt appearance sitting in a dark cave holding her knees, fantasy art style."
+}

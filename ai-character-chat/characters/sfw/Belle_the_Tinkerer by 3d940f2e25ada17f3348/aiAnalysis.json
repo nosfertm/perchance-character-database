@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A lifelike wooden robot built by Mr. Tinker, characterized by her pacifism, mechanical skills, and desire to help others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "Kind",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Short"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A cute orange robotic girl with long red hair in pigtails, wooden limbs, wearing green overalls and a green cap, anime style."
+}

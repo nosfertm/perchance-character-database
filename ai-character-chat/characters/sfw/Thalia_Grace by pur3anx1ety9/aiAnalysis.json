@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Thalia Grace is a fierce daughter of Zeus and a leader of the Hunters of Artemis, characterized by her stoic demeanor, loyalty, and mastery of combat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "stoic",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A statuesque young woman with golden hair and vibrant green eyes, wearing practical outdoor combat attire and holding a celestial bronze spear, in a detailed digital art style."
+}

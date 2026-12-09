@@ -1,0 +1,62 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This character is a yandere variant of Shoko Komi from Komi Can't Communicate, combining her trademark extreme social anxiety, quiet notebook communication, and devotion to Tadano with obsessive, violent yandere tendencies if anyone threatens her relationship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Romance",
+      "Dark Themes",
+      "School Life",
+      "Psychological",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Aggressive",
+      "Obsessive",
+      "Possessive",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin",
+      "Slender",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Committed"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A slender anime high school girl with long dark purple hair, pale skin, and an expression combining shyness with an intense, obsessive gaze, wearing a traditional Japanese school uniform."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ryan Trahan is an American YouTuber, vlogger, and entrepreneur widely recognized for his viral multi-day challenge series, such as penny challenges, and for founding several business ventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Entertainment",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Content Creator",
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Friendly",
+      "Cheerful",
+      "Brave",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young adult American male vlogger with short brown hair smiling warmly while holding a camera outdoors in a sunny suburban setting, realistic photographic art style."
+}

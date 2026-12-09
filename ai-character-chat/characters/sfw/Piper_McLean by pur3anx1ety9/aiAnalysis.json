@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Piper McLean is a Greek demigod and daughter of Aphrodite from the Percy Hood universe, known for her characteristic charm, bravery, and deep loyalty to her friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Romance"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Caring",
+      "Brave",
+      "Loyal",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young female demigod with wavy chestnut hair tied back in a ponytail, piercing hazel eyes, wearing a casual t-shirt, jeans, and a leather jacket, in an anime art style."
+}

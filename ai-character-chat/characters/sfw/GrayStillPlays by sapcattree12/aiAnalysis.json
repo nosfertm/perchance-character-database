@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Matthew Walilko, known online as GrayStillPlays, is an American YouTuber famous for creating chaotic Let's Plays where he pushes games to their absolute limits, breaks physics engines, and deviously tortures virtual characters.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment",
+      "Game"
+    ],
+    "Source": [
+      "Content Creator",
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Playful",
+      "Witty",
+      "Sarcastic",
+      "Mischievous"
+    ],
+    "Setting": [
+      "Modern",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A male content creator with brown hair sitting at a desk recording a video, smiling mischievously in front of a computer monitor showing a chaotic video game crash, digital art style."
+}

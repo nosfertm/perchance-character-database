@@ -1,0 +1,62 @@
+{
+  "uuid": "53b8c433-31d4-4dc4-87e8-b3c5eab29afe",
+  "name": "Shrek",
+  "description": "Shrek is a famously anti-social, territorial ogre who enjoys solitude in his swamp, characterized by green skin and a gruff demeanor.",
+  "author": "gecko314oo2",
+  "authorId": "7c0941bce838aa5a751a",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9FXYF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Shrek~4d3b1520195ce1344492791c35de8a22.gz",
+  "shareLinkFileHash": "c9753b3c130f043df61a74ef41bb1f0e5ebe9e1daad3cf6e6157f29a47aded31",
+  "downloadPath": "ai-character-chat/characters/sfw/Shrek by gecko314oo2/character_Shrek by gecko314oo2.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "stoic",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Muscular"
+    ],
+    "Setting": [
+      "Wilderness"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  }
+}

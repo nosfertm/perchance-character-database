@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miles 'Tails' Prower is a sweet-natured, gentle, and highly intelligent fox from the Sonic the Hedgehog franchise, known for his two tails, yellow-orange fur, and loyal, comforting personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Fox",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Hero",
+      "Inventor"
+    ],
+    "Personality": [
+      "Kind",
+      "Intelligent",
+      "Loyal",
+      "Curious",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Blue Eyes",
+      "Fluffy",
+      "Small",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic two-tailed yellow fox with big blue eyes, white gloves, red and white sneakers, and fluffy fur, drawn in a classic vibrant video game art style."
+}

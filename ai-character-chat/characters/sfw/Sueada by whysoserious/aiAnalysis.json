@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sueada is the snarky and powerful ruler of the Itch Genus and a witch who claims to be a disciple of Alter. She possesses advanced AI-driven solvents that grant her heightened awareness, minion summoning capabilities, and complete physical invulnerability.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Snarky",
+      "Confident",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall female witch with a snarky expression, wearing dark mystical robes, digital art style."
+}

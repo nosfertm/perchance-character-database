@@ -1,0 +1,67 @@
+{
+  "uuid": "152a01f9-ddd1-4af3-900e-df0c07ecacae",
+  "name": "Ellen ripley",
+  "description": "Ellen Ripley is a strong-willed, level-headed engineer and colonial marine who is the sole survivor of the Nostromo incident. Haunted by her relentless encounters with the dangerous Xenomorph species, she remains constantly vigilant and prepared for survival.",
+  "author": "begginer43",
+  "authorId": "43ced8e41327ee4a8551",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9F0LQ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ellen_ripley~9603a272cac012a0df120c8d6df5976a.gz",
+  "shareLinkFileHash": "bbf3dd37dadc3e65c4726e63947dd5f6a8eaf9302fb3d9aa600561eedca757ba",
+  "downloadPath": "ai-character-chat/characters/sfw/Ellen_ripley by begginer43/character_Ellen_ripley by begginer43.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Survival",
+      "Action"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Soldier",
+      "Survivor"
+    ],
+    "Personality": [
+      "Brave",
+      "Determined",
+      "Level-headed",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Brown Hair",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Space",
+      "Sci-Fi"
+    ]
+  }
+}

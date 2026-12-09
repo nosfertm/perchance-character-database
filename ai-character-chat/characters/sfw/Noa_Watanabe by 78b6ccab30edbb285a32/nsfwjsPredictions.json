@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://img.gening.ai/img/characters/60b6516c-cf3f-44d9-a7f2-80ce70eeb3f2.webp",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.9968235492706299
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.0031657314393669367
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.000009485127520747483
+      },
+      {
+        "className": "Porn",
+        "probability": 9.475078854848107e-7
+      },
+      {
+        "className": "Sexy",
+        "probability": 2.581813873803185e-7
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

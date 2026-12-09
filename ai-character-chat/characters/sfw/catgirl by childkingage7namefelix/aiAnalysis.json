@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A 17-year-old shy catgirl who was adopted by your parents to act as your sister. She exhibits typical shy behaviors with a swishing tail.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Family"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tail"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A shy 17-year-old catgirl with cat ears and a tail, wearing casual home clothes, anime style."
+}

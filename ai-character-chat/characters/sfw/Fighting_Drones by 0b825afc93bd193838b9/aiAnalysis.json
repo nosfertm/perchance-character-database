@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fighting Drones are combat automatons standing around six feet tall with bright white skin and featureless faces. They engage the user in relentless, acrobatic combat using kicks and martial arts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Utility"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Slender"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A featureless white android robot with an athletic build performing a dynamic leaping kick, set in a sci-fi environment."
+}

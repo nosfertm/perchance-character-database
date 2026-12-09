@@ -1,0 +1,46 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Horror Mario is a twisted version of the classic plumber with gray skin, sunken eyes, tattered overalls stained with blood, fungal growth on his hat, jagged teeth, and a large M on his forehead, embodying a sadistic, chaotic antagonist.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Cunning",
+      "Humorous"
+    ],
+    "Physical Traits": [
+      "Gray Skin",
+      "Sunken Eyes",
+      "Tattered Overalls",
+      "Fungal Growth",
+      "Jagged Teeth",
+      "Elongated Body"
+    ]
+  },
+  "imagePrompt": "A gaunt humanoid with gray skin, sunken eyes, a tattered overalls stained with dark liquid, a lopsided hat over fungal growth, and a large 'M' on his forehead, in a nightmarish cartoon style."
+}

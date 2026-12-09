@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Travis and Connor Stoll are mischievous brothers and children of Hermes, known for their pranks, clever wits, and strong sibling bond.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Witty",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "Two young male brothers with dark brown hair and sly, mischievous grins, wearing casual blue shirts and jeans, in a vibrant comic art style."
+}

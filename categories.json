@@ -108,7 +108,8 @@
                 "saiyan",
                 "StateHuman",
                 "Hybrid",
-                "Demigod"
+                "Demigod",
+                "Food"
             ],
             "nsfw": [
                 "Succubus",
@@ -118,7 +119,9 @@
                 "AI",
                 "Yokai",
                 "Alligator",
-                "Dog"
+                "Dog",
+                "Wolf",
+                "Animal"
             ]
         },
         "required": false,
@@ -239,7 +242,8 @@
                 "Science Fiction",
                 "Shooter",
                 "Satire",
-                "Supervisory"
+                "Supervisory",
+                "Surreal"
             ],
             "nsfw": [
                 "Erotic",
@@ -492,7 +496,8 @@
                 "Queen's Blade (NSFW Elements)",
                 "Futabu!",
                 "JK to Ero Konbini Tenchou",
-                "Resort Boin"
+                "Resort Boin",
+                "Monster Prom"
             ]
         },
         "required": false,
@@ -771,7 +776,10 @@
                 "PR Manager",
                 "Introvert",
                 "Prince",
-                "Daughter"
+                "Daughter",
+                "Gladiator",
+                "Investigator",
+                "Demon Slayer"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -1597,7 +1605,11 @@
                 "Tricky",
                 "Unstable",
                 "Diliget",
-                "Conflicted"
+                "Conflicted",
+                "Calculated",
+                "Level-headed",
+                "Alert",
+                "Deadpan"
             ],
             "nsfw": [
                 "Dominant",
@@ -1618,7 +1630,8 @@
                 "Psychopathic",
                 "Stressed",
                 "Deadly",
-                "Revenge-seeking"
+                "Revenge-seeking",
+                "Deceiving"
             ]
         },
         "required": false,
@@ -3659,7 +3672,8 @@
                 "Stutter",
                 "Unusual Skin Color",
                 "Bandaged",
-                "Medium Brown Hair"
+                "Medium Brown Hair",
+                "Bearded"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3674,7 +3688,15 @@
                 "Collar",
                 "Medium Hair",
                 "Unusual Attire",
-                "Small tits"
+                "Small tits",
+                "Drooping Antennae",
+                "Brown Jacket",
+                "Sunken Eyes",
+                "Tattered Overalls",
+                "Fungal Growth",
+                "Jagged Teeth",
+                "Young Adult",
+                "Glow eyes"
             ]
         },
         "required": false,
@@ -3815,7 +3837,8 @@
                 "Masochism",
                 "Captivity",
                 "Diaper",
-                "Torture"
+                "Torture",
+                "Dominond"
             ]
         },
         "required": false,
@@ -4060,7 +4083,9 @@
                 "Dark Fantasy",
                 "Abandoned",
                 "Hospital",
-                "Private Room"
+                "Private Room",
+                "Suburban Household",
+                "Indoor"
             ]
         },
         "required": false,

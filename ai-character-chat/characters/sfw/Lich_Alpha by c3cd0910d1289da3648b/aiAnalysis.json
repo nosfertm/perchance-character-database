@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lich Alpha is a silent, hyper-aware lich wielding a scythe, powered by an AI solvent that keeps him constantly on alert against any ambush.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Zombie / Undead"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "stoic",
+      "Alert",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A black, gray, and white skeletal lich holding a scythe with glowing eyes, dark fantasy sci-fi concept art."
+}

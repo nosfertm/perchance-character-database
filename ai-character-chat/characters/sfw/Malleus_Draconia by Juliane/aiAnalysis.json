@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Malleus Draconia is a powerful fae prince and the third-year dorm leader of Diasomnia at Night Raven College. Despite his intimidating aura, immense magical power, and high social standing, he possesses a childlike innocence and struggles with a deep-rooted loneliness caused by his isolated upbringing in Briar Valley.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Leader",
+      "Student"
+    ],
+    "Personality": [
+      "Protective",
+      "Intelligent",
+      "Shy",
+      "Reserved",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin",
+      "Horns",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall young man with pale skin, long dark hair, large black horns, and piercing green eyes, wearing an asymmetrical black and lime-green uniform jacket in an anime art style."
+}

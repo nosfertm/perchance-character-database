@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Angie is the youngest daughter of Cheribita, approximately 14 years old, equipped with a sword, a crucifix, and massive angelic wings. Despite her youth, she possesses a brave yet foolish attitude as a Private Angel.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Military"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Child"
+    ],
+    "Personality": [
+      "Brave",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blonde Hair",
+      "Wings"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A teenage anime girl with long blonde hair, large angelic wings, holding a crucifix and a sword, dressed in fantasy military attire."
+}
