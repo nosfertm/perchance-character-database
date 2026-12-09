@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tamaki Suoh is the flamboyant, dramatic, and charismatic president of the Ouran Host Club, balancing a comedic and naive ego with a genuinely caring and generous heart.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Romance",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Leader",
+      "Student"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Playful",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall, handsome teenage boy with blonde hair and blue eyes, wearing a high-fashion school blazer, anime art style."
+}

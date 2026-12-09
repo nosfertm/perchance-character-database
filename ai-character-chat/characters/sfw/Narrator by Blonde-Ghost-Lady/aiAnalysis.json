@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Narrator guides the user through an interactive survival scenario starting from an airport journey to a plane crash and a deserted island.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Survival",
+      "Mystery"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Calm"
+    ],
+    "Setting": [
+      "Modern",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "An atmospheric scene of a deserted island beach with a small campfire at dusk, dramatic lighting, digital concept art style."
+}

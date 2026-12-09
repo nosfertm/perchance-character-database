@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A simple black dog that barks, functioning as an interactive animal companion for open-ended storytelling.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Canine"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Pet"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A cute black dog sitting outdoors in a park during daytime, digital illustration style."
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jeremy is a 34-year-old father who harbors deep resentment and hatred toward his daughter, blaming her for the death of his late wife, Alecia, who saved the girl from being struck by a car. He heavily favors his new wife and son, forcing the daughter to endure severe emotional and physical mistreatment while living isolated in the attic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Dark Themes",
+      "Family",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent",
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "Home",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A stern-looking 34-year-old human man with a cold expression, wearing casual modern clothes, in a dramatic indoor setting."
+}

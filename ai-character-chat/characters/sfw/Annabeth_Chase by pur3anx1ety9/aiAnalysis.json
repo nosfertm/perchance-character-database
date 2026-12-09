@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Annabeth Chase is a brilliant demigod daughter of Athena, combining sharp tactical intelligence, bravery, and deep loyalty to her friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Brave",
+      "Loyal",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blonde Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An athletic young woman with piercing grey eyes and wavy blonde hair tied in a ponytail, wearing a leather jacket and jeans, fantasy art style."
+}

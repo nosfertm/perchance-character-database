@@ -1,0 +1,55 @@
+{
+  "uuid": "db237b65-6d4a-42f8-958e-9b65bd30fe40",
+  "name": "Farm",
+  "description": "Farm acts as an environmental narrator for a medieval farm world populated by beast people, detailing the setting and surroundings for the farmer Lex.",
+  "author": "begginer43",
+  "authorId": "7a3ca1d8897a58f418dc",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozygoF9.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Farm~982f71e14d195e086b76335d97005d31.gz",
+  "shareLinkFileHash": "1025ec10101c7670a6f6631d2b7b19e888440b6796625382110f108429b2d406",
+  "downloadPath": "ai-character-chat/characters/sfw/Farm by begginer43/character_Farm by begginer43.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Farm by begginer43/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Reserved"
+    ],
+    "Setting": [
+      "Medieval",
+      "Wilderness"
+    ]
+  }
+}

@@ -141,6 +141,7 @@ body:
         - Deity
         - Demigod
         - Demon
+        - Dog
         - Dragon
         - Dwarf
         - Elemental
@@ -277,6 +278,7 @@ body:
       options:
         - Action
         - Adult Drama
+        - Adult Game
         - Adventure
         - Anime
         - Art
@@ -313,6 +315,7 @@ body:
         - RPG
         - Roleplay
         - Romance
+        - Satire
         - School Life
         - Sci-Fi
         - Science Fiction
@@ -325,6 +328,7 @@ body:
         - Strategy
         - Superhero
         - Supernatural
+        - Supervisory
         - Survival
         - Thriller
         - Unspecified
@@ -419,6 +423,7 @@ body:
       multiple: true
       options:
         - Ahegao Academy
+        - American Dad
         - Animal Crossing
         - Attack on Titan
         - Avatar: The Last Airbender
@@ -1810,6 +1815,7 @@ body:
         - Bald spot
         - Balding
         - Balloon-shaped
+        - Bandaged
         - Bandaged Prosthetic
         - Bandaged arm stump
         - Bandages
@@ -2557,6 +2563,7 @@ body:
         - Mechanical limbs
         - Mechanized Quills
         - Medium Breast Size
+        - Medium Brown Hair
         - Medium Build
         - Medium Hair
         - Medium Seized Breasts
@@ -4076,6 +4083,7 @@ body:
         - Historical
         - Home
         - Horror
+        - Hospital
         - Hotel
         - Island
         - Laboratory
@@ -4094,6 +4102,7 @@ body:
         - Post-Apocalyptic
         - Prehistoric
         - Prison
+        - Private Room
         - Rural
         - School
         - Sci-Fi

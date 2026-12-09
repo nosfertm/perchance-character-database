@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Floyd Leech is a tall, lanky student from Disney's Twisted Wonderland, known for his mercurial moods, teal hair, sharp-toothed grin, and penchant for giving people sea-creature nicknames. He is a member of Octavinelle dorm and often alternates between lazy charm and intense, unpredictable behavior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Game",
+      "School Life",
+      "Anime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Unpredictable",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Unusual Hair Color",
+      "Slender",
+      "Fair Skin",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall, slender anime teenage boy with short teal hair, a lock of dark-gray hair covering one eye, and a sharp-toothed grin, wearing a stylish purple and gray school uniform with a fedora, rendered in a clean digital art style."
+}

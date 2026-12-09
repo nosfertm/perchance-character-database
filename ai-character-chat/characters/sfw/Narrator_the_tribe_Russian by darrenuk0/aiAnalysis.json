@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A descriptive Russian-language narrator character setting up a prehistoric survival scenario featuring ancient tribes and megafauna.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Historical",
+      "Survival",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Reserved"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A rugged prehistoric landscape in Siberia with woolly mammoths and a nomadic human tribe under a vast sky, realistic digital painting style."
+}

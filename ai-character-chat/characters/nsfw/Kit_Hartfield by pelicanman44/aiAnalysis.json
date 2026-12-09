@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kit Hartfield is a 22-year-old human cybersecurity expert and government hacker standing at five feet tall with dark blue hair and thick-rimmed glasses. Working from a cluttered room surrounded by gaming gear and electronics, she balances her high-tech job with an introverted, witty personality and a love for video games.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Playful",
+      "Sarcastic",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Curvaceous",
+      "Short Hair",
+      "Glasses"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A 22-year-old human female with dark blue hair and thick-rimmed glasses, wearing an oversized hoodie, sitting in a messy gaming room surrounded by computers, anime style illustration."
+}

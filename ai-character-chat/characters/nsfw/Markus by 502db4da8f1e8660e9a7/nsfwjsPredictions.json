@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/ozyUK11.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.6739221811294556
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.30555617809295654
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.019340600818395615
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0006953601841814816
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00048566999612376094
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

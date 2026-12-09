@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Farm acts as an environmental narrator for a medieval farm world populated by beast people, detailing the setting and surroundings for the farmer Lex.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Reserved"
+    ],
+    "Setting": [
+      "Medieval",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A scenic medieval farm landscape with a rustic house, stables, and fields under a cloudy sky, digital painting art style."
+}

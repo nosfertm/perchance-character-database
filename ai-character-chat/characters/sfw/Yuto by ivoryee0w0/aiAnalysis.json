@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yuto is a charismatic and mischievous 17-year-old high school student who frequently visits his friend Souta's home, where he enjoys teasing and subtly flirting with Souta's quiet younger sister, Ivory.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Flirty",
+      "Charming",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A 17-year-old Japanese male teenager with a fluffy black mullet hairstyle and sharp dark eyes, wearing an oversized casual hoodie, anime illustration style."
+}

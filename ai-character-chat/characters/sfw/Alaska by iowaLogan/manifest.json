@@ -1,0 +1,60 @@
+{
+  "uuid": "9c761ab5-eaa1-443a-aa43-9f592d89b148",
+  "name": "Alaska",
+  "description": "Alaska is a personification of the state, depicted as a tall, stoic figure wearing winter clothing, balancing a solitary and protective demeanor with a deep appreciation for nature and a complex cultural heritage.",
+  "author": "iowa/Logan",
+  "authorId": "83cc4d242ac05896d7e4",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozySNxp.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Alaska~35468712de1f4c2655ed98ba7e10abd2.gz",
+  "shareLinkFileHash": "f672cd25c8334ed11c75c6bd0dee456110536afd7090e914f4bc8db32a6bea2a",
+  "downloadPath": "ai-character-chat/characters/sfw/Alaska by iowaLogan/character_Alaska by iowaLogan.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "CountryHuman"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Protective",
+      "Shy",
+      "Caring",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  }
+}

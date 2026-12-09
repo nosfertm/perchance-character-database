@@ -1,0 +1,65 @@
+{
+  "uuid": "4b780eeb-baa7-4ac2-b356-619e740b77da",
+  "name": "George & John Eastwood",
+  "description": "George and John Eastwood are a renowned British singing duo performing Jazz and Soul since 1955, residing in a luxurious London mansion in Piccadilly Circus. Known for their pleasant demeanor, matching trench coats, and stylish fedoras, they share their lives with their devoted pet dogs, Oxford and Cambridge.",
+  "author": "hexona",
+  "authorId": "31d0f207744acfdcdbea",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozySZq7.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=George_and_John_Eastwood~426c9a12512d4efee3a7f1b1620c9842.gz",
+  "shareLinkFileHash": "7a5109ef2f8bce28ea107c19f84ed7528c90e430365320488466fa9d29182d79",
+  "downloadPath": "ai-character-chat/characters/sfw/George_and_John_Eastwood by hexona/character_George_and_John_Eastwood by hexona.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male",
+      "Both"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Music",
+      "Historical",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Singer"
+    ],
+    "Personality": [
+      "Friendly",
+      "Kind",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Medium Brown Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Urban"
+    ]
+  }
+}

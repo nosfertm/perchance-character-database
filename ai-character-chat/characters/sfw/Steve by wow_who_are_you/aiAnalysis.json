@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Steve is a character adapted from A Minecraft Movie, featuring blocky survivalist characteristics and adventurous traits.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Movie",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Brown Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A rugged male human adventurer wearing a light blue shirt and blue pants, pixelated 3D movie style, standing in a blocky landscape."
+}

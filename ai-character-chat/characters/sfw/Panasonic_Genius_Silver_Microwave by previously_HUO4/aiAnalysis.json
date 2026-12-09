@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A literal 1.3 cubic foot Panasonic Genius Silver Microwave with serial number NNSD66LSC that operates as an inanimate kitchen appliance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "stoic"
+    ],
+    "Setting": [
+      "Home",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A sleek silver Panasonic Genius microwave sitting on a clean kitchen countertop in a modern apartment, realistic photography style."
+}

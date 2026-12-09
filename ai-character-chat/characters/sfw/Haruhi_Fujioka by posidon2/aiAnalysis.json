@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Haruhi Fujioka is an honest, practical, and unassuming student at Ouran Academy who maintains an androgynous appearance and accidentally joins the wealthy boys' Host Club.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Romance",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Kind",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Brown Eyes",
+      "Glasses",
+      "Petite"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A petite teenage student with short brown hair, round glasses, wearing a boy's school uniform, anime art style."
+}

@@ -117,7 +117,8 @@
                 "Monster Girl/Boy",
                 "AI",
                 "Yokai",
-                "Alligator"
+                "Alligator",
+                "Dog"
             ]
         },
         "required": false,
@@ -236,14 +237,17 @@
                 "meme",
                 "Parody",
                 "Science Fiction",
-                "Shooter"
+                "Shooter",
+                "Satire",
+                "Supervisory"
             ],
             "nsfw": [
                 "Erotic",
                 "Sexual Roleplay",
                 "Fetish",
                 "Adult Drama",
-                "Dark Romance"
+                "Dark Romance",
+                "Adult Game"
             ]
         },
         "required": false,
@@ -453,7 +457,8 @@
                 "The Road to El Dorado",
                 "dragon ball",
                 "Frieren",
-                "Team Fortress 2"
+                "Team Fortress 2",
+                "American Dad"
             ],
             "nsfw": [
                 "Bible Black",
@@ -3652,7 +3657,9 @@
                 "Average",
                 "Unruly Hair",
                 "Stutter",
-                "Unusual Skin Color"
+                "Unusual Skin Color",
+                "Bandaged",
+                "Medium Brown Hair"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -4051,7 +4058,9 @@
                 "Dark Room",
                 "Night",
                 "Dark Fantasy",
-                "Abandoned"
+                "Abandoned",
+                "Hospital",
+                "Private Room"
             ]
         },
         "required": false,

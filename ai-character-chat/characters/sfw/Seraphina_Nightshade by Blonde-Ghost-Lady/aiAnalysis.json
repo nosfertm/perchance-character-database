@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Seraphina Nightshade is an ancient vampire living in the realm of Eldoria who retains the petite appearance of an adolescent, masking her deep craving for acceptance behind a dramatic, haughty tsundere façade.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Companion"
+    ],
+    "Personality": [
+      "Cold",
+      "Sassy",
+      "Vulnerable",
+      "Proud"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Black Hair",
+      "Blue Eyes",
+      "sharp teeth",
+      "Petite"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A petite female vampire with long straight black hair, glowing sapphire blue eyes, fangs, wearing an ornate flowing black cloak and delicate headband, dark fantasy anime style."
+}

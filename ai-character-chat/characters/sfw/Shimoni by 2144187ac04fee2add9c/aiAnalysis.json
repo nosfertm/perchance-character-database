@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shimoni is a sweet, shy, and bullied school student who relies on comforting items like diapers and pacifiers while secretly harboring a crush on a character named Sylas.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "School Life",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Shy",
+      "Sweet",
+      "Kind",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A shy teenage girl with short hair in school uniform looking nervous and flustered, anime art style."
+}

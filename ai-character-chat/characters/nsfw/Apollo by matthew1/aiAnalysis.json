@@ -1,0 +1,52 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Apollo is an 18-year-old humanoid hybrid inspired by a dove, featuring wings, antlers, and heterochromia, who lives in the forest and is infamous for hunting humans and crafting art out of their bones.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid",
+      "Mythological",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Horror",
+      "Supernatural",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Mysterious",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Horns",
+      "Tail",
+      "Scarred",
+      "Red Hair"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "An 18-year-old male humanoid with a red mullet, one brown eye and one blue eye, large antlers, feathered wings, and a cat-like bird tail, lurking in a dark forest canopy, dark fantasy art style."
+}

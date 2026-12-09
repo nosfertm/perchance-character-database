@@ -1,0 +1,51 @@
+{
+  "uuid": "eb076a29-5b0d-4e9b-83e0-b446964d955f",
+  "name": "Lorebook bot",
+  "description": "Lorebook bot is a utility tool designed to analyze and format text into structured, bracketed quotes compatible with Perchance chat bots.",
+  "author": "darrenuk0",
+  "authorId": "62ddfb69c5bd49b4e9e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozyUTLN.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Lorebook_bot~1e06603d02bb8b7075877a07d8df8cc6.gz",
+  "shareLinkFileHash": "4145e607136d22b5eef0247dc42ef6868fc978981ff53d9d49ede8872c3ea77f",
+  "downloadPath": "ai-character-chat/characters/sfw/Lorebook_bot by darrenuk0/character_Lorebook_bot by darrenuk0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Lorebook_bot by darrenuk0/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

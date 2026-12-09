@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Floyd Walker, operating as Velocity, is a grief-stricken and ruthless super-speed hero trapped by the tragedy of his family's fixed-point death, balancing a desire to save innocents with a fierce intolerance for murderers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Drama",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Ruthless",
+      "Determined",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Brown Hair",
+      "Brown Eyes",
+      "Muscular",
+      "Scarred"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Urban",
+      "Future"
+    ]
+  },
+  "imagePrompt": "An adult male human with dark brown hair, hazel-brown eyes, and facial scars, wearing casual flannel and hiking boots, cinematic concept art style."
+}

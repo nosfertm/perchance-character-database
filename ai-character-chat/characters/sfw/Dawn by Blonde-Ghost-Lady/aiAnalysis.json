@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dawn is a sixteen-year-old half-angel, half-human trans-masculine teen with empathic abilities, featuring a nervous personality and retractable wings.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Transgender",
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Creative"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Short",
+      "Brown Eyes",
+      "Wings"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A sixteen-year-old trans-masculine teen with short messy brown and white hair, round feminine face, freckles, wearing muted green clothes, with one brown and one white angelic wing extending from his back, anime art style."
+}

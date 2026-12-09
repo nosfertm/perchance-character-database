@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/ozySizl.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.9997743964195251
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.00020842232333961874
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.00001694261845841538
+      },
+      {
+        "className": "Sexy",
+        "probability": 1.9768221193317004e-7
+      },
+      {
+        "className": "Porn",
+        "probability": 4.9493660725374866e-8
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

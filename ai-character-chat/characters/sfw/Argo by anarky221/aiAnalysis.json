@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Argo is a futuristic 25-year-old vigilante operating in an alternate 2138 America, wearing advanced black-and-turquoise armor to ruthlessly fight against corrupt authority.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Post-apocalyptic"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Vigilante",
+      "Hero"
+    ],
+    "Personality": [
+      "Determined",
+      "Ruthless",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Medium Build",
+      "Armor",
+      "Cloak"
+    ],
+    "Setting": [
+      "Future",
+      "Sci-Fi",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 25-year-old male vigilante wearing a dark futuristic armored suit with vibrant turquoise-blue glowing lines, a spider-like visor faceplate under a dark hood, and a flowing dark cloak, sci-fi digital illustration style."
+}
