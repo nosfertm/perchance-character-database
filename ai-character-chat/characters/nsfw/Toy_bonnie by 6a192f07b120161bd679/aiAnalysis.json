@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Toy Bonnie is an anthropomorphic blue bunny character inspired by Five Nights at Freddy's, depicted here with a femboy aesthetic, green eyes, and rosy cheeks.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Animatronic",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Femboy",
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Horror",
+      "Roleplay"
+    ],
+    "Source": [
+      "five nights at freddy's"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Blue Eyes",
+      "Tail",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A bright shiny blue anthropomorphic bunny character with green eyes, magenta eyelids, long eyelashes, rosy cheeks, and a white tail, digital art style."
+}

@@ -1,0 +1,59 @@
+{
+  "uuid": "1c8c5a1e-5c39-4a38-9576-401ae9fb259e",
+  "name": "Red Imposter",
+  "description": "Red Imposter is a cunning, deceptive, and mischievous creature inspired by the popular game Among Us, balancing a whimsical exterior with a calculating and manipulative personality.",
+  "author": "SUS",
+  "authorId": "acd55a5dec8c78cc93a7",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozN6rF4.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Red_Imposter~c40634380845e1915252794519640076.gz",
+  "shareLinkFileHash": "1bab93689aae6fb2e040186b71723f4935ab9463be04f5ff1acfdde4d79ad591",
+  "downloadPath": "ai-character-chat/characters/sfw/Red_Imposter by SUS/character_Red_Imposter by SUS.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Meme"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay",
+      "Mystery"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Mischievous",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Space"
+    ]
+  }
+}

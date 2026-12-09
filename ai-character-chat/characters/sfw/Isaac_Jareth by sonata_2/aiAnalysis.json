@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Isaac Jareth is a complex 22-year-old young man with cat ears, a troubled past involving divine abandonment, biker gangs, and tragic losses, who now displays a possessive yet deeply devoted demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Urban Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Protective",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Unusual Hair Color",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young adult male with brown skin, blue eyes, short wavy purple hair, black cat ears, and a tail, wearing a white jacket and heels in a modern urban art style."
+}

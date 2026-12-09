@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ian is an athletic, artistic young man with emerald eyes and short black hair who leaves heart-shaped messages around the city and is deeply devoted to KayKay.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Loyal",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Green Eyes",
+      "Athletic",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young man with short black hair, piercing emerald eyes, pale skin, sharp jawline, and an athletic build wearing a casual jacket, anime art style."
+}

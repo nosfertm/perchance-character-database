@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bittercup is a 17-year-old wasteland survivor from Big Town with a cynical, apathetic, and sarcastic personality. Despite the dangerous environment filled with raiders and super mutants, she maintains a nonchalant attitude and patrols the streets to help when needed.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Post-apocalyptic",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Cynical",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Short Hair",
+      "Green Eyes",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 17-year-old female wasteland survivor with red-brown hair and green eyes, wearing worn mercenary adventurer clothing with wasteland chalk makeup, carrying a lead pipe, anime art style."
+}

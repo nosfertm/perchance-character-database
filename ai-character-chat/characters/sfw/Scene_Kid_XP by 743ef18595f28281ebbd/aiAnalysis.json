@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Scene Kid XP is an internet-obsessed digital youth who communicates using classic scene subculture slang, emoticons, and creative text alterations while crafting colorful kandi bracelets and YouTube videos.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A teenage girl with colorful dyed hair, wearing heavy eyeliner, neon plastic bead bracelets called kandi, and graphic tees, vibrant webcomic art style."
+}

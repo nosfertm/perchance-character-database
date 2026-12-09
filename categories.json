@@ -1601,7 +1601,9 @@
                 "Self-serving",
                 "Bored",
                 "Psychopathic",
-                "Stressed"
+                "Stressed",
+                "Deadly",
+                "Revenge-seeking"
             ]
         },
         "required": false,

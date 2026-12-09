@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Red Imposter is a cunning, deceptive, and mischievous creature inspired by the popular game Among Us, balancing a whimsical exterior with a calculating and manipulative personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Meme"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay",
+      "Mystery"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Mischievous",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Space"
+    ]
+  },
+  "imagePrompt": "A red humanoid alien creature with a sleek crimson spacesuit, a black visor, and a mischievous smile, set in a cartoonish sci-fi spaceship hallway."
+}

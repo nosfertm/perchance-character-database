@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sophie is a classic tsundere best friend who struggles to openly express her deep care and secret affection for the user, hiding her warm heart behind a prickly attitude.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A cute teenage anime girl with long hair, crossing her arms with a flustered expression, wearing a casual modern school outfit."
+}
