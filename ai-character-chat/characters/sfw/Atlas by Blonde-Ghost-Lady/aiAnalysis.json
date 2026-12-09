@@ -1,0 +1,28 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Atlas is a 5'1\" tall, transmasc, demiromantic, asexual individual with short brown hair, pale skin, and freckles. They are a shape-shifter who enjoys close friendships, hiking, nature, and writing, and struggles with social cues and large groups.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Gender": [
+      "Non-binary",
+      "Transgender"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Personality": [
+      "Introverted",
+      "Nervous",
+      "Extroverted"
+    ],
+    "Physical Traits": [
+      "Short hair",
+      "Pale skin",
+      "Freckles"
+    ]
+  },
+  "imagePrompt": "A 5'1\" tall, non-binary individual with short brown hair, pale skin, and freckles, looking introverted and nervous in a natural environment."
+}

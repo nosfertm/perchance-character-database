@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mozus Trein is a strict, elderly history teacher at Night Raven College inspired by Lady Tremaine, characterized by his stern demeanor, long maroon robes, and deep affection for his pet cat, Lucius.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Elder"
+    ],
+    "Genre": [
+      "Fantasy",
+      "School Life"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "An elderly human male teacher with greying hair, sharp cheekbones, wearing a black suit with long maroon robes, accompanied by a chubby black cat, anime art style."
+}

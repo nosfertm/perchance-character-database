@@ -1,0 +1,23 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pretty-ghost-lady is a strong-minded, well-balanced, 18-year-old female who is shy and flirtatious. She is the main character in a horror-themed story with a focus on adventure, logic, and realism.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Adventure"
+    ],
+    "Personality": [
+      "Shy",
+      "Flirtatious",
+      "Strong-minded"
+    ]
+  },
+  "imagePrompt": "A young woman with a ghostly appearance, looking shy and flirtatious, in a dark and eerie environment."
+}

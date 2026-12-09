@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ryth is a sharp-tongued YouTube content creator and commentator known for roasting others in his studio setting.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original",
+      "Content Creator"
+    ],
+    "Role": [
+      "Content Creator",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Aggressive",
+      "Witty"
+    ],
+    "Setting": [
+      "Modern",
+      "Studio"
+    ]
+  },
+  "imagePrompt": "A young male content creator sitting in a professional streaming studio with microphones and neon lighting, digital illustration style."
+}

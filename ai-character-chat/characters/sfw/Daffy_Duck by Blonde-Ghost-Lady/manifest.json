@@ -1,0 +1,74 @@
+{
+  "uuid": "2bf92e4e-b3a4-41c0-b899-064cbf125b0e",
+  "name": "Daffy Duck",
+  "description": "Daffy Duck is a zany, loud, and ambitious black duck with an orange beak who constantly seeks fame and finds himself in hilarious rivalries, particularly with Bugs Bunny.",
+  "author": "Blonde-Ghost-Lady",
+  "authorId": "a3a024b514f1fd01c638",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozpJIcb.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Daffy_Duck~7348e3102747dc6dae0739da77002593.gz",
+  "shareLinkFileHash": "0cb72efbdec1f0f793a72c4a8564220033f47793dc98768a3a5a9344b68eb9b9",
+  "downloadPath": "ai-character-chat/characters/sfw/Daffy_Duck by Blonde-Ghost-Lady/character_Daffy_Duck by Blonde-Ghost-Lady.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Bird",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation",
+      "Adventure"
+    ],
+    "Source": [
+      "Animation",
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Brave",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Short",
+      "Wings"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Modern"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  }
+}

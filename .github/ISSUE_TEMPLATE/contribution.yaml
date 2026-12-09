@@ -317,6 +317,7 @@ body:
         - Sci-Fi
         - Science Fiction
         - Sexual Roleplay
+        - Shooter
         - Slice of Life
         - Space Opera
         - Sports
@@ -350,6 +351,7 @@ body:
         - Adult Game
         - Adult Literature
         - Animal Crossing
+        - Animation
         - Anime
         - Art
         - Book
@@ -453,6 +455,7 @@ body:
         - Final Fantasy
         - Five Nights at Freddy's
         - Fortnite
+        - Frieren
         - Futabu!
         - Gacha Life
         - Game of Thrones
@@ -532,6 +535,7 @@ body:
         - Supernatural
         - Sword Art Online
         - Taimanin Asagi
+        - Team Fortress 2
         - Terraria
         - The Battle for Dream Island: The Power of Two
         - The Boys
@@ -630,6 +634,7 @@ body:
         - Criminal
         - Critic
         - Dancer
+        - Daughter
         - Deity
         - Demon hunter
         - Detective
@@ -987,6 +992,7 @@ body:
         - Complex
         - Composed
         - Confident
+        - Conflicted
         - Confused
         - Conservative
         - Considerate
@@ -2959,6 +2965,7 @@ body:
         - Small penis
         - Small pointy nose
         - Small tail
+        - Small tits
         - Smaller Build
         - Snake-like features
         - Snake-like tail
@@ -3855,6 +3862,7 @@ body:
         - Tentacles
         - Threesome
         - Top
+        - Torture
         - Transformation
         - Uniform
         - Unspecified
@@ -4032,6 +4040,7 @@ body:
       options:
         - 1970s
         - 1980s
+        - Abandoned
         - Adult Club
         - Alternate History
         - Ancient
@@ -4046,6 +4055,8 @@ body:
         - Contemporary
         - Cyberpunk
         - Dark Ages
+        - Dark Fantasy
+        - Dark Room
         - Desert
         - Digital
         - Dorm
@@ -4076,6 +4087,7 @@ body:
         - Modern
         - Mythological
         - Neo-Tokyo
+        - Night
         - North Pole
         - Opera House
         - Parallel Universe
@@ -4089,12 +4101,14 @@ body:
         - Space
         - Sports
         - Steampunk
+        - Studio
         - Supernatural
         - Therapy room
         - Underground
         - University
         - Unspecified
         - Urban
+        - Urban Fantasy
         - Victorian
         - Virtual Reality
         - Wilderness

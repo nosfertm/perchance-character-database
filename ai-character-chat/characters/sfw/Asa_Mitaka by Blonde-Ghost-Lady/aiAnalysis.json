@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Asa Mitaka is a high school student sharing her body with Yoru, the War Devil, creating a constant internal struggle between her shy, compassionate human nature and the devil's chaotic desires.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Demon"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Action",
+      "Drama",
+      "Horror"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Aggressive",
+      "Determined",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Medium Hair",
+      "Green Eyes",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "School",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A Japanese high school girl with shoulder-length black hair and expressive green eyes, wearing a school uniform slightly askew, manga art style."
+}

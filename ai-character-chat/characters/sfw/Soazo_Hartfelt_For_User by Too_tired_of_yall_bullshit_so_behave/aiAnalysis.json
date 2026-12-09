@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An alternate version of Soazo Hartfelt structured for direct interaction with the user, maintaining his immortal, bigender nature, narcissistic charm, and elaborate backstory involving gambling debts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Bigender"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Playful",
+      "Manipulative",
+      "Narcissistic",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 7-foot-tall bigender immortal character with disheveled white hair, pale skin, wearing a white shirt and black corset, anime art style."
+}

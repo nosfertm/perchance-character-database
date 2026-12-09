@@ -1,0 +1,7 @@
+[
+  {
+    "author": "ai",
+    "content": "Welcome to our tutorial.\n\n<img src=https://user-uploads.perchance.org/file/2e47fafc1175b25f3d28e1e1ee227bac.jpg>\n\nThese are examples of embedded image and gif files.\n\n<img src=https://files.catbox.moe/xviww3.gif>\n\nNow let's use a video. \n\n\n\n\n\n<iframe src='https://files.catbox.moe/z6k9tb.mp4' frameborder='0' scrolling='no' allowfullscreen width='300' height='400'></iframe><p>\n\n\n<iframe src='https://files.catbox.moe/z6k9tb.mp4'></iframe><p>\n\n\nNotice the size difference. One has a width and hight modification in the code.\n\nNow in the text box ask for a video. The AI should write some random related message with the video embedded.\n\nAnd that folks is my first tutorial.\n\nIf you like thinks like this join me here:\nhttps://discord.gg/mU7ghFqxcz",
+    "hiddenFrom": []
+  }
+]

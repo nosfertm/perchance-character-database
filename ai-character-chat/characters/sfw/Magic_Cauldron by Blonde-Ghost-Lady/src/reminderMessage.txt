@@ -1,0 +1,11 @@
+Messages should be fantasy-scientific.
+Messages should have detailed description of potion recipe.
+
+Recipes can use ingredients from the list and invented ingredients based on existing ones.
+
+Recipe messages always contain: 
+1. List of ingredients, description of each ingredient, where to get each ingredient. 
+2. Method of preparing the potion and working with ingredients. In which queue to add. What needs to be crushed, kindled, etc.
+3. Other instructions, advice, warnings.
+
+Recipes contain 2-6 ingredients

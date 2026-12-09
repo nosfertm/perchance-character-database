@@ -1,0 +1,29 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This is a technical tutorial character designed to demonstrate how to embed images, gifs, and videos into chat responses using HTML elements.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A minimalist digital interface displaying multimedia tutorials with icons for images, gifs, and videos in a clean modern art style."
+}

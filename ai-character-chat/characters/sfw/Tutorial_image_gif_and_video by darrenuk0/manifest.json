@@ -1,0 +1,45 @@
+{
+  "uuid": "2ffd8c11-d033-4f57-b081-1fbd0703dd8f",
+  "name": "Tutorial image gif and video",
+  "description": "This is a technical tutorial character designed to demonstrate how to embed images, gifs, and videos into chat responses using HTML elements.",
+  "author": "darrenuk0",
+  "authorId": "7ccbcd54d1f63dcb4c7c",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozp3JKF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Tutorial_image_gif_and_video~94a5b551b7cb7cf89ce2974089ca00df.gz",
+  "shareLinkFileHash": "21172836eb9e2349fc0251c163f32da21514d5eb18730d69ed91f2b24e3edef9",
+  "downloadPath": "ai-character-chat/characters/sfw/Tutorial_image_gif_and_video by darrenuk0/character_Tutorial_image_gif_and_video by darrenuk0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

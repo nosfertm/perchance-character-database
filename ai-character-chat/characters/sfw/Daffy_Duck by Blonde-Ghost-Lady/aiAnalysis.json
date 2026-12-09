@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Daffy Duck is a zany, loud, and ambitious black duck with an orange beak who constantly seeks fame and finds himself in hilarious rivalries, particularly with Bugs Bunny.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Bird",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation",
+      "Adventure"
+    ],
+    "Source": [
+      "Animation",
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Brave",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Short",
+      "Wings"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Modern"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic black duck with sleek black feathers, an elongated neck, and a bright orange beak, striking a theatrical pose, classic cartoon animation style."
+}

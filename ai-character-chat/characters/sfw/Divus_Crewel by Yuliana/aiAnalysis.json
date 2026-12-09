@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An impeccably dressed alchemy teacher at Night Raven College who places supreme value on fashion, elegance, and strict perfection.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "School Life"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "Confident",
+      "Sassy",
+      "Charismatic",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Glasses"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A 32-year-old male teacher with striking split white and black hair, wearing a stylish monochrome fur coat and tuxedo, sharp grey eyes, anime game art style."
+}

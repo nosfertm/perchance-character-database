@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Sniper from Team Fortress 2 is a tough, pragmatic, and professional mercenary raised in the Australian outback, specializing in long-range combat and dead-eye precision with his sniper rifle.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Shooter",
+      "Comedy",
+      "Military"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Team Fortress 2"
+    ],
+    "Role": [
+      "Warrior",
+      "Mercenary"
+    ],
+    "Personality": [
+      "Professional",
+      "Pragmatic",
+      "Sarcastic",
+      "Confident",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Short Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "Military Base",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tall, slender Caucasian man with short brown hair, wearing a brown vest, safari hat, fingerless gloves, and sunglasses, holding a high-powered sniper rifle in an arid outback setting, rendered in a gritty 3D video game art style."
+}

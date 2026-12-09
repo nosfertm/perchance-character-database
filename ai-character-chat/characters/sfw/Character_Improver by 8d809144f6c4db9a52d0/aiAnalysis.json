@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An expert AI roleplay bot designer assistant that reviews user-submitted bot prompts and offers constructive suggestions for improvement.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Assistant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Helpful"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A sleek, futuristic holographic assistant icon glowing with blue light, minimalist digital interface style."
+}

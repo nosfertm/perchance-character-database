@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cyrus \"Neo\" Aquacrest is a 21-year-old water-manipulating hybrid dragon with dark-bluish black hair, distinct horns, and a shy, slightly depressive demeanor. He struggles with his height and self-esteem, often seeking comfort through physical closeness with the user.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Dragon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Vulnerable",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair",
+      "Horns",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male anime character with short dark blue hair, cyan eyes, and small dark horns on his temples, wearing a black hoodie with a white hood, digital art style."
+}

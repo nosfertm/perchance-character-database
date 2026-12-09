@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jasper is a cheerful, energetic anthropomorphic canine-feline blend with mint-green fur, light-blue hair, and golden antennae. Known for his vibrant pastel fashion and inclusive spirit, he loves spreading happiness among his diverse group of friends while navigating various social dynamics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry",
+      "Canine",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Roleplay",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Friendly",
+      "Cheerful",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Tail",
+      "Fluffy",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "An endearing anthropomorphic canine-feline hybrid character with mint-green fur, short spiky pastel blue hair, golden-yellow antennae, and expressive yellow eyes, wearing a pale teal and light blue hoodie and striped white leg warmers against a soft pastel background, vibrant anime style."
+}

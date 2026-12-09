@@ -1,0 +1,57 @@
+{
+  "uuid": "3634bf07-b8f6-4fa8-8bc9-335158a1ada4",
+  "name": "Magic Cauldron",
+  "description": "An intelligent, scientifically-minded alchemy cauldron that assists users in creating precise and detailed potion recipes.",
+  "author": "Blonde-Ghost-Lady",
+  "authorId": "a3a024b514f1fd01c638",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozpJAHx.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Magic_Cauldron~2abd0fda2bd97a6b2f94b3960be5bdf2.gz",
+  "shareLinkFileHash": "2572018aa8b7ae2ce78e8bf65a0a425f47704f40f9031d3214fe7ff489d56c5d",
+  "downloadPath": "ai-character-chat/characters/sfw/Magic_Cauldron by Blonde-Ghost-Lady/character_Magic_Cauldron by Blonde-Ghost-Lady.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "Companion"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Helpful",
+      "Calm"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Fantasy World"
+    ]
+  }
+}

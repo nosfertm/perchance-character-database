@@ -235,7 +235,8 @@
                 "alternate history",
                 "meme",
                 "Parody",
-                "Science Fiction"
+                "Science Fiction",
+                "Shooter"
             ],
             "nsfw": [
                 "Erotic",
@@ -306,7 +307,8 @@
                 "Animal Crossing",
                 "my little pony: friendship is magic",
                 "religious text",
-                "avatar: the last airbender"
+                "avatar: the last airbender",
+                "Animation"
             ],
             "nsfw": [
                 "Hentai",
@@ -449,7 +451,9 @@
                 "Yo-kai Watch",
                 "Spooky's Jump Scare Mansion",
                 "The Road to El Dorado",
-                "dragon ball"
+                "dragon ball",
+                "Frieren",
+                "Team Fortress 2"
             ],
             "nsfw": [
                 "Bible Black",
@@ -761,7 +765,8 @@
                 "Corporate worker",
                 "PR Manager",
                 "Introvert",
-                "Prince"
+                "Prince",
+                "Daughter"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -1586,7 +1591,8 @@
                 "simple-hearted",
                 "Tricky",
                 "Unstable",
-                "Diliget"
+                "Diliget",
+                "Conflicted"
             ],
             "nsfw": [
                 "Dominant",
@@ -3660,7 +3666,8 @@
                 "Medium Build",
                 "Collar",
                 "Medium Hair",
-                "Unusual Attire"
+                "Unusual Attire",
+                "Small tits"
             ]
         },
         "required": false,
@@ -3800,7 +3807,8 @@
                 "Sadism",
                 "Masochism",
                 "Captivity",
-                "Diaper"
+                "Diaper",
+                "Torture"
             ]
         },
         "required": false,
@@ -4026,7 +4034,9 @@
                 "Sports",
                 "Artistic",
                 "Gothic",
-                "Mythological"
+                "Mythological",
+                "Urban Fantasy",
+                "Studio"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4037,7 +4047,11 @@
                 "Therapy room",
                 "High Society",
                 "Elite",
-                "Horror"
+                "Horror",
+                "Dark Room",
+                "Night",
+                "Dark Fantasy",
+                "Abandoned"
             ]
         },
         "required": false,

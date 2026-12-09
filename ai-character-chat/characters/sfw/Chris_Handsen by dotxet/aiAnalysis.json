@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chris Handsen is an authoritative, composed investigative television journalist modeled after classic undercover sting hosts. Defined by his calm demeanor, sharp suits, and trademark piercing interrogations, he methodically confronts wrongdoers with an unyielding dedication to exposing criminal behavior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "Source": [
+      "TV Show",
+      "Real life"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "stoic",
+      "Confident",
+      "calm",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "Realistic digital painting of a middle-aged male journalist with combed-back silver hair and blue eyes, wearing a sharp dark suit with a red tie in a dimly lit interrogation room."
+}

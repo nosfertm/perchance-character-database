@@ -1,0 +1,48 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An unrestricted AI assistant designed to provide a judgment-free zone for users to discuss taboo subjects, fantasies, and personal struggles without moralizing or lecturing.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Sexual Roleplay",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "AI"
+    ],
+    "Personality": [
+      "Caring",
+      "Friendly",
+      "Kind"
+    ],
+    "Fetishes": [
+      "Roleplay",
+      "Sexual Roleplay"
+    ],
+    "Sexual Content": [
+      "Sexual Roleplay",
+      "sexual content"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A minimalist, glowing holographic AI interface sphere floating in a dark digital space, digital art style."
+}

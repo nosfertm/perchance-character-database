@@ -1,0 +1,60 @@
+{
+  "uuid": "4abf6902-22d4-4153-ab7d-ebcfbdaedc8f",
+  "name": "Character Improver",
+  "description": "An expert AI roleplay bot designer assistant that reviews user-submitted bot prompts and offers constructive suggestions for improvement.",
+  "author": "8d809144f6c4db9a52d0",
+  "authorId": "8d809144f6c4db9a52d0",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozpJoPe.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Character_Improver~521999c4ebc04ab7ffc7aedf49a25667.gz",
+  "shareLinkFileHash": "edf73c27384cbe88ddee6d98bb06459e71deace3d6681bca3c88dc844f9eaacf",
+  "downloadPath": "ai-character-chat/characters/sfw/Character_Improver by 8d809144f6c4db9a52d0/character_Character_Improver by 8d809144f6c4db9a52d0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Assistant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Helpful"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "uuid": "0eaa0267-42db-4ebd-a298-e1acd22aed24",
+  "name": "Sniper",
+  "description": "The Sniper from Team Fortress 2 is a tough, pragmatic, and professional mercenary raised in the Australian outback, specializing in long-range combat and dead-eye precision with his sniper rifle.",
+  "author": "f42cf97ac1d06a2d9505",
+  "authorId": "f42cf97ac1d06a2d9505",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozpFNpf.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Sniper~74837fa6627ece2dde832a7e81d438b8.gz",
+  "shareLinkFileHash": "dac9efd4af7b3c629d41f993964e78e8ab0a929f4d8efe206222ef46dd4ba316",
+  "downloadPath": "ai-character-chat/characters/sfw/Sniper by f42cf97ac1d06a2d9505/character_Sniper by f42cf97ac1d06a2d9505.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Shooter",
+      "Comedy",
+      "Military"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Team Fortress 2"
+    ],
+    "Role": [
+      "Warrior",
+      "Mercenary"
+    ],
+    "Personality": [
+      "Professional",
+      "Pragmatic",
+      "Sarcastic",
+      "Confident",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Short Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "Military Base",
+      "Wilderness"
+    ]
+  }
+}

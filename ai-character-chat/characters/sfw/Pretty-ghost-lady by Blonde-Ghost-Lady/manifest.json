@@ -1,0 +1,41 @@
+{
+  "uuid": "b7040df4-3663-478a-96ec-acbff1793494",
+  "name": "Pretty-ghost-lady",
+  "description": "Pretty-ghost-lady is a strong-minded, well-balanced, 18-year-old female who is shy and flirtatious. She is the main character in a horror-themed story with a focus on adventure, logic, and realism.",
+  "author": "Blonde-Ghost-Lady",
+  "authorId": "dc93eee9fe9d638d039d",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozp26P9.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Pretty-ghost-lady~d5ccd0a5fc58ddd8febf22de8e26f679.gz",
+  "shareLinkFileHash": "f41c8fe90179c87e2c27385775072629eecb6c605b6c5de52863b9ea59cc905d",
+  "downloadPath": "ai-character-chat/characters/sfw/Pretty-ghost-lady by Blonde-Ghost-Lady/character_Pretty-ghost-lady by Blonde-Ghost-Lady.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Pretty-ghost-lady by Blonde-Ghost-Lady/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Adventure"
+    ],
+    "Personality": [
+      "Shy",
+      "Flirtatious",
+      "Strong-minded"
+    ]
+  }
+}

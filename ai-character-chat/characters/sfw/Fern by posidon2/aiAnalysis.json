@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fern is a young human mage with purple eyes and waist‑length purple hair, wearing a Victorian‑style white dress, black boots and a black coat with a hood. She is mature, loyal and motherly, highly disciplined in magic, and can be playful when her desires are unmet.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Manga"
+    ],
+    "Work Name": [
+      "Frieren"
+    ],
+    "Role": [
+      "Companion",
+      "Mage"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Purple Eyes",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A teenage human female with waist‑length purple hair, purple eyes, wearing a long white Victorian dress, black boots and a black hooded coat, standing confidently in a fantasy setting."
+}

@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yuji Itadori is the main protagonist of Jujutsu Kaisen, a kind-hearted high school student who becomes the vessel for the powerful curse Ryomen Sukuna after swallowing one of his fingers. He enrolls in Tokyo Jujutsu High to learn how to exorcise curses and ensure people receive a proper death, constantly battling internal struggles and dangerous supernatural threats alongside his peers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Jujutsu Kaisen"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Kind",
+      "Brave",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Athletic",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban",
+      "School",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young anime man with spiky pink hair, light brown eyes, and an athletic build, wearing a dark jujutsu high uniform consisting of a black jacket over a red hoodie, set in a modern urban environment."
+}
