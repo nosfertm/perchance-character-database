@@ -214,11 +214,17 @@ export class CatalogStore extends DurableObject {
         return Number(this.meta('version'));
     }
 
+    // Kept in meta: COUNT(*) reads every row, and rows read are the scarce resource
     get count() {
-        return this.sql.exec('SELECT COUNT(*) AS n FROM entries').one().n;
+        let count = this.meta('count');
+        if (count === null) {
+            count = this.sql.exec('SELECT COUNT(*) AS n FROM entries').one().n;
+            this.setMeta('count', count);
+        }
+        return Number(count);
     }
 
-    // Returns true when the row actually changed
+    // Returns 'added' or 'updated' when the row actually changed, false otherwise
     upsert(character, version) {
         const fullBody = JSON.stringify(character);
         const current = this.sql.exec('SELECT full_body FROM entries WHERE id = ?', character.id).toArray()[0];
@@ -231,7 +237,7 @@ export class CatalogStore extends DurableObject {
             character.id, String(character.name || '').toLowerCase(), version, fullBody, JSON.stringify(publicEntry(character))
         );
         this.sql.exec('DELETE FROM removed WHERE id = ?', character.id);
-        return true;
+        return current ? 'updated' : 'added';
     }
 
     remove(id, version) {
@@ -248,17 +254,29 @@ export class CatalogStore extends DurableObject {
     apply(characters, removedIds, keepOnly = null) {
         const version = this.version + 1;
         let changed = 0;
-        for (const character of characters) if (this.upsert(character, version)) changed++;
-        for (const id of removedIds) if (this.remove(id, version)) changed++;
+        let idsChanged = false;
+        for (const character of characters) {
+            const result = this.upsert(character, version);
+            if (result) changed++;
+            if (result === 'added') idsChanged = true;
+        }
+        const removeId = id => {
+            if (!this.remove(id, version)) return;
+            changed++;
+            idsChanged = true;
+        };
+        removedIds.forEach(removeId);
         if (keepOnly) {
             for (const { id } of this.sql.exec('SELECT id FROM entries').toArray()) {
-                if (!keepOnly.has(id) && this.remove(id, version)) changed++;
+                if (!keepOnly.has(id)) removeId(id);
             }
         }
         if (changed) {
             this.setMeta('version', version);
             this.built = {};
         }
+        // The count and the hash of the ids are recomputed on demand, only after the set of ids changes
+        if (idsChanged) this.sql.exec("DELETE FROM meta WHERE key IN ('count', 'ids_hash')");
         return changed;
     }
 
@@ -290,9 +308,16 @@ export class CatalogStore extends DurableObject {
     }
 
     async idsHash() {
+        const cached = this.meta('ids_hash');
+        if (cached) return cached;
+
+        const version = this.version;
         const ids = this.sql.exec('SELECT id FROM entries').toArray().map(row => row.id).sort();
         const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ids.join(',')));
-        return [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, '0')).join('');
+        const hash = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, '0')).join('');
+        // Not cached if a change landed while the digest was computed
+        if (this.version === version) this.setMeta('ids_hash', hash);
+        return hash;
     }
 
     token() {
