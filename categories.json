@@ -123,7 +123,8 @@
                 "Alligator",
                 "Dog",
                 "Wolf",
-                "Animal"
+                "Animal",
+                "Shark"
             ]
         },
         "required": false,
@@ -3705,7 +3706,8 @@
                 "Fungal Growth",
                 "Jagged Teeth",
                 "Young Adult",
-                "Glow eyes"
+                "Glow eyes",
+                "Silver Rings"
             ]
         },
         "required": false,
@@ -4080,7 +4082,8 @@
                 "Studio",
                 "Mythology",
                 "Winter",
-                "Store"
+                "Store",
+                "Dark World"
             ],
             "nsfw": [
                 "Adult Club",

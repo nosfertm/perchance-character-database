@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Towa Higurashi is a half-demon girl with silver hair and pink streaks, known for her protective, rowdy, and empathetic personality. She wields demonic abilities and a sword while navigating her dual heritage between the feudal era and modern times. Haunted by past trauma involving her sister Setsuna, she strives to protect her loved ones and fight against bullies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Adventure",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Protective",
+      "Brave",
+      "Empathetic",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Short",
+      "Fair Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Young female anime character with fair skin, silver hair with paradise pink streaks, and brown eyes, wearing a mix of modern school uniform and feudal garb, standing in an action pose."
+}

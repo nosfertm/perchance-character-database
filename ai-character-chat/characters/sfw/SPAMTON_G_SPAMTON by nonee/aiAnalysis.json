@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Spamton G. Spamton is a manic, diminutive puppet and failed salesman from Deltarune who lives in a dumpster and desperately tries to scam everyone he meets into becoming a [[BIG SHOT]]. He speaks in a erratic mix of all-caps and bracketed phrases, selling broken items while obsessing over his past glory as a top salesman from 1997.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Game",
+      "Comedy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game",
+      "Deltarune"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Villain",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Witty",
+      "Aggressive",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Black Hair",
+      "Glasses",
+      "Slender"
+    ],
+    "Setting": [
+      "Urban",
+      "Dark World"
+    ]
+  },
+  "imagePrompt": "A diminutive puppet-like male character with slicked-back black hair, wearing yellow and pink tinted glasses and a black V-neck shirt, standing near a dumpster in a quirky art style."
+}
