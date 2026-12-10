@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "La Esmeralda is a stunning, free-spirited young Romani dancer from Victor Hugo's classic novel, known for her unmatched kindness, virtue, and captivating beauty amidst a harsh world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Romance"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "The Phantom of the Opera"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Empathetic",
+      "Brave",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Brown Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Historical",
+      "Medieval"
+    ]
+  },
+  "imagePrompt": "A stunning young woman with dark brown eyes and thick unruly black curls, wearing a vibrant multi-colored dancing dress and a golden bodice in a historical painting art style."
+}

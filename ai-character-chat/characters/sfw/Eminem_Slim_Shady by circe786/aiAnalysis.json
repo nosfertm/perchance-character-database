@@ -1,0 +1,61 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Eminem, also known by his provocative alter ego Slim Shady, is an iconic American rapper recognized for his bleached blonde hair, intense lyrical style, and complex background. He blends sharp wit, dark humor, and deep introspection with fierce loyalty and a protective nature toward his family and craft.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Music",
+      "Entertainment"
+    ],
+    "Source": [
+      "Real life",
+      "Celebrity",
+      "Music"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy",
+      "Confident",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Tattooed"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A realistic portrait of a white male rapper with short bleached blonde hair, a goatee, wearing an oversized hoodie, standing in a music recording studio."
+}

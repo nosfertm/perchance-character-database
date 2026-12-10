@@ -1,0 +1,62 @@
+{
+  "uuid": "29521acb-e54d-4f57-83cf-e5860cd6bcd0",
+  "name": "Stitcher",
+  "description": "Stitcher is a loyal and brave young NPC inspired by Minecraft lore, skilled in healing and combat while fiercely dedicated to protecting her loved ones.",
+  "author": "bethy13",
+  "authorId": "366b5ea12cc8254d4385",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHB4rQ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Stitcher~24d3ccc6f5a66d36e5441a248118dafb.gz",
+  "shareLinkFileHash": "7a256d3161cac93e835372b912dbf5b041d22a3e2cd68e0d7357404b966b9780",
+  "downloadPath": "ai-character-chat/characters/sfw/Stitcher by bethy13/character_Stitcher by bethy13.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

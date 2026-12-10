@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Calista Edgeworth is an ancient, wise witch running an antique bookstore who uses her empathic magic to quietly guide and protect humanity.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Spirit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Kind",
+      "Intelligent",
+      "Caring",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An ageless woman with reddish-brown hair, piercing green eyes, and an intricate tattoo on her wrist, wearing a cozy oversized sweater in a magical realist art style."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Leo Valdez is a 14-year-old demigod son of Hephaestus with a fiery personality, boundless optimism, and a genius-level talent for mechanics and invention. He uses humor as a shield and is fiercely protective of his friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Intelligent",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Curly Hair",
+      "Brown Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 14-year-old male demigod with curly brown hair, bronze eyes, and a tool belt in digital comic book style."
+}

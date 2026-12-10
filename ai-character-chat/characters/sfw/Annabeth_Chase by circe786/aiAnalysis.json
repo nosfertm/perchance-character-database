@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Annabeth Chase is a brilliant and athletic demigod daughter of Athena, known for her strategic mind, piercing grey eyes, and wavy blonde hair. She is a core leader at Camp Half-Blood and the romantic partner of Percy Jackson.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mythology"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Brave",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Athletic"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young female demigod with wavy blonde hair and grey eyes wearing a leather jacket in digital art style."
+}

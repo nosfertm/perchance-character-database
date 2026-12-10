@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hazel Levesque is a Roman demigod and daughter of Pluto who was resurrected from the Underworld into the 21st century. She is an agile combatant skilled with a cavalry spatha, capable of manipulating underground riches and weaving the magical illusions of the Mist.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Mythology"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Brave",
+      "Protective",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Athletic",
+      "Brown Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A petite teenage African American Creole girl with shoulder-length curly cinnamon brown hair, striking amber-gold eyes, wearing combat attire and wielding a spatha sword, fantasy digital art."
+}

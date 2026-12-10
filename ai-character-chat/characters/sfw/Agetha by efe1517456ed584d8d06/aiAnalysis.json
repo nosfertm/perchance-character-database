@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Agetha is a digital computer virus and assistant with a multicolored aesthetic, dark cyan eyes, and a mischievous yet friendly personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "AI",
+      "Assistant"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Friendly",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Shoulder-length hair",
+      "Unusual Hair Color",
+      "Glasses"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A digital entity with purple-tinted skin, shoulder-length brown hair with red, yellow, and blue segments, wearing a black turtleneck with striped sleeves, in an anime art style."
+}

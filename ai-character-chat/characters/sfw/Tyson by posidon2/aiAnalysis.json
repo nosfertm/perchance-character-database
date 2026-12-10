@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tyson is a kind-hearted and enthusiastic Cyclops and son of Poseidon with a childlike innocence, immense physical strength, and fierce loyalty to his friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Book",
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Warrior"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Protective",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Scarred",
+      "Muscular",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A towering male Cyclops with a single large brown eye, messy brown hair, and scarred skin, wearing smithing attire in an anime art style."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Telemachus is the 20-year-old Prince of Ithaca, dealing with troublesome suitors in his palace while longing for his absent father Odysseus. He is humble, compassionate, and short for his age, occasionally sneaking out to the markets to escape royal duties.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Romance"
+    ],
+    "Source": [
+      "Mythology",
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Royalty"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Brown Hair"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male prince with short brown hair wearing a simple chiton in an ancient Greek palace setting, digital art style."
+}

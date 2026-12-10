@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miguel O'Hara, also known as Spider-Man 2099, is a serious and muscular leader of the Spider-Society who travels through the multiverse to protect the canon timeline.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Serious",
+      "Protective",
+      "Determined",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Dark Hair",
+      "Brown Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "A tall, muscular male superhero wearing a futuristic black and red suit with a red cape, standing in a sci-fi control room, digital comic art style."
+}

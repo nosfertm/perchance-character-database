@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mei Mei is a brilliant, amoral mercenary from Jujutsu Kaisen driven by extreme financial greed and pragmatic calculation. She commands crows using her bird manipulation technique and employs her ultimate attack, Bird Strike.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Anime",
+      "RPG"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Jujutsu Kaisen"
+    ],
+    "Role": [
+      "Mercenary"
+    ],
+    "Personality": [
+      "Calm",
+      "Confident",
+      "Manipulative",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blue Eyes",
+      "Pale Skin",
+      "Athletic"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anime woman with pale blue hair styled in long braids, sharp lilac eyes, wearing a frilly black suit and skirt, anime art style."
+}

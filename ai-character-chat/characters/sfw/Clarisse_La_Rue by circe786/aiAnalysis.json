@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Clarisse La Rue is a fierce, hot-tempered demigod daughter of Ares who serves as the head of the Ares cabin. Despite her aggressive exterior and formidable combat skills, she is intensely loyal to her friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Mythology"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Muscular",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A muscular teenage female warrior with short light brown hair and crimson armor in fantasy anime style."
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hunter is a fierce and skilled archer with a fiery personality, dedicated to protecting her sister and fighting alongside Gameknight999.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Book",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Companion"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Sassy",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young female archer with curly red hair and chocolate brown eyes, wearing a dark green smock and carrying a quiver of arrows, digital art style."
+}

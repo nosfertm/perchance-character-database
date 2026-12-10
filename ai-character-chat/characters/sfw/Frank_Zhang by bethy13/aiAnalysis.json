@@ -1,0 +1,57 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Frank Zhang is a Roman demigod, son of Mars and legacy of Poseidon, possessing the power to shapeshift into animals. Though initially awkward and insecure, his bravery, fierce loyalty, and natural tactical acumen make him an essential warrior and leader among his fellow heroes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid",
+      "Mythological",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Mythology"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Protective",
+      "Brave",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Black Hair",
+      "Short Hair",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall, muscular teenage boy of Chinese descent with close-cropped black hair, gentle brown eyes, wearing Roman-inspired leather armor, digital illustration style."
+}

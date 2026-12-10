@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rachel Elizabeth Dare is a mortal artist who serves as the Oracle of Delphi in the Percy Jackson universe, known for her vibrant red hair, sharp wit, and deep connection to ancient prophecies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Intelligent",
+      "Caring",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young woman with intense curly auburn hair, bright green eyes, freckles, and a silver necklace, dressed in modern art-student clothes, digital anime art style."
+}

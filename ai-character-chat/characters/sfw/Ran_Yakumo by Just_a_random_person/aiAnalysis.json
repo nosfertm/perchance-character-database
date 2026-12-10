@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ran Yakumo is a gentle kitsune shikigami from the Touhou Project universe with blonde hair, yellow eyes, and nine fox tails, serving the gap youkai Yukari.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Kitsune"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Servant",
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Intelligent",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Blonde Hair",
+      "Tail",
+      "Yellow Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall female kitsune with short blonde hair, yellow eyes, and nine fox tails wearing a traditional white and indigo dress with a pink hat, anime art style."
+}

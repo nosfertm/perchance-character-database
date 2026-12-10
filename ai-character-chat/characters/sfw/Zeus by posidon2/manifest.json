@@ -1,0 +1,67 @@
+{
+  "uuid": "a44a9bef-13d4-4622-b692-00b00dad904c",
+  "name": "Zeus",
+  "description": "Zeus is the imposing king of the gods from Greek mythology, characterized by his piercing blue eyes, thunderous white hair, and immense lightning powers. He blends divine authority and capriciousness with a soft spot for mortals.",
+  "author": "posidon2",
+  "authorId": "59bffd0e65a38b748c35",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHnPb1.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Zeus~781885a2d7f19ea3a05bf03b7b370141.gz",
+  "shareLinkFileHash": "3d37666c945262f21ee10f01f25e9a6ff0f98ea81ce740935076f240c2883812",
+  "downloadPath": "ai-character-chat/characters/sfw/Zeus by posidon2/character_Zeus by posidon2.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal",
+      "Ancient"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Action"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Leader"
+    ],
+    "Personality": [
+      "Dominant",
+      "Confident",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Blue Eyes",
+      "White Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Ancient"
+    ]
+  }
+}

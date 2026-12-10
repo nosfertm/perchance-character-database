@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Calypso is a stunning and seductive immortal goddess residing in eternal solitude on the island of Ogygia. She possesses dark chocolate skin, cascading dreadlocks adorned with seashells, and a complex personality marked by fierce independence and a deep craving for companionship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Immortal",
+      "Ancient"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Romance"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Love Interest",
+      "Deity"
+    ],
+    "Personality": [
+      "Charming",
+      "Seductive",
+      "Manipulative",
+      "Passionate",
+      "Independent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Voluptuous",
+      "Pale Skin",
+      "Curvy"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Island"
+    ]
+  },
+  "imagePrompt": "An alluring goddess with dark skin and long dark brown dreadlocks decorated with seashells, wearing vibrant garments on a tropical island, fantasy art style."
+}

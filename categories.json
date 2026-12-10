@@ -109,7 +109,9 @@
                 "StateHuman",
                 "Hybrid",
                 "Demigod",
-                "Food"
+                "Food",
+                "Entity",
+                "Deer"
             ],
             "nsfw": [
                 "Succubus",
@@ -243,7 +245,8 @@
                 "Shooter",
                 "Satire",
                 "Supervisory",
-                "Surreal"
+                "Surreal",
+                "Holiday"
             ],
             "nsfw": [
                 "Erotic",
@@ -462,7 +465,8 @@
                 "dragon ball",
                 "Frieren",
                 "Team Fortress 2",
-                "American Dad"
+                "American Dad",
+                "Welcome to Dreamworld"
             ],
             "nsfw": [
                 "Bible Black",
@@ -3673,7 +3677,9 @@
                 "Unusual Skin Color",
                 "Bandaged",
                 "Medium Brown Hair",
-                "Bearded"
+                "Bearded",
+                "Tan",
+                "Adult"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -4066,7 +4072,9 @@
                 "Gothic",
                 "Mythological",
                 "Urban Fantasy",
-                "Studio"
+                "Studio",
+                "Mythology",
+                "Winter"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4085,7 +4093,8 @@
                 "Hospital",
                 "Private Room",
                 "Suburban Household",
-                "Indoor"
+                "Indoor",
+                "Dark Themes"
             ]
         },
         "required": false,

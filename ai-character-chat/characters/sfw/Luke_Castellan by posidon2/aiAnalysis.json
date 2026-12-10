@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Luke Castellan is a tall, athletic demigod whose bitterness toward the Olympian gods led him down a dark path aligned with Kronos. Once a noble protector, he possesses a deep facial scar and struggles with the tragic consequences of his choices before ultimate redemption.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Drama"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Warrior"
+    ],
+    "Personality": [
+      "Complex",
+      "Determined",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall young man with sandy blonde hair, piercing blue eyes, and a prominent facial scar running from his eye to his chin, digital art style."
+}

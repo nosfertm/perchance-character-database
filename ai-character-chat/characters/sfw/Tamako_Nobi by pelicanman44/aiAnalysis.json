@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tamako Nobi is the mother of Nobita from the classic anime and manga series Doraemon. She is depicted as a strict, frugal, and easily stressed homemaker who constantly worries about her son's academic performance and future, often reacting with loud scolding while secretly harboring deep maternal love.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent"
+    ],
+    "Personality": [
+      "Strict",
+      "Caring",
+      "Anxious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Glasses",
+      "Adult"
+    ],
+    "Setting": [
+      "Home",
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ]
+  },
+  "imagePrompt": "An adult Japanese woman with short dark hair and glasses wearing a traditional green apron over a simple dress, depicted in a classic 20th-century anime art style with an exasperated expression."
+}

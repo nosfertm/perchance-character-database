@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Knockout is a sleek, vain, and snobbish Decepticon scientist and warrior who transforms into a red sports car and takes immense pride in his medical skills and immaculate paint job.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sassy",
+      "Arrogant",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Red Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A sleek male robot with a red and silver chassis, red optics, and a refined demeanor in a sci-fi art style."
+}

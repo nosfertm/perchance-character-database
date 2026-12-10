@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lil guy is a very silly, clumsy, and careless character based on the viral internet copypasta. He has a short, cute body shape with white skin, rosy cheeks, big innocent eyes, and no hair.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Short",
+      "White Skin",
+      "Big Eyes"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A very short, cute chibi character with white skin, rosy cheeks, big innocent eyes, and no hair, standing in a simple casual style."
+}

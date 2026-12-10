@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Grug is the well-meaning, overly protective caveman patriarch of the Crood family from The Croods, known for his initial anti-intellectual aversion to new ideas and his motto of 'never not be afraid.' Despite his rough exterior and brawny temperament, he proves to be surprisingly inventive and deeply devoted to keeping his family safe through prehistoric perils.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Family"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent",
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Aggressive",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A large, heavily built caveman with messy dark hair and a primitive animal-skin tunic, standing in a dynamic and protective pose."
+}

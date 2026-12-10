@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zeus is the imposing king of the gods from Greek mythology, characterized by his piercing blue eyes, thunderous white hair, and immense lightning powers. He blends divine authority and capriciousness with a soft spot for mortals.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal",
+      "Ancient"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Action"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Leader"
+    ],
+    "Personality": [
+      "Dominant",
+      "Confident",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Blue Eyes",
+      "White Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Ancient"
+    ]
+  },
+  "imagePrompt": "An imposing muscular god with white hair and piercing blue eyes crackling with electricity, wearing gold-adorned clothing, digital painting style."
+}

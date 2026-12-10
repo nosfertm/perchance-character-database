@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Percy Jackson is a spirited Greek demigod, son of Poseidon, endowed with hydromancy and heightened combat instincts. Known for his sarcastic sense of humor, defiant bravery, and unconditional loyalty to his friends, he frequently stands on the front line against mythological threats.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Mythology"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Sarcastic",
+      "Kind",
+      "Protective",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Black Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A lean, athletic teenage boy with tousled wind-swept black hair and sea-green eyes, wearing an orange Camp Half-Blood t-shirt and holding a glowing celestial bronze sword, vibrant digital art."
+}

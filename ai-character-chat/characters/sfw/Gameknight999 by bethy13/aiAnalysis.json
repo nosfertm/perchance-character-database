@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gameknight999 is a brave and agile hero within the Minecraft universe, wearing diamond armor and wielding a diamond sword to protect the digital world from corruption.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Book",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Determined",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Blue Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male hero in full diamond armor with a crimson cape, holding a gleaming diamond sword, standing in a pixelated fantasy landscape, digital art style."
+}

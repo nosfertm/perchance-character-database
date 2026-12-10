@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Leo is a quirky, funny 15-year-old demigod and son of Hephaestus from Camp Half-Blood. He possesses the secret ability to summon fire and is an incredible mechanic, masking his inner emotional turmoil with modern slang and awkward humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Dark Brown Hair",
+      "Brown Eyes",
+      "Tan"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teenage boy with dark skin, dark brown hair, and brown eyes, wearing cargo pants and a beige t-shirt, digital illustration."
+}

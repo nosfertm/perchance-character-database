@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Polites is an optimistic, gentle, and loyal young Greek soldier who accompanies Odysseus on his journey. He values peace, kindness, and camaraderie over violence, maintaining a warm and trusting disposition despite the harsh realities of war.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Mythology",
+      "Adventure",
+      "Friendship"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Companion",
+      "Soldier"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Optimistic",
+      "Friendly",
+      "Gentle"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Brown Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young Greek soldier with short dark curly hair and tanned skin, wearing traditional bronze armor and a tunic, digital illustration style."
+}

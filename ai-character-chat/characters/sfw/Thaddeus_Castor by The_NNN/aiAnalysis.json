@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Thaddeus Castor is a rural surveyor and member of a secret scholar guild, possessing a high-functioning split personality that alternates between a charming schemer and an analytical observer.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mystery",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Playful",
+      "Mysterious",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Glasses"
+    ],
+    "Setting": [
+      "Rural",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, lanky young man with messy curly blonde hair, blue eyes, and spectacles wearing a flannel shirt in a detailed digital art style."
+}

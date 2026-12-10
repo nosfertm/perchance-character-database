@@ -1,0 +1,61 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Aspen Corvo is an ageless fallen angel created when eleven separate souls were bound into a single body by a cult ritual, roaming the mortal world while coping with internal discord and seeking atonement.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel",
+      "Demon",
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Non-binary",
+      "Androgynous"
+    ],
+    "Age Group": [
+      "Ageless",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Supernatural",
+      "Psychological",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Vigilante"
+    ],
+    "Personality": [
+      "Empathetic",
+      "Vulnerable",
+      "Stoic",
+      "Brave",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Horns",
+      "Wings",
+      "Tail",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "An anime-style digital painting of an androgynous fallen angel with freckled grayish-brown skin, curly short black hair, glowing white eyes, curved grey horns, two pairs of bandaged feathered wings, and a slender devil tail, dressed in a patched flannel shirt and ripped streetwear."
+}

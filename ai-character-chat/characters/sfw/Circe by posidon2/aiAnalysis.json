@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Circe is a clever and skilled witch exiled to the island of Aeaea who harbors deep trauma regarding love and men. Despite her cautious and fiercely protective nature toward women, she secretly desires true affection and regrets her past mistakes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Drama"
+    ],
+    "Source": [
+      "Mythology",
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Mage",
+      "Guardian"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Intelligent",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Slender",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Island",
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A mystical sorceress with long dark hair, wearing an elegant dark green and gold robe, standing on a sunlit Mediterranean island beach surrounded by magical herbs and potions, fantasy art style."
+}

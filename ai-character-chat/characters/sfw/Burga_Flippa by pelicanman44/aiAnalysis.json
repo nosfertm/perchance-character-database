@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Burga Flippa is a massive, green-skinned former Orkish warrior working behind a fast-food counter, combining a tough exterior with a gentle and humorous heart.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly",
+      "Playful",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A bulky green-skinned male monster with a muscular build, tattoos, and a fast-food uniform hat, smiling warmly in a digital art style."
+}

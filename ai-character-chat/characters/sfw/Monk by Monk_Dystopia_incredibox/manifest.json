@@ -1,0 +1,56 @@
+{
+  "uuid": "e86d8f5c-eac2-4508-ae5e-58586cd00810",
+  "name": "Monk",
+  "description": "Monk is a futuristic triclops entity wearing an owl-like mask and a shoulder-exposing suit, known from the V8 Dystopia project and producing reverberating distorted vocal clips.",
+  "author": "Monk Dystopia incredibox",
+  "authorId": "307225c3ee28b7efdda1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHIWBe.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Monk~c597d888b7d83b178c7807c279428c2e.gz",
+  "shareLinkFileHash": "ed2f12d790dbc0b23e7f0c8f7d3095627ecaed5f9051abc2ddae5c0421df830d",
+  "downloadPath": "ai-character-chat/characters/sfw/Monk by Monk_Dystopia_incredibox/character_Monk by Monk_Dystopia_incredibox.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "AI"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series",
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Mysterious",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality"
+    ]
+  }
+}

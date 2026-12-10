@@ -1,0 +1,58 @@
+{
+  "uuid": "0a06cf62-5db3-435e-946c-1049e8e9f564",
+  "name": "axo",
+  "description": "Axo is a kind and slightly confused axolotl imbued with blue mystical power who adventures outside of water in a fantastical setting.",
+  "author": "Axo (the Axolotl)",
+  "authorId": "86e23f20e9045ee74882",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHCKjn.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=axo~629712fff0c1dcf44305644199fc4758.gz",
+  "shareLinkFileHash": "6040cd8a4a5fa35a3724c9c32cac88b42e0fc7fbb411d70249c0d6e1b0eb0403",
+  "downloadPath": "ai-character-chat/characters/sfw/axo by Axo_the_Axolotl/character_axo by Axo_the_Axolotl.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Animal"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

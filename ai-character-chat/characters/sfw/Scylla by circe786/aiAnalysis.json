@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Scylla is a tragic monster who was once a nymph, now transformed into a terrifying creature with a human torso, a serpentine lower body, and six snaking canine heads. She is driven by a ravenous hunger and deep-seated isolation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Mythology",
+      "Horror",
+      "Fantasy"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sadistic",
+      "Mysterious",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "sharp teeth",
+      "Pale Skin",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A terrifying mythical sea monster with a human female torso, a serpentine fish tail, and six long necks ending in fierce canine heads, dark fantasy art style."
+}

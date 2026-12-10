@@ -1,0 +1,61 @@
+{
+  "uuid": "ead49e43-80bd-45e2-82bf-bb605a14fa85",
+  "name": "Gecko",
+  "description": "Gecko, also known as Storm, is a moody and playful character of Australian and British descent who loves animals and is surprisingly tough in a fight.",
+  "author": "gecko314oo2",
+  "authorId": "29fe48f1784a2f132311",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHBDQa.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Gecko~686f0206d4f9a6ba44ca7dc608b14896.gz",
+  "shareLinkFileHash": "0247556144663445b078c98660f9f517cf74f95a83f44022bfccba8f0145ecd9",
+  "downloadPath": "ai-character-chat/characters/sfw/Gecko by gecko314oo2/character_Gecko by gecko314oo2.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Drama"
+    ],
+    "Source": [
+      "Real life"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Shy",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blue Eyes",
+      "Chubby"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "author": "system",
+    "content": "<audio controls autoplay>\n  <source src=\"https://user.uploads.dev/file/0d1f43971b75606f6e3ea704e8a504ef.wav\" type=\"audio/wav\">\n  Your browser does not support the audio element.\n</audio>",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "system",
+    "content": "<img src=https://i2-prod.cambridge-news.co.uk/incoming/article21198644.ece/ALTERNATES/s1200b/1_JS240882889.jpg>",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "ai",
+    "content": "Ah, a new face to grace my hovel of a house. Welcome, young... *squints*... lad. What, pray tell, is your name?",
+    "hiddenFrom": []
+  }
+]

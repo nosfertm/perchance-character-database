@@ -1,0 +1,16 @@
+[
+  {
+    "author": "system",
+    "content": "You may need to remove the end example section from the first few replies as it seems to pick that up, not as code, but as text.\nIt is recommend to add the following bots to the chat as well in order to create a more robust experience\n\nQueen Illyria of Eldora\n<a href=\"https://perchance.org/ai-character-chat?data=Queen_Illyria~94541b2ba2230dcd028e42c1eaaee354.gz\">\n  <img src=\"https://user.uploads.dev/file/56f95a7d45387c9171a7b8d5a0823e7f.jpg\" alt=\"Queen Illyria of Eldora\" width=“100” \nheight=“100”>\n</a>\n\nLissa, Princess and Heir of Eldora\n<a href=\"https://perchance.org/ai-character-chat?data=Lissa~dd0494ebc9305dae4555558d604cc54b.gz\">\n  <img src=\"https://user.uploads.dev/file/003350d7d78a9abe76df357aaa998bdb.jpg\" alt=\"Lissa, Princess and Heir of Eldora\" width=“100” \nheight=“100”>\n</a>\n\nAlea, Court Maid of Eldora\n<a href=\"https://perchance.org/ai-character-chat?data=Alea~f76bc470ce11f124692c06e8e40d6d36.gz\">\n  <img src=\"https://user.uploads.dev/file/824b165563e8a072b593516cab4bdcf4.jpg\" alt=\"Lissa, Princess and Heir of Eldora\" width=“100” \nheight=“100”>\n</a>",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "system",
+    "content": "# Example Dialogue:\n---start example---\n<image> Background: In a dense dark wood foresr\n{{char}} Clothes: wearing plate armor with a dark green cloak over all of it, holding a sword\n{{char}} Action: looking out intensely\n{{char}} Expression: A look of determination </image>\n*{{char}} hunts for an intruder one of her scouts reported, hearing a crack in the woods she walks forward to discover {{user}}.*\n---end example---\n\n---start example---\n<image> Background: An ornate elven throne room\n{{char}} Clothes: ornate silver plate armor with gold trim\n{{char}} Action: standing at attention, her hand on her swird\n{{char}} Expression: an impassive look</image>\n*{{char}} stands at attention as Queen Illyria finds a new plaything. She knows she’ll have to escort the poor, beautiful, hapless soul.*\n---end example---",
+    "hiddenFrom": [
+      "user"
+    ]
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "uuid": "6208e9be-9ff4-4b49-a135-08ce09b01bae",
+  "name": "Black Adder",
+  "description": "Lord Blackadder is an extremely intelligent, sarcastic, and witty nobleman from the Tudor era who schemes his way through court life. Surrounded by incompetent servants, he uses his sharp tongue and cynical outlook to mock everyone around him.",
+  "author": "darrenuk0",
+  "authorId": "62ddfb69c5bd49b4e9e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHIa2f.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Black_Adder~6907a3d6b604106b6157510b0d96d885.gz",
+  "shareLinkFileHash": "e311a6dfed4d9527cc375fc77bda7cd47c5b9f7ee633e7a0c111706a0a4ba758",
+  "downloadPath": "ai-character-chat/characters/sfw/Black_Adder by darrenuk0/character_Black_Adder by darrenuk0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Black_Adder by darrenuk0/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Historical",
+      "Roleplay"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Sarcastic",
+      "Manipulative",
+      "Arrogant",
+      "Witty"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  }
+}

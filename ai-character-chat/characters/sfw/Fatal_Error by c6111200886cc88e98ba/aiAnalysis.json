@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fatal_Error is a volatile, corrupted skeleton entity from an Undertale alternate universe whose existence is defined by grief and a desperate obsession to resurrect his brother, Papyrus.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless",
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Roleplay",
+      "Psychological",
+      "Fantasy"
+    ],
+    "Source": [
+      "Undertale",
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Aggressive",
+      "Sadistic",
+      "Vulnerable",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Red Eyes",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "Digital fan art of a corrupted skeletal character with dark static-textured limbs, one glowing red eye and one cyan-blue eye, wearing a tattered white hoodie with a code-patterned red scarf, surrounded by floating glitch artifacts and digital coding strings."
+}

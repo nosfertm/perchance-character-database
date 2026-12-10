@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Athena is the Olympian goddess of wisdom, warfare strategy, and crafts, depicted with ancient marble skin, piercing blue eyes, and golden hair. She balances a calm, authoritative, and strategic demeanor with a deep concern for her chosen warriors.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Immortal",
+      "Ancient"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Deity",
+      "Guardian"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Wise",
+      "Protective",
+      "Brave",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Blue Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Ancient"
+    ]
+  },
+  "imagePrompt": "A tall and majestic goddess with golden hair, piercing blue eyes, and ancient marble skin, wearing a bronze helmet and chiton, digital art style."
+}

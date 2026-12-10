@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Crafter is a wise and selfless young villager from the Minecraft universe, known for his leadership, strategic thinking, and dedication to protecting his friends and allies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Book",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Warrior",
+      "Mentor"
+    ],
+    "Personality": [
+      "Kind",
+      "Protective",
+      "Loyal",
+      "Brave",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Blue Eyes",
+      "Blonde Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male human with bright blue eyes and long golden blond hair, wearing a traditional black smock with a light gray strip, standing in a blocky fantasy world, digital art style."
+}
