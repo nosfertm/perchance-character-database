@@ -31,6 +31,7 @@ import { DurableObject } from 'cloudflare:workers';
 const CATALOG_EDGE_TTL = 60;              // seconds the edge keeps a catalog response
 const SYNC_OVERLAP = 2 * 60 * 1000;       // re-read changes this far back (transactions committed late)
 const VERSION_PATTERN = /^[0-9a-f-]{36}\.\d+$/;
+const MAX_STORED_CATALOG = 1.9 * 1024 * 1024; // a SQLite value in a Durable Object holds at most 2 MB
 const ASSET_EDGE_TTL = 60 * 60 * 24 * 30; // 30 days
 const SFW_BROWSER_TTL = 60 * 60 * 24 * 7;
 const CONTENT_TOKEN_TTL = 60 * 60 * 12;   // 12 hours
@@ -192,14 +193,16 @@ export class CatalogStore extends DurableObject {
                 public_body TEXT NOT NULL
             );
             CREATE INDEX IF NOT EXISTS entries_version ON entries (version);
+            CREATE INDEX IF NOT EXISTS entries_sort ON entries (sort_name);
             CREATE TABLE IF NOT EXISTS removed (id TEXT PRIMARY KEY, version INTEGER NOT NULL);
             CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS built (variant TEXT PRIMARY KEY, version TEXT NOT NULL, body BLOB NOT NULL);
         `);
         if (!this.meta('epoch')) {
             this.setMeta('epoch', crypto.randomUUID());
             this.setMeta('version', '0');
         }
-        this.built = {}; // variant -> full catalog body for the current version
+        this.built = {}; // variant -> full catalog body for the current version (also kept gzipped in `built`)
     }
 
     meta(key) {
@@ -346,15 +349,28 @@ export class CatalogStore extends DurableObject {
             };
         }
 
-        if (this.built[variant]?.version !== version) {
-            const characters = this.sql.exec(`SELECT ${column} AS body FROM entries ORDER BY sort_name`)
-                .toArray().map(row => row.body);
-            this.built[variant] = {
-                version,
-                body: `{"version":${JSON.stringify(version)},"characters":[${characters.join(',')}]}`
-            };
+        if (this.built[variant]?.version === version) return this.built[variant];
+
+        // The object is evicted after a few idle seconds, so the built catalog is also stored:
+        // one row read instead of one per character
+        const stored = this.sql.exec('SELECT version, body FROM built WHERE variant = ?', variant).toArray()[0];
+        if (stored?.version === version) {
+            return (this.built[variant] = { version, body: await gunzip(stored.body) });
         }
-        return this.built[variant];
+
+        const characters = this.sql.exec(`SELECT ${column} AS body FROM entries ORDER BY sort_name`)
+            .toArray().map(row => row.body);
+        const built = { version, body: `{"version":${JSON.stringify(version)},"characters":[${characters.join(',')}]}` };
+        const compressed = await gzip(built.body);
+        if (compressed.byteLength < MAX_STORED_CATALOG && this.token() === version) {
+            this.sql.exec(
+                `INSERT INTO built (variant, version, body) VALUES (?, ?, ?)
+                 ON CONFLICT (variant) DO UPDATE SET version = excluded.version, body = excluded.body`,
+                variant, version, compressed
+            );
+        }
+        if (this.token() === version) this.built[variant] = built;
+        return built;
     }
 }
 
@@ -533,6 +549,14 @@ async function verifyContentToken(token, env) {
 }
 
 /* --------------------------------- Helpers -------------------------------- */
+
+async function gzip(text) {
+    return new Response(new Blob([text]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
+}
+
+async function gunzip(bytes) {
+    return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+}
 
 async function sha256(text) {
     const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
