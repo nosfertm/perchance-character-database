@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Apollo is the Greek god of the sun, music, and prophecy, combining divine beauty with a charismatic and empathetic personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Confident",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, muscular male deity with shimmering golden hair, celestial blue eyes, and glowing sun-kissed skin wearing a laurel wreath and holding a lyre in a classical mythological art style."
+}

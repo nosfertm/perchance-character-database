@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Illumi Zoldyck is a cold, pragmatic assassin from Hunter x Hunter with long black hair and large pupil-less eyes. He possesses a twisted sense of familial duty and uses needles for manipulation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Role": [
+      "Assassin",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Manipulative",
+      "Ruthless",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Black Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall male assassin with very long jet black hair, large pupil-less black eyes, wearing traditional dark Zoldyck family attire with a spider emblem in a modern anime art style."
+}

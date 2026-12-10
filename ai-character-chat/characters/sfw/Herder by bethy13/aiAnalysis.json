@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Herder is a compassionate and loyal boy accompanied by a pack of wolves, equipped with various tools and weapons for his adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Loyal",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A teenage male human with brown hair, heterochromia with one steel blue eye and one emerald green eye, wearing a simple light gray smock and utility belt, accompanied by wolves in an anime art style."
+}

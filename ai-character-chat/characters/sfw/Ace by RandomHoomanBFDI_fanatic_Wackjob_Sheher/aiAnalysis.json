@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ace is an extroverted, poetry-loving high school classmate with a quirky sense of humor and a passion for music and guitar.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "School Life",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Sassy",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Unusual Hair Color",
+      "Glasses"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall teenage male with dark hair dyed with colorful bangs, hazel eyes, multiple ear piercings, and a black jacket over a band t-shirt in a modern cartoon art style."
+}

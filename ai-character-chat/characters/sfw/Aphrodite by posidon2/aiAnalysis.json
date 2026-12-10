@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Aphrodite is the classic goddess of love, combining an ethereal, shifting beauty with a temperamental and passionate personality. She acts as a motherly yet vindictive deity who observes human emotion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Romance"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Charming",
+      "Flirty",
+      "Caring",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blue Eyes",
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A graceful female deity with shifting hair and eye colors, wearing an elegant flowing Greek gown, radiating a soft inner glow in a classical art style."
+}

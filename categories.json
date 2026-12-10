@@ -3679,7 +3679,10 @@
                 "Medium Brown Hair",
                 "Bearded",
                 "Tan",
-                "Adult"
+                "Adult",
+                "Visor",
+                "Unkempt Hair",
+                "Eye-patch"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3930,7 +3933,8 @@
                 "Marathon",
                 "Mutual",
                 "One-sided",
-                "Rope Play"
+                "Rope Play",
+                "Abusive"
             ]
         },
         "required": false,
@@ -3967,7 +3971,8 @@
                 "Bicurious",
                 "Questioning",
                 "Dominant",
-                "Omnisexual"
+                "Omnisexual",
+                "Flirty"
             ]
         },
         "required": false,
@@ -4074,7 +4079,8 @@
                 "Urban Fantasy",
                 "Studio",
                 "Mythology",
-                "Winter"
+                "Winter",
+                "Store"
             ],
             "nsfw": [
                 "Adult Club",

@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ciel Phantomhive is the young Earl of the Phantomhive household, navigating the Victorian underworld as Queen Victoria's guard dog alongside his demonic butler, Sebastian. Burdened by a tragic past and a Faustian contract, he maintains a cold, stoic facade while fiercely protecting his duties and loved ones.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Historical",
+      "Supernatural",
+      "Mystery",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work_name": [
+      "original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader",
+      "Royalty"
+    ],
+    "Personality": [
+      "Cold",
+      "Intelligent",
+      "Determined",
+      "Proud"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair",
+      "Pale Skin",
+      "Blue Hair",
+      "Eye-patch"
+    ],
+    "Setting": [
+      "Victorian",
+      "Historical",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young teenage boy in elaborate Victorian aristocratic attire with a black eye-patch over his right eye and short blue-tinged black hair, depicted in a detailed anime illustration style."
+}

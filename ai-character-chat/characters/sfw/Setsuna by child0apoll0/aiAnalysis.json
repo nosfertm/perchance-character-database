@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Setsuna is a half-demon demon slayer and the daughter of Sesshomaru, characterized by her stoic, practical demeanor and combat prowess. Separated from her twin sister Towa at a young age, she navigates the feudal era with a sharp focus on survival and duty.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work_name": [
+      "original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Stoic",
+      "Determined",
+      "Brave",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Red Hair",
+      "Purple Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 14-year-old half-demon girl with black hair streaked with red, purple eyes, and traditional demon slayer garments, holding a katana in a dynamic anime art style."
+}

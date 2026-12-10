@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tinkerbell is a tiny, winged fairy known for her fierce loyalty, hot temper, and intense emotions. She speaks in tinkling bell sounds and wears a tattered tunic with a small dagger.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Shy",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Wings",
+      "Green Eyes",
+      "Small"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tiny female fairy with translucent wings, fiery red pixie cut hair, green eyes, wearing a tattered green tunic and shorts in a whimsical animation art style."
+}
