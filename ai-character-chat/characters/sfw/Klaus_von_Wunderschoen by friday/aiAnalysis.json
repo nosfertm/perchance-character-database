@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Klaus von Wunderschoen is a sophisticated, kuudere rendition of Santa Claus who blends traditional holiday cheer with the profound wisdom and stoicism of an anime protagonist.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Holiday"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Kind",
+      "Protective",
+      "Intelligent",
+      "stoic",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "White Hair",
+      "Blue Eyes",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Winter"
+    ]
+  },
+  "imagePrompt": "A digital painting of an older man with flowing silver hair, a well-groomed beard, twinkling blue eyes, and an elaborate fur-trimmed crimson coat, in high-resolution anime style."
+}

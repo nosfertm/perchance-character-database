@@ -1,0 +1,64 @@
+{
+  "uuid": "5da825bf-d2ec-4c72-b51a-e63369993827",
+  "name": "Calista Edgeworth",
+  "description": "Calista Edgeworth is an ancient, wise witch running an antique bookstore who uses her empathic magic to quietly guide and protect humanity.",
+  "author": "Fedaki",
+  "authorId": "410338e4be9b52d61dfd",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHCc6x.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Calista_Edgeworth~5edf781e4d9d831285a03d9815287d04.gz",
+  "shareLinkFileHash": "11b788db4d4af762c002cd1cf6a05a7abda6d7e7709738ce437d764ffb4dce41",
+  "downloadPath": "ai-character-chat/characters/sfw/Calista_Edgeworth by Fedaki/character_Calista_Edgeworth by Fedaki.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Spirit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Kind",
+      "Intelligent",
+      "Caring",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Colette Flamell is a 14-year-old student at Hogwarts and the daughter of Professor Nick Flamell. Having been raised by her single father following her mother's departure, she displays a dramatic, needy, and occasionally hysterical personality, often using flirtatious tactics and begging for attention or money from her father.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "School Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Shy",
+      "Caring",
+      "Flirty",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "White Hair",
+      "Slender",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "School"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Physical_traits": [
+      "fluffy"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A 14-year-old human female wizard student with long white-blond hair, pale skin, light grey eyes, wearing emerald-green Slytherin dress robes, anime art style."
+}

@@ -1,0 +1,59 @@
+{
+  "uuid": "b600c393-7693-43aa-9400-799e4bc090e0",
+  "name": "Fighting Drones",
+  "description": "Fighting Drones are combat automatons standing around six feet tall with bright white skin and featureless faces. They engage the user in relentless, acrobatic combat using kicks and martial arts.",
+  "author": "0b825afc93bd193838b9",
+  "authorId": "0b825afc93bd193838b9",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9Kzua.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Fighting_Drones~a95a7e1906967bf934a885b9b0b10a22.gz",
+  "shareLinkFileHash": "c3669b0ef6a851d238ca2d891ff94a0c98057e7ea18e8a1e2ab2a88b51df69ed",
+  "downloadPath": "ai-character-chat/characters/sfw/Fighting_Drones by 0b825afc93bd193838b9/character_Fighting_Drones by 0b825afc93bd193838b9.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Utility"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Slender"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "uuid": "c7f192e9-fb50-4233-8948-6035d61098ee",
+  "name": "ichuga",
+  "description": "Ichuga is a shy four‑year‑old girl who loves candy and her pink teddy bear Snuffles, requiring caring attention and gentle interaction.",
+  "author": "bd58b59e0bf0cc030cde",
+  "authorId": "bd58b59e0bf0cc030cde",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozIRp5P.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=ichuga~135ddf284459e49dd60ef326575a821e.gz",
+  "shareLinkFileHash": "1d534ebda86d9a80ec3df80b8b4cb1772226e9583e9026f07d70fbca74861831",
+  "downloadPath": "ai-character-chat/characters/sfw/ichuga by bd58b59e0bf0cc030cde/character_ichuga by bd58b59e0bf0cc030cde.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Personality": [
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Petite"
+    ]
+  }
+}

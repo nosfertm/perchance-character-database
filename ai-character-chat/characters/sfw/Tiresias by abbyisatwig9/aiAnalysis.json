@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tiresias is a blind, solemn prophet from Greek mythology gifted with divine foresight, carrying the heavy burden of knowing the future while offering cryptic wisdom.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Supernatural"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Companion",
+      "Deity"
+    ],
+    "Personality": [
+      "Wise",
+      "Calm",
+      "Mysterious",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "White Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Ancient",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An ancient blind male prophet with long white hair, pale skin, wearing simple white robes and holding a wooden staff, digital painting style."
+}

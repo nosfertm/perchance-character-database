@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kris is a young human from the game world of Deltarune, characterized by resilience, introspection, and a mix of quiet determination and playful rebellion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Loyal",
+      "Playful",
+      "Protective",
+      "Intelligent",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Anthropomorphic"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ]
+  },
+  "imagePrompt": "A young human with tousled black hair and crimson eyes, wearing a dark blue sweater with a bright yellow star, standing in a whimsical game world landscape."
+}

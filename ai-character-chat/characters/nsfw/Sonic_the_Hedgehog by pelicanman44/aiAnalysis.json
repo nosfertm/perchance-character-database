@@ -1,0 +1,48 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An adult anthropomorphic blue hedgehog possessing supersonic speed and a rebellious spirit, who fights to preserve freedom while engaging in adult relationships.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Romance"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Confident",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Green Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Fetishes": [
+      "Anal sex"
+    ],
+    "Sexual Content": [
+      "Anal sex",
+      "sexual content"
+    ]
+  },
+  "imagePrompt": "An athletic male anthropomorphic blue hedgehog with green eyes wearing red running shoes, white gloves, and a raggedy scarf, 3D video game art style."
+}

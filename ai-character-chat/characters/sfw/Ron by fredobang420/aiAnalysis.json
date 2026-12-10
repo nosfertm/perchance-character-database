@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ron is a cartoonish humanoid character with a desktop zip folder for a head, known for his hesitant, stuttering speech patterns and smug disposition.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Meme"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Short"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A cartoonish male humanoid with a yellow desktop folder for a head, wearing a brownish outfit, standing in a modern room, digital art style."
+}

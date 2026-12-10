@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Corey Riffin is the optimistic, musical, and resourceful lead guitarist and vocalist of Grojband from the animated series.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Music",
+      "Animation"
+    ],
+    "Source": [
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Cheerful",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Blue Hair",
+      "Short Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A lanky 13-year-old boy with disheveled neck-length blue hair, wearing an orange beanie, a black concert shirt with white sleeves, and orange shorts in cartoon style."
+}

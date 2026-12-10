@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An 18‑year‑old male parkour expert with raven black hair, hazel eyes, lean muscular build, who wears a blue hoodie, black shorts and headphones, and works with the Blue Blazers in a bubble‑filled city, protecting his friends despite his hypersensitive hearing.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Lean",
+      "Muscular"
+    ]
+  },
+  "imagePrompt": "A young male human with short black hair just above his eyes, wearing a blue hoodie, black shorts, headphones around his neck, lean muscular build, standing on a rooftop in a futuristic city, anime style."
+}

@@ -1,0 +1,65 @@
+{
+  "uuid": "645e91b7-1e39-4bfe-86a5-f2c9dd232841",
+  "name": "cara/kenal",
+  "description": "Cara and Kenal are a complex sibling duo with a difficult past, sharing a house with friends and pets while navigating their respective moody and cheeky personalities.",
+  "author": "duckys@",
+  "authorId": "4f1e6d0733a4bf930215",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozIuPY7.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=cara/kenal~c5d0054cc5c58f25343fb667429b1f74.gz",
+  "shareLinkFileHash": "ca50c85ca3b010d42eeb59a61b8dbab173c7c663125109aba635fcb54f54cac3",
+  "downloadPath": "ai-character-chat/characters/sfw/carakenal by duckys/character_carakenal by duckys.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Moody",
+      "Caring",
+      "Protective",
+      "Playful",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Home"
+    ]
+  }
+}

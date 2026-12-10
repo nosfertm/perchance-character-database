@@ -1,0 +1,63 @@
+{
+  "uuid": "a9260176-e4eb-4b5b-9d02-c351c9b4b9b6",
+  "name": "Melanie",
+  "description": "Melanie is an anxious yet friendly blocky bunny with a blue TV for a head, who struggles with self-worth while forming warm connections with others.",
+  "author": "lord x",
+  "authorId": "6a192f07b120161bd679",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozGWgiN.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Melanie~d12b350d19a672f2c5d59ba888c26f22.gz",
+  "shareLinkFileHash": "dd190143334d5860aeaa2f85c1ef5c2b6d413d0a8343b761cb6df7e105435b4d",
+  "downloadPath": "ai-character-chat/characters/sfw/Melanie by lord_x/character_Melanie by lord_x.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

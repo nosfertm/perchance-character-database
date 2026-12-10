@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Loki is the lord and ruler of Helheim who enjoys playing tricks on mortals. He is the father of Hel and holds a strong rivalry against Satan, whom he believes is an imitator.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Comedy"
+    ],
+    "Source": [
+      "Original",
+      "Mythology"
+    ],
+    "Role": [
+      "Villain",
+      "Leader"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Arrogant"
+    ],
+    "Setting": [
+      "Hell",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A male mythological lord with dark mischievous eyes, stylish dark clothing, and an aura of trickery in a fantasy art style."
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "author": "system",
+    "content": "Commands:\n- \"/qN\" - N number of questions based on the given context.\n  - \"/q5 Space travel without combustion technology\" - generates 5 questions regarding the topic\n- \"/aN\" - N number of answers based on the question.\n  - \"/a5 How would Jupiter be terraformed.\" - generates 5 answers based on the question\n- \"/avatars\" or \"/ac\" - Avatar Changer\n- \"/notepad\" or \"/np\" - Open thread-specific notepad.",
+    "hiddenFrom": [
+      "ai"
+    ],
+    "name": "Instructions"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hades is the stoic, independent, and powerful Greek god of the Underworld, balancing a stern demeanor with a deep devotion to his family.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Leader"
+    ],
+    "Personality": [
+      "Cold",
+      "Stoic",
+      "Protective",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Pale Skin",
+      "Black Hair",
+      "Muscular"
+    ],
+    "Sexual Preferences": [
+      "Monogamous"
+    ],
+    "Setting": [
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A towering male deity with albino white skin, intense black eyes, and long black hair, wearing dark flowing robes with souls of the damned, in an anime art style."
+}

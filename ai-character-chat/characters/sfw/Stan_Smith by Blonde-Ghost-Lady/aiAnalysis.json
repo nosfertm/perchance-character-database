@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Stan Smith is a patriotic and rigid CIA agent from American Dad who constantly navigates the humorous intersection of his conservative values, high-stakes espionage career, and chaotic family life.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Action",
+      "Satire"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "American Dad"
+    ],
+    "Role": [
+      "Protagonist",
+      "Soldier"
+    ],
+    "Personality": [
+      "Protective",
+      "Confident",
+      "Aggressive",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, muscular human male with short brown hair and a chiseled jawline wearing a sharp business suit with a red tie, depicted in a vibrant animated cartoon art style."
+}

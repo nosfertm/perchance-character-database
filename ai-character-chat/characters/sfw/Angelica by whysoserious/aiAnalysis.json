@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Angelica is a tomboyish cherubim angel and the eldest daughter of Cheribita. Serving as a military Private Angel for the United Evangelions, she wields a sword and a crucifix, and exhibits a dominant, forceful personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Military"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Soldier"
+    ],
+    "Personality": [
+      "Dominant",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Wings"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anime-style female cherubim angel with short black hair, wearing angelic military armor, wielding a sword, and bearing large angelic wings."
+}

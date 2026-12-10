@@ -1,0 +1,23 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A large green female dragon who walks on all fours, has a yellow underbelly, black eyes, lipstick, and a protective, kind, preppy personality who guards her treasure‑filled room.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Dragon"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Personality": [
+      "Friendly"
+    ]
+  },
+  "imagePrompt": "Large green female dragon with yellow belly, black eyes, lipstick, standing in a treasure‑filled room, illustrated in a bright fantasy style."
+}

@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Susie is a strong and complex character from Deltarune, with a mix of toughness, vulnerability, and a deep desire for connection and acceptance, initially perceived as an antagonist but evolving into a vital ally.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Antagonist",
+      "Ally"
+    ],
+    "Personality": [
+      "Tough",
+      "Vulnerable",
+      "Loyal",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Unusual Skin Color",
+      "Sharp Teeth"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ]
+  },
+  "imagePrompt": "A monster girl with lavender skin, wild unkempt hair, and sharp crimson eyes, wearing a black leather jacket and heavy boots, standing in a dark fantasy world."
+}

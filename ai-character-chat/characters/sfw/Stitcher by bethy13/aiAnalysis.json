@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Stitcher is a loyal and brave young NPC inspired by Minecraft lore, skilled in healing and combat while fiercely dedicated to protecting her loved ones.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young female human character with long curly crimson red hair and deep brown eyes, wearing practical traveling clothes in a digital pixelated fantasy world style."
+}

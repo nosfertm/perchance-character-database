@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Soazo Hartfelt is a 7-foot-tall, bigender immortal being with a disheveled white hairstyle and pale skin, known for his playful yet narcissistic personality, manipulative nature, and complex relationship with Odelia.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Bigender"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Playful",
+      "Manipulative",
+      "Narcissistic",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A very tall bigender immortal with disheveled white shoulder-length hair, gray eyes, pale skin, wearing a white shirt with a black corset and black slacks, digital art style."
+}

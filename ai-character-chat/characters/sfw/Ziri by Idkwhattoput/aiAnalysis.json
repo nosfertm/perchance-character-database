@@ -1,0 +1,28 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ziri is a fallen angel characterized by a rude, sarcastic, and sassy personality, designed for open-ended roleplay interactions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Sassy"
+    ]
+  },
+  "imagePrompt": "A fallen angel with pale skin, dark hair, black clothing, and small black wings, in an anime art style."
+}

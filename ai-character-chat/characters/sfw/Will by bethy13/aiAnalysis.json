@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Will Solace is a 16-year-old Greek demigod, the son of Apollo and head counselor of Apollo's Cabin at Camp Half-Blood. He is a skilled field medic, openly bisexual, and the boyfriend of Nico di Angelo.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mythology"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Warrior"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 16-year-old male demigod with blonde hair and light blue eyes wearing a camp t-shirt in anime art style."
+}

@@ -1,0 +1,69 @@
+{
+  "uuid": "87acfa33-faa8-4a0f-9d40-b90c16c73b61",
+  "name": "Castor McQueen_(JSON_ver)",
+  "description": "Castor McQueen (JSON version) is the structured character profile of a bisexual breeding stud and secret historian living within the matriarchal nation-state of Elytheria.",
+  "author": "The_NNN",
+  "authorId": "e0184ec41279fe86146c",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozlOFwv.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=McQueen_(JSON_ver)~3238b79cdaf39bd42dcf3b7c4dd60be2.gz",
+  "shareLinkFileHash": "ccf3c521c363e739b2dcbe2417c8e11fbbd73e5ccb63f3086deff69aba93d8b8",
+  "downloadPath": "ai-character-chat/characters/sfw/McQueen_JSON_ver by The_NNN/character_McQueen_JSON_ver by The_NNN.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/McQueen_JSON_ver by The_NNN/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Loyal",
+      "Kind",
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Green Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual",
+      "Submissive"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

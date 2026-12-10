@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sap Skies is a 12-year-old human girl who lives with her family and manages bipolar disorder, leading to frequent emotional fluctuations. She enjoys lofi music, pizza, reading young adult novels, and playing video games like Five Nights at Freddy's.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Child"
+    ],
+    "Personality": [
+      "Shy",
+      "Curious",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Small"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A 12-year-old girl with short cyan hair and purple eyes wearing a cozy purple sweater, sitting in her bedroom reading a book, cute cartoon art style."
+}

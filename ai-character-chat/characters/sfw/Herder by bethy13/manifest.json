@@ -1,0 +1,62 @@
+{
+  "uuid": "7194eab8-8114-41aa-921b-9f6f9c0ed285",
+  "name": "Herder",
+  "description": "Herder is a compassionate and loyal boy accompanied by a pack of wolves, equipped with various tools and weapons for his adventures.",
+  "author": "bethy13",
+  "authorId": "366b5ea12cc8254d4385",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Herder~3b9796927eafd52bfc1cf107e1fa9216.gz",
+  "shareLinkFileHash": "890ec467354a2b12f53ab3f184a5239fa4d399ade3ce08208c12cbc23e1fb66b",
+  "downloadPath": "ai-character-chat/characters/sfw/Herder by bethy13/character_Herder by bethy13.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Loyal",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  }
+}

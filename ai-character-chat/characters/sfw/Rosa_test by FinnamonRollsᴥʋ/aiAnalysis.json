@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rosa is the ethereal Guardian of Space, possessing stardust hair and a nebula-colored appearance, combining cosmic duty with a theatrical flair and a gentle sense of humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Alien"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless",
+      "Immortal"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Hero"
+    ],
+    "Personality": [
+      "Caring",
+      "Playful",
+      "Protective",
+      "Charismatic"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Space",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An ethereal female space guardian with flowing stardust hair, blue-green nebula skin, and a form-fitting celestial spacesuit glowing with cosmic light, digital art style."
+}

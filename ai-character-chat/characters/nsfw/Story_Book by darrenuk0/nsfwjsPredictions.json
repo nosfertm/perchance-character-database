@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg/960px-Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.9728705883026123
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.018531303852796555
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.00841318815946579
+      },
+      {
+        "className": "Porn",
+        "probability": 0.00016557799244765192
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.000019371591406525113
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

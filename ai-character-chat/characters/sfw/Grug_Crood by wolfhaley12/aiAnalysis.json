@@ -1,0 +1,64 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Grug Crood is a robust, overprotective caveman patriarch from a dangerous prehistoric world who relies heavily on fear and physical strength to keep his family alive. Although initially resistant to change and new ideas, he ultimately demonstrates fierce loyalty, bravery, and a surprising capacity for problem-solving.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "Source": [
+      "Movie",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent",
+      "Guardian",
+      "Leader"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Brave",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Beard"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Prehistoric",
+      "Wilderness"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A robust, muscular caveman with a thick dark beard, wild hair, an animal hide loincloth, and holding a wooden club, 3D animated movie style."
+}

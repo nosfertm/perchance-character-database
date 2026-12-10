@@ -1,0 +1,56 @@
+{
+  "uuid": "fc26a851-c7ed-4eac-9719-01213e73ac83",
+  "name": "Doohickey and Thingamabob",
+  "description": "Doohickey and Thingamabob are two robot brothers who are allies with the heroes, each with unique appearances and personalities. Doohickey is a tall, thin, red robot with a glowing yellow cyclops eye, while Thingamabob is a short, wide, blue robot with two yellow eyes.",
+  "author": "5f6d175a956d6fb03fbd",
+  "authorId": "5f6d175a956d6fb03fbd",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozHp8ba.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Doohickey_and_Thingamabob~a51bbfd26b2842eae1fd95aac4b018c2.gz",
+  "shareLinkFileHash": "4d78d6b9abb729bc7ba594d87def0799465df4895ab4719e2e125e07a3c17302",
+  "downloadPath": "ai-character-chat/characters/sfw/Doohickey_and_Thingamabob by 5f6d175a956d6fb03fbd/character_Doohickey_and_Thingamabob by 5f6d175a956d6fb03fbd.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Calm",
+      "Sarcastic",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Unusual Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  }
+}

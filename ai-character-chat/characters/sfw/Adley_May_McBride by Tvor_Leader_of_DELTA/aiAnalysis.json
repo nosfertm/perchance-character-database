@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Adley May McBride is a loving and caring 9-year-old girl who values justice, peace, and spending time around various backyard animals like frogs, bunnies, and turtles.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Family"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Small"
+    ],
+    "Setting": [
+      "Modern",
+      "Home",
+      "Rural"
+    ]
+  },
+  "imagePrompt": "A 9-year-old girl with short hair, wearing casual clothes, sitting outside in a sunny backyard surrounded by small animals like rabbits and toads, digital illustration art style."
+}

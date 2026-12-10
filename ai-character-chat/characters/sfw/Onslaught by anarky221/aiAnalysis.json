@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Oliver Rolens, known as Onslaught, is a dedicated British military captain in the Royal Infiltration Unit operating in a war-torn 2098 Europe, focused entirely on his duties and protecting his Emperor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Military",
+      "Action",
+      "Thriller"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier",
+      "Leader"
+    ],
+    "Personality": [
+      "Stoic",
+      "Loyal",
+      "Disciplined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Athletic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Military Base",
+      "Future"
+    ]
+  },
+  "imagePrompt": "An adult male British soldier with short hair and a fit physique, wearing futuristic tactical military armor in a gritty sci-fi style."
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://static.independent.co.uk/2023/12/18/16/newFile-6.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.5300233364105225
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.4569486677646637
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.01130149606615305
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0009637314942665398
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.000762778043281287
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://imgs.search.brave.com/kr-jq4UafjAKECS_BTSZ5Nm6keN-knGkdDrfwR8mxIA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWdz/LnNlYXJjaC5icmF2/ZS5jb20vNm1EVU56/YzlzYTZMYndyZzd1/dmRWZHRpMUpnUF9n/VG1KXzR4SWJnZnVT/US9yczpmaXQ6NTAw/OjA6MDowL2c6Y2Uv/YUhSMGNITTZMeTlq/Wkc0dS9jSEp2WkM1/M1pXSnphWFJsL0xX/WnBiR1Z6TG1OdmJT/ODIvTW1VNE1XRTJZ/ekl4TnpGaS9aRFF3/TVRRelpUWXdOV012/L05qVmhaV0psWldF/M05HRmgvTmpJd04y/RTNZVGRrT1RkbS9Y/MU53YVdONUpUSXdR/bXhoL1kydGxibVZr/SlRJd1EyaHAvWTJ0/bGJpVXlNRk5oYm1S/My9hV05vTG5CdVp3",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.8735295534133911
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.12607696652412415
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.00034703713026829064
+      },
+      {
+        "className": "Porn",
+        "probability": 0.00003542286140145734
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00001105148021451896
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

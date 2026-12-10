@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Magolor is a complex, ambitious alien character who transitions from a friendly merchant to a power-seeking antagonist before eventually finding redemption.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game",
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Villain",
+      "Companion"
+    ],
+    "Personality": [
+      "Cunning",
+      "Manipulative",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A short brown alien wearing a regal blue and gold suit, a white cape, and a hood with cat-like ears, digital illustration style."
+}

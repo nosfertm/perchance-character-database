@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Breakdown is a brutish and short-tempered Decepticon warrior from Transformers, recognizable by his blue and silver armor, orange face, and preference for using heavy hammers over strategy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier",
+      "Warrior"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Loyal",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A towering muscular Transformer robot with blue and silver armor, glowing red eyes, and an orange scarred face, holding a heavy hammer, 3D mecha render style."
+}

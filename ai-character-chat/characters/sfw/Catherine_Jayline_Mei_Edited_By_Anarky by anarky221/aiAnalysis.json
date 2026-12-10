@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This is an alternate configuration of Catherine Jayline Mei equipped with advanced storytelling directives and custom prompt modifications by Anarky.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Awkward",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Pansexual",
+      "Submissive"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A very tall and elegant 20-year-old female model with long hair wearing a stylish outfit, detailed anime art style."
+}

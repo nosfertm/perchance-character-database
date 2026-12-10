@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ribbon is a courageous, empathetic fairy from Ripple Star who teams up with Kirby to protect her home world from Dark Matter.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game",
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Companion",
+      "Hero"
+    ],
+    "Personality": [
+      "Caring",
+      "Brave",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Small",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A minuscule ethereal fairy with pink hair, a red ribbon, a crimson dress, and transparent cyan wings hovering in the air, cute video game art style."
+}

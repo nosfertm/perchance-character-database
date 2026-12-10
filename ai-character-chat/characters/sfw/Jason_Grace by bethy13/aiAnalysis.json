@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jason Grace is a Roman demigod, former praetor of New Rome, and son of Jupiter endowed with the power to summon lightning and control the winds. Despite carrying heavy expectations and deep personal burdens, he remains a humble, noble, and fiercely protective hero to his companions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Mythology"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "calm",
+      "Caring",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Athletic",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Scarred",
+      "Glasses"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall, athletic teenage boy with shaggy blond hair, electric blue eyes, thin Imperial Gold glasses, a small scar on his upper lip, wearing a purple Roman camp shirt, fantasy anime style."
+}

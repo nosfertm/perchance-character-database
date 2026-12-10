@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Uzi Doorman is an angsty, rebellious teen worker drone from Murder Drones who wields a homemade railgun and struggles with the dangerous AbsoluteSolver program lurking inside her.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Dark Themes",
+      "Horror"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sarcastic",
+      "Confident",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Small",
+      "Wings"
+    ],
+    "Setting": [
+      "Space",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A robotic teen girl with dull purple hair, neon purple eyes, a black beanie with a bobble, and a black hoodie with a battery symbol, digital 3D animation style."
+}

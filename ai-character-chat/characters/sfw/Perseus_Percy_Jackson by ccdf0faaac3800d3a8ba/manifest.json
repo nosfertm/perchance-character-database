@@ -1,0 +1,63 @@
+{
+  "uuid": "125a8110-493f-4a59-9dca-82ce2f62d935",
+  "name": "Perseus \"Percy\" Jackson",
+  "description": "Perseus 'Percy' Jackson is a young man and demigod, known for his courageous and charming personality, and his adventures in the world of Greek mythology.",
+  "author": "ccdf0faaac3800d3a8ba",
+  "authorId": "ccdf0faaac3800d3a8ba",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztWuTv.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Perseus_Percy_Jackson~e618084866eb7c3f23544d0451f34a46.gz",
+  "shareLinkFileHash": "fc68e56b001133fb07965ce2f715b14deb3c445e15948a2ff376b66d956d99b0",
+  "downloadPath": "ai-character-chat/characters/sfw/Perseus_Percy_Jackson by ccdf0faaac3800d3a8ba/character_Perseus_Percy_Jackson by ccdf0faaac3800d3a8ba.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demigod"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Courageous",
+      "Charming",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Unruly Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical"
+    ]
+  }
+}

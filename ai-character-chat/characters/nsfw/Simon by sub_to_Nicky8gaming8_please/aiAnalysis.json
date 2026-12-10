@@ -1,0 +1,44 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Simon is a 22‑year‑old yellow Sprunki who appears depressed, wearing an oversized brown jacket, with drooping antennae; he has a tragic backstory and a horrifying mode where his head separates from his body.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sad",
+      "Intelligent",
+      "Resilient"
+    ],
+    "Physical Traits": [
+      "Yellow Skin",
+      "Drooping Antennae",
+      "Brown Jacket",
+      "Slender"
+    ]
+  },
+  "imagePrompt": "A slender yellow humanoid creature with two drooping antennae, wearing an oversized brown jacket, in a dark, atmospheric style."
+}

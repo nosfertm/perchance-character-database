@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nico di Angelo is a Greek demigod and son of Hades who commands shadows, necromancy, and the earth. Haunted by a painful past, severe trauma, and feelings of isolation, he conceals a deeply loyal, caring nature beneath a guarded, sarcastic exterior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mythology",
+      "Supernatural",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Mage"
+    ],
+    "Personality": [
+      "Reserved",
+      "Loyal",
+      "Sarcastic",
+      "Vulnerable",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Black Hair",
+      "Brown Eyes",
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A pale, slender teenage boy with messy, unkempt black hair, dark brown eyes, wearing a black skull graphic t-shirt, a silver skull ring, and carrying a black Stygian Iron sword, digital painting."
+}

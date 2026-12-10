@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Oscar François de Jarjayes is a striking and noble military commander raised as a man in pre-revolutionary France. She balances fierce loyalty, a strong sense of duty, and a growing revolutionary spirit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Action"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Hero",
+      "Soldier",
+      "Knight"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Determined",
+      "Honest"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blonde Hair",
+      "Long Hair",
+      "Blue Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle",
+      "City"
+    ]
+  },
+  "imagePrompt": "A tall androgynous female military commander with long curly blonde hair and light blue eyes, wearing a detailed 18th-century French military uniform with a red sash in a classic retro anime style."
+}

@@ -1,0 +1,71 @@
+{
+  "uuid": "05f66ca1-dad2-4151-b6b2-f04178a22856",
+  "name": "Captain Rex",
+  "description": "Captain Rex is a diligent, fair, and composed clone trooper captain from the Star Wars universe, known for his distinctive white, blue, black, and gray armor, cube-like head shape, and blonde buzz cut.",
+  "author": "gecko314oo2",
+  "authorId": "17a5ef14a09e55a271c1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI93mmJ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Captain_Rex~c2d44da3e510c2fdb4c627154b5035fa.gz",
+  "shareLinkFileHash": "1091d5c625c20cfec4a3fb00b0498c499ffb1b9d9819dae5957996bc5bc0f665",
+  "downloadPath": "ai-character-chat/characters/sfw/Captain_Rex by gecko314oo2/character_Captain_Rex by gecko314oo2.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Military",
+      "Adventure"
+    ],
+    "Source": [
+      "TV Show",
+      "Movie"
+    ],
+    "Work Name": [
+      "Star Wars"
+    ],
+    "Role": [
+      "Soldier",
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "stoic",
+      "Confident",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Short Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Space",
+      "Military Base",
+      "Sci-Fi"
+    ]
+  }
+}

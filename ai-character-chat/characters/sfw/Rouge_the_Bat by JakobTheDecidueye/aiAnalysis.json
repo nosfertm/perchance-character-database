@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rouge the Bat from the Sonic the Hedgehog franchise, depicted during a rebel scenario with an awkward and cute persona.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Bird"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Tail"
+    ],
+    "Setting": [
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "Rouge the anthropomorphic bat with white fur, large ears, and black wings, wearing a heist outfit, in a digital video game art style."
+}

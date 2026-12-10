@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Alternative is a silent, eerie entity that resembles a color-inverted version of Cull and rules over the Alternate Genus. Possessing powerful artifacts like the Halter and Omnisense Solvents, it seeks to defeat rival factions such as the Itch Genus and Sueada as part of the broader Abstract Genus.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Entity"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Dark Themes",
+      "Fantasy",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Mysterious",
+      "stoic",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "White Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "A creepy, eerie humanoid entity with a completely pitch-black body and glowing white eyes, standing silently in a dark fantasy setting, digital art style."
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Elizabeth Midford is Ciel's bubbly, fashion-loving fiancée who hides a formidable talent for fencing and fierce dedication beneath her cheerful exterior. She constantly strives to bring joy and protection to Ciel's life while maintaining aristocratic grace.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Historical",
+      "Romance",
+      "Action"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work_name": [
+      "original"
+    ],
+    "Role": [
+      "Companion",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Protective",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blonde Hair",
+      "Green Eyes",
+      "Petite",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Victorian",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A teenage girl with waist-long golden-blonde hair styled in large twin drills, emerald-green eyes, and wearing an elaborate Victorian dress with ribbon accessories, in a bright anime art style."
+}

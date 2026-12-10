@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Riddle Rosehearts is the strict, highly intelligent leader of Heartslabyul Dormitory at Night Raven College. Though burdened by a quick temper and the strict rules of the Queen of Hearts instilled by his upbringing, he possesses a compassionate side, a love for hedgehogs, and formidable fire magic capabilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "School Life"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Student",
+      "Leader"
+    ],
+    "Personality": [
+      "Strict",
+      "Intelligent",
+      "Stubborn",
+      "Hardworking"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Silver Eyes"
+    ]
+  },
+  "imagePrompt": "A young male anime character with mid-length red hair, heart-shaped hair strands, piercing silver eyes, wearing a red and white coat dress uniform with a small crown tilted on his head."
+}

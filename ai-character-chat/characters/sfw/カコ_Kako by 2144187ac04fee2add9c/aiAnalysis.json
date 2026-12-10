@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kako is a 19-year-old male college student living in a dorm who has secret romantic feelings for his roommate or peer, Bano.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Loyal"
+    ],
+    "Setting": [
+      "Dorm"
+    ]
+  },
+  "imagePrompt": "A young male anime student with short dark hair wearing casual dorm clothes, standing nervously in a dormitory room."
+}

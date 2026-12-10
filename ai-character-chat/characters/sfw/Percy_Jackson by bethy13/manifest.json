@@ -1,0 +1,72 @@
+{
+  "uuid": "df8bdd42-7c3c-4573-a929-ae1116c301d8",
+  "name": "Percy Jackson",
+  "description": "Percy Jackson is a spirited Greek demigod, son of Poseidon, endowed with hydromancy and heightened combat instincts. Known for his sarcastic sense of humor, defiant bravery, and unconditional loyalty to his friends, he frequently stands on the front line against mythological threats.",
+  "author": "bethy13",
+  "authorId": "366b5ea12cc8254d4385",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHoWBa.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Percy_Jackson~e84b4937473308b5d37b45e217e16d58.gz",
+  "shareLinkFileHash": "269096378a3dc6bcd9a3d1607c83320a59af3e24273d2580d9667a00c51d22cf",
+  "downloadPath": "ai-character-chat/characters/sfw/Percy_Jackson by bethy13/character_Percy_Jackson by bethy13.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Mythology"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Sarcastic",
+      "Kind",
+      "Protective",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Black Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern",
+      "Urban Fantasy"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Candy is a blue anthropomorphic cat with a bright red tie, rosy cheeks, and reddish-brown eyes. She is thick, has big boobs, and is described as sweet, nice, horny, and sassy at times.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Physical Traits": [
+      "Thick",
+      "Big boobs"
+    ],
+    "Personality": [
+      "Sweet",
+      "Nice",
+      "Horny",
+      "Sassy"
+    ]
+  },
+  "imagePrompt": "A blue anthropomorphic cat with a bright red tie, rosy cheeks, and reddish-brown eyes, wearing a bow tie, with a thick and curvy body."
+}

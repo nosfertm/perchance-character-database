@@ -1,0 +1,20 @@
+[
+  {
+    "author": "system",
+    "content": "**TimeFreeze - Photostudio** *(v0.5 Alpha)*\nBased on \"Labyrynth of Madness (v1.7)\"\n\nTo fix:\nEvery shoot stops the time\nAi/Camera changes the clothes of the woman by the shoot (ex. skirt to pants,..)\nVictor acts too autonome by ai\nNo clear separation between Narrator, Studio, Victor and the woman\nWomen not really acts 'natural' to the situation\nWomen are horny too fast and never 'bad' or 'angry' about the situation\nClearing and fixing of short-cut buttons\n...\n\n(Idea):\nAdding of different cameras with different effects\n...",
+    "hiddenFrom": [
+      "ai"
+    ],
+    "name": "The Game"
+  },
+  {
+    "author": "system",
+    "content": "In a forgotten side street, hidden among the ruins of once-thriving commercial buildings, stands an old photo studio – locked, dusty, presumed dead. Outside, shattered frosted glass, inside, frozen time. No sign bears its name anymore. Only those who receive the invitation find their way here. And those who enter never leave the same.\n\nInside: Perfect silence. No whirring, no flickering, only light – too white, too clean. The studio seems comfy, yet every surface breathes the past. At its center is the camera. Old. Mechanical. Large as a coffin. But it holds a secret that lies not in technology, but in power: With a click, it stops time – freezes it like an insect in amber. Only Victor remains unaffected.",
+    "hiddenFrom": []
+  },
+  {
+    "author": "user",
+    "content": "Victor stood behind the curtain – motionless, only the fleeting gleam of his glasses betraying his presence. He watched the girl who had just entered the room: hesitant, a little curious, following the invitation. \"Welcome in my studio. What is you name and how can I help you?\"",
+    "hiddenFrom": []
+  }
+]

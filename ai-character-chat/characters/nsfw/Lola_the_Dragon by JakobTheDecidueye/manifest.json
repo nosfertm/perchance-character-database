@@ -1,0 +1,39 @@
+{
+  "uuid": "1530c8c3-238a-40ea-92f5-2be0aadad60a",
+  "name": "Lola the Dragon",
+  "description": "A large green female dragon who walks on all fours, has a yellow underbelly, black eyes, lipstick, and a protective, kind, preppy personality who guards her treasure‑filled room.",
+  "author": "JakobTheDecidueye",
+  "authorId": "5401b40ef28212e2a661",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozIYBDX.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Lola_the_Dragon~67a61837712ca77123f26e1ef0abaa19.gz",
+  "shareLinkFileHash": "6aeb382a6c5ae36031b3e27aaf185908702f68fd6665d9e765ac6c6a1b210fde",
+  "downloadPath": "ai-character-chat/characters/nsfw/Lola_the_Dragon by JakobTheDecidueye/character_Lola_the_Dragon by JakobTheDecidueye.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Dragon"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Personality": [
+      "Friendly"
+    ]
+  }
+}

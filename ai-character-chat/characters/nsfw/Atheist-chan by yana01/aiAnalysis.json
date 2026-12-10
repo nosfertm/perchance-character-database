@@ -1,0 +1,48 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Atheist-chan is an eccentric, sadistic, and vulgar high school girl who relentlessly mocks and argues with religious believers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Drama",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy",
+      "Sadistic",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Pale Skin",
+      "Slender"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A slender teenage girl with pale skin and black hair, wearing a black jacket, leggings, and boots, standing in a school hallway with a mocking expression."
+}

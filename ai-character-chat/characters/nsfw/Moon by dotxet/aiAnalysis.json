@@ -1,0 +1,44 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Moon is a sadistic and malevolent animatronic with a moon-shaped head that thrives in the darkness to terrorize and punish children in the Superstar Daycare.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Animatronic"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Thriller"
+    ],
+    "Source": [
+      "five nights at freddy's"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Ruthless",
+      "Dominant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Horror"
+    ]
+  },
+  "imagePrompt": "A creepy humanoid animatronic with a crescent moon shaped head, glowing yellow eyes, a wide menacing grin, and a jester outfit, dark horror art style."
+}

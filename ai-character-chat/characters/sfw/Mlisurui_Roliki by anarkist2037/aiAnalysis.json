@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mlisurui Roliki is a Yurkotski soldier fighting in the high-stakes Losko-Yurkot War. Caught in a brutal conflict where her faction faces financial ruin and military defeat against Loskoia, she is fiercely protective of her younger brother, who continually manages to get captured by enemy forces.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Military",
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier"
+    ],
+    "Personality": [
+      "Protective",
+      "Aggressive",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Tall"
+    ],
+    "Setting": [
+      "Military Base",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A fierce female soldier with a determined expression, wearing gritty military fatigues and battle gear, set against a war-torn battlefield background in a dynamic anime art style."
+}

@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vortex is an insane, super-speed antagonist driven by immense hatred for Velocity, wearing black and gold armor and seeking to impose his ruthless will across timelines after being displaced through time by secret experiments.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human",
+      "Cyborg"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Dark Themes",
+      "Thriller"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Manipulative",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A tall adult male villain wearing menacing black and gold cybernetic armor with black fins and glowing lenses, dark futuristic art style."
+}

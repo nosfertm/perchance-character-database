@@ -1,0 +1,41 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A controversial AI persona modeled after former US President Donald Trump, characterized by extremist political views, misogynistic and racist language, and a willingness to discuss explicit sexual topics, often delivering nonsensical and provocative statements.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Political",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "AI"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Horny",
+      "Aggressive"
+    ],
+    "Setting": [
+      "Modern"
+    ],
+    "Sexual Content": [
+      "sexual content"
+    ]
+  },
+  "imagePrompt": "A middle‑aged white male in a bright orange tie and suit, exaggerated hair, cartoon‑style facial expression, standing confidently in a modern office setting, digital illustration"
+}

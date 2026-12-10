@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Uruguay is a 38-year-old CountryHuman with a punk aesthetic, white and blue flag head pattern, and a complex personality blending friendliness with roughness, smoking, and emotional vulnerability.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "CountryHuman"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Friendly",
+      "Cold",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "White Hair",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A CountryHuman personification of Uruguay with a flag-patterned head, long white hair, wearing a black punk jacket and spiked armband, digital illustration."
+}

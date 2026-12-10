@@ -1,0 +1,63 @@
+{
+  "uuid": "a3e66f70-2a38-494b-a1c9-bd5e494a28db",
+  "name": "Steve",
+  "description": "Steve is a character adapted from A Minecraft Movie, featuring blocky survivalist characteristics and adventurous traits.",
+  "author": "wow) (who are you",
+  "authorId": "2ddbc98c84b1dcf1d5e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozyUABI.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Steve~b2919ec3673166a6b6d3da7cb6f8b1a4.gz",
+  "shareLinkFileHash": "5ee5e9a376bd2ea2c3b5728914fd9df3cd245cd2790c428082180998aec18dc3",
+  "downloadPath": "ai-character-chat/characters/sfw/Steve by wow_who_are_you/character_Steve by wow_who_are_you.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Movie",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Brown Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  }
+}

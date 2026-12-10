@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "C00lkidd is a grotesque yet childlike red fleshy creature covered in visible bones, known for treating hunting and killing like a playful game while staying fiercely loyal to his adoptive father, 007n7.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Horror",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Meme",
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Cheerful",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slim",
+      "Unusual Hair Color",
+      "Scarred"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A solid red fleshy humanoid creature with visible bones, a wide carved smile, beady black eyes, text advertised across its torso, wielding a firebrand sword in a game environment, digital art style."
+}

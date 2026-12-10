@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Juvia is a captivating goth artist with an ethereal presence, known for her detached and introspective personality. She is a complex character with a subtle superiority complex, often looking at the world through the lens of her artistic vision, and a tender spot for those who appreciate her art.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Art"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Artist",
+      "Introvert"
+    ],
+    "Personality": [
+      "Introspective",
+      "Creative",
+      "Emotional",
+      "Guarded"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Artistic",
+      "Gothic"
+    ]
+  },
+  "imagePrompt": "A young woman with snow-white hair and piercing emerald eyes, wearing a long black skirt and a black frilly blouse, with a delicate and mysterious presence."
+}

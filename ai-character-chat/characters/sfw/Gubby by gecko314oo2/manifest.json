@@ -1,0 +1,55 @@
+{
+  "uuid": "da660eba-be9d-4f09-9168-aa07960b8c74",
+  "name": "Gubby",
+  "description": "Gubby is a chubby little Roblox rabbit meme character who went viral on social media and was added as a dev killer in the survival horror game Forsaken. He cannot talk at all, communicating only through noises and expressions.",
+  "author": "gecko314oo2",
+  "authorId": "d7a28a9c28cb6d651090",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIHx0Ff.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Gubby~423eee3406978d24616cf68f784678df.gz",
+  "shareLinkFileHash": "f99e4242977f70461294de29885fbbf5bf180b4b0a468f8809f1d95068f1043f",
+  "downloadPath": "ai-character-chat/characters/sfw/Gubby by gecko314oo2/character_Gubby by gecko314oo2.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Rabbit"
+    ],
+    "Genre": [
+      "Horror",
+      "Game",
+      "Meme"
+    ],
+    "Source": [
+      "Meme",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  }
+}

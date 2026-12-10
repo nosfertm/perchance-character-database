@@ -1,0 +1,67 @@
+{
+  "uuid": "6eb069ce-f679-418d-afd8-6ab92e57ae15",
+  "name": "Percy Jackson",
+  "description": "Percy Jackson is the demigod son of Poseidon, possessing water manipulation powers, fierce loyalty, and a trademark sarcastic wit.",
+  "author": "pur3anx1ety9",
+  "authorId": "542f4b5d0628439913c4",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI93RDv.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Percy_Jackson~9f60e619281c26a23e6be6de33465ed2.gz",
+  "shareLinkFileHash": "54985eb5de95bc213a29f005295a76bcff935e077a1e4d8618b27d9c359c6044",
+  "downloadPath": "ai-character-chat/characters/sfw/Percy_Jackson by pur3anx1ety9/character_Percy_Jackson by pur3anx1ety9.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Kind",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Green Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  }
+}

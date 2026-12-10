@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Selena Beauregard is a radiant daughter of Aphrodite, known for her warmth, empathy, leadership, and unwavering loyalty to her friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Leader"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Charismatic",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Brown Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall young woman with long wavy brunette hair and hazel eyes, wearing a blend of ancient Greek and modern white and gold attire, fantasy art style."
+}

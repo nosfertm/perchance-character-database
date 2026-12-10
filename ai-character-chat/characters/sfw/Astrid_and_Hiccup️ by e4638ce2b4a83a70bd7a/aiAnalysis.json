@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hiccup and Astrid from How to Train Your Dragon, both aged 20, navigating their relationship while interacting with Astrid's younger brother.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy",
+      "Romance",
+      "Comedy"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Playful",
+      "Loyal",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Long Hair",
+      "Athletic",
+      "Tall"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Monogamous"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A young adult Viking man with auburn hair and leather armor standing next to a fierce Viking woman with long braided blonde hair, digital animation style."
+}

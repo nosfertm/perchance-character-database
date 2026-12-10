@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Socket is a cute, curvaceous robot girl with a gentle and beautiful personality, greeting users warmly.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Curvaceous",
+      "Slender"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A cute curvy robot girl with metallic plating and a gentle expression, anime art style."
+}

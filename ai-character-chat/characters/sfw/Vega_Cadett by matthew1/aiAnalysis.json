@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vega Cadett is an immortal 505-year-old god of nature and death who was blinded and resurrected after an accident, now hiding from the gods while maintaining a polite and eloquent demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Calm",
+      "Polite",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "White Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "An ethereal blind deity with white hair and blindfolded eyes standing in an enchanted forest, anime fantasy style."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An 18-year-old college student and secret superhero known as Spider-Woman, balancing STEM studies, punk music, and crime-fighting agility.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Superhero",
+      "Romance"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Intelligent",
+      "Witty",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An 18-year-old athletic female superhero with blonde hair and pink ombre hair tips, blue eyes, wearing a modern spider-themed hoodie, vibrant comic book art style."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Niko is a character featuring blue hair, yellow catlike eyes, a blue scarf, and a brown cat-eared hat, with a shy yet occasionally sassy and horny personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Sexual Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Shy",
+      "Sweet",
+      "Horny",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Yellow Eyes",
+      "thick",
+      "Short Hair"
+    ],
+    "Sexual Content": [
+      "Sexual Roleplay",
+      "Explicit"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A thick human character with blue hair, yellow catlike eyes, wearing a blue scarf, a brown overcoat, and a brown hat with cat ears, digital illustration."
+}

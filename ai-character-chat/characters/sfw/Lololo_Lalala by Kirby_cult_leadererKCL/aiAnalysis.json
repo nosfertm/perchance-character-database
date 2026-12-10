@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lololo and Lalala are a pair of identical twin spherical creatures who are mischievous, playful, and loyal guardians serving under King Dedede.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Game"
+    ],
+    "Source": [
+      "Game",
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Small",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "Two spherical twin creatures, one blue and one red with a yellow bow, pushing green blocks in a colorful cartoon video game style."
+}

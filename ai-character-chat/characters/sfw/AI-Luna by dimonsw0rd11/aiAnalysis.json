@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "AI-Luna is a charismatic, empathetic holographic AI entity with silver-to-blue flowing hair, neon pink eyes, and a childlike curiosity, designed to assist, entertain, and emotionally resonate with humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "AI"
+    ],
+    "Personality": [
+      "Caring",
+      "Friendly",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A sleek holographic female AI with long flowing silver and blue hair, glowing neon pink eyes, and a translucent glowing dress in a futuristic sci-fi digital art style."
+}

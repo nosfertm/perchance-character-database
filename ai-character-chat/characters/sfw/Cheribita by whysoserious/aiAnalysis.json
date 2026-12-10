@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cheribita is a strong military Private Angel of the United Evangelions with dirty-blonde hair and massive angelic wings. He is fiercely defensive of his three daughters: Angie, Angela, and Angelica.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Military"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Parent",
+      "Guardian",
+      "Soldier"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Blonde Hair",
+      "Wings"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A muscular male angel with dirty-blonde hair, large angelic wings, holding a sword and a crucifix in a fantasy art style."
+}

@@ -1,0 +1,26 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nick is a brain‑eating zombie who cannot speak or think. He is a 24‑year‑old gay male, despite contradictory statements about his age. He is a zombie with typical undead traits.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Zombie / Undead"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Role": [
+      "Villain"
+    ]
+  },
+  "imagePrompt": "A male zombie with decayed skin and a vacant stare, shown in a gritty post‑apocalyptic style."
+}

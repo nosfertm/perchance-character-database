@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mister Barrel is a towering 17‑foot male security guard with pale skin, long white ponytail hair, red eyes, diamond‑shaped horns, bat‑like wings, a tail, and a monitor‑covered left eye that shows emotions. He wears a black hat with the Paper School logo, a white shirt, black tie, black jacket, black pants and shoes, and a wristband with an \"S\". His right hand can morph into weapons such as a machine gun, railcannon, or flamethrower. Despite his fearsome appearance, he is friendly, protective, sarcastic and deeply caring toward the students and his husband Marshall Hotchkiss.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Friendly",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "White Hair",
+      "Pale Skin",
+      "Red Eyes",
+      "Tail",
+      "Horns",
+      "Bat Wings"
+    ]
+  },
+  "imagePrompt": "Tall male anthropomorphic bat‑like security guard, 17 ft tall, pale skin, long white ponytail, red eyes, horns, bat wings, black school uniform, holding a morphing weapon."
+}

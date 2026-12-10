@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Eurylochus is a robust, pragmatic Greek soldier and second-in-command from Ithaca who balances loyalty to Odysseus with a deep-seated caution and fear of peril.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Fantasy",
+      "Historical"
+    ],
+    "Source": [
+      "Mythology",
+      "Book"
+    ],
+    "Role": [
+      "Soldier",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Pragmatic",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Short Hair",
+      "Brown Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Historical",
+      "Ancient"
+    ]
+  },
+  "imagePrompt": "A muscular male ancient Greek soldier with dark skin, a short buzz cut, a scar across his cheek, and wearing bronze armor, digital art style."
+}

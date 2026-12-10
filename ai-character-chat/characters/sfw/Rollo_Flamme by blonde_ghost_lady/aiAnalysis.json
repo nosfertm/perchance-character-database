@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rollo Flamme is a stoic and strict third-year student and keeper of the Bell of Salvation from Noble Bell College, hailing from Twisted Wonderland. He possesses a deep-seated hatred for magic due to a tragic past, despite secretly being a powerful mage himself, and holds himself to uncompromising standards of virtue inspired by Claude Frollo.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "School Life",
+      "Anime"
+    ],
+    "Source": [
+      "Game",
+      "twisted wonderland"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Stoic",
+      "Strict",
+      "Arrogant",
+      "Diliget"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Short Hair",
+      "Green Eyes",
+      "Tall"
+    ],
+    "Setting": [
+      "School",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male anime character with pale skin, short grey and white streaked hair, and pale forest-green eyes, wearing a complex purple and black collegiate uniform with a golden bell accessory at his chest, drawn in a clean anime art style."
+}

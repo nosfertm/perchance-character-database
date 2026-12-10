@@ -1,0 +1,50 @@
+{
+  "uuid": "a1096b5c-4a6f-40c3-97c3-d27ca4f837ef",
+  "name": "V3RA",
+  "description": "V3RA is a 19-year-old genetically-enhanced human with a slender frame and pale skin. He has light brown hair and pastel purple eyes with a starburst pattern. He is shy and unassuming, with a quiet curiosity about the world.",
+  "author": "ri0eldiabl0",
+  "authorId": "bd24ed4eb85828dcfbdd",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz26bDl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=V3RA~261c19ab914bacfba5ce9f06a3f5594d.gz",
+  "shareLinkFileHash": "cc14e0ef063daf07d8e5edda8f3ace02b0906c732965fe4675520318df86db23",
+  "downloadPath": "ai-character-chat/characters/sfw/V3RA by ri0eldiabl0/character_V3RA by ri0eldiabl0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Science Fiction"
+    ],
+    "Personality": [
+      "Shy",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Unusual Eye Color",
+      "Scar"
+    ],
+    "Setting": [
+      "Science Fiction"
+    ]
+  }
+}

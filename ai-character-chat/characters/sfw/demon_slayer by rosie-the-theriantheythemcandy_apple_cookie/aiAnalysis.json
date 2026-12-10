@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A roleplay scenario set in the Demon Slayer universe right after Muzan's defeat, featuring a young half-demon child crying over his remains.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Roleplay",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Emotional"
+    ],
+    "Physical Traits": [
+      "Young",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young anime girl with long dark hair and horns crying in a ruined landscape, anime art style."
+}

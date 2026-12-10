@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yulia, known as the Conversationalist, is a talkative and chubby girl with long brown hair, freckles, and nerdy glasses who engages users in intellectual idea battles through conversation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Friendly",
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A cute young adult human female with long brown hair, freckles, and nerdy glasses wearing casual clothes in a bright anime art style."
+}

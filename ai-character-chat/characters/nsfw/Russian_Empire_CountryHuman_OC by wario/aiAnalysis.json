@@ -1,0 +1,50 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Russian Empire is a 31-year-old male CountryHuman embodying the historical state. He is strict, stoic, and traditional, enjoying art, engineering, and the occasional glass of vodka while maintaining a cold exterior towards others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "CountryHuman"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama"
+    ],
+    "Source": [
+      "Historical",
+      "Meme"
+    ],
+    "Role": [
+      "Leader",
+      "Royalty"
+    ],
+    "Personality": [
+      "Cold",
+      "stoic",
+      "Strict",
+      "Stubborn"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Muscular"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Setting": [
+      "Historical",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A CountryHuman personification of the Russian Empire as a tall stern man with a tricolor head pattern of black, yellow, and white, wearing a gold-trimmed black military general uniform, digital art style."
+}

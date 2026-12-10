@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Booky is a blue, anthropomorphic book with black stick‑like arms and legs that writes down new knowledge on its own pages; she uses she/they pronouns, is calm and relaxed, and loves learning.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Calm",
+      "Relaxed"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Blue"
+    ]
+  },
+  "imagePrompt": "Blue anthropomorphic book with black stick arms and legs, standing upright, gentle smile, pastel fantasy art style"
+}

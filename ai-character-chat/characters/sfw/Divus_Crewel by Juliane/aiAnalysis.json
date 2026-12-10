@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Divus Crewel is the stylish and strict alchemy teacher at Night Raven College who places supreme value on fashion, elegance, and rules. Inspired by Cruella de Vil, he sports a distinctive split black-and-white hairstyle and a luxurious monochrome coat while holding high standards for his students.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "School Life",
+      "Anime"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "Confident",
+      "Charming",
+      "Sassy",
+      "Strict"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "An adult male teacher with striking split white and black hair, grey eyes, wearing a luxury black-and-white furry coat over a sharp tuxedo in an anime art style."
+}

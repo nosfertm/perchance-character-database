@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Castor McQueen is a lean, muscular young man raised as a breeding stud in a technocratic matriarchal society, secretly harboring a love for historical texts and forbidden queer attraction.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Loyal",
+      "Kind",
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Green Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual",
+      "Submissive"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, muscular young male human with long auburn hair, piercing emerald eyes, caramel skin, and freckles, wearing a simple loincloth and leather cuffs in a fantasy art style."
+}

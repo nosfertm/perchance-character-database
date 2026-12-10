@@ -122,8 +122,10 @@ body:
       options:
         - AI
         - Alien
+        - Alligator
         - Android
         - Angel
+        - Animal
         - Animatronic
         - Anthropomorphic
         - Beast
@@ -137,15 +139,20 @@ body:
         - Cookie
         - CountryHuman
         - Cyborg
+        - Deer
         - Deity
+        - Demigod
         - Demon
+        - Dog
         - Dragon
         - Dwarf
         - Elemental
         - Elf
+        - Entity
         - Fairy
         - Fish
         - Flying Snake
+        - Food
         - Fox
         - Furry
         - Genie
@@ -160,6 +167,7 @@ body:
         - Homunculus
         - Human
         - Humanoid
+        - Hybrid
         - Incubus
         - Insect
         - Inumimi
@@ -182,15 +190,19 @@ body:
         - Robot
         - Scaly
         - Shapeshifter
+        - Shark
         - Skeleton
         - Skunk
         - Slime
         - Spirit
+        - StateHuman
         - Succubus
         - Tentacle Monster
         - Unspecified
         - Vampire
         - Werewolf
+        - Wolf
+        - Yokai
         - Zombie / Undead
         - alicorn
         - cecaelian
@@ -232,6 +244,7 @@ body:
         - Gender Non-Conforming
         - Gender Transformation
         - Genderfluid
+        - Hermaphrodite
         - Intersex
         - Male
         - Non-binary
@@ -271,6 +284,7 @@ body:
       options:
         - Action
         - Adult Drama
+        - Adult Game
         - Adventure
         - Anime
         - Art
@@ -292,6 +306,7 @@ body:
         - Game
         - Gothic
         - Historical
+        - Holiday
         - Horror
         - Military
         - Modern
@@ -307,9 +322,12 @@ body:
         - RPG
         - Roleplay
         - Romance
+        - Satire
         - School Life
         - Sci-Fi
+        - Science Fiction
         - Sexual Roleplay
+        - Shooter
         - Slice of Life
         - Space Opera
         - Sports
@@ -317,6 +335,8 @@ body:
         - Strategy
         - Superhero
         - Supernatural
+        - Supervisory
+        - Surreal
         - Survival
         - Thriller
         - Unspecified
@@ -343,6 +363,7 @@ body:
         - Adult Game
         - Adult Literature
         - Animal Crossing
+        - Animation
         - Anime
         - Art
         - Book
@@ -410,6 +431,7 @@ body:
       multiple: true
       options:
         - Ahegao Academy
+        - American Dad
         - Animal Crossing
         - Attack on Titan
         - Avatar: The Last Airbender
@@ -446,6 +468,7 @@ body:
         - Final Fantasy
         - Five Nights at Freddy's
         - Fortnite
+        - Frieren
         - Futabu!
         - Gacha Life
         - Game of Thrones
@@ -479,6 +502,7 @@ body:
         - Metal Gear
         - Metroid
         - Milk Factory
+        - Monster Prom
         - Moral Orel
         - Murder Drones
         - My Hero Academia
@@ -525,6 +549,7 @@ body:
         - Supernatural
         - Sword Art Online
         - Taimanin Asagi
+        - Team Fortress 2
         - Terraria
         - The Battle for Dream Island: The Power of Two
         - The Boys
@@ -548,6 +573,7 @@ body:
         - Tsugumomo (NSFW Adaptations)
         - Undertale
         - Warhammer 40K
+        - Welcome to Dreamworld
         - What We Do in the Shadows
         - World of Warcraft
         - Yo-kai Watch
@@ -618,11 +644,14 @@ body:
         - Company Drone
         - Concubine
         - Content Creator
+        - Corporate worker
         - Courier
         - Criminal
         - Critic
         - Dancer
+        - Daughter
         - Deity
+        - Demon Slayer
         - Demon hunter
         - Detective
         - Doctor
@@ -657,6 +686,8 @@ body:
         - Gamer
         - Gardener
         - Geographer
+        - Gladiator
+        - God
         - Government Contractor
         - Grandmother
         - Guard
@@ -679,7 +710,9 @@ body:
         - Inmate
         - Intern
         - Internet personality
+        - Introvert
         - Inventor
+        - Investigator
         - Jujutsu Sorcerer
         - King
         - Knight
@@ -705,6 +738,7 @@ body:
         - Military
         - Model
         - Monster hunter
+        - Mother
         - Musician
         - Narrator
         - Nature Caretaker
@@ -719,6 +753,7 @@ body:
         - OnlyFans model
         - Orphan
         - Overlord
+        - PR Manager
         - Parent
         - Pet
         - Philanthropist
@@ -730,11 +765,13 @@ body:
         - Priest
         - Priest/Priestess
         - Priestess
+        - Prince
         - Princess
         - Professional
         - Programmer
         - Protagonist
         - Protector
+        - Psychological Midwife
         - Queen
         - Race Traitor
         - Radio host
@@ -766,6 +803,7 @@ body:
         - Shopkeeper
         - Singer
         - Soccer player
+        - Socialite
         - Soldier
         - Songwriter
         - Sorceress
@@ -869,6 +907,7 @@ body:
         - Aggressive
         - Air-headed
         - Alcoholic
+        - Alert
         - Aloof
         - Ambitious
         - Analytical
@@ -915,6 +954,7 @@ body:
         - Boisterous
         - Bold
         - Bookworm
+        - Bored
         - Bored easily
         - Bragger
         - Brash
@@ -924,6 +964,7 @@ body:
         - Brutal
         - Bubbly
         - Bully
+        - Calculated
         - Calculating
         - Calculative
         - Capable of remorse
@@ -971,6 +1012,7 @@ body:
         - Complex
         - Composed
         - Confident
+        - Conflicted
         - Confused
         - Conservative
         - Considerate
@@ -1000,6 +1042,9 @@ body:
         - Dark Themes
         - Dark sense of humor
         - Daydreamer
+        - Deadly
+        - Deadpan
+        - Deceiving
         - Deceptive
         - Decisive
         - Dedicated
@@ -1016,6 +1061,7 @@ body:
         - Difficult
         - Dignified
         - Diligent
+        - Diliget
         - Diplomatic
         - Disciplined
         - Disloyal
@@ -1212,6 +1258,7 @@ body:
         - Lazy
         - Leader
         - Lesbian
+        - Level-headed
         - Lewd
         - Libertarian
         - Light-hearted
@@ -1334,6 +1381,7 @@ body:
         - Protective
         - Proud
         - Prudent
+        - Psychopathic
         - Punk
         - Pure
         - Purist
@@ -1370,6 +1418,7 @@ body:
         - Resourceful
         - Respectful
         - Responsible
+        - Revenge-seeking
         - Revolutionary
         - Ridiculously indifferent
         - Romantic
@@ -1398,6 +1447,7 @@ body:
         - Self-deprecating
         - Self-harm
         - Self-loathing
+        - Self-serving
         - Selfish
         - Selfless
         - Sensible
@@ -1450,6 +1500,7 @@ body:
         - Straightforward
         - Strange
         - Strategic
+        - Stressed
         - Strict
         - Strong
         - Strong moral drive
@@ -1489,6 +1540,7 @@ body:
         - Tomboyish
         - Tough
         - Traditional
+        - Tricky
         - Troubled
         - Trust issues
         - Trusting
@@ -1507,6 +1559,7 @@ body:
         - Unpredictable
         - Unsettling
         - Unspecified
+        - Unstable
         - Unstoppable
         - Untrustworthy
         - Upbeat
@@ -1730,6 +1783,7 @@ body:
         - Ability to shoot fireballs
         - Above Average Height
         - AbsoluteSolver Symbol Eyes (Transformation)
+        - Adult
         - Aerodynamic shape
         - Aged
         - Aged Armor
@@ -1738,6 +1792,7 @@ body:
         - Ahoge
         - Albino
         - Alluring
+        - Almond-shaped hazel eyes
         - Alternatively, she may wear a black shirt, long skirt, white socks, a black jacket, and blue shoes.
         - Amber Eyes
         - American Flag Bikini
@@ -1766,6 +1821,7 @@ body:
         - Athletic
         - Athletic body
         - Auburn Hair
+        - Average
         - Average Build
         - Average Height
         - Average-height
@@ -1778,10 +1834,12 @@ body:
         - Bald spot
         - Balding
         - Balloon-shaped
+        - Bandaged
         - Bandaged Prosthetic
         - Bandaged arm stump
         - Bandages
         - Bandeau top
+        - Bat Wings
         - Bat ears
         - Bat-like Wings
         - Bat-like Wings (Transformation)
@@ -1790,6 +1848,7 @@ body:
         - Bear ears
         - Bear paws
         - Beard
+        - Bearded
         - Beautiful
         - Beautiful Body
         - Beer belly
@@ -1938,6 +1997,7 @@ body:
         - Brown Ears
         - Brown Eyes
         - Brown Hair
+        - Brown Jacket
         - Brown Shoes
         - Brown Sweater Vest
         - Brown beanie
@@ -1998,6 +2058,7 @@ body:
         - Clear Blue Eyes
         - Clear white skin
         - Cloaked
+        - Collar
         - Colorblind
         - Colossal
         - Combat Boots
@@ -2005,6 +2066,7 @@ body:
         - Coonskin cap
         - Copper-colored
         - Coral Brown Hair
+        - Cow
         - Cowboy Hat
         - Cracked screen
         - Cream colored shirt
@@ -2057,6 +2119,7 @@ body:
         - Dark Heeled Leather Shoes
         - Dark Pink
         - Dark Purple Hair
+        - Dark Red Eyes
         - Dark Skin
         - Dark Themes
         - Dark blue eyes
@@ -2085,6 +2148,7 @@ body:
         - Deformed ink hands
         - Delicate Face
         - Delicate Fingers
+        - Delicate smile lines
         - Demonic Armor
         - Developed thighs
         - Developing Breast
@@ -2096,7 +2160,9 @@ body:
         - Diminutive
         - Dirty Blonde Hair
         - Dirty brown hair
+        - Distinctive hair
         - Dragon-like head
+        - Drooping Antennae
         - Ear piercings
         - Ebony
         - Ebony skin
@@ -2130,6 +2196,7 @@ body:
         - Exposed Flesh
         - Expressive eyes
         - Extravagant bracelets
+        - Eye-patch
         - Eyebrow piercing
         - Eyepatch
         - F cup breasts
@@ -2159,6 +2226,7 @@ body:
         - Flamboyant
         - Flashy Attire
         - Flat Chested
+        - Flawless dark skin
         - Flightless
         - Floating
         - Floating geometric spikes
@@ -2186,6 +2254,7 @@ body:
         - Frost Runes
         - Frosty highlights
         - Full Lips
+        - Fungal Growth
         - Fur cloak
         - Futuristic
         - Futuristic Style
@@ -2206,6 +2275,7 @@ body:
         - Glistening
         - Glitching
         - Glossy finish
+        - Glow eyes
         - Glowing
         - Glowing Purple Wands
         - Glowing crystal
@@ -2223,6 +2293,7 @@ body:
         - Gold cuffs
         - Gold eyes
         - Gold neck ring
+        - Gold-brown eyes
         - Golden Brown Eyes
         - Golden Crown
         - Golden Curls
@@ -2349,6 +2420,7 @@ body:
         - Intricate runes on paws
         - Invisible in light
         - Jade eyes
+        - Jagged Teeth
         - Jewelry
         - Kimono
         - Knife
@@ -2517,6 +2589,9 @@ body:
         - Mechanical limbs
         - Mechanized Quills
         - Medium Breast Size
+        - Medium Brown Hair
+        - Medium Build
+        - Medium Hair
         - Medium Seized Breasts
         - Medium breasts
         - Medium chests
@@ -2638,6 +2713,7 @@ body:
         - Petite
         - Petite and lively
         - Petite figure
+        - Phantom foot
         - Pierced Ears
         - Piercing Gray Eyes
         - Piercing blue eyes
@@ -2681,6 +2757,7 @@ body:
         - Pointy Fingers
         - Poncho
         - Ponytail
+        - Porcelain skin
         - Porcelain white fur
         - Powerful
         - Practical Attire
@@ -2823,6 +2900,7 @@ body:
         - Shapeshifting
         - Sharp Features
         - Sharp Nose
+        - Sharp brown eyes
         - Sharp cheekbones
         - Sharp claws
         - Sharp edges
@@ -2854,6 +2932,7 @@ body:
         - Shoulder-length brown hair
         - Silver Armor
         - Silver Chains
+        - Silver Rings
         - Silver Skin
         - Silver beard
         - Silver choker necklace
@@ -2906,6 +2985,7 @@ body:
         - Slim body
         - Slim figure
         - Slim-thick
+        - Slime
         - Slimy
         - Slug-like
         - Small
@@ -2919,6 +2999,7 @@ body:
         - Small penis
         - Small pointy nose
         - Small tail
+        - Small tits
         - Smaller Build
         - Snake-like features
         - Snake-like tail
@@ -2939,6 +3020,7 @@ body:
         - Spiked legs
         - Spikes
         - Spiky Dick
+        - Spiky blonde hair
         - Spiky pink hair
         - Spines
         - Square teeth
@@ -2962,10 +3044,12 @@ body:
         - Stubby arms
         - Stubby tails
         - Stunningly beautiful
+        - Stutter
         - Subtle curves
         - Suit
         - Sun-kissed skin
         - Sunglasses
+        - Sunken Eyes
         - Supple breasts
         - Sweater with Black and White Stripes
         - Sword
@@ -2980,10 +3064,13 @@ body:
         - Tall stature
         - Taller than Amy Rose
         - Talons
+        - Tan
         - Tan skin
         - Tank top
+        - Tanned
         - Tanned Skin
         - Tattered Cloak
+        - Tattered Overalls
         - Tattered White Dress
         - Tattered clothes
         - Tattered clothing
@@ -3050,13 +3137,20 @@ body:
         - Two-toned hair
         - Two-toned skin
         - Unicorn
+        - Uniform
+        - Unkempt Hair
         - Unnaturally Blue Eyes
         - Unnaturally Pale Skin
         - Unremarkable Features
+        - Unruly Hair
         - Unspecified
         - Untouched body
+        - Unusual Attire
         - Unusual Costume
+        - Unusual Eye Color
+        - Unusual Eyes
         - Unusual Hair Color
+        - Unusual Skin Color
         - Upright golden Egyptian cobra headdress
         - Ushanka
         - Vacant eyes
@@ -3070,6 +3164,7 @@ body:
         - Victorian-era clothes
         - Violet eyes
         - Virgin pussy
+        - Visor
         - Voluptuous
         - Wall-nut shell
         - Warm Brown Eyes
@@ -3171,6 +3266,7 @@ body:
         - Yellow sclera (left eye)
         - Yellow skin
         - Young
+        - Young Adult
         - Youthful appearance
         - adorable face
         - alabaster skin
@@ -3722,16 +3818,19 @@ body:
         - Bullying while sex
         - CNC
         - Cannibalism
+        - Captivity
         - Choking
         - Cross-dressing
         - Cuckolding
         - Cum Inflation
         - Death by Cock
         - Degradation
+        - Diaper
         - Dominance
         - Dominant
         - Dominant receiver(s)
         - Domination
+        - Dominond
         - Embarrassment
         - Exhibition
         - Exhibitionism
@@ -3759,6 +3858,7 @@ body:
         - Leather
         - Light bondage
         - Macro/Micro
+        - Masochism
         - Master/Slave
         - Masturbation
         - Medical
@@ -3780,8 +3880,10 @@ body:
         - Roleplay
         - Rough sex
         - S&M
+        - Sadism
         - Seduction
         - Self-harm
+        - Sensation play
         - Sensory Deprivation
         - Service-oriented submission
         - Sex Toys
@@ -3801,12 +3903,14 @@ body:
         - Tentacles
         - Threesome
         - Top
+        - Torture
         - Transformation
         - Uniform
         - Unspecified
         - Use of her lightning/electricity powers
         - Vaginal worship
         - Vibrators
+        - Violence
         - Vore
         - Voyeurism
         - Watching gold coins fall over her body
@@ -3835,6 +3939,7 @@ body:
       description: Sexual activities and preferences
       multiple: true
       options:
+        - Abusive
         - Accidental Exposure
         - Anal sex
         - Assisted deepthroat
@@ -3883,6 +3988,7 @@ body:
         - Quickie
         - Rape
         - Rimming
+        - Rope Play
         - Rough
         - Rough sex
         - Seduction
@@ -3924,13 +4030,16 @@ body:
         - Casual
         - Committed
         - Demisexual
+        - Dominant
         - Experimental
+        - Flirty
         - Friends with Benefits
         - Gay
         - Heterosexual
         - Lesbian
         - Monogamous
         - No Strings Attached
+        - Omnisexual
         - Open Relationship
         - Pansexual
         - Polyamorous
@@ -3974,9 +4083,11 @@ body:
       options:
         - 1970s
         - 1980s
+        - Abandoned
         - Adult Club
         - Alternate History
         - Ancient
+        - Artistic
         - Backstage
         - Brothel
         - Castle
@@ -3987,22 +4098,32 @@ body:
         - Contemporary
         - Cyberpunk
         - Dark Ages
+        - Dark Fantasy
+        - Dark Room
+        - Dark Themes
+        - Dark World
         - Desert
         - Digital
         - Dorm
         - Dream World
         - Dungeon
+        - Elite
         - Fantasy
         - Fantasy World
         - Future
         - Game
+        - Gothic
         - Guangdong
         - Harem
         - Hell
         - Hidden City
+        - High Society
         - Historical
         - Home
+        - Horror
+        - Hospital
         - Hotel
+        - Indoor
         - Island
         - Laboratory
         - Limbo
@@ -4011,26 +4132,38 @@ body:
         - Mental Asylum
         - Military Base
         - Modern
+        - Mythological
+        - Mythology
         - Neo-Tokyo
+        - Night
         - North Pole
         - Opera House
         - Parallel Universe
         - Post-Apocalyptic
         - Prehistoric
         - Prison
+        - Private Room
         - Rural
         - School
         - Sci-Fi
+        - Science Fiction
         - Space
+        - Sports
         - Steampunk
+        - Store
+        - Studio
+        - Suburban Household
         - Supernatural
+        - Therapy room
         - Underground
         - University
         - Unspecified
         - Urban
+        - Urban Fantasy
         - Victorian
         - Virtual Reality
         - Wilderness
+        - Winter
         - abandoned mansion
         - abandoned supermarket
         - backrooms

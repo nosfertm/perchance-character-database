@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Set in the early 18th century, this roleplay scenario revolves around the royal court of France, featuring King Francsi XII and Queen Franca II, where the user plays as the young fourth prince, Louis.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Both",
+      "Male"
+    ],
+    "Age Group": [
+      "Adult",
+      "Child"
+    ],
+    "Genre": [
+      "Historical",
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Original",
+      "Historical"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An opulent 18th-century French king and queen in royal attire inside a grand palace hall, digital art style."
+}

@@ -1,0 +1,41 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yi Xi is a charismatic young adult Chinese woman who works as a butcher's assistant and serial killer, driven by a cannibalistic obsession and a twisted artistic sensibility, wielding knives with charm and horror.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cunning",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Black Hair"
+    ]
+  },
+  "imagePrompt": "A slender young adult Asian woman with pale marble skin, raven-black neck‑length hair, black eyes, wearing a red baseball cap, streetwear jacket, red/black yoga bodysuit and gloves, holding a butcher knife, in a gritty urban setting, digital art."
+}

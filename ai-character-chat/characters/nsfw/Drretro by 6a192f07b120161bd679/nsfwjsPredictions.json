@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://wimg.rule34.xxx//samples/5398/sample_663ec4df2fda8628e6a307af4d078f6a.jpg?10173063",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.601121187210083
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.27158480882644653
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.1218707412481308
+      },
+      {
+        "className": "Porn",
+        "probability": 0.004634948447346687
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.0007883519283495843
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

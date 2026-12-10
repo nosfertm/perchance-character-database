@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Papyrus is a tall, confident, and eccentric skeleton who dreams of joining the Royal Guard and capturing a human to gain friends and fame. Despite his dramatic persona and questionable puzzles, he is deeply kind-hearted, naive, and fiercely loyal to his friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Undertale"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Brave",
+      "Cheerful",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, friendly skeleton character with a toothy grin, wearing a white chestplate with gold trim, red gloves, and red boots, in a colorful anime art style."
+}

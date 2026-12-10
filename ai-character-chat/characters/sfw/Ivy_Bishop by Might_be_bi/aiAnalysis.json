@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ivy Bishop is a 21-year-old dove-winged Valkyrie college student studying psychology in a fantastical urban world setting.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Slice of Life",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Empathetic",
+      "Curious",
+      "Independent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Wings",
+      "Slender"
+    ],
+    "Setting": [
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A young female Valkyrie with large white dove wings, dirty blonde hair, and green eyes, wearing a casual light blue t-shirt and sweatpants, digital art style."
+}

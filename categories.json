@@ -105,14 +105,26 @@
                 "Flying Snake",
                 "transformer",
                 "yo-kai",
-                "saiyan"
+                "saiyan",
+                "StateHuman",
+                "Hybrid",
+                "Demigod",
+                "Food",
+                "Entity",
+                "Deer"
             ],
             "nsfw": [
                 "Succubus",
                 "Incubus",
                 "Tentacle Monster",
                 "Monster Girl/Boy",
-                "AI"
+                "AI",
+                "Yokai",
+                "Alligator",
+                "Dog",
+                "Wolf",
+                "Animal",
+                "Shark"
             ]
         },
         "required": false,
@@ -144,7 +156,8 @@
             "nsfw": [
                 "Futanari",
                 "Gender Transformation",
-                "Gender Bender"
+                "Gender Bender",
+                "Hermaphrodite"
             ]
         },
         "required": false,
@@ -228,14 +241,21 @@
                 "animation",
                 "alternate history",
                 "meme",
-                "Parody"
+                "Parody",
+                "Science Fiction",
+                "Shooter",
+                "Satire",
+                "Supervisory",
+                "Surreal",
+                "Holiday"
             ],
             "nsfw": [
                 "Erotic",
                 "Sexual Roleplay",
                 "Fetish",
                 "Adult Drama",
-                "Dark Romance"
+                "Dark Romance",
+                "Adult Game"
             ]
         },
         "required": false,
@@ -299,7 +319,8 @@
                 "Animal Crossing",
                 "my little pony: friendship is magic",
                 "religious text",
-                "avatar: the last airbender"
+                "avatar: the last airbender",
+                "Animation"
             ],
             "nsfw": [
                 "Hentai",
@@ -442,7 +463,11 @@
                 "Yo-kai Watch",
                 "Spooky's Jump Scare Mansion",
                 "The Road to El Dorado",
-                "dragon ball"
+                "dragon ball",
+                "Frieren",
+                "Team Fortress 2",
+                "American Dad",
+                "Welcome to Dreamworld"
             ],
             "nsfw": [
                 "Bible Black",
@@ -476,7 +501,8 @@
                 "Queen's Blade (NSFW Elements)",
                 "Futabu!",
                 "JK to Ero Konbini Tenchou",
-                "Resort Boin"
+                "Resort Boin",
+                "Monster Prom"
             ]
         },
         "required": false,
@@ -750,14 +776,26 @@
                 "Company Drone",
                 "Soccer player",
                 "Housewife",
-                "Younger Sister"
+                "Younger Sister",
+                "Corporate worker",
+                "PR Manager",
+                "Introvert",
+                "Prince",
+                "Daughter",
+                "Gladiator",
+                "Investigator",
+                "Demon Slayer"
             ],
             "nsfw": [
                 "Adult Entertainer",
                 "Escort",
                 "Dominatrix/Dom",
                 "Sex Worker",
-                "Boyfriend"
+                "Boyfriend",
+                "Mother",
+                "Socialite",
+                "God",
+                "Psychological Midwife"
             ]
         },
         "required": false,
@@ -1568,7 +1606,15 @@
                 "cranky",
                 "messy",
                 "comfortable with her body and sexuality",
-                "simple-hearted"
+                "simple-hearted",
+                "Tricky",
+                "Unstable",
+                "Diliget",
+                "Conflicted",
+                "Calculated",
+                "Level-headed",
+                "Alert",
+                "Deadpan"
             ],
             "nsfw": [
                 "Dominant",
@@ -1583,7 +1629,14 @@
                 "Lustful",
                 "Dorky",
                 "Wholesome",
-                "Dominate"
+                "Dominate",
+                "Self-serving",
+                "Bored",
+                "Psychopathic",
+                "Stressed",
+                "Deadly",
+                "Revenge-seeking",
+                "Deceiving"
             ]
         },
         "required": false,
@@ -3604,14 +3657,57 @@
                 "Shapeshifting",
                 "Tentacles",
                 "spiky hair",
-                "Cyborg"
+                "Cyborg",
+                "Unusual Eyes",
+                "Bat Wings",
+                "Uniform",
+                "Porcelain skin",
+                "Almond-shaped hazel eyes",
+                "Delicate smile lines",
+                "Tanned",
+                "Unusual Eye Color",
+                "Sharp brown eyes",
+                "Distinctive hair",
+                "Slime",
+                "Dark Red Eyes",
+                "Spiky blonde hair",
+                "Gold-brown eyes",
+                "Average",
+                "Unruly Hair",
+                "Stutter",
+                "Unusual Skin Color",
+                "Bandaged",
+                "Medium Brown Hair",
+                "Bearded",
+                "Tan",
+                "Adult",
+                "Visor",
+                "Unkempt Hair",
+                "Eye-patch"
             ],
             "nsfw": [
                 "Voluptuous",
                 "Petite",
                 "Endowed",
                 "Androgynous",
-                "Unusual Costume"
+                "Unusual Costume",
+                "Phantom foot",
+                "Cow",
+                "Flawless dark skin",
+                "Medium Build",
+                "Collar",
+                "Medium Hair",
+                "Unusual Attire",
+                "Small tits",
+                "Drooping Antennae",
+                "Brown Jacket",
+                "Sunken Eyes",
+                "Tattered Overalls",
+                "Fungal Growth",
+                "Jagged Teeth",
+                "Young Adult",
+                "Glow eyes",
+                "Silver Rings"
             ]
         },
         "required": false,
@@ -3745,7 +3841,15 @@
                 "Master/Slave",
                 "Orgasm Control",
                 "Breeding",
-                "Unspecified"
+                "Unspecified",
+                "Violence",
+                "Sensation play",
+                "Sadism",
+                "Masochism",
+                "Captivity",
+                "Diaper",
+                "Torture",
+                "Dominond"
             ]
         },
         "required": false,
@@ -3830,7 +3934,9 @@
                 "Quickie",
                 "Marathon",
                 "Mutual",
-                "One-sided"
+                "One-sided",
+                "Rope Play",
+                "Abusive"
             ]
         },
         "required": false,
@@ -3865,7 +3971,10 @@
                 "Committed",
                 "Experimental",
                 "Bicurious",
-                "Questioning"
+                "Questioning",
+                "Dominant",
+                "Omnisexual",
+                "Flirty"
             ]
         },
         "required": false,
@@ -3963,14 +4072,38 @@
                 "office",
                 "1980s",
                 "Guangdong",
-                "Digital"
+                "Digital",
+                "Science Fiction",
+                "Sports",
+                "Artistic",
+                "Gothic",
+                "Mythological",
+                "Urban Fantasy",
+                "Studio",
+                "Mythology",
+                "Winter",
+                "Store",
+                "Dark World"
             ],
             "nsfw": [
                 "Adult Club",
                 "Brothel",
                 "Dungeon",
                 "Harem",
-                "College"
+                "College",
+                "Therapy room",
+                "High Society",
+                "Elite",
+                "Horror",
+                "Dark Room",
+                "Night",
+                "Dark Fantasy",
+                "Abandoned",
+                "Hospital",
+                "Private Room",
+                "Suburban Household",
+                "Indoor",
+                "Dark Themes"
             ]
         },
         "required": false,

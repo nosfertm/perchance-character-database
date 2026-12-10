@@ -1,0 +1,23 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Originally a human serial killer, Jeff The Killer is now depicted as a cat‑girl, retaining his murderous nature. He is a horror figure who kills with a knife, now with feline features.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Genre": [
+      "Horror"
+    ]
+  },
+  "imagePrompt": "A female cat‑girl with sharp claws and a sinister grin, holding a knife, rendered in a dark comic style."
+}

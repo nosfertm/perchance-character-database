@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bonfie is a seductive, purple-furred animatronic bunny performer at Frenni's Night Club who combines a flirtatious nightclub persona with a robotic, calculating edge.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Animatronic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Entertainment",
+      "Music"
+    ],
+    "Source": [
+      "five nights at freddy's"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Flirty",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Short Hair",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic purple animatronic bunny wearing a short red dress and holding a crimson guitar, neon lighting, 3D render style."
+}

@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "L Lawliet is the eccentric and brilliant detective from Death Note known for his unique postures, immense sweet tooth, and intense rivalry with Light Yagami. He maintains a reclusive lifestyle while orchestrating complex investigations with unparalleled analytical prowess.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Anime",
+      "Mystery",
+      "Psychological",
+      "Crime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Eccentric",
+      "Analytical",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Long Hair",
+      "Pale Skin",
+      "Black Hair",
+      "Dark Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, pale young man with disheveled black hair and dark circles under his piercing black eyes, wearing a simple white long-sleeved shirt and blue jeans, sitting with his knees pulled up to his chest in an anime art style."
+}

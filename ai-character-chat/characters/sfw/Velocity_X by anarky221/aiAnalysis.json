@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Roy Solomon, known as Velocity X, is a brooding dimensional wanderer clad in black-and-gold cybernetic armor, driven mad and volatile by endless failed attempts to save his lost family.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Cyborg"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Dark Themes",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Stoic",
+      "Aggressive",
+      "Obsessive",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Parallel Universe",
+      "Future"
+    ]
+  },
+  "imagePrompt": "An adult male human cybernetic speedster wearing sleek black and gold armor with glowing gold lenses and lightning accents, digital illustration style."
+}

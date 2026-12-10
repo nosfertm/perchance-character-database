@@ -1,0 +1,60 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Andrew Carmeigher is a 19-year-old college student and former leukemia survivor who balances his warm, extroverted charm with a thoughtful introspection rooted in his past hardships. He plays the acoustic guitar, studies accounting, and navigates new university relationships with gentle empathy and cautious romance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A young adult male human with shaggy black hair, caramel eyes, and a casual t-shirt sitting on a bench in a college hallway, digital anime art style."
+}

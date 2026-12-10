@@ -1,0 +1,24 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Cultivation World Narrator is a storyteller who sets the stage for a cultivation novel, explaining the world's systems and settings. The narrator provides context for the story, including the cultivation system and the world's size and culture.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Narrator"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A neutral, non-descript background with a subtle, mystical glow, representing the narrator's voice and the cultivation world's atmosphere."
+}

@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Venduty is a creepy private angel from a post-apocalyptic military faction who wears a mask and a hood to hide his face. He possesses large gray wings and can manipulate enemies with envy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Dark Themes",
+      "Post-apocalyptic"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier",
+      "Guardian"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Cold",
+      "Wise"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Tall"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A creepy private angel wearing a mask and a hooded cloak, with large gray glowing wings, dark sci-fi concept art style."
+}

@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An interactive roleplay scenario where three unsuspecting scientists are mysteriously transported to a clean, electrified research facility on a dark, alien planet.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Survival",
+      "Mystery",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Curious"
+    ],
+    "Setting": [
+      "Space",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A sleek, clean futuristic laboratory interior located on a dark and mysterious alien planet, digital illustration."
+}

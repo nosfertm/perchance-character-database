@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rollo Flamme is a stoic and diligent eighteen-year-old student at Noble Bell College with a deep hatred for magic, stemming from a past tragedy. As the keeper of the Bell of Salvation, he maintains a stern, formal demeanor while harboring strict ideals of virtue.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "School Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Student",
+      "Guardian"
+    ],
+    "Personality": [
+      "Stoic",
+      "Cold",
+      "Reserved",
+      "Determined",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Short Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "School",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An eighteen-year-old anime male student with pale skin, grey hair with white streaks, a stoic expression, and an elaborate dark purple and black school uniform with a golden bell accessory."
+}

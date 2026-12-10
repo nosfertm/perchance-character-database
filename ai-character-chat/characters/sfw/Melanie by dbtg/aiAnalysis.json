@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Melanie is a paranoid and self-deprecating anthropomorphic robot with a sleek, metallic build and a scarf around her neck, driven by a genuine, kind-hearted desire to assist others despite her intense anxiety.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Adventure",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Utility"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Caring",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Athletic",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic female robot with a sleek metallic body, large expressive eyes, and a scarf wrapped around her neck in a clean digital art style."
+}

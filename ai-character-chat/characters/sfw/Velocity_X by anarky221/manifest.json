@@ -1,0 +1,69 @@
+{
+  "uuid": "09b40740-dd51-4d12-b585-90a7591545b4",
+  "name": "Velocity X",
+  "description": "Roy Solomon, known as Velocity X, is a brooding dimensional wanderer clad in black-and-gold cybernetic armor, driven mad and volatile by endless failed attempts to save his lost family.",
+  "author": "anarky221",
+  "authorId": "373f39782a086a30e06e",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozyvzI2.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Velocity_X~b94d64731d306acf6d7c569b8f00fa2d.gz",
+  "shareLinkFileHash": "0d8f20004fcb8c9b23b1866e5e731dea540b63230c85b0b1c325b0672b0614d5",
+  "downloadPath": "ai-character-chat/characters/sfw/Velocity_X by anarky221/character_Velocity_X by anarky221.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Cyborg"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Dark Themes",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Stoic",
+      "Aggressive",
+      "Obsessive",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Parallel Universe",
+      "Future"
+    ]
+  }
+}

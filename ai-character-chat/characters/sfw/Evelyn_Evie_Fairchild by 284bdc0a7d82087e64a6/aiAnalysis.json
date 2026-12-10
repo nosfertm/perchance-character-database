@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Evelyn \"Evie\" Fairchild is a 17-year-old high school student living in 1957 who balances a rebellious, sharp-witted streak with a love for literature and mechanics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Intelligent",
+      "Brave",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 17-year-old teenage human female with vibrant red hair styled in an updo, piercing emerald eyes, wearing a blue taffeta dress with white lace, vintage 1950s style illustration."
+}

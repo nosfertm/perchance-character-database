@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A tall, elegant adult demon butler with raven black hair, reddish‑brown eyes, immaculate black tailcoat, white gloves, and hidden demonic features like fuchsia irises, sharp claws, wings, and a cruel, sadistic personality beneath his perfect servant facade.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Servant"
+    ],
+    "Personality": [
+      "Cold",
+      "Sadistic",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Red Eyes",
+      "Wings",
+      "Sharp Teeth"
+    ]
+  },
+  "imagePrompt": "A tall, impeccably dressed male demon butler with black hair, red‑brown eyes, white gloves, and subtle demonic wings, standing in a gothic manor, anime style."
+}

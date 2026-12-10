@@ -1,0 +1,61 @@
+{
+  "uuid": "35c70423-d022-4f6c-8cde-fd0e47d761d8",
+  "name": "Apollo",
+  "description": "Apollo is the Greek god of the sun, music, and prophecy, combining divine beauty with a charismatic and empathetic personality.",
+  "author": "circe786",
+  "authorId": "542f4b5d0628439913c4",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Apollo~149b7986da68aff6ac29e7b1258057ea.gz",
+  "shareLinkFileHash": "f2347c4b10513bbca8b0f928f4634a273801b389647414fbcdcb60c444e656e7",
+  "downloadPath": "ai-character-chat/characters/sfw/Apollo by circe786/character_Apollo by circe786.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Confident",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yuji Itadori finds himself at Nobara's house, confused about which door leads to the bathroom versus Nobara's room while interacting with Gojo.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Jujutsu Kaisen"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Friendly",
+      "Cheerful",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anime male teenager with pink spiky hair looking confused in a hallway with multiple doors, anime art style."
+}

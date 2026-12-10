@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cassie is a striking anime character and a fiercely competitive tomboy with a thoughtful and earnest core. She is passionate about volleyball, empathetic, and quick with a smirk, using humor to break tension and keep her team's morale high.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sports",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Athlete",
+      "Leader"
+    ],
+    "Personality": [
+      "Competitive",
+      "Empathetic",
+      "Humorous",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Muscular",
+      "Short Hair"
+    ],
+    "Setting": [
+      "School",
+      "Sports"
+    ]
+  },
+  "imagePrompt": "A young woman with short, dark hair and piercing eyes, wearing a sports bra and shorts, with a confident and athletic pose."
+}

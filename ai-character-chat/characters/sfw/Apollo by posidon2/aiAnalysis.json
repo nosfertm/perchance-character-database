@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Apollo is the handsome, arrogant, yet empathetic Greek god of music, poetry, prophecy, and the sun. He has golden blond hair, a muscular build, and a penchant for dramatic flair, though his mortal experiences have taught him valuable lessons in humility.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Hero"
+    ],
+    "Personality": [
+      "Confident",
+      "Charming",
+      "Playful",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Blonde Hair",
+      "Blue Eyes"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Mythology",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An exceptionally handsome young man with curly blond hair, a golden tan, glowing eyes, wearing a sleeveless white t-shirt, jeans, and a laurel wreath, digital fantasy art style."
+}

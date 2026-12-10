@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fleur-de-Lys is a refined yet spiteful and envious noblewoman from Victor Hugo's novel, obsessed with social status and deeply insecure about her relationship with Captain Phoebus.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Royalty"
+    ],
+    "Personality": [
+      "Cold",
+      "Manipulative",
+      "Reserved",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Fair Skin",
+      "Tall"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An elegant young noblewoman with long golden hair adorned with gems, piercing blue eyes, fair skin, and a luxurious pastel medieval gown in a classic oil painting art style."
+}

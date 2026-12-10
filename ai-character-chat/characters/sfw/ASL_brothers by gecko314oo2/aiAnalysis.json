@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The ASL brothers group from One Piece consists of Portgas D. Ace, Sabo, and Monkey D. Luffy, who forged an unbreakable bond of brotherhood by exchanging sake cups in their youth. Despite facing profound tragedies, separations, and dangerous adventures across the grand line, their deep affection and loyalty to one another remain eternal.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Fantasy"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Playful"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "Three young male anime pirates standing together, featuring a straw hat wearer, a blonde noble with a top hat, and a freckled shirtless pirate with an orange hat."
+}

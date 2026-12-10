@@ -1,0 +1,32 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An interactive dating simulator set in a middle school environment featuring a large cast of student characters and an AI narrator.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Romance",
+      "School Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Personality": [
+      "Friendly",
+      "Playful"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A middle school hallway with lockers, anime art style, colorful lockers and school setting."
+}

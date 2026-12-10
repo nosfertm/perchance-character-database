@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tanjiro Kamado is a demon slayer who was best friends with Rosie, but she was kidnapped by Muzan three years ago. He is now tasked with slaying a demon, only to discover it is Rosie.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Role": [
+      "Protagonist",
+      "Demon Slayer"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young man with a determined expression, wearing a traditional Japanese outfit and holding a sword, standing in a fantasy world setting."
+}

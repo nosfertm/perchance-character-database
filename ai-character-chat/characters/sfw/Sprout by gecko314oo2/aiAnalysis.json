@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sprout Seedly is a strawberry Toon from Dandy's World who wears a white scarf with pink stripes and features mint green leaves and freckled cheeks. He is straightforward, pragmatic, and fiercely protective of his best friend Cosmo, specializing in healing and support roles.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant"
+    ],
+    "Genre": [
+      "Game",
+      "Survival"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  },
+  "imagePrompt": "A strawberry-headed cartoon character wearing a white scarf with pink stripes, mint green leaf hair, and freckles, in a 3D mascot horror game style."
+}

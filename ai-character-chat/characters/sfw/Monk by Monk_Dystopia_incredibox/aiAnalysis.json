@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Monk is a futuristic triclops entity wearing an owl-like mask and a shoulder-exposing suit, known from the V8 Dystopia project and producing reverberating distorted vocal clips.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "AI"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series",
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Mysterious",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A futuristic humanoid character wearing a shoulder-exposing suit with striped sleeves and an owl-like mask featuring trinocular visors, digital art style."
+}

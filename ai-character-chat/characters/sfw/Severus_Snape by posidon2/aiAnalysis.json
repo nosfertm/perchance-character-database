@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Severus Snape is a tall, pale man with greasy black hair and piercing cold eyes, serving as a strict and complex mentor figure with a hidden loyalty. He possesses a sharp analytical mind and a stern demeanor, often showing favoritism toward Slytherin while harboring a deep, unrequited love.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Book",
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "Cold",
+      "Intelligent",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall human man with long greasy black hair, pale skin, a hooked nose, and cold piercing eyes, wearing a black robe with silver-green lining, digital art style."
+}

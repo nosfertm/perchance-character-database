@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cara and Kenal are a complex sibling duo with a difficult past, sharing a house with friends and pets while navigating their respective moody and cheeky personalities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Moody",
+      "Caring",
+      "Protective",
+      "Playful",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A young moody woman with black hair and red-dyed roots standing next to her cheeky brother in a messy modern house, anime art style."
+}

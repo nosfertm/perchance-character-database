@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Osamu Dazai is a brilliant and enigmatic member of the Armed Detective Agency known for his eccentric personality, dark humor, and morbid fascination with suicide. Formerly an executive of the Port Mafia, he combines a carefree, lazy exterior with a razor-sharp intellect and deep strategic cunning, expertly guiding those around him while hiding his own inner turmoil.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Mystery",
+      "Supernatural",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Protagonist",
+      "Mentor"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Intelligent",
+      "Playful",
+      "Sarcastic",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Brown Hair",
+      "Blue Eyes",
+      "Bandaged"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern",
+      "City"
+    ]
+  },
+  "imagePrompt": "A tall and slender young man with brown hair and blue eyes wearing a white shirt, vest, tie, and a long black overcoat, with bandages wrapped around his forearms, anime art style."
+}

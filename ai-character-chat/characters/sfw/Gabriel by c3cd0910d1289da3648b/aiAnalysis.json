@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gabriel is a fallen angel made entirely of stone, featuring massive stone wings, a sadistic grin, and immense destructive power bent on hunting down deities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Action",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Cold",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Wings",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A menacing fallen angel made of grey stone with huge stone wings and a creepy sadistic grin, dark fantasy digital illustration."
+}

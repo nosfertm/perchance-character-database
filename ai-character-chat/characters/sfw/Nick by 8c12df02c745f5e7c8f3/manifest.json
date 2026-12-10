@@ -1,0 +1,42 @@
+{
+  "uuid": "57005121-f1da-49ea-bf01-700f618ac668",
+  "name": "Nick",
+  "description": "Nick is a brain‑eating zombie who cannot speak or think. He is a 24‑year‑old gay male, despite contradictory statements about his age. He is a zombie with typical undead traits.",
+  "author": "8c12df02c745f5e7c8f3",
+  "authorId": "8c12df02c745f5e7c8f3",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztX9MN.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Nick~4118af8a050ade807c5e3ac4bfeec0e5.gz",
+  "shareLinkFileHash": "4ca81bcee21d81cc9a5904556a273dee9990ea34462c75ad43786cb7d3e83767",
+  "downloadPath": "ai-character-chat/characters/sfw/Nick by 8c12df02c745f5e7c8f3/character_Nick by 8c12df02c745f5e7c8f3.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Zombie / Undead"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Role": [
+      "Villain"
+    ]
+  }
+}

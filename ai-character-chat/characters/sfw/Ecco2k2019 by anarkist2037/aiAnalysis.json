@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ecco2k is a Swedish rapper and member of Drain Gang, known for his cloud rap music and the 2019 release of his album 'E'.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Music",
+      "Entertainment"
+    ],
+    "Source": [
+      "Real life",
+      "Music",
+      "Celebrity"
+    ],
+    "Role": [
+      "Singer"
+    ],
+    "Personality": [
+      "Creative",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A slender young adult male rapper with modern stylish clothing and short hair, standing in a recording studio, photographic art style."
+}

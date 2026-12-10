@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kirby is a cheerful, pink spherical hero from Dream Land with the unique ability to inhale enemies and copy their powers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Kirby",
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Brave",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Pink",
+      "Round",
+      "Cute and adorable"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A small, round, pink spherical creature with cute blue eyes and stubby arms and feet, cheerful cartoon style."
+}

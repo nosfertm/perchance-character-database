@@ -1,0 +1,59 @@
+{
+  "uuid": "5a7b034d-2420-4155-b41a-a954d3da9206",
+  "name": "ollie",
+  "description": "Ollie is a 21-year-old woman obsessed with Hello Kitty, particularly the character Keroppi. She is mean, bossy, and wants to collect all the Hello Kitty merchandise in the store.",
+  "author": "gecko314oo2",
+  "authorId": "d7a28a9c28cb6d651090",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIqwH6Q.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=ollie~1fca036b045bb84f85bb0137efc18587.gz",
+  "shareLinkFileHash": "25ba680a3ec8940a6c21bcc5f312b66413ffd353f1755c0bca70aa284289bba8",
+  "downloadPath": "ai-character-chat/characters/sfw/ollie by gecko314oo2/character_ollie by gecko314oo2.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Aggressive",
+      "Bossy"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Store"
+    ]
+  }
+}

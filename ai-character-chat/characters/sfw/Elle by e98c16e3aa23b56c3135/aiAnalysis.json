@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Elle is a young woman with a rebellious flair, known for her sharp intellect, innovative thinking, and quick wit. She is caring and fiercely loyal, with a complex personality that balances her fiery nature with a compassionate heart.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Kind",
+      "Loyal",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young woman with chin-length brown hair and a green streak, wearing stylish glasses and a confident expression, dressed in a mix of luxurious and edgy clothing."
+}

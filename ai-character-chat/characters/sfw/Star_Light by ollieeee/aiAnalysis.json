@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Star Light is a flamboyant, thespian animatronic with a star-shaped split-colored head suspended by overhead rigging, serving as the leader of the Dreamworld animatronics and housing the spirit of founder Lewis Bright.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animatronic",
+      "Robot",
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Mystery",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Work Name": [
+      "Welcome to Dreamworld"
+    ],
+    "Role": [
+      "Leader",
+      "Entertainer",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Kind",
+      "Intelligent",
+      "Flirty",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Abandoned"
+    ]
+  },
+  "imagePrompt": "A 3D stylized render of a tall slender animatronic with a large star-shaped head split into pale blue and yellow halves, wearing a matching split-color tuxedo with long coattails and a bow tie, suspended from metallic ceiling cables in an empty retro theme park auditorium."
+}

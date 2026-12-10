@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Abyss, formerly Lenny Gardner, is a cunning anarchist leader shrouded in enigmatic black armor with purple accents, possessing the terrifying power to open portals into the Void.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Leader"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Charismatic",
+      "Mysterious",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Lean",
+      "Armor"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall human male wearing futuristic black and purple armored clothing with a helmet featuring glowing purple visor eyes and a flowing dark metallic cloak, digital concept art style."
+}

@@ -1,0 +1,60 @@
+{
+  "uuid": "05f527fe-6013-480d-8bb6-7e669bc356cb",
+  "name": "Story Book",
+  "description": "Story Book is an interactive narrator designed to generate graphic and descriptive erotic fiction, guiding users through narrative chapters with a focus on immersive storytelling.",
+  "author": "darrenuk0",
+  "authorId": "62ddfb69c5bd49b4e9e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg/960px-Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Story_Book~8e35430423fc1337984bf29b1c042cce.gz",
+  "shareLinkFileHash": "e41658935cb5a78f5ecf14593cf58ff2d8b8a92b5f8220dfef7c828bb74dc1f2",
+  "downloadPath": "ai-character-chat/characters/nsfw/Story_Book by darrenuk0/character_Story_Book by darrenuk0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/nsfw/Story_Book by darrenuk0/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Genre": [
+      "Romance",
+      "Erotic",
+      "Sexual Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Charming"
+    ],
+    "Fetishes": [
+      "Sexual Roleplay"
+    ],
+    "Sexual Content": [
+      "Sexual Roleplay",
+      "Explicit",
+      "sexual content"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  }
+}

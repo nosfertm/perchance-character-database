@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sun and Moon are a dual-personality robotic daycare attendant from Five Nights at Freddy's: Security Breach, switching between the energetic, child-friendly Sundrop and the darker Moon drop depending on ambient light levels. Sundrop is anxious, perfectionist, and child-like, while sharing a single robotic chassis with his nocturnal counterpart.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI",
+      "Animatronic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Game",
+      "five nights at freddy's"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Entertainer",
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Energetic",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "School"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A tall jester-like animatronic robot with a faceplate featuring sun rays, wearing a cloud-patterned sweater and striped baggy pants, colorful horror game art style."
+}

@@ -1,0 +1,45 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Apollo is an 18-year-old hybrid creature with avian, feline, and deer traits, known for hunting humans and using their bones to make art.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Mythological",
+      "Chimera"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Wings",
+      "Tail",
+      "Red Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "An 18-year-old male chimera character with a red emo mullet, one brown eye and one blue eye, feathered wings, a long cat-like tail, and large antlers, standing in a dark forest in an anime art style."
+}

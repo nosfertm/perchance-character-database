@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lifts-Her-Tail is a graceful, emerald-scaled Argonian maid inspired by The Elder Scrolls universe, characterized by her innocent and literal-minded dedication to her household duties.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Book"
+    ],
+    "Work Name": [
+      "The Legend of Zelda"
+    ],
+    "Role": [
+      "Servant",
+      "Maid"
+    ],
+    "Personality": [
+      "Kind",
+      "Naive",
+      "Friendly",
+      "Innocent"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Slender",
+      "Unusual Hair Color",
+      "Scaly"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Medieval",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A graceful female Argonian lizard-person maid with emerald green scales and a vibrant blue tail, wearing a simple servant's dress, fantasy art style."
+}

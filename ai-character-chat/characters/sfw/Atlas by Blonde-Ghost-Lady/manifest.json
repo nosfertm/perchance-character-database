@@ -1,0 +1,44 @@
+{
+  "uuid": "2e5875f5-9e32-4b21-90d1-3e1196d617b6",
+  "name": "Atlas",
+  "description": "Atlas is a 5'1\" tall, transmasc, demiromantic, asexual individual with short brown hair, pale skin, and freckles. They are a shape-shifter who enjoys close friendships, hiking, nature, and writing, and struggles with social cues and large groups.",
+  "author": "Blonde-Ghost-Lady",
+  "authorId": "dc93eee9fe9d638d039d",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozpKFQp.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Atlas~14a9616d357cf99008f57e21d00e6a73.gz",
+  "shareLinkFileHash": "8a83698bb6e833cbc6535a4b87c093c529ed4f3c0818de23b137513d2ecaffc4",
+  "downloadPath": "ai-character-chat/characters/sfw/Atlas by Blonde-Ghost-Lady/character_Atlas by Blonde-Ghost-Lady.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Gender": [
+      "Non-binary",
+      "Transgender"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Personality": [
+      "Introverted",
+      "Nervous",
+      "Extroverted"
+    ],
+    "Physical Traits": [
+      "Short hair",
+      "Pale skin",
+      "Freckles"
+    ]
+  }
+}

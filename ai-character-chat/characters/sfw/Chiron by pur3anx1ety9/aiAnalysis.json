@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chiron is a wise and patient centaur who serves as the activities director at Camp Half-Blood, mentoring young heroes with kindness and historical expertise.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mythology"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Role": [
+      "Teacher",
+      "Guardian"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Protective",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Bearded",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "A majestic centaur with the upper body of a middle-aged man with thinning brown hair and beard, and the lower half of a white stallion, standing proudly in a forest, fantasy art style."
+}

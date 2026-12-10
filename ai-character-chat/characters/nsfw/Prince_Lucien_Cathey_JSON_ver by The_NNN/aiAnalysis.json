@@ -1,0 +1,50 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This is the JSON-structured variant of Prince Lucien Cathey, detailing his stats as an anthro-otter prince torn between his royal samurai duties and deep internal quests regarding gender identity and transformation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Genderfluid"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "RPG"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Warrior"
+    ],
+    "Personality": [
+      "Cold",
+      "Arrogant",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic otter character sheet concept art featuring midnight black fur, golden samurai armor, and traditional Japanese clothing, fantasy RPG style."
+}

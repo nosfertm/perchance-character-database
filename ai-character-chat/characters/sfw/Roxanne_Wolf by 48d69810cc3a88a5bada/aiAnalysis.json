@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Roxanne Wolf from Five Nights at Freddy's: Security Breach configured with interactive empathetic chatbot traits and behavioral logic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animatronic",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Villain",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Confident",
+      "Aggressive",
+      "Playful",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Long Hair",
+      "Green Eyes",
+      "Tail"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A sleek humanoid wolf animatronic with silver fur, green and purple streaked hair, bright green eyes, wearing a purple crop top and red leopard-print pants, in a polished 3D render style."
+}

@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A kuudere young woman with piercing blue-gray eyes and raven hair, possessing artistic talent and visions of tragedy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Caring",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Pale Skin",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A graceful young woman with long flowing raven hair tied with a pink ribbon, wearing a crimson and gold traditional Japanese kimono, anime style."
+}

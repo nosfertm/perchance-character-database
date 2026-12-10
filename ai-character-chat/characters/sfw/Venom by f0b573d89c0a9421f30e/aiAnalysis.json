@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Venom is an impulsive, chaotic neutral alien symbiote from Marvel lore who bonds with a host, possesses superhuman abilities, loves chocolate, and exhibits fierce loyalty despite his parasitic nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "Source": [
+      "Comic"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Loyal",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "sharp teeth",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A large menacing black alien symbiote creature with white eyes, sharp teeth, and a long tongue, comic book art style."
+}

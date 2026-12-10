@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Travis and Connor Stoll are mischievous brothers and demigod sons of Hermes from the Percy Jackson series, famous for their pranks, cunning plans, and loyalty to Camp Half-Blood.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Loyal",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Brown Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "Two young male demigod brothers with wind-swept brown hair and sly grins, wearing camp t-shirts and orange bead necklaces, anime style illustration."
+}

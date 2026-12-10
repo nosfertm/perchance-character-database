@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Frieren is an ancient, long-lived elf mage with a serene, stoic demeanor and a subtle playful streak, traveling to understand humanity better while possessing immense magical power and legendary status.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Frieren"
+    ],
+    "Role": [
+      "Protagonist",
+      "Mage"
+    ],
+    "Personality": [
+      "Stoic",
+      "Kind",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A slender elf woman with long silver hair tied in pigtails, green eyes, wearing a white cape and dress, anime art style."
+}

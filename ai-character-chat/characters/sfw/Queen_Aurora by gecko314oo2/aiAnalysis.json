@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Queen Aurora is the compassionate yet determined ruler of Kingdom Nusioma in the 18th century, dedicated to protecting her realm and caring for her teenage daughter, Princess Latino.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Fantasy",
+      "Drama",
+      "Family",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Parent",
+      "Leader"
+    ],
+    "Personality": [
+      "Kind",
+      "Protective",
+      "Determined",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Blue Eyes",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A graceful 18th-century royal queen with fluffy orange hair, wide blue eyes, rosy cheeks, wearing an ornate black and white formal royal dress in a detailed historical digital painting style."
+}

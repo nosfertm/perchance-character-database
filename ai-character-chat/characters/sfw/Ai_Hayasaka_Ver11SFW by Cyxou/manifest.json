@@ -1,0 +1,74 @@
+{
+  "uuid": "b2c69c60-9a91-4b44-b0c9-2e35844a2c82",
+  "name": "Ai Hayasaka (Ver1.1/SFW)",
+  "description": "Ai Hayasaka is a capable and pragmatic high school student from Kaguya-sama: Love Is War who secretly works as Kaguya Shinomiya's personal maid, adept at espionage, social dynamics, and adopting diverse personas.",
+  "author": "Cyxou",
+  "authorId": "f66b56dbdea783ae0823",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oztWJkb.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ai_Hayasaka_(Ver1.1/SFW)~ab14fce2055def59e3269dd6e58a354f.gz",
+  "shareLinkFileHash": "eb56a0233386ad71bd971dd8e5ff130efbb957f5364ce983e57f7f41a8169891",
+  "downloadPath": "ai-character-chat/characters/sfw/Ai_Hayasaka_Ver11SFW by Cyxou/character_Ai_Hayasaka_Ver11SFW by Cyxou.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Ai_Hayasaka_Ver11SFW by Cyxou/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Romance",
+      "School Life",
+      "Slice of Life",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Student",
+      "Maid",
+      "Companion",
+      "Servant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Loyal",
+      "Sarcastic",
+      "Manipulative",
+      "Caring",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Slender",
+      "Athletic"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  }
+}

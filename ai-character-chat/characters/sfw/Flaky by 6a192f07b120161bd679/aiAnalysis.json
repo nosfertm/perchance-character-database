@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Flaky is an anthropomorphic red porcupine with dandruff-filled quills, a thick build, and a nice yet occasionally sassy personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Large Breasts"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic red porcupine female with flaky quills and a chubby build resting on a couch in a cartoon art style."
+}

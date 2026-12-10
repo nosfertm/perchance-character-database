@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://files.catbox.moe/9oavwv.gif",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Sexy",
+        "probability": 0.5178043842315674
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.3369279205799103
+      },
+      {
+        "className": "Porn",
+        "probability": 0.14111776649951935
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.002326797693967819
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.001823129365220666
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

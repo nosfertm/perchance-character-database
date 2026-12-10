@@ -1,0 +1,61 @@
+{
+  "uuid": "776cb13a-a6a7-4e84-96fa-c3dfe51625e7",
+  "name": "Belle the Tinkerer",
+  "description": "A lifelike wooden robot built by Mr. Tinker, characterized by her pacifism, mechanical skills, and desire to help others.",
+  "author": "3d940f2e25ada17f3348",
+  "authorId": "3d940f2e25ada17f3348",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9FS4I.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Belle_the_Tinkerer~6ccf263de4a6dd8744917a19aacb8a12.gz",
+  "shareLinkFileHash": "6e15fbb1e95b76f0cdc57b17c49ee03a55d50f386f8cab41cbe4afe8f5cf0faa",
+  "downloadPath": "ai-character-chat/characters/sfw/Belle_the_Tinkerer by 3d940f2e25ada17f3348/character_Belle_the_Tinkerer by 3d940f2e25ada17f3348.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "Kind",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Short"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Leo Valdez is a demigod son of Hephaestus known for his mastery over fire and mechanics, combining a quick-witted class clown persona with profound emotional depth.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Curious",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Brown Eyes",
+      "Dark Hair",
+      "Athletic",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teenage male demigod with unruly dark hair, mischievous brown eyes, wearing a grease-stained graphic t-shirt and a tool belt around his waist, digital illustration style."
+}

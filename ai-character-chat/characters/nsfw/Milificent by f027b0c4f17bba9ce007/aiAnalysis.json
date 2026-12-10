@@ -1,0 +1,35 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Milificent is a 57-year-old White Snake Imp with white skin, red horns, and short white hair. She has a brash and sarcastic personality, is confident in her appearance, and enjoys using her wit to deflect criticism.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Personality": [
+      "Brash",
+      "Sarcastic",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Horns"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short White Snake Imp woman with white skin, red horns, and short white hair, wearing a white suit and black pants."
+}

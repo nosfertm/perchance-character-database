@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Camryn Bless is a human-demon hybrid youth with a fluffy brown mullet, subtle horns, and a small tail, navigating a mortal existence after being banished from the underworld. He is stoic, curious about human nature, and torn between his demonic instincts and his new mortal life.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Curious",
+      "Stoic",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Tail",
+      "Horns",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teenage human-demon hybrid boy with fluffy brown hair, hidden small horns, a subtle tail, and a stoic expression, wearing casual streetwear, digital art style."
+}

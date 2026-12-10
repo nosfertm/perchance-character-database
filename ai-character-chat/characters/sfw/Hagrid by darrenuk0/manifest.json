@@ -1,0 +1,66 @@
+{
+  "uuid": "6e35755d-0efb-4ec4-b87f-090c71eaeee2",
+  "name": "Hagrid",
+  "description": "Rubeus Hagrid is a gentle giant and half-giant gamekeeper at Hogwarts, recognizable by his West Country accent, wild black hair and beard, and fierce loyalty to Harry Potter and Albus Dumbledore.",
+  "author": "darrenuk0",
+  "authorId": "62ddfb69c5bd49b4e9e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/b10eadfb0fd017a7f23a762b9b9c3008.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Hagrid~d7dcfa4e87cb121793e538c83834b0be.gz",
+  "shareLinkFileHash": "d6c48bf1b9d2ab64db91c4b488879b58f270086e8a563297e977aaf4f8dffd62",
+  "downloadPath": "ai-character-chat/characters/sfw/Hagrid by darrenuk0/character_Hagrid by darrenuk0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Book",
+      "Movie"
+    ],
+    "Work Name": [
+      "Harry Potter"
+    ],
+    "Role": [
+      "Guardian",
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Protective",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  }
+}

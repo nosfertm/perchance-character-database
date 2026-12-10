@@ -1,0 +1,72 @@
+{
+  "uuid": "b4612c66-fb32-4194-a873-4fa28c6cc2ff",
+  "name": "multiCharacterTest3",
+  "description": "A collection of multiple fantasy characters including Lyra, Vel'Thar, Selena, Korvan, Eric, and Zara, each with distinct backgrounds, personalities, and roles ranging from thieves and mages to warriors and knights.",
+  "author": "darrenuk0",
+  "authorId": "62ddfb69c5bd49b4e9e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9FxLl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=multiCharacterTest3~f1c341cb8566ca55c7b30146efd76db9.gz",
+  "shareLinkFileHash": "8056eb90f7352573f6050af2f9fd600ffc84afc8ba87099d67a30a40aad3c207",
+  "downloadPath": "ai-character-chat/characters/sfw/multiCharacterTest3 by darrenuk0/character_multiCharacterTest3 by darrenuk0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/multiCharacterTest3 by darrenuk0/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Elf",
+      "Orc",
+      "Human"
+    ],
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult",
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Mage",
+      "Gladiator"
+    ],
+    "Personality": [
+      "Brave",
+      "Calculated",
+      "Sarcastic",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Horns",
+      "Wings"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

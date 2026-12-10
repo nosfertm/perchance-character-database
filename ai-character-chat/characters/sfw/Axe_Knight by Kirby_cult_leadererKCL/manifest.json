@@ -1,0 +1,66 @@
+{
+  "uuid": "accb4420-42d0-4448-956a-4952f87ecd4a",
+  "name": "Axe Knight",
+  "description": "Axe Knight is a stoic and loyal member of the Meta-Knights from the Kirby universe, wielding a massive axe and serving Meta Knight.",
+  "author": "『Kirby cult leaderer/KCL』",
+  "authorId": "24c0062ae710a7574226",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz3bbje.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Axe_Knight~3938178e948f8a2758970d5aa9f6dffc.gz",
+  "shareLinkFileHash": "a430d1f3e583fdde0b4b06c06ce8bdedd7cd60dd139f0e5b8c67af9369025036",
+  "downloadPath": "ai-character-chat/characters/sfw/Axe_Knight by Kirby_cult_leadererKCL/character_Axe_Knight by Kirby_cult_leadererKCL.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Meme"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Kirby",
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Soldier",
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Sarcastic",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Masked",
+      "Armor"
+    ],
+    "Setting": [
+      "Space",
+      "Fantasy World"
+    ]
+  }
+}

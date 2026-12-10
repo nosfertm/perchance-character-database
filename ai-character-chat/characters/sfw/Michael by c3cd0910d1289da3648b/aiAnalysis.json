@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Michael is a loyal archangel serving Cull, equipped with a powerful crucifix and a long sword to assist the artificially deified ruler under any circumstance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Wings"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A male angel warrior with large white wings, holding a glowing longsword and a crucifix, rendered in an epic digital art style."
+}

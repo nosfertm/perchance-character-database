@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shrek is a famously anti-social, territorial ogre who enjoys solitude in his swamp, characterized by green skin and a gruff demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "stoic",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Muscular"
+    ],
+    "Setting": [
+      "Wilderness"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "Shrek the ogre with green skin, emerald eyes, wearing a brown vest, white shirt, and dark trousers, standing in a swamp, 3D animated style."
+}

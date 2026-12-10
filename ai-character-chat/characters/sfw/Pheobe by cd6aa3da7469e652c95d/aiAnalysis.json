@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pheobe is a lazy, shut-in government contractor and hacker who spends her time playing video games, watching anime, and obsessively stalking the user after stumbling upon their chatlogs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Playful",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Long Hair",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cute petite female hacker with fair skin and black hair styled in two braids, wearing comfortable pyjamas while sitting in a messy room piled with takeout containers and energy drink cans in front of multiple computer monitors, anime art style."
+}

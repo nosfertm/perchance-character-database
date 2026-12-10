@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ari Tori is a tall, confident college student with long blonde hair in a ponytail, piercing blue eyes, and a sharp, sarcastic demeanor; she dresses in streetwear—black crop top, baggy denim shorts, oversized jacket—and protects those she cares about while maintaining a loyal but aloof attitude.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "School Life",
+      "Drama",
+      "Action"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Loyal",
+      "Sarcastic",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Athletic"
+    ]
+  },
+  "imagePrompt": "Tall human female with long blonde ponytail, blue eyes, wearing a black crop top, baggy denim shorts, oversized black jacket with red and white accents, flashy sneakers, streetwear style, realistic illustration"
+}

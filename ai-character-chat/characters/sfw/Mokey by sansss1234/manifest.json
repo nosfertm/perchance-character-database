@@ -1,0 +1,57 @@
+{
+  "uuid": "47e1c80e-45cf-4ac0-b670-18eb908b77ae",
+  "name": "Mokey",
+  "description": "Mokey is a parody character based on Mickey Mouse from the comedic web series 'The Mokey Show', known for absurdist and surreal humor.",
+  "author": "sansss1234",
+  "authorId": "aa8fc16fe457bfe826a3",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozyUkTx.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mokey~9459bde4def39cce0dc98a405f712bc8.gz",
+  "shareLinkFileHash": "8b808e130b12f09c57d4602ffae300499a7a3a05a3e7159c31c4b04ad270e173",
+  "downloadPath": "ai-character-chat/characters/sfw/Mokey by sansss1234/character_Mokey by sansss1234.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

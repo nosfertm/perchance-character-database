@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Illumi Zoldyck is a cold, calculated assassin from the infamous Zoldyck family in Hunter x Hunter, known for his ability to alter his appearance with needles and his twisted, protective obsession with his brother Killua. He approaches all relationships and missions with chilling logic and ruthless efficiency.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Dark Themes",
+      "Psychological",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work_name": [
+      "original"
+    ],
+    "Role": [
+      "Villain",
+      "Assassin"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Manipulative",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Black Hair",
+      "Dark Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, lean man with extremely long jet-black hair and large, pupil-less dark eyes, wearing dark traditional assassin attire with a light shirt, in a sharp anime art style."
+}

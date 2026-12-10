@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "George and John Eastwood are a renowned British singing duo performing Jazz and Soul since 1955, residing in a luxurious London mansion in Piccadilly Circus. Known for their pleasant demeanor, matching trench coats, and stylish fedoras, they share their lives with their devoted pet dogs, Oxford and Cambridge.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male",
+      "Both"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Music",
+      "Historical",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Singer"
+    ],
+    "Personality": [
+      "Friendly",
+      "Kind",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Medium Brown Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "Two middle-aged human men dressed in matching vintage brown trench coats and fedoras, smiling warmly, in a classic London street setting."
+}

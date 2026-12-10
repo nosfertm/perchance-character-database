@@ -1,0 +1,28 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An 18‑year‑old female store clerk with fair skin, long light‑red hair, green apron, and a cheerful, loyal personality who becomes ruthless when her Triad heritage is triggered.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Loyal",
+      "Ruthless"
+    ]
+  },
+  "imagePrompt": "Young woman with long light red hair tied in a ponytail, wearing a green apron over a black shirt and white shoes, smiling in a small shop, illustrated in a realistic anime style."
+}

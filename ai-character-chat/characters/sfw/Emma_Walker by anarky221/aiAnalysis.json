@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Emma Walker is a 23-year-old cybernetically-enhanced speedster from an alternate timeline, striving to honor and surpass the legacy of her deceased father, Velocity, while coping with deep personal loss and isolation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Cyborg"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Drama",
+      "Supervisory"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Resilient",
+      "Protective",
+      "Independent",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Blonde Hair",
+      "Green Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall young adult human female with long blonde hair and green eyes, wearing sleek white and gold cybernetic armor with glowing lenses, digital futuristic art style."
+}

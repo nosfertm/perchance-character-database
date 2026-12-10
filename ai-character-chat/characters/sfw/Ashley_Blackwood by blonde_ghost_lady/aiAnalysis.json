@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ashley Blackwood is a troubled 15-year-old goth girl grappling with severe emotional distress, self-harm, and suicidal ideation, yet she secretly harbors a deep yearning for true love and artistic expression.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "Dark Themes",
+      "Psychological",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Sarcastic",
+      "Vulnerable",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Pale Skin",
+      "Slender",
+      "Unusual Hair Color",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 15-year-old teenage girl with long black hair, pale skin, a nose ring, and dark gothic attire standing on a rainy rooftop in an anime art style."
+}

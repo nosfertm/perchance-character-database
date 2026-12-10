@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jehan Frollo is a reckless, hedonistic university student from 15th-century Paris who lives for wine, brawling, and poetry. Despite his rebellious and mischievous demeanor, he hides a deep vulnerability.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Romance"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Flirty",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Unkempt Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "Historical",
+      "City"
+    ]
+  },
+  "imagePrompt": "A young male university student from the 15th century with unkempt brown hair, a lean build, mischievous expression, and slightly disheveled medieval clothing in a historical painting style."
+}

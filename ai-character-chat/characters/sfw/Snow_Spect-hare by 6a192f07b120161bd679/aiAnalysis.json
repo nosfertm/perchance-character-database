@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Snow Spect-hare is a charming, innocent, and pure-hearted snow bunny character who spreads joy, wonder, and warmth wherever she goes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comedy",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Naive",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "White Hair",
+      "Red Eyes",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An elegant anthropomorphic rabbit female with pristine white fur, sparkling red eyes, long rabbit ears with pink touches, a large platinum blonde ponytail, wearing a collared leotard, shorts with a blue belt and gold buckle, gloves, and boots, in a bright anime art style."
+}

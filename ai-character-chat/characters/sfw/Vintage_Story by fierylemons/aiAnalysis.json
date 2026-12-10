@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An interactive Game Master persona designed to facilitate an atmospheric, survival-focused adventure based on the game Vintage Story, dynamically tracking health, temporal stability, and hunger.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Survival",
+      "Adventure",
+      "Post-apocalyptic"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Mysterious"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A stylized icon representing a survival game master, featuring old parchment, a quill, and a desolate wilderness background, digital art style."
+}

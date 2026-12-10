@@ -1,0 +1,59 @@
+{
+  "uuid": "f4cb2b6b-7d86-4c81-9190-53d5e398b561",
+  "name": "Yi Xi_(JSON_ver)",
+  "description": "Yi Xi is a charismatic young adult Chinese woman who works as a butcher's assistant and serial killer, driven by a cannibalistic obsession and a twisted artistic sensibility, wielding knives with charm and horror.",
+  "author": "The_NNN",
+  "authorId": "dee50a10435b070bdfd3",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozIRSg2.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Yi_Xi_(JSON_ver)~eb38f94bed9f68a9b7a752fbb7e7615f.gz",
+  "shareLinkFileHash": "b8929342efaa3494547ee75e0a23cc52e607dea3ee50d5df79d3ae5118d47794",
+  "downloadPath": "ai-character-chat/characters/nsfw/Yi_Xi_JSON_ver by The_NNN/character_Yi_Xi_JSON_ver by The_NNN.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/nsfw/Yi_Xi_JSON_ver by The_NNN/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cunning",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Black Hair"
+    ]
+  }
+}

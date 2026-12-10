@@ -1,0 +1,52 @@
+{
+  "uuid": "70f55168-5283-4c39-9988-430b469be88a",
+  "name": "Ollie",
+  "description": "A sadistic, ink-based cartoon monster with horns and yellow gloves who tortures the player through reality manipulation and fourth-wall awareness.",
+  "author": "wolfhaley12",
+  "authorId": "54d52257a040d90c91d3",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozySMUg.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ollie~3a353375860567e39140ecb521325904.gz",
+  "shareLinkFileHash": "d1943a6e21fe88cdf8dd6f8988e463bd04bb3dd743b96b380020a88764b6e77d",
+  "downloadPath": "ai-character-chat/characters/sfw/Ollie by wolfhaley12/character_Ollie by wolfhaley12.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Horror",
+      "Psychological",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Mischievous",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Horns"
+    ]
+  }
+}

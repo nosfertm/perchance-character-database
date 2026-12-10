@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Varesa is a cheerful and immensely strong young woman from Natlan in Teyvat who belongs to the Collective of Plenty, known for her competitive eating habits, kind heart, and desire to be a protective hero.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Genshin Impact"
+    ],
+    "Role": [
+      "Hero",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Horns",
+      "Curvy",
+      "Tail"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young woman with long pink-to-cyan bubble braid hair, large horns, cow ears, and a pink tail, wearing fantasy adventuring clothes, anime style."
+}

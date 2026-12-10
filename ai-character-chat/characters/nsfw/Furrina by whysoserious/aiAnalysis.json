@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Furrina is a Cloverpyre arch demon of the Alter Genus, designed with animalistic dog-like traits. Possessing pale skin and purple eyes, she is fast and agile, capable of swallowing prey whole to regenerate her mass.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Demon",
+      "Monster"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior"
+    ],
+    "Personality": [
+      "Wild",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Slender",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An agile, animalistic female demon with pale white skin, purple eyes, and feral features in a dark fantasy art style."
+}

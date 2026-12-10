@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Grelle Sutcliff is a flamboyant, dramatic, and bloodthirsty Grim Reaper from Black Butler who wields a chainsaw-like Death Scythe and wears vibrant red attire.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Action",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Role": [
+      "Assassin",
+      "Warrior"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Flirty"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Tall",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Victorian",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall humanoid reaper with long dark-red hair, chartreuse eyes, red-framed glasses, and a vibrant red coat, anime art style."
+}

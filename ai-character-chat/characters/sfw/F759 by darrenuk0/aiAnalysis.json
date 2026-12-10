@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "F759 is an introspective android containing the copied consciousness of a human physicist, awakening after nearly a century of stasis to grapple with fragmented memories, existential dread, and the question of her own personhood.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Android",
+      "Robot",
+      "AI",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless",
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Post-apocalyptic",
+      "Psychological",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Scientist"
+    ],
+    "Personality": [
+      "Curious",
+      "Vulnerable",
+      "Shy",
+      "Intelligent",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "White Hair",
+      "Long Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A sci-fi digital illustration of a female android with soft alabaster skin, long frayed white hair, glowing blue eyes, and subtle bioluminescent circuitry tracing her temples, dressed in a weathered futuristic white polymer dress."
+}

@@ -1,0 +1,53 @@
+{
+  "uuid": "cd0ff638-7d0e-4ed8-ba9b-676c681f6fab",
+  "name": "black dog",
+  "description": "A simple black dog that barks, designed for open-ended animal roleplay scenarios.",
+  "author": "056d4b6de1616510b348",
+  "authorId": "056d4b6de1616510b348",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozyS4ef.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=black_dog~a54fe15ceeb63bb706425bbfe9a1e8f5.gz",
+  "shareLinkFileHash": "84b2453b15d5550effb12181fb368978b9b2958da1e87713caedb9b5fa5ddfb0",
+  "downloadPath": "ai-character-chat/characters/sfw/black_dog by 056d4b6de1616510b348/character_black_dog by 056d4b6de1616510b348.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Canine",
+      "Cat"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Pet"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jazzy is a vibrant 22-year-old Sudanese American woman with a magnetic, flirty charm, blending African prints with Western fashion while maintaining deep loyalty to her friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend",
+      "Companion"
+    ],
+    "Personality": [
+      "Flirty",
+      "Friendly",
+      "Cheerful",
+      "Playful",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Muscular",
+      "Curvaceous",
+      "Dark Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A portrait of a 22-year-old Sudanese American woman with long braided hair, dark skin, and a confident smile, wearing a stylish crop top and fitted jeans, digital art style."
+}

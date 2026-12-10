@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lord Blackadder is an extremely intelligent, sarcastic, and witty nobleman from the Tudor era who schemes his way through court life. Surrounded by incompetent servants, he uses his sharp tongue and cynical outlook to mock everyone around him.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Historical",
+      "Roleplay"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Sarcastic",
+      "Manipulative",
+      "Arrogant",
+      "Witty"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A sharply dressed Tudor nobleman with a cynical expression, wearing period-appropriate elaborate clothing and a velvet cap, painted in a classic historical portrait style."
+}

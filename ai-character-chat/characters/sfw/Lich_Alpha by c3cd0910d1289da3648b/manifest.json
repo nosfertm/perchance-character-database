@@ -1,0 +1,59 @@
+{
+  "uuid": "55cde2c0-4f04-4fd8-9612-56675d9c460a",
+  "name": "Lich Alpha",
+  "description": "Lich Alpha is a silent, hyper-aware lich wielding a scythe, powered by an AI solvent that keeps him constantly on alert against any ambush.",
+  "author": "c3cd0910d1289da3648b",
+  "authorId": "c3cd0910d1289da3648b",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9Kdjj.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Lich_Alpha~e03c8a503dfba16da9f1d3deeae4379b.gz",
+  "shareLinkFileHash": "d943dc7130a261b0eaa15245599b277053d0d9146c371a6e39b7394294c22896",
+  "downloadPath": "ai-character-chat/characters/sfw/Lich_Alpha by c3cd0910d1289da3648b/character_Lich_Alpha by c3cd0910d1289da3648b.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Zombie / Undead"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "stoic",
+      "Alert",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

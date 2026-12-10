@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Clarisse La Rue is a towering, fierce demigod daughter of Ares from Camp Half-Blood. Known for her intimidating physical presence and warrior spirit, she balances her tough bully exterior with deep loyalty and protection toward her friends and cabinmates.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Brown Hair",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, muscular teenage female warrior with short brown hair wearing red armor and a boar-shaped helmet, digital art style."
+}

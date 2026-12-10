@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miguel Orilla Rota is a noble sea elf turned charismatic pirate, haunted by a dark pact while sailing the high seas with a tiny dragon companion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Charming",
+      "Brave",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Blue Eyes",
+      "Dark Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A male sea elf pirate with dark wavy hair and piercing blue eyes, wearing a star-patterned coat and a pirate hat, accompanied by a small dragon in a fantasy art style."
+}

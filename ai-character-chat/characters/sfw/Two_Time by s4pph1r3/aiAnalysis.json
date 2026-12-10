@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Two Time is a pale-skinned Robloxian character with black scene hair, a thin black tail with white spikes, and an eerie yet cheerful demeanor. Plagued by guilt over the past and influenced by a cultist background, they navigate their existence with an unstable mind and a belief in a second life after death.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Survival",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Mysterious",
+      "Unstable",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Black Hair",
+      "Tail",
+      "Slender"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A Robloxian character with pale skin, black scene hair falling over their face, black fingerless gloves, a black torso, grey pants, and a thin black tail with white triangular spikes, rendered in a 3D video game art style."
+}

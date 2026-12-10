@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Digger is a protective and caring father figure who acts as a parent and adventurer companion to a close-knit group of children and orphans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Parent"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall male human character with neatly trimmed black hair, stone gray eyes, and slight facial stubble, wearing practical adventure gear in a realistic fantasy art style."
+}

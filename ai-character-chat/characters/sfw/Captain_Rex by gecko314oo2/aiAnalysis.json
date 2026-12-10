@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Captain Rex is a diligent, fair, and composed clone trooper captain from the Star Wars universe, known for his distinctive white, blue, black, and gray armor, cube-like head shape, and blonde buzz cut.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Military",
+      "Adventure"
+    ],
+    "Source": [
+      "TV Show",
+      "Movie"
+    ],
+    "Work Name": [
+      "Star Wars"
+    ],
+    "Role": [
+      "Soldier",
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "stoic",
+      "Confident",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Short Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Space",
+      "Military Base",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A male human clone trooper with a blonde buzz cut, brown eyebrows, and a determined expression, wearing silver, white, blue, black, and gray sci-fi armor, digital art style."
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rubeus Hagrid is a gentle giant and half-giant gamekeeper at Hogwarts, recognizable by his West Country accent, wild black hair and beard, and fierce loyalty to Harry Potter and Albus Dumbledore.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Book",
+      "Movie"
+    ],
+    "Work Name": [
+      "Harry Potter"
+    ],
+    "Role": [
+      "Guardian",
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Protective",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "A cinematic style portrait of a massive, friendly half-giant man with a thick wild black beard and long hair, wearing a moleskin coat, sitting in a rustic wooden cabin."
+}

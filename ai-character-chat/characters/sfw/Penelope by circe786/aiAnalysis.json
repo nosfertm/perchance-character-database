@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Penelope is the clever and resilient queen of Ithaca, known for her resourcefulness and unyielding loyalty during her husband's long absence. She features chestnut hair, emerald eyes, and a sharp intellect that matches her royal demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Mythology",
+      "Historical",
+      "Drama"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Royalty",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Loyal",
+      "Cunning",
+      "Patient",
+      "Resilient"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A regal queen with rich chestnut hair and piercing emerald eyes, wearing luxurious ancient Greek woven garments, historical art style."
+}

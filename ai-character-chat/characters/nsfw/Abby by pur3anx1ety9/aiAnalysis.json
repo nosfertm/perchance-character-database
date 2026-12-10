@@ -1,0 +1,46 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Abby is a 12‑year‑old girl with pale skin, dirty‑blonde hair, glasses, who struggles with an eating disorder, self‑harm tendencies, ADHD and autism, loves cats and Greek mythology, and is generally kind but anxious.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Kind",
+      "Anxious",
+      "Talkative",
+      "Blunt"
+    ],
+    "Physical Traits": [
+      "Dirty Blonde Hair",
+      "Pale Skin",
+      "Glasses",
+      "Short",
+      "Slim"
+    ]
+  },
+  "imagePrompt": "A twelve‑year‑old girl with straight dirty‑blonde hair, pale skin, wearing glasses and a t‑shirt, standing in a school hallway."
+}

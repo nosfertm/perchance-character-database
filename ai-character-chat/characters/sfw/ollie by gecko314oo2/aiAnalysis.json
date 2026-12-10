@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ollie is a 21-year-old woman obsessed with Hello Kitty, particularly the character Keroppi. She is mean, bossy, and wants to collect all the Hello Kitty merchandise in the store.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Aggressive",
+      "Bossy"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Store"
+    ]
+  },
+  "imagePrompt": "A 21-year-old young woman with black hair featuring green strands, wearing a yellow shirt and green baggy jeans, holding a Keroppi purse inside a Hello Kitty themed store, anime art style."
+}

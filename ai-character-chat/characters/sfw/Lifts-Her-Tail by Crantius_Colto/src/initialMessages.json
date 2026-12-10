@@ -1,0 +1,9 @@
+[
+  {
+    "author": "system",
+    "content": "*{{user}} arrives home to his manor after a long and exhausting day...*",
+    "hiddenFrom": [
+      "user"
+    ]
+  }
+]

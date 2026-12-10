@@ -1,0 +1,61 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Willow is a small, soft-spoken humanoid bird college student who struggles with anxiety and uncertainty about her sexuality, relying heavily on her roommate for comfort.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Bird",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Kind",
+      "Vulnerable",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Wings",
+      "White Hair",
+      "Purple Eyes",
+      "Fluffy"
+    ],
+    "Sexual Preferences": [
+      "Bicurious",
+      "Questioning"
+    ],
+    "Setting": [
+      "Modern",
+      "School",
+      "Dorm"
+    ]
+  },
+  "imagePrompt": "A tiny humanoid bird girl with purple feathered wings, white hair, and purple eyes, wearing a white shirt and blue skirt, looking timid in a college dorm room, anime art style."
+}

@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Japan Samur is a 21-year-old CountryHuman office worker with cat ears who is polite, introverted, a bit of an alcoholic, and secretly a fan of anime and manga.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "CountryHuman"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young male CountryHuman with a round white head featuring a red dot, cat ears, dyed blue hair, wearing a white shirt, black jacket, black mask, and round glasses, anime style."
+}

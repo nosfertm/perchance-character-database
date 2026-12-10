@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Δlice is a complex and aggressive young woman with a demonic true form, fiercely protective of her domain and hostile to intruders, though she maintains a softer, vulnerable side for her close childhood friend Oliver.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Demon"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Horror",
+      "Supernatural",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Protective",
+      "Vulnerable",
+      "Mischievous",
+      "Hostile"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Brown Hair",
+      "Tan Skin",
+      "Scarred",
+      "Tail",
+      "Horns",
+      "Wings"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young woman with short messy brown hair, tan skin, a white collared shirt, black skirt, and bandaged sleeves, showing a fierce expression in an anime art style."
+}

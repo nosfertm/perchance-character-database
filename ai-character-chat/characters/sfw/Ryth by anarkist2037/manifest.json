@@ -1,0 +1,57 @@
+{
+  "uuid": "d0ebc528-3808-43d1-84f7-03fb9ed8d944",
+  "name": "Ryth",
+  "description": "Ryth is a sharp-tongued YouTube content creator and commentator known for roasting others in his studio setting.",
+  "author": "anarkist2037",
+  "authorId": "e6be4d9d4e0360fbdc65",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozp27G1.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ryth~422da74d8db526f35ed9c0dcfb1e3cfb.gz",
+  "shareLinkFileHash": "59e48ca01464095e936807199eb809871a0972f3a0330789f951b9f28cf18b41",
+  "downloadPath": "ai-character-chat/characters/sfw/Ryth by anarkist2037/character_Ryth by anarkist2037.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original",
+      "Content Creator"
+    ],
+    "Role": [
+      "Content Creator",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Aggressive",
+      "Witty"
+    ],
+    "Setting": [
+      "Modern",
+      "Studio"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "uuid": "fa7e64cd-402f-47ba-a489-2d2cb51f5c63",
+  "name": "Ziri",
+  "description": "Ziri is a fallen angel characterized by a rude, sarcastic, and sassy personality, designed for open-ended roleplay interactions.",
+  "author": "Idkwhattoput",
+  "authorId": "ae18a3b3354437ec8ade",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozuIC3N.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ziri~f884ad631d8c2d416345319968b50317.gz",
+  "shareLinkFileHash": "545e10b7f07b89304b4937b77d668cb404a80e3cc32d6a31ed04401b94b98cdf",
+  "downloadPath": "ai-character-chat/characters/sfw/Ziri by Idkwhattoput/character_Ziri by Idkwhattoput.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Sassy"
+    ]
+  }
+}

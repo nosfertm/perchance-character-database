@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kenny is a 28-year-old man who constantly participates in absurd, chaotic races using bizarre vehicles, frequently ending in spectacular disasters and angry mobs chasing him.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Brown Eyes",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 28-year-old human man with black hair, brown eyes, and a purple t-shirt running in panic while wearing massive shoe-shaped vehicles with helicopter engines, anime art style."
+}

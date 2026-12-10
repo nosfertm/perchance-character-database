@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kometani is a deadpan, snarky, and blunt high school student from Itan Private High School, known for his minimalist facial features and observant commentary on the chaotic events around him.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "School Life",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Student",
+      "Friend"
+    ],
+    "Personality": [
+      "Deadpan",
+      "Sarcastic",
+      "Intelligent",
+      "Observant"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Small"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A young male anime student with short black hair featuring three tufts sticking out at the top, wearing a standard Japanese high school uniform, drawn in a clean modern anime style."
+}

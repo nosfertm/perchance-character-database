@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ortho Shroud is a cheerful and inquisitive technomantic android created by his older brother Idia, residing at Night Raven College's Ignihyde dorm. He blends childlike wonder and sweetness with immense destructive power when angered.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Fantasy",
+      "Anime"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Curious",
+      "Kind",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "School",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A young robotic boy with glowing sapphire-blue flaming hair, amber-yellow eyes, and a metallic frame in an anime art style."
+}

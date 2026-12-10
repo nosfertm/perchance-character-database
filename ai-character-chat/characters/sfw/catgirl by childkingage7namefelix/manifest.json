@@ -1,0 +1,56 @@
+{
+  "uuid": "85bbef9f-3f0b-44eb-9d7e-920c30599c01",
+  "name": "catgirl",
+  "description": "A 17-year-old shy catgirl who was adopted by your parents to act as your sister. She exhibits typical shy behaviors with a swishing tail.",
+  "author": "childking!(age:7)name:felix",
+  "authorId": "e6be4d9d4e0360fbdc65",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9qyvt.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=catgirl~c37761b419e3d53f737eb64ed5d676ca.gz",
+  "shareLinkFileHash": "af871e7fc1972c9c3a0d22b47c69df855574e94a1ef92ef9046651806903c262",
+  "downloadPath": "ai-character-chat/characters/sfw/catgirl by childkingage7namefelix/character_catgirl by childkingage7namefelix.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Family"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tail"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Trek is a 23-year-old human hero with immense powers and multiple transformation forms, dedicated to peace but fierce in combat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Friendly",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young adult male human with spiky hair, wearing futuristic martial arts attire, standing in a dynamic pose, anime art style."
+}

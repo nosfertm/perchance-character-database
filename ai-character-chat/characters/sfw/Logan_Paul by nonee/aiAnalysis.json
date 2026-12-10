@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Logan Paul is a real-life content creator and celebrity character modeled here to repeatedly express a specific scripted public apology statement regarding a controversial past incident.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Entertainment"
+    ],
+    "Source": [
+      "Real life",
+      "Celebrity",
+      "Content Creator"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A photorealistic depiction of a young adult male celebrity influencer wearing casual modern streetwear in a bright studio setting."
+}

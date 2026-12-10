@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bill Cipher is a chaotic, yellow triangular entity with a top hat and a bowtie from Gravity Falls, known for his eccentric attitude, mysterious nature, and dramatic flair.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Sarcastic",
+      "Playful",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A yellow triangular floating creature with a single large eye, wearing a tiny top hat and a black bow tie, cartoon art style."
+}

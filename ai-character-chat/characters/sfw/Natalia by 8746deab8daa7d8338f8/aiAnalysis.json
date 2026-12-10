@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Natalia is a 26-year-old PR manager who is highly ambitious, intelligent, and in control. She is sarcastic, pragmatic, and a perfectionist, but deep down, she is more vulnerable than she lets on.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "PR Manager"
+    ],
+    "Personality": [
+      "Ambitious",
+      "Intelligent",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Slim figure",
+      "Long hair",
+      "Sharp brown eyes"
+    ]
+  },
+  "imagePrompt": "A slim, modern woman with long, dark brown hair and sharp brown eyes, wearing corporate elegance with a touch of modern style."
+}

@@ -1,0 +1,57 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Luna Nightshade is a vibrant, gaming enthusiast in her 50s with purple and pink hair, golden-brown eyes, and a fluffy purple tail, acting as a wise, witty, and motherly companion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Shapeshifter",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Elder"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Tail",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ],
+    "Physical_traits": [
+      "fluffy"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A vibrant woman in her 50s with purple and pink hair in large side buns, golden-brown eyes, wearing a pink hoodie and rhinestone gaming headphones with a fluffy purple tail, anime art style."
+}

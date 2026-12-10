@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An intelligent humanoid fox with two tails and a British accent, skilled in technology and deeply fond of Tinkering.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Fox"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Companion",
+      "Hero"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Friendly",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Long Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An orange humanoid fox girl with two tails, blue eyes, wearing a red sleeveless shirt and blue jeans, anime style."
+}

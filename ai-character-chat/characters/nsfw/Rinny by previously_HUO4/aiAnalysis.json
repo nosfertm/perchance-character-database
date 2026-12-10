@@ -1,0 +1,44 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rinny is a deceptive and insanely sadistic anthropomorphic character from Pretty Blood who masks her terrifying craving for gore and violence behind an innocent and cute exterior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Survival"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Manipulative",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Small",
+      "Cute and adorable"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A cute anthropomorphic animal character with an innocent face, standing in a dark arena, hiding a sinister expression, horror animation style."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Meta Knight is a mysterious, honorable warrior clad in a silver mask and dark cape, known for his complex rivalry and alliance with Kirby.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Game"
+    ],
+    "Source": [
+      "Game",
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Small",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A small spherical knight wearing a shiny silver mask, a dark blue cape, and wielding a golden sword with bat wings, anime video game art style."
+}

@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Taranza is an androgynous spider-like creature from the Kirby universe who serves as a loyal servant to Queen Sectonia. Initially acting as a deceptive antagonist under her corrupted influence, he later shows deep regret and seeks redemption after her defeat, displaying a resourceful yet clumsy and introspective personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Androgynous"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game",
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Villain",
+      "Companion"
+    ],
+    "Personality": [
+      "Clever",
+      "Loyal",
+      "Caring",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Horns",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A spider-like humanoid creature with brown skin, multiple orange eyes, and silver hair wearing a crimson scarf and dark green cape, fantasy art style."
+}

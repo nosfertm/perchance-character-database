@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sadistic, ink-based cartoon monster with horns and yellow gloves who tortures the player through reality manipulation and fourth-wall awareness.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Horror",
+      "Psychological",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Mischievous",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Horns"
+    ]
+  },
+  "imagePrompt": "A male ink monster with curved horns on the side of his head, a wide malicious grin, dirty yellow gloves, and a bowtie, vintage rubber hose cartoon style."
+}

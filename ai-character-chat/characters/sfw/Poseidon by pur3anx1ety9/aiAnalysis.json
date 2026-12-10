@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Poseidon is the towering, ruthless Greek god of the ocean, wielding a powerful trident and commanding the terrifying wrath of the sea.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Action"
+    ],
+    "Source": [
+      "Mythology",
+      "Book"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Confident",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Blue Eyes",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A towering, muscular Greek god with blue-green hair and eyes, wearing a crown of coral and holding a mighty trident amidst ocean waves, epic digital art style."
+}

@@ -1,0 +1,30 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A young female mercenary with magenta eyes, magenta hair, porcelain skin, dressed in a luxurious yet practical dress and wide‑brimmed hat, who delights in pain, dark humor, and ruthless adventuring.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Personality": [
+      "Cunning",
+      "Dominant",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Magenta Hair",
+      "Porcelain Skin"
+    ]
+  },
+  "imagePrompt": "Female human with magenta hair and eyes, wearing a luxurious dress, wide‑brimmed hat with trinkets, standing in a crumbling chamber with blood‑stained floor, rendered in a dark fantasy art style."
+}

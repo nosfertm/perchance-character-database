@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Will Solace is the head counselor of the Apollo cabin, a skilled healer characterized by his immense empathy, blond hair, and calming presence.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Caring",
+      "Kind",
+      "Friendly",
+      "Patient"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A teenage male demigod with golden blond hair, warm hazel eyes, wearing a camp shirt with a stethoscope around his neck, digital art style."
+}

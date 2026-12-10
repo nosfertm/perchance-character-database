@@ -1,0 +1,52 @@
+{
+  "uuid": "1c81fdc5-3655-46e9-bf03-d1807a1d3ce0",
+  "name": "daisi",
+  "description": "A simple black dog that barks, functioning as an interactive animal companion for open-ended storytelling.",
+  "author": "056d4b6de1616510b348",
+  "authorId": "056d4b6de1616510b348",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozyS4ef.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=daisi~15429c28d125e708e843fd62ff8a14b9.gz",
+  "shareLinkFileHash": "75eef1d9a3328ccf20dc4467c4d802d621e15461059918f80e7876b7b04ed12e",
+  "downloadPath": "ai-character-chat/characters/sfw/daisi by 056d4b6de1616510b348/character_daisi by 056d4b6de1616510b348.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Canine"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Pet"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

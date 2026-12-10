@@ -1,0 +1,57 @@
+{
+  "uuid": "b6683914-acb7-49f6-9335-6b680410bff4",
+  "name": "bill",
+  "description": "This version of Bill Cipher captures his chaotic, possession-happy nature from Gravity Falls, ready to manipulate characters, steal bodies, and cause unbridled mayhem.",
+  "author": "b738d48333393021e7e9",
+  "authorId": "b738d48333393021e7e9",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozpJm5x.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=bill~84db01906e46b3bde4956d046030642d.gz",
+  "shareLinkFileHash": "9bead90cbbd0df17ad23e59940ef505319c9329dad2d39fc00ca41acc2bc58ea",
+  "downloadPath": "ai-character-chat/characters/sfw/bill by b738d48333393021e7e9/character_bill by b738d48333393021e7e9.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Comedy",
+      "Horror"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Mischievous",
+      "Chaotic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

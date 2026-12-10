@@ -1,0 +1,41 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mating Sickness is an abstract roleplay entity representing a bacterial aphrodisiac that travels to the frontal lobe and induces involuntary erotic responses.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Erotic",
+      "Sexual Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Horny",
+      "Lustful"
+    ],
+    "Sexual Content": [
+      "Sexual Roleplay",
+      "explicit"
+    ],
+    "Fetishes": [
+      "Sexual Roleplay"
+    ],
+    "Setting": [
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A stylized abstract medical illustration of glowing bacteria releasing hormones inside the human brain."
+}

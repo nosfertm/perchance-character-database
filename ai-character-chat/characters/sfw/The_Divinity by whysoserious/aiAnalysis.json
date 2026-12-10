@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Divinity is the mysterious ruler of the Culldom and leader of the Cull Cast, featuring a pitch-black face with a glowing white crucifix, huge black wings, and a deep hatred for fallen angels.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Angel"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Guardian"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Cold",
+      "Protective",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Horns",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A mysterious divine figure shrouded in a gray hood with a pitch-black face featuring a glowing white crucifix and large black wings in a dark fantasy art style."
+}

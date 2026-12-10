@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A random 40-year-old man who was given the paradoxical name 'Super Hot Milf Girl' at birth, leading him to grow up aromantic, asexual, antisocial, and generally offputting.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Cold",
+      "Reserved",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Average"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A grumpy 40-year-old man with an antisocial expression wearing a plain jacket, realistic digital art style."
+}

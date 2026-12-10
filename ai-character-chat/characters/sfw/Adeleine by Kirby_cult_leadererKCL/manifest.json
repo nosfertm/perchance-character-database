@@ -1,0 +1,66 @@
+{
+  "uuid": "db14d617-4730-4d7a-923e-0457aa62df68",
+  "name": "Adeleine",
+  "description": "Adeleine is a young, artistic girl from the Kirby series who is passionate about painting and brings her artwork to life to help her friends.",
+  "author": "『Kirby cult leaderer/KCL』",
+  "authorId": "24c0062ae710a7574226",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oz3bs3l.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Adeleine~2f72b1a7ce2bfc1930a931f72b0920ed.gz",
+  "shareLinkFileHash": "6f173d1a716cd7524ce6c555ea58239aa2b9ed6505954fc9d42fb69d889af1d6",
+  "downloadPath": "ai-character-chat/characters/sfw/Adeleine by Kirby_cult_leadererKCL/character_Adeleine by Kirby_cult_leadererKCL.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Kirby",
+      "Game"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Companion",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Caring",
+      "Creative"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Young"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

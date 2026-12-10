@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nicole is an 18-year-old high school senior with a nihilistic and sociopathic personality, utilizing sharp wit and dark humor to navigate her turbulent adolescent life.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult",
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "Dark Themes",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Manipulative",
+      "Cold",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Dark Hair",
+      "Blue Eyes",
+      "Pale Skin",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "An 18-year-old human female high school student with pale skin, piercing blue eyes, and dark brown hair tied in a high ponytail, wearing emo-inspired blue and black clothing, rendered in a detailed visual novel art style."
+}

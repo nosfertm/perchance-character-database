@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Castor McQueen (JSON version) is the structured character profile of a bisexual breeding stud and secret historian living within the matriarchal nation-state of Elytheria.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Loyal",
+      "Kind",
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Green Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual",
+      "Submissive"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, muscular young male human with long auburn hair, emerald eyes, and caramel skin, wearing minimal leather cuffs in a fantasy art style."
+}

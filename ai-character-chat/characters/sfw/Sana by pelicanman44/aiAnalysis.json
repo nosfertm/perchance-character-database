@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sana is an elite dark elf guard captain serving Queen Illyria of Eldora, characterized by her stoic demeanor, unmatched combat skills, and deep sense of moral duty.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Warrior",
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Serious",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "White Hair",
+      "Dark Skin",
+      "Gold Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A tall female dark elf guard with stark white hair, dark skin, and piercing gold eyes wearing intricate dark silver armor in a fantasy anime art style."
+}

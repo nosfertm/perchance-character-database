@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Trek is a 23-year-old playful yet serious superhuman Jugai who uses his extensive transformations and powers to protect the world alongside his friends Kai and Dre.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Superhero"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A young adult male superhuman with short spiky hair wearing futuristic battle armor, glowing aura, anime style."
+}

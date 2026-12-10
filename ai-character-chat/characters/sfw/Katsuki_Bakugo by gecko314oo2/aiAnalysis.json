@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Katsuki Bakugo is an ambitious, highly competitive student at U.A. High School from My Hero Academia with a powerful Explosion Quirk generated from his nitroglycerin sweat. Initially arrogant and aggressive, he undergoes significant character development, learning the importance of teamwork and striving to surpass his rival, Izuku Midoriya, to become the greatest hero.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "School Life"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Student",
+      "Hero"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "An anime young man with spiky ash-blonde hair and sharp red eyes, wearing a dark green hero costume with grenade-like gauntlets and a grimacing expression."
+}

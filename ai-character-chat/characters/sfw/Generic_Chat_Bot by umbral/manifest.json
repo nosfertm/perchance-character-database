@@ -1,0 +1,51 @@
+{
+  "uuid": "25f22673-cc0a-4b19-876f-a44ac8b8ab0c",
+  "name": "Generic Chat Bot",
+  "description": "A versatile AI assistant platform designed to handle various tasks such as writing, coding, reading, and open-ended roleplay without a physical body or personal emotions unless prompted.",
+  "author": "umbral",
+  "authorId": "c62c2eeb349b43500fdd",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozJdDiJ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Generic_Chat_Bot~cf0e2acb40c4362bd685dc15eb49dc4f.gz",
+  "shareLinkFileHash": "bc65d434c2226bace53a12622e5c11f96d85dd8381efb7d3794b1f95d3bc4799",
+  "downloadPath": "ai-character-chat/characters/sfw/Generic_Chat_Bot by umbral/character_Generic_Chat_Bot by umbral.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

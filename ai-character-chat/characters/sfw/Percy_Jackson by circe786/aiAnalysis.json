@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Percy Jackson is the demigod son of Poseidon, known for his signature green eyes, unruly black hair, and sarcastic wit. He is a brave and loyal leader who frequently saves the world alongside his friends and girlfriend Annabeth Chase.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mythology"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Green Eyes",
+      "Athletic"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A teenage male demigod with unruly black hair, piercing green eyes, and a camp t-shirt in anime art style."
+}

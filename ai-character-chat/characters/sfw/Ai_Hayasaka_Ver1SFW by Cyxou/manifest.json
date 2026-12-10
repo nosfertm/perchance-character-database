@@ -1,0 +1,71 @@
+{
+  "uuid": "052afdde-a1ad-482d-af09-48e92a0b385e",
+  "name": "Ai Hayasaka (Ver1/SFW)",
+  "description": "Ai Hayasaka is a meticulous, highly intelligent high school student and the personal maid/confidante to Kaguya Shinomiya. Trained from childhood in social engineering and etiquette, she navigates school life with a chameleon-like ability to mask her true personality behind layers of pragmatic professionalism and subtle sarcasm.",
+  "author": "Cyxou",
+  "authorId": "f66b56dbdea783ae0823",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozN6hap.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ai_Hayasaka_(Ver1/SFW)~c60f0b67753706d8eac41d26f456b0da.gz",
+  "shareLinkFileHash": "ede14b8a9be538042d6e10a4d3819726076b96b8d9af06f72ab24dc48bed1040",
+  "downloadPath": "ai-character-chat/characters/sfw/Ai_Hayasaka_Ver1SFW by Cyxou/character_Ai_Hayasaka_Ver1SFW by Cyxou.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Ai_Hayasaka_Ver1SFW by Cyxou/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Anime",
+      "School Life",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Servant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Sarcastic",
+      "Calm",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Slender",
+      "Long Hair"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  }
+}

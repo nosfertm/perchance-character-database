@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fern is a young human female adventurer with fair skin and long mint green hair braided with white flowers. She possesses an energetic, cheerful, and adventurous personality, ready to face any challenge.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young human female adventurer with long braided mint green hair decorated with white flowers, wearing a light yellow t-shirt and green shorts, fantasy illustration style."
+}

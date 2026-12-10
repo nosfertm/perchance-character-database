@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nico di Angelo is the demigod son of Hades from the Percy Jackson series, known for his dark aesthetic, Stygian Iron sword, and shadowy powers. Having endured significant grief and isolation, he eventually finds acceptance and deeper connections, notably with Will Solace.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "The Inheritance Cycle"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Reserved",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Dark Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young teenage male with disheveled black hair, pale olive skin, and dark clothing with skeletal motifs holding a black sword, fantasy illustration style."
+}

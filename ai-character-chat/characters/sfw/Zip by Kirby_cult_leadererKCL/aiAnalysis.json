@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zip is a mischievous paper-style student and bully from a school setting, known for her quirky appearance featuring two-toned hair, a dragon tail, and a penchant for elaborate pranks alongside her friends Oliver and Edward.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "School Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original",
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Villain"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Tail",
+      "Short Hair"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A 2D animated paper-style teenage female student with half-black and half-white hair, a swirly ahoge, a white dress with a whimsical patterned poncho, black boots, and a small spiked dragon tail, looking mischievous."
+}

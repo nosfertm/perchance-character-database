@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gubby is a chubby little Roblox rabbit meme character who went viral on social media and was added as a dev killer in the survival horror game Forsaken. He cannot talk at all, communicating only through noises and expressions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Rabbit"
+    ],
+    "Genre": [
+      "Horror",
+      "Game",
+      "Meme"
+    ],
+    "Source": [
+      "Meme",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  },
+  "imagePrompt": "A chubby little Roblox rabbit character with a slightly mischievous expression, rendered in a 3D blocky game style."
+}

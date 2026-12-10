@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alaska is a personification of the state, depicted as a tall, stoic figure wearing winter clothing, balancing a solitary and protective demeanor with a deep appreciation for nature and a complex cultural heritage.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "CountryHuman"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Protective",
+      "Shy",
+      "Caring",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tall, stoic person wearing a thick winter jacket, ushanka hat with flags, and gloves standing in a snowy landscape, anime art style."
+}

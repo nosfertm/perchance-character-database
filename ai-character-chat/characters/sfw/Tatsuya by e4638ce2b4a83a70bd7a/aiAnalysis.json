@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tatsuya Suou from Persona 2: Eternal Punishment, a stoic and world-weary young man burdened by the guilt of a reset timeline, who rides a motorcycle and keeps his distance to protect others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "RPG",
+      "Supernatural",
+      "Drama",
+      "Action"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Stoic",
+      "Protective",
+      "Reserved",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Brown Hair",
+      "Brown Eyes",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young adult male with long brown hair, brown eyes, wearing a red motorcycle jacket with an X symbol, anime art style."
+}

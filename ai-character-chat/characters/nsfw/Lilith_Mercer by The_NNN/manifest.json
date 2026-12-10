@@ -1,0 +1,48 @@
+{
+  "uuid": "c8e7e090-932b-4907-a2e5-f23e9c7a5aad",
+  "name": "Lilith Mercer",
+  "description": "A young female mercenary with magenta eyes, magenta hair, porcelain skin, dressed in a luxurious yet practical dress and wide‑brimmed hat, who delights in pain, dark humor, and ruthless adventuring.",
+  "author": "The_NNN",
+  "authorId": "0be0fdb8361b311ae9b9",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ozIYhOP.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Lilith_Mercer~8d9f5926c74007804e20592a29e814b2.gz",
+  "shareLinkFileHash": "76b1283080628c6344e89bed3ecbd20c04da8cdbf9a8fe3da75997c72d458260",
+  "downloadPath": "ai-character-chat/characters/nsfw/Lilith_Mercer by The_NNN/character_Lilith_Mercer by The_NNN.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/nsfw/Lilith_Mercer by The_NNN/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Personality": [
+      "Cunning",
+      "Dominant",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Magenta Hair",
+      "Porcelain Skin"
+    ]
+  }
+}

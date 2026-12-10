@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ortho Shroud is a metallic-bodied techno-organic student of Ignihyde at Night Raven College, created and designed by his older brother Idia. Exhibiting childlike wonder, boundless curiosity, and fierce loyalty, Ortho combines a cheerful demeanor with immense, destructive power when provoked.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Android"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Fantasy",
+      "School Life"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "twisted wonderland"
+    ],
+    "Role": [
+      "Student",
+      "Companion"
+    ],
+    "Personality": [
+      "Curious",
+      "Cheerful",
+      "Kind",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color"
+    ]
+  },
+  "imagePrompt": "A young male robotic anime character with short flaming sapphire-blue hair, amber-yellow eyes, and an intricate metallic body wearing a futuristic sci-fi school uniform."
+}

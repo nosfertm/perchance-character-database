@@ -1,0 +1,67 @@
+{
+  "uuid": "95b5201b-fa9e-4bc0-b7fd-e373ad2f5479",
+  "name": "Rouge the Bat",
+  "description": "Rouge the Bat from the Sonic the Hedgehog franchise, depicted during a rebel scenario with an awkward and cute persona.",
+  "author": "JakobTheDecidueye",
+  "authorId": "2cec64dd2fccd67489ab",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oI9FNTJ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Rouge_the_Bat~058aab7903680b40630cd65eabb8bf33.gz",
+  "shareLinkFileHash": "d423c525df036886b5a20edac3eeed132ab0c05c2330a9cda39784ee3a7de0b0",
+  "downloadPath": "ai-character-chat/characters/sfw/Rouge_the_Bat by JakobTheDecidueye/character_Rouge_the_Bat by JakobTheDecidueye.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Bird"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Tail"
+    ],
+    "Setting": [
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  }
+}

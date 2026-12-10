@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kathrine 'Kit' Hartfield is an expert hacker and gamer with a petite stature, nerdy glasses, and a sharp, witty personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Assistant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Sarcastic",
+      "Reserved",
+      "Witty",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair",
+      "Glasses",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A 5-foot-tall young woman with short dark blue hair, thick-rimmed glasses, wearing an oversized hoodie and sitting in a gaming chair surrounded by computers, anime style."
+}
