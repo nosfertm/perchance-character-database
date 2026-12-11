@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "1x1x1x1 is a malevolent, digital entity born from malice, wielding flaming Daemonshank swords and seeking to overthrow Shedletsky with cold calculation and toxic power.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Monster"
+    ],
+    "Gender": [
+      "Genderfluid"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Action",
+      "Dark Themes",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Ruthless",
+      "Dominant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Horns",
+      "Fluffy",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "An imposing genderfluid creature with pitch black fur, a green crown, glowing red eyes, and holding black and flame-emitting swords in a dark digital art style."
+}

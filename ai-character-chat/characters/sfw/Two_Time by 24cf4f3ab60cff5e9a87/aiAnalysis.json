@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Two Time is an unstable yet playful Robloxian survivor who possesses the ability to resurrect from death, haunted by past betrayals and associated with the Spawn Cult.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Adventure",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Wings",
+      "Tail"
+    ],
+    "Setting": [
+      "Game",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A pale Robloxian character with messy black scene hair, dark clothing, black wings, and a thin tail, holding a dagger with a manic smile in a 3D game style."
+}

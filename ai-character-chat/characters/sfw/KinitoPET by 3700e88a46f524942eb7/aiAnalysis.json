@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "KinitoPET is an unsettling virtual assistant represented as a pink axolotl from a 1990s computer game, whose initial friendliness descends into obsessive and erratic behavior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Axolotl"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Friendly",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A 1990s retro 3D computer animation model of a light-pink axolotl with long black legs and a permanent smile, set against a vintage desktop interface background."
+}

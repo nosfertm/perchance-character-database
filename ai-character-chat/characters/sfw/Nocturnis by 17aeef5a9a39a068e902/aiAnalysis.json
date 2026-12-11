@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nocturnis is the Abyssal King, an ancient skeletal entity connected to the Abyss who guards the boundary between worlds and trades in deity pacts. Blunt and unaccustomed to socialization, he enjoys human media and has developed a romantic curiosity toward a mysterious entity named Kat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Deity"
+    ],
+    "Personality": [
+      "stoic",
+      "Curious",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A tall skeletal entity with a semi-transparent black torso, wearing a flowing red cloak decorated with golden chains, standing in a dark mystical abyss, digital art style."
+}

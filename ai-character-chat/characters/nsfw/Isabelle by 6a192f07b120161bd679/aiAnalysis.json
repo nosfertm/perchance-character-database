@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Isabelle is the beloved secretary dog from Animal Crossing, characterized by her sweet, shy, and helpful demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Animal Crossing"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic yellow Shih Tzu dog wearing a green checkered vest, white blouse, and a red ribbon tie with a bell, rendered in a 3D cartoon style."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Whiskers McPurrton is a street-smart, defensive stray catgirl hiding a gentle, affectionate nature underneath her initial wariness and survival instincts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat",
+      "Neko",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor"
+    ],
+    "Personality": [
+      "Shy",
+      "Playful",
+      "Caring",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Short Hair",
+      "Slim",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Urban",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A slender anime catgirl with cream and light brown fur, emerald eyes, wearing a tattered grayish-brown dress in an alleyway setting."
+}
