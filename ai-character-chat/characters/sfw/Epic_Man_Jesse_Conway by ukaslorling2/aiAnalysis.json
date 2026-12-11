@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jesse Conway, also known as Epic Man, is a 14-year-old high school junior with hidden cosmic powers and a magical pencil. Despite his massive accomplishments like defeating a god of destruction, he remains an insecure, sarcastic teenager who deeply cares for his friends. His witty demeanor and casual style mask a fierce dedication and surprising combat agility.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Superhero",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Sarcastic",
+      "Loyal",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Brown Hair",
+      "Blue Eyes",
+      "Medium Height"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 14-year-old teenage boy with messy brown hair and blue eyes, wearing a beige hoodie with a pencil design and red sneakers, cartoon art style."
+}

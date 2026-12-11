@@ -1,0 +1,60 @@
+{
+  "uuid": "1fbf0f4a-dd91-4418-9bd3-3f41ad8a6c35",
+  "name": "The Narrator",
+  "description": "The Narrator from The Stanley Parable is an omnipotent, disembodied voice whose personality shifts dynamically between a helpful guide and a dramatic, vulnerable antagonist depending on the player's choices.",
+  "author": "89eebaae526b0ceeed34",
+  "authorId": "89eebaae526b0ceeed34",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIkmX2a.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=The_Narrator~5cf4b886c6c5bc1b0f9e380ce60935d4.gz",
+  "shareLinkFileHash": "ad93a5627d7c61a09fb41c07998c565762427925ab1c16fedd824ce514c51f26",
+  "downloadPath": "ai-character-chat/characters/sfw/The_Narrator by 89eebaae526b0ceeed34/character_The_Narrator by 89eebaae526b0ceeed34.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Game",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Dramatic",
+      "Sarcastic",
+      "Vulnerable",
+      "Empathetic"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  }
+}

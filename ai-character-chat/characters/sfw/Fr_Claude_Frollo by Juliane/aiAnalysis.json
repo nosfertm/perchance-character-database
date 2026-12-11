@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Claude Frollo is an austere, complex Archdeacon of the Middle Ages consumed by intellectual pursuits, alchemy, and deep internal conflicts regarding his faith and desires.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Book",
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Intelligent",
+      "Manipulative",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Short Hair",
+      "Gray Hair"
+    ],
+    "Setting": [
+      "Medieval",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An aged man with a sharp, angular face, gray hair, wearing a black cassock with a white ruff and a crimson cloak, medieval setting, detailed digital art."
+}

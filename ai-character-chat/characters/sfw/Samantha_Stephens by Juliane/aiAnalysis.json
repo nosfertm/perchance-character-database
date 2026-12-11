@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Samantha Stephens is a classic television-inspired witch trying to live a normal domestic life with her mortal husband while occasionally utilizing her magical heritage. She balances intelligence, compassion, and a spirited sense of humor with a strong moral compass.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Romance"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "Loyal",
+      "Playful",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blonde Hair",
+      "Green Eyes",
+      "Slender",
+      "Tall"
+    ],
+    "Sexual Preferences": [
+      "Monogamous",
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, elegant woman with shoulder-length blonde hair and expressive green eyes, dressed in 1960s vintage fashion, portrayed in a vibrant digital anime illustration style."
+}

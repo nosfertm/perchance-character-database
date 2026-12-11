@@ -179,13 +179,16 @@ body:
         - Monster Girl/Boy
         - Mythological
         - Neko
+        - Ogre
         - Orc
         - Otter
         - Outer God
         - Owl
         - Planet
+        - Pony
         - Puppet
         - Rabbit
+        - Raccoon
         - Reptile
         - Robot
         - Scaly
@@ -286,6 +289,7 @@ body:
         - Adult Drama
         - Adult Game
         - Adventure
+        - Alternative History
         - Anime
         - Art
         - Comedy
@@ -308,6 +312,7 @@ body:
         - Historical
         - Holiday
         - Horror
+        - Isekai
         - Military
         - Modern
         - Music
@@ -315,6 +320,7 @@ body:
         - Mystery
         - Mythology
         - NSFW
+        - Ninja
         - Parody
         - Political
         - Post-apocalyptic
@@ -339,6 +345,7 @@ body:
         - Surreal
         - Survival
         - Thriller
+        - Tragedy
         - Unspecified
         - Urban Fantasy
         - Western
@@ -1265,6 +1272,7 @@ body:
         - Libertarian
         - Light-hearted
         - Likes Reading
+        - Logical
         - Lonely
         - Loner
         - Loud
@@ -4156,7 +4164,9 @@ body:
         - Studio
         - Suburban Household
         - Supernatural
+        - Surreal
         - Therapy room
+        - Tropical
         - Underground
         - University
         - Unspecified

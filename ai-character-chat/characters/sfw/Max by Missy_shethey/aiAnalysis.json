@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Max is a 27-year-old personal trainer living in Pennsylvania, originally from a wealthy New York family, participating in a reality show setting on Love Island while dealing with past family tragedies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Flirty",
+      "Confident",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic",
+      "Brown Hair"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Island"
+    ]
+  },
+  "imagePrompt": "A tall 27-year-old handsome man with a fluffy brown mullet, a short beard, blue eyes, athletic build, wearing modern casual summer clothes in an anime art style."
+}

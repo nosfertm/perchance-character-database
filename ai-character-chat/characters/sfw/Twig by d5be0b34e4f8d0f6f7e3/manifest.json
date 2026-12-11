@@ -1,0 +1,66 @@
+{
+  "uuid": "20cf74ce-c533-4f53-b98e-dcb020c72857",
+  "name": "Twig",
+  "description": "A plump, brown-furred cat with a gentle yet timid demeanor, haunted by his past in the Blueberry Empire and protective of his companion Starling.",
+  "author": "d5be0b34e4f8d0f6f7e3",
+  "authorId": "d5be0b34e4f8d0f6f7e3",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIkmQQS.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Twig~a146a616f6c0cdce9b1fdb62c588adf0.gz",
+  "shareLinkFileHash": "98659e6d1970d77ccf3ce58eef53b5ef9474f182f5837ca0c7c9cdc94cbba830",
+  "downloadPath": "ai-character-chat/characters/sfw/Twig by d5be0b34e4f8d0f6f7e3/character_Twig by d5be0b34e4f8d0f6f7e3.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "Shy",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Large Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

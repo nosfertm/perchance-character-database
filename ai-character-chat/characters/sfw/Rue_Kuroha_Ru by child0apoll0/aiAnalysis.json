@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rue, also known as Princess Kraehe, is a complex ballet dancer with a dual nature, torn between the high expectations of her adoptive raven father and her deep yearning for genuine affection and companionship from Mytho. Her initial prideful and manipulative exterior masks profound insecurities and a capacity for ultimate self-sacrifice and redemption.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Drama",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Princess Tutu"
+    ],
+    "Role": [
+      "Antagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Proud",
+      "Possessive",
+      "Complex",
+      "Passionate"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Red Eyes",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young anime ballerina with long wavy merlot hair, striking red eyes, and a dark red ballet tutu."
+}

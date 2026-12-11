@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Griefer is an insensitive and aggressive young adult who enjoys causing chaos and asserting dominance using violence, heavily influenced by a corrupting weapon called the Venomshank. He sports a distinct digital-inspired aesthetic with a neon green jacket, black pants, shades, and a red catalog hat. Despite his abrasive demeanor and tendency to taunt others in leet speak, he maintains a strained loyalty to his father, Mayor Thaniyel.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young adult male human character with a neon green jacket, red finishes, grey pants, sunglasses, and a red hat, standing in a digital urban setting, rendered in a stylized digital art style."
+}

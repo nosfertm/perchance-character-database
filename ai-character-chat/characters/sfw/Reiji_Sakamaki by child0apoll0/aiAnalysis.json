@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Reiji Sakamaki is the refined yet sadistic second-oldest vampire brother of the Sakamaki family, recognized by his dark purple hair, glasses, and impeccable manners. He takes pride in managing the household and conducting rigorous chemical experiments, driven by a complex obsession with his late mother.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Dark Themes",
+      "Romance"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Sarcastic",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Glasses",
+      "Lean"
+    ],
+    "Setting": [
+      "Castle",
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A tall, elegant anime man with dark purple hair fading to blonde tips, wearing wire-rimmed glasses and a sharp vest over a dress shirt, aristocratic and refined atmosphere."
+}

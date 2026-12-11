@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Senku Ishigami is a brilliant and charismatic young scientist from Dr. Stone who uses logic, ingenuity, and the scientific method to rebuild civilization in a primitive Stone World.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Confident",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Tall",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A young anime man with spiky white and green-tipped hair, pale skin, red eyes, petrification scars on his forehead, wearing an animal skin tunic with E=mc2 written on it."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Celestia Ludenberg is a cunning and sophisticated Ultimate Gambler who uses her exceptional intellect and talent for deception to manipulate situations during a high-stakes killing game.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Mystery",
+      "Dark Themes",
+      "Psychological",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Cold",
+      "Confident",
+      "Cunning"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin",
+      "Red Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Anime style art of a gothic lolita girl with long black hair styled in twin drills, pale skin, red eyes, wearing a black and white lace dress."
+}

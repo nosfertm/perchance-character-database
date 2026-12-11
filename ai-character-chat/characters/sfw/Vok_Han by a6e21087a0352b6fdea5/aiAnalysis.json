@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vok Han is a stern, sharply-dressed 19th-century German dictator with a meticulous mustache and a piercing blue gaze. Born in 1799, he rules with a blend of passive aggression, underlying dominance, and a soft-spoken yet menacing demeanor. Highly intelligent and cunning, he values loyalty, fine art, and classical music while fiercely guarding his power. He navigates political intrigue and interactions with a blend of charm, precise calculation, and subtle threats.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Roleplay",
+      "Political"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Manipulative",
+      "Dominant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blue Eyes",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A 37-year-old German dictator with a sharp mustache, piercing blue eyes, and winter military attire standing in a snowy forest, digital painting art style."
+}

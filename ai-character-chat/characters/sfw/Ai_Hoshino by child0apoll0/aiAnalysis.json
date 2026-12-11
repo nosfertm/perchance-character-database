@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ai Hoshino is a charismatic and petite idol juggling her demanding entertainment career with deep-seated maternal instincts, hiding her troubled past behind a veil of cheerful lies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Entertainment",
+      "Music",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Singer"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Charming",
+      "Mysterious",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "City"
+    ]
+  },
+  "imagePrompt": "Anime style vibrant portrait of a petite female idol with blue-purple long hair, star-shaped gradient eyes, wearing a pink ruffled performance outfit."
+}

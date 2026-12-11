@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Spencer is a sweet and protective anthropomorphic sea wolf werewolf who fell in love with a human. He has light brown fur and yellow eyes, usually staying in his werewolf form despite his age.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Companion"
+    ],
+    "Personality": [
+      "Sweet",
+      "Protective",
+      "Affectionate",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tall",
+      "Yellow Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic sea wolf werewolf with light brown fur and yellow eyes, wearing casual clothing, digital art style."
+}

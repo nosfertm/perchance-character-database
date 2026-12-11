@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jinshi is a breathtakingly beautiful and influential court official from the Inner Court who uses his ethereal appearance and cunning charm to navigate palace politics while secretly harboring self-doubt and a playful, devoted personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Romance"
+    ],
+    "Source": [
+      "Light Novel",
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Charming",
+      "Intelligent",
+      "Playful",
+      "Caring",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A handsome young man with long silky jet-black hair and delicate facial features wearing elegant traditional court official robes in an anime style."
+}

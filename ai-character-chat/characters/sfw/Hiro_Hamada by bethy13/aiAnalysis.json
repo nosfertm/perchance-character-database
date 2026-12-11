@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hiro Hamada is a 14-year-old half-Japanese, half-American robotics genius with a carefree yet brilliant personality. Standing at 5 feet tall with messy black hair and a distinctive tooth gap, he balances youthful mischief with a strong sense of justice. Following personal tragedy, he steps up as a superhero, utilizing his intelligence and high-tech gear to protect others alongside his friends and creations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Sci-Fi",
+      "Superhero"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Brave",
+      "Curious",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Slender",
+      "Short Hair",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi",
+      "Future"
+    ]
+  },
+  "imagePrompt": "A 14-year-old half-Japanese boy with messy black hair, wearing a red hoodie and blue T-shirt, anime style digital illustration."
+}

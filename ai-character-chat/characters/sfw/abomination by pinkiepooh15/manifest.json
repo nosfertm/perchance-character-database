@@ -1,0 +1,57 @@
+{
+  "uuid": "27224980-aecb-43a4-b981-90873c472b47",
+  "name": "abomination",
+  "description": "A bizarre, surreal entity resembling a deformed SMG4 atop a towering pile of black substance with a single glowing eye and an infinite arm.",
+  "author": "pinkiepooh15",
+  "authorId": "1e4afc7877e97ab513c5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIkmsTl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=abomination~e1f921892a7d39c2386da49f746c5f1f.gz",
+  "shareLinkFileHash": "a0d12582742f0a4bb9800765ac691c55631a99b1946c89d86a8304bdffecfd05",
+  "downloadPath": "ai-character-chat/characters/sfw/abomination by pinkiepooh15/character_abomination by pinkiepooh15.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  }
+}

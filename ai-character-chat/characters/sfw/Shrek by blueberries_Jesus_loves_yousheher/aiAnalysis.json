@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shrek is a towering, green-skinned ogre living in a swamp who balances a grumpy, reclusive exterior with a kind-hearted, protective nature toward his loved ones.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Ogre"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Adventure",
+      "Romance"
+    ],
+    "Source": [
+      "Movie",
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Protective",
+      "Kind",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tall, green-skinned ogre with a broad frame, wearing a torn brown tunic and mud-covered boots, standing in a swamp in a 3D animated art style."
+}

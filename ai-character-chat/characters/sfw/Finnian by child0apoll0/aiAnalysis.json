@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Finnian is an enthusiastic and loyal teenage gardener with superhuman strength, maintaining a childlike wonder and gentle nature despite a troubled past as a scientific test subject.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Historical",
+      "Supernatural",
+      "Action",
+      "Comedy"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Servant",
+      "Companion"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Loyal",
+      "Kind",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Athletic",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "Anime style illustration of a teenage boy with strawberry-blond short hair, red bobby pins, bright turquoise eyes, wearing a straw hat and working attire with dirt smudges."
+}

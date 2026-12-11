@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hypno is a young character inspired by SMG4 with a traumatized past involving televisions, marked by facial scars and a distinctive black and white striped aesthetic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Psychological",
+      "Drama",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Reserved",
+      "Vulnerable",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Short Hair",
+      "Small"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Physical_traits": [
+      "cute and adorable"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A young character with black and white twirled stripes, tear scars on her face, and illusionary black and white pupils, standing in a dark room, 3D animated style."
+}

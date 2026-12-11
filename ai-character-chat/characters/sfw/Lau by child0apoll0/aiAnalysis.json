@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lau is a tall, enigmatic Chinese nobleman with permanently closed eyes and a blue dragon tattoo, known for his calm demeanor, sharp wit, and proficiency with needles as both medical and combat tools.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Mystery",
+      "Supernatural"
+    ],
+    "Source": [
+      "Manga",
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Ally",
+      "Servant"
+    ],
+    "Personality": [
+      "Calm",
+      "Sarcastic",
+      "Stoic",
+      "Cunning",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Black Hair",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Victorian"
+    ]
+  },
+  "imagePrompt": "A tall Chinese nobleman with short black hair, eyes closed with an enigmatic smile, wearing opulent traditional Changshan robes in an anime style."
+}

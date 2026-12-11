@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An alternate-universe version of SMG4 who is scarred, mute, and lives in a post-apocalyptic or troubled setting with severe asthma and a deep bond with SMG3.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Action"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Resilient",
+      "Quiet"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Short Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A cartoonish male human character with scars on his face, wearing blue overalls and a blue cap with an 'S', anime art style."
+}

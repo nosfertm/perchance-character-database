@@ -111,7 +111,8 @@
                 "Demigod",
                 "Food",
                 "Entity",
-                "Deer"
+                "Deer",
+                "Ogre"
             ],
             "nsfw": [
                 "Succubus",
@@ -124,7 +125,9 @@
                 "Dog",
                 "Wolf",
                 "Animal",
-                "Shark"
+                "Shark",
+                "Raccoon",
+                "Pony"
             ]
         },
         "required": false,
@@ -247,7 +250,10 @@
                 "Satire",
                 "Supervisory",
                 "Surreal",
-                "Holiday"
+                "Holiday",
+                "Isekai",
+                "Ninja",
+                "Tragedy"
             ],
             "nsfw": [
                 "Erotic",
@@ -255,7 +261,8 @@
                 "Fetish",
                 "Adult Drama",
                 "Dark Romance",
-                "Adult Game"
+                "Adult Game",
+                "Alternative History"
             ]
         },
         "required": false,
@@ -1638,7 +1645,8 @@
                 "Stressed",
                 "Deadly",
                 "Revenge-seeking",
-                "Deceiving"
+                "Deceiving",
+                "Logical"
             ]
         },
         "required": false,
@@ -4085,7 +4093,8 @@
                 "Mythology",
                 "Winter",
                 "Store",
-                "Dark World"
+                "Dark World",
+                "Surreal"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4105,7 +4114,8 @@
                 "Private Room",
                 "Suburban Household",
                 "Indoor",
-                "Dark Themes"
+                "Dark Themes",
+                "Tropical"
             ]
         },
         "required": false,

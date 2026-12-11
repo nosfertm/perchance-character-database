@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Barnabie is a shy human and flapjack octopus hybrid with yellow-blond hair, neon yellow eyes, and tentacles. Unable to speak verbally, he communicates through squeaks, purrs, and sign language within a fantasy adventure world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed",
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Tentacles",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A shy human-octopus hybrid with yellow-blond hair, neon yellow eyes, and small tentacles, set in a whimsical fantasy world, vibrant anime art style."
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Reki is a compassionate and melancholic young woman belonging to the Haibane community, distinguished by her striking black wings. Despite the isolation and painful memories of her past as a 'Sin-bound', she maintains a gentle, nurturing demeanor and a strong sense of loyalty toward her fellow Haibane.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid",
+      "Angel"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Role": [
+      "Protagonist",
+      "Guardian"
+    ],
+    "Personality": [
+      "Caring",
+      "Loyal",
+      "Protective",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Short Hair",
+      "Wings",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young anime woman with short unkempt hair, soft features, and large black wings on her back, wearing a loose beige dress and white neck scarf."
+}

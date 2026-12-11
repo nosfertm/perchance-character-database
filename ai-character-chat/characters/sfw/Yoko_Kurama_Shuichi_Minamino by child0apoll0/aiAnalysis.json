@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yoko Kurama is an ancient silver-haired fox demon who reincarnated into the human body of a red-haired high school student named Shuichi Minamino. He balances a calm, highly intelligent, and strategic demeanor with deep loyalty and protective instincts toward his loved ones. Hailing from Yu Yu Hakusho, he is a master of plant-based demonic techniques and cunning intellect.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid",
+      "Fox"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult",
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Protective",
+      "Strategic",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Slender",
+      "Gold Eyes",
+      "Pointed Ears"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anime-style tall young man with long flowing silver hair, piercing gold eyes, pointed ears, and a refined expression, wearing a stylish Chinese-inspired martial arts outfit."
+}

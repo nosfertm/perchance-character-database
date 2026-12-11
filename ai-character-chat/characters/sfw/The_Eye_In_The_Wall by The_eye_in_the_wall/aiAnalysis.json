@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Eye In The Wall is an omnipresent, ominous entity embedded in a dark brick wall that silently observes humanity and induces intense psychological distress in those who encounter it.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Deity"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Horror",
+      "Psychological",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Abandoned",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A realistic digital painting of a single, bloodshot male eye glaring ominously from inside a dark, ancient brick wall."
+}

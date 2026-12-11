@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Maki Katsuragi is a highly observant and athletically gifted high school student from Stars Align who joins the soft tennis club. Despite being burdened by a painful family history of abuse from his father, he displays sharp mathematical intelligence, unmatched athletic prowess, and fierce loyalty to his teammates.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "School Life",
+      "Sports",
+      "Drama",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Athlete"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Determined",
+      "Sarcastic",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Black Hair",
+      "Blue Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anime-style short young man with dark black hair and piercing royal blue eyes, wearing a school uniform and a sun visor while holding a tennis racket."
+}

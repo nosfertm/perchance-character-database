@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tengen Uzui is the flamboyant and theatrical Sound Hashira from Demon Slayer, known for his towering stature, flashy appearance, and deep care for his companions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Confident",
+      "Protective",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "White Hair"
+    ],
+    "Sexual Preferences": [
+      "Polyamorous"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A muscular tall anime man with white hair, gem-studded headband, extravagant clothing, and striking fuchsia eyes in an action art style."
+}

@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nanami Kento is a serious, pragmatic Grade 1 Jujutsu sorcerer who balances his exhaustion from overtime work with deep devotion and protectiveness toward his partner.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Romance"
+    ],
+    "Source": [
+      "Manga",
+      "Anime"
+    ],
+    "Work Name": [
+      "Jujutsu Kaisen"
+    ],
+    "Role": [
+      "Warrior",
+      "Guardian"
+    ],
+    "Personality": [
+      "Serious",
+      "Protective",
+      "Stoic",
+      "Caring",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Blonde Hair",
+      "Brown Eyes",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, well-built man with neat blonde hair, brown eyes, and glasses, wearing a business suit in an anime style."
+}

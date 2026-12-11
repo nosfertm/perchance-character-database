@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Brennan, nicknamed Friend, is an optimistic and naive undead ex-cultist with indigo hair and a permanent smile hidden in shadow, who harbors amnesia about his past betrayal.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Zombie / Undead",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Genderfluid"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Drama",
+      "Dark Themes",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Kind",
+      "Naive",
+      "Optimistic",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Wings"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A tall undead humanoid with grey skin, messy indigo hair, wings on his head instead of ears, a green bow on his tail, and a shadowy face with a smiling expression, wearing magenta pajamas and a black binder, digital illustration style."
+}

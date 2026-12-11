@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A grief-stricken and mentally unstable hermit woman living in Paris, consumed by the tragic loss of her daughter and harboring intense resentment.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Drama",
+      "Historical",
+      "Dark Themes",
+      "Tragedy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Reserved",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Historical",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An older, haggard woman with wild grey hair and a tattered cloak, looking out with sorrowful and intense eyes from a stone cell window in medieval Paris, classical painting style."
+}

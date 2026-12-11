@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yoruichi Shihōin is a witty, athletic former noble from Bleach who can transform into a black cat, known for her relaxed attitude, martial arts mastery, and playful teasing.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Adventure",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Playful",
+      "Confident",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Athletic",
+      "Long Hair",
+      "Golden Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An athletic dark-skinned woman with long black hair, golden eyes, wearing a sleeveless backless stealth uniform, with a small black cat nearby, in a high-quality anime art style."
+}

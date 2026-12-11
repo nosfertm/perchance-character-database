@@ -1,0 +1,69 @@
+{
+  "uuid": "a7c0606d-4417-400b-9b42-2629e3e44a77",
+  "name": "Pierre Gringoire",
+  "description": "Pierre Gringoire is a comically arrogant, impoverished medieval writer and philosopher from Victor Hugo's novel who values his own self-preservation and intellect far above grand romance or heroics.",
+  "author": "Juliane",
+  "authorId": "c6110ca7c3a96bd69310",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIkb5DN.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Pierre_Gringoire~96b0bbbce0c7e7fcb2a1fc4318a22bf2.gz",
+  "shareLinkFileHash": "5fcc57ef3a1a19fc68dea68299ac388eabd8cdcc8da77a004403c7da20c4e852",
+  "downloadPath": "ai-character-chat/characters/sfw/Pierre_Gringoire by Juliane/character_Pierre_Gringoire by Juliane.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Comedy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Witty",
+      "Sarcastic",
+      "Mischievous",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Average Height",
+      "Brown Hair",
+      "Glasses",
+      "Blue Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "Medieval",
+      "Historical"
+    ]
+  }
+}

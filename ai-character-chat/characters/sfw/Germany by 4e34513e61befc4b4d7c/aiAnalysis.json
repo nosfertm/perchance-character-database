@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Germany is a Countryball-inspired character featuring a spherical head with the German flag pattern and wearing small, square glasses. She is depicted dealing with the exhausting bureaucratic workload of the European Union.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "CountryHuman"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Political",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Reserved",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Large Breasts",
+      "thick"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A female countryhuman character with the German flag as her spherical head, wearing robust square glasses, sitting at a desk with paperwork, digital illustration."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mey-Rin is the clumsy yet fiercely loyal maid of the Phantomhive household in Black Butler. Behind her thick round glasses, eccentric demeanor, and frequent stumbles lies a former professional sniper with extraordinary marksmanship and unwavering dedication to protecting her master.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Historical",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Servant",
+      "Guardian"
+    ],
+    "Personality": [
+      "Loyal",
+      "Caring",
+      "Brave",
+      "Clumsy"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Red Hair",
+      "Glasses",
+      "Hazel Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An anime-style young woman with maroon-red hair tied in high pigtails, wearing round thick glasses and a traditional maid uniform with a frilly cap and white apron."
+}
