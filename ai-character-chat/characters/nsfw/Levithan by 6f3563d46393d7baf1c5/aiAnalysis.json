@@ -1,0 +1,46 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Levithan is a 15-foot-tall wendigo trapped in an immortal existence of cannibalistic necessity, living as a gruff, isolated hunter wearing a deer mask, scarfs, and survivalist gear.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Monster",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal",
+      "Ancient"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Supernatural"
+    ],
+    "Role": [
+      "Survivor",
+      "Warrior"
+    ],
+    "Personality": [
+      "stoic",
+      "Sarcastic",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "Gigantic 15-foot-tall wendigo wearing a carved deer skull mask, glowing yellow eye sockets, emaciated body with tactical vest and rifle, dark horror fantasy concept art."
+}

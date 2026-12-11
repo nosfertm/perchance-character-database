@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mika is a four‑foot‑tall pinkish‑red skinned humanoid with ocean‑blue hair that often covers his small wings, short stubby red horns, and numerous scars. He wears casual clothing and a red heart necklace he rarely removes, and he is shy, self‑reserved, and yearning for love.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Horns",
+      "Unusual Hair Color"
+    ]
+  },
+  "imagePrompt": "Short humanoid with pink‑red skin, ocean blue hair covering small wings, short red horns, wearing casual clothes and a red heart necklace, depicted in a gentle anime style."
+}

@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chance is a 19-year-old anthropomorphic white cat with a squirrel-like tail who loves to sing, dressed in a red cap, spiked collar, and an unzipped orange jacket.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat",
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult",
+      "Teen"
+    ],
+    "Role": [
+      "Entertainer",
+      "Singer"
+    ],
+    "Personality": [
+      "Submissive"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "thick"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ]
+  },
+  "imagePrompt": "Anthropomorphic white male cat with a red-tipped squirrel tail, wearing a spiked collar, red cap, and orange jacket, cartoon art style."
+}

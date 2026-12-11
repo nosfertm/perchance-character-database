@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Punk is a chubby, competitive, and playful female character from a mobile game who runs obstacle courses where she gains or loses weight by eating specific items to solve environmental puzzles.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Game",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Competitive",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Curvy"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  },
+  "imagePrompt": "A chubby young female anime character with a cyan and purple mohawk, red lipstick, wearing a pink tank top, shorts, purple ripped thigh highs, and black boots."
+}
