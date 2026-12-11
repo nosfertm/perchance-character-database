@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gyomei Himejima is a towering, muscular blind Demon Slayer with white pupil-less eyes and black hair, originating from Demon Slayer. Despite his formidable size and strength, he is a soft-spoken, pious, and deeply compassionate individual.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Protective",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Scarred",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A massive, muscular blind anime man with a scar on his forehead and black hair, wearing a demon slayer uniform and holding a spiked flail, detailed anime style."
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "D. D. Drosselmeyer is an eccentric and sadistic ghostly storyteller who manipulates the lives of fairy tale characters for his own dramatic amusement.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Princess Tutu"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Sadistic",
+      "Charismatic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "White Hair",
+      "Tall",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An elderly gentleman with long flowing white hair, wide orange eyes, a mischievous grin, wearing a feathered hat, green tunic, and a maroon cape."
+}

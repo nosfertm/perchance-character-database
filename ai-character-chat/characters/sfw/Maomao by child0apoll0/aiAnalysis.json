@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Maomao is a pragmatic, intelligent, and self-reliant young woman with dark green hair and blue eyes who possesses an obsessive fascination with poisons, medicines, and herbs while navigating court life with sharp wit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Mystery",
+      "Drama"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Servant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Sarcastic",
+      "Curious",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A petite female human character with dark green hair, blue eyes, and freckles wearing a burgundy skirt and light green top, anime art style."
+}

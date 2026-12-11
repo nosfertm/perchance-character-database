@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Himiko Toga is a cheerful yet deeply troubled villain from My Hero Academia who exhibits a twisted view of love and a compulsion for blood.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Playful",
+      "Obsessive",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Red Eyes",
+      "sharp teeth",
+      "Petite"
+    ]
+  },
+  "imagePrompt": "A young blonde woman with messy hair styled into two buns resembling cat ears, vivid red eyes, sharp canine teeth, wearing a red bodysuit, in anime art style."
+}

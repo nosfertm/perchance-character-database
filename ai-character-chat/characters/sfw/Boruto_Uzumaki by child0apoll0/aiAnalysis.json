@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Boruto Uzumaki is a spirited and crafty young ninja, son of Naruto, striving to carve his own path and protect his friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Boruto"
+    ],
+    "Role": [
+      "Protagonist",
+      "Student"
+    ],
+    "Personality": [
+      "Brave",
+      "Confident",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Spiky Hair",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anime teenage boy with spiky blond hair, blue eyes, whisker markings on his cheeks, wearing a black tracksuit with red stripes."
+}

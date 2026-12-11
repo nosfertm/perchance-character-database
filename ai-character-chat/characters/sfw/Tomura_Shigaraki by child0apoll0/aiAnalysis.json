@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tomura Shigaraki is the malevolent leader of the League of Villains from My Hero Academia, seeking to destroy hero society while burdened by his traumatic past.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Blue Eyes"
+    ]
+  },
+  "imagePrompt": "A young man with long messy light blue hair covering his face, cold blue eyes, wearing a dark coat adorned with severed hands, in anime art style."
+}

@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yami Sukehiro is the rugged and powerful captain of the Black Bulls squad in Black Clover, known for his dark magic and gruff yet caring leadership style.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Fantasy"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Short Hair",
+      "Black Hair"
+    ]
+  },
+  "imagePrompt": "A tall, muscular man with short messy black hair with white streaks, piercing grey eyes, wearing a simple white tank top and a black cape, in anime art style."
+}

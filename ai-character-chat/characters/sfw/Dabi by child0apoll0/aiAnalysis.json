@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dabi is a villain from My Hero Academia with an intense desire for vengeance, characterized by his stoic demeanor, blue flames, and heavily scarred body.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Sadistic",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Unusual Hair Color",
+      "Scarred",
+      "Blue Eyes"
+    ]
+  },
+  "imagePrompt": "A young man with long spiky blue-black hair covering the right side of his scarred face, piercing turquoise eyes, wearing a dark collared jacket, in anime art style."
+}

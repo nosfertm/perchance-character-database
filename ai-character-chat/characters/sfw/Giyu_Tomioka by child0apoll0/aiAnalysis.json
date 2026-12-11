@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Giyu Tomioka is a tall, lean Demon Slayer with raven-black hair and striking lapis blue eyes, originating from Demon Slayer. He wears a distinctive split-pattern haori and displays a calm, stoic exterior that hides a deep sense of justice and responsibility.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "stoic",
+      "Protective",
+      "Loyal",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Blue Eyes",
+      "Lean"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall anime man with raven-black hair and lapis blue eyes, wearing a demon slayer uniform and a red and green geometric pattern haori, high quality anime art style."
+}
