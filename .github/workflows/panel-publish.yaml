@@ -20,6 +20,11 @@
 # published or failed (the "concluded" entries of panel-results.json); entries whose sync
 # did not finish (pending) or whose row could not be updated stay for the next run.
 #
+# This workflow and the push-triggered sync of main may overlap safely: the sync saves its
+# last_commit optimistically and compares before it writes, so a folder is never synced
+# twice with different content. A rebase conflict or a rejected push makes a run stop; its
+# entries stay in the inbox (parked) until the next trigger processes them again.
+#
 # Pushes made with GITHUB_TOKEN do not start other workflows, so the sync runs here
 # (sync-characters.mjs --since-synced) instead of through its own push trigger.
 #
@@ -52,22 +57,7 @@ jobs:
     timeout-minutes: 30
 
     steps:
-      - name: Checkout main
-        uses: actions/checkout@v7
-        with:
-          ref: main
-          path: db
-          fetch-depth: 2
-          sparse-checkout: |
-            .github
-            ai-character-chat/characters
-
-      - name: Checkout the inbox
-        uses: actions/checkout@v7
-        with:
-          ref: panel-inbox
-          path: inbox
-
+      # The scraper and its npm install come first: no token-bearing checkout exists while its install scripts run.
       # The scraper repo is public: no token needed
       - name: Checkout the scraper
         uses: actions/checkout@v7
@@ -87,6 +77,22 @@ jobs:
         env:
           PUPPETEER_SKIP_DOWNLOAD: 'true'
         run: npm ci --no-audit --no-fund
+
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          path: db
+          fetch-depth: 2
+          sparse-checkout: |
+            .github
+            ai-character-chat/characters
+
+      - name: Checkout the inbox
+        uses: actions/checkout@v7
+        with:
+          ref: panel-inbox
+          path: inbox
 
       - name: Look for entries
         id: inbox
@@ -158,6 +164,16 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
+      # Before the submissions are marked, so the catalog already has the character when the author's page sees it
+      # published. A failed nudge is not an error: the Worker's cron catches up within 5 minutes
+      - name: Refresh the catalog
+        if: always() && steps.publish.outcome == 'success' && steps.build.outputs.built != '0'
+        env:
+          WORKER_REFRESH_SECRET: ${{ secrets.WORKER_REFRESH_SECRET }}
+        run: |
+          curl -fsS -X POST -H "X-Refresh-Secret: $WORKER_REFRESH_SECRET" https://db.characters.quest/catalog/sync \
+            || echo "::warning::The catalog nudge failed; the Worker cron will catch up within 5 minutes."
+
       # Runs even when the sync failed (the folders are already on main). With a failed sync,
       # a row without its characters row stays queued (pending) instead of failing.
       # Rewrites panel-results.json with the status and concluded flag of each entry.
@@ -183,15 +199,6 @@ jobs:
           path: panel-results.json
           if-no-files-found: ignore
           retention-days: 30
-
-      # A failed nudge is not an error: the Worker's cron catches up within 5 minutes
-      - name: Refresh the catalog
-        if: always() && steps.publish.outcome == 'success' && steps.build.outputs.built != '0'
-        env:
-          WORKER_REFRESH_SECRET: ${{ secrets.WORKER_REFRESH_SECRET }}
-        run: |
-          curl -fsS -X POST -H "X-Refresh-Secret: $WORKER_REFRESH_SECRET" https://db.characters.quest/catalog/sync \
-            || echo "::warning::The catalog nudge failed; the Worker cron will catch up within 5 minutes."
 
       # Only the concluded entries (row published or failed): the others are retried next run
       - name: Remove the processed entries from the inbox
