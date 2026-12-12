@@ -102,6 +102,26 @@ test('folderBaseName handles emoji-only and accented names', () => {
     assert.equal(folderBaseName('x'.repeat(200), 'y').length, 100);
 });
 
+test('folderBaseName cuts by code points and never leaves a dangling separator', () => {
+    // 99-char name: the whole "<name> by <author>" fits in 100 code points
+    const long = folderBaseName('n'.repeat(99), 'y');
+    assert.equal(long, `${'n'.repeat(95)} by y`);
+    assert.equal(Array.from(long).length, 100);
+    // Cut right after an underscore: the underscore goes too
+    assert.equal(folderBaseName(`${'a'.repeat(94)}_${'b'.repeat(10)}`, 'y'), `${'a'.repeat(94)} by y`);
+    // Astral letter at the boundary stays whole or goes whole
+    const astral = folderBaseName(`${'a'.repeat(94)}𐐀𐐀b`, 'y');
+    assert.equal(astral, `${'a'.repeat(94)}𐐀 by y`);
+    assert.ok(!/[�-�](?![�-�])|(?<![�-�])[�-�]/.test(astral));
+    assert.ok(Array.from(astral).length <= 100);
+    // An author that alone is too long is cut, and the name keeps room
+    const huge = folderBaseName('Name', 'z'.repeat(300));
+    assert.equal(Array.from(huge).length, 100);
+    assert.ok(huge.startsWith('N by z') || huge.startsWith('Name by z'));
+    // Nothing left of a part -> unnamed
+    assert.equal(folderBaseName('___', 'y'), 'unnamed by y');
+});
+
 test('create writes a PANEL manifest that passes the sync validation', async () => {
     const root = tempDir();
     const result = await buildEntry(inboxEntry(), options(root));
@@ -345,4 +365,55 @@ test('buildEntry never writes to the repo root', async () => {
     await buildEntry(inboxEntry(updateRequest(created, { form: { description: 'x', rating: 'nsfw', tags: {}, aiSuggested: false } }), { share: null, avatar: null }), options(root));
     await buildEntry(inboxEntry({ action: 'delete', characterId: created.characterId }, { share: null, avatar: null }), options(root));
     assert.deepEqual(listFiles(root), snapshot);
+});
+
+test('a metadata-only update cannot smuggle a data:image through the form', async () => {
+    const { root, created } = await existingFolder();
+    const image = `data:image/png;base64,${'A'.repeat(200)}`;
+    const dir = inboxEntry(updateRequest(created, {
+        form: { description: `look ${image}`, rating: 'sfw', tags: {}, aiSuggested: false }
+    }), { share: null, avatar: null });
+    const result = await buildEntry(dir, options(root));
+    assert.equal(result.error, 'data-image-left');
+    assert.equal(result.writes.size, 0);
+    assert.deepEqual(result.removes, []);
+    assert.equal(result.hide, null);
+
+    const viaTag = inboxEntry(updateRequest(created, {
+        form: { description: 'd', rating: 'sfw', tags: { Species: [image] }, aiSuggested: false }
+    }), { share: null, avatar: null });
+    assert.equal((await buildEntry(viaTag, options(root))).error, 'data-image-left');
+});
+
+test('a share file id that is not 32 hex digits is rejected', async () => {
+    for (const bad of ['../../x', 'A'.repeat(32), 'a'.repeat(31)]) {
+        const result = await buildEntry(inboxEntry({ shareFileId: bad }), options(tempDir()));
+        assert.equal(result.error, 'invalid-request');
+        assert.equal(result.writes.size, 0);
+    }
+});
+
+test('a suffixed folder name on a metadata-only move keeps downloadPath valid', async () => {
+    const { root, created } = await existingFolder();
+    // The same name is already taken under the other rating (a folder that was not made by the panel)
+    const taken = path.join(root, 'ai-character-chat/characters/nsfw/Asoda by Zoe_Author');
+    fs.mkdirSync(taken, { recursive: true });
+    fs.writeFileSync(path.join(taken, 'note.txt'), 'taken');
+
+    const dir = inboxEntry(updateRequest(created, {
+        form: { description: 'Moving.', rating: 'nsfw', tags: {}, aiSuggested: false }
+    }), { share: null, avatar: null });
+    const result = await buildEntry(dir, options(root));
+    assert.equal(result.error, null);
+    assert.equal(result.folder, 'ai-character-chat/characters/nsfw/Asoda by Zoe_Author_2');
+    const manifest = json(result, 'manifest.json');
+    assert.equal(manifest.downloadPath, `${result.folder}/character_Asoda by Zoe_Author_2.gz`);
+    assert.ok(result.writes.has(manifest.downloadPath));
+    assert.ok(![...result.writes.keys()].includes(`${result.folder}/character_Asoda by Zoe_Author.gz`));
+
+    apply(root, result);
+    const folders = readFolders(root);
+    const moved = folders.find(f => f.manifest?.uuid === created.characterId);
+    assert.equal(moved.folder, result.folder);
+    assert.deepEqual(moved.errors, []);
 });

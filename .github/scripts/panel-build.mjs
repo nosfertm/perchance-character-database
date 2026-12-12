@@ -50,10 +50,26 @@ function sanitizeString(str) {
         .trim();
 }
 
-/** "<Name> by <Author>" as the collector names its folders: sanitized parts, 'unnamed' when empty, 100 chars at most. */
+const MAX_FOLDER_NAME = 100;
+
+// First `limit` code points (never half a surrogate pair), without trailing separators; 'unnamed' when nothing is left
+function cutPart(text, limit) {
+    return Array.from(text).slice(0, Math.max(limit, 0)).join('').replace(/[-_ ]+$/, '') || 'unnamed';
+}
+
+/**
+ * "<Name> by <Author>" as the collector names its folders: sanitized parts, 'unnamed' when empty,
+ * 100 code points at most. The name is cut first; the author only when it alone leaves no room.
+ */
 export function folderBaseName(name, author) {
     const part = value => sanitizeString(String(value ?? '')) || 'unnamed';
-    return `${part(name)} by ${part(author)}`.slice(0, 100);
+    const separator = ' by ';
+    let authorText = part(author);
+    // Keep at least one code point for the name
+    const authorLimit = MAX_FOLDER_NAME - separator.length - 1;
+    if (Array.from(authorText).length > authorLimit) authorText = cutPart(authorText, authorLimit);
+    const nameLimit = MAX_FOLDER_NAME - separator.length - Array.from(authorText).length;
+    return `${cutPart(part(name), nameLimit)}${separator}${authorText}`;
 }
 
 const json = value => JSON.stringify(value, null, 2);
@@ -185,6 +201,7 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, p
     manifest.source = 'PANEL';
     manifest.authorId = request.userId;
     manifest.author = author;
+    manifest.downloadPath = `${scraper.CHARACTERS_DIR}/${rating}/${folderName}/character_${folderName}.gz`;
     if (previous) {
         for (const key of ['forkedFrom', 'shapeShifter_Pulls', 'galleryChat_Clicks', 'galleryDownload_Clicks', 'groupSettings']) {
             if (previous.manifest[key] !== undefined) manifest[key] = previous.manifest[key];
@@ -222,6 +239,7 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
     const fail = error => ({ ...result, writes: new Map(), removes: [], hide: null, error });
 
     if (!['create', 'update', 'delete'].includes(request.action)) return fail('invalid-request');
+    if (request.shareFileId != null && !/^[0-9a-f]{32}$/.test(request.shareFileId)) return fail('invalid-request');
     try {
         const scraper = await loadScraper();
         const date = new Date(typeof now === 'function' ? now() : now ?? Date.now());
@@ -265,7 +283,7 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
             return folder !== previous?.folder && fs.existsSync(path.join(root, folder));
         });
 
-        let folder, files, folderName;
+        let folder, files, folderName, importRename = null;
         const writes = new Map();
         const uuid = previous ? previous.manifest.uuid : crypto.randomUUID();
 
@@ -285,6 +303,10 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
                 { ...previous.manifest, description, categories: { Rating: rating, ...tags } },
                 previous.folder, folder
             );
+            // The import file keeps its name unless the folder moves; then it is renamed after the folder
+            const oldImport = path.posix.basename(String(previous.manifest.downloadPath ?? '')) || `character_${previous.name}.gz`;
+            importRename = folder === previous.folder ? null : [oldImport, `character_${folderName}.gz`];
+            manifest.downloadPath = `${folder}/${importRename ? importRename[1] : oldImport}`;
             writes.set(`${folder}/manifest.json`, json(manifest));
             writes.set(`${folder}/changelog.json`, json(updatedChangelog(readJson(path.join(previous.dir, 'changelog.json')), date)));
             if (avatarWebp) writes.set(`${folder}/avatar.webp`, avatarWebp);
@@ -298,7 +320,7 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
                 removes.push(previous.folder);
                 if (!shareGz) {
                     for (const [rel, content] of old) {
-                        const target = rel === `character_${previous.name}.gz` ? `character_${folderName}.gz` : rel;
+                        const target = importRename && rel === importRename[0] ? importRename[1] : rel;
                         if (!writes.has(`${folder}/${target}`)) writes.set(`${folder}/${target}`, content);
                     }
                 } else if (!avatarWebp && old.has('avatar.webp')) {
@@ -310,6 +332,18 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
                     if (!writes.has(`${folder}/${rel}`) && !(rel === 'avatar.webp' && !avatarWebp)) removes.push(`${folder}/${rel}`);
                 }
             }
+        }
+
+        // Nothing with an embedded image may reach main (description and tags come from the form)
+        for (const [rel, content] of writes) {
+            if (rel.endsWith('.webp')) continue;
+            let text;
+            try {
+                text = rel.endsWith('.gz') ? zlib.gunzipSync(content).toString('utf8') : String(content);
+            } catch {
+                text = String(content);
+            }
+            if (scraper.hasDataImage(text)) return fail('data-image-left');
         }
 
         return { ...result, characterId: uuid, folder, writes, removes };
