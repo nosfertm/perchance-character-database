@@ -1,0 +1,211 @@
+# Publishes what authors send from the author panel.
+#
+# The Worker commits every upload to the panel-inbox branch (inbox/<submissionId>/:
+# request.json, share.gz, avatar.webp). This workflow builds each entry into a
+# character folder with the scraper's own code (panel-publish.mjs build), commits the
+# folders to main, syncs them to Supabase, marks every submission published or failed
+# (panel-publish.mjs finish), nudges the Worker's catalog and removes the processed
+# entries from the inbox.
+#
+# push (panel-inbox) the inbox changed: process it
+# schedule           weekly: when the inbox is empty, replace panel-inbox with a single
+#                    orphan commit (inbox/.gitkeep) so its history does not grow forever
+# workflow_dispatch  process the inbox by hand
+#
+# Pushes made with GITHUB_TOKEN do not start other workflows, so the sync runs here
+# (sync-characters.mjs --since-synced) instead of through its own push trigger.
+#
+# The panel-inbox branch has to exist (create it with an inbox/.gitkeep once).
+# Repository secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, FREEIMAGE_TOKEN
+# (re-hosts images embedded in share files), WORKER_REFRESH_SECRET (catalog nudge)
+# Scripts: .github/scripts/panel-publish.mjs, panel-build.mjs, sync-characters.mjs
+
+name: Publish author panel submissions
+
+on:
+  push:
+    branches:
+      - panel-inbox
+  schedule:
+    - cron: '0 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One run at a time, in order: every run rebuilds from the folders the last one pushed
+concurrency:
+  group: panel-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          path: db
+          fetch-depth: 2
+          sparse-checkout: |
+            .github
+            ai-character-chat/characters
+
+      - name: Checkout the inbox
+        uses: actions/checkout@v7
+        with:
+          ref: panel-inbox
+          path: inbox
+
+      # The scraper repo is public: no token needed
+      - name: Checkout the scraper
+        uses: actions/checkout@v7
+        with:
+          repository: nosfertm/perchance_content_scraper
+          ref: main
+          path: scraper
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Install the scraper dependencies
+        working-directory: scraper
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
+        run: npm ci --no-audit --no-fund
+
+      - name: Look for entries
+        id: inbox
+        run: |
+          if [ -n "$(find inbox/inbox -mindepth 1 -maxdepth 1 -type d 2>/dev/null)" ]; then
+            echo "has_entries=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_entries=false" >> "$GITHUB_OUTPUT"
+            echo "The inbox is empty." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # Weekly reset. The lease makes the push fail if the Worker committed an entry
+      # since the checkout, so nothing is ever thrown away.
+      - name: Reset the inbox history
+        if: steps.inbox.outputs.has_entries == 'false' && github.event_name == 'schedule'
+        working-directory: inbox
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          OLD="$(git rev-parse HEAD)"
+          git checkout --orphan reset
+          git rm -rf -q .
+          mkdir inbox
+          touch inbox/.gitkeep
+          git add inbox/.gitkeep
+          git commit -q -m "Reset the panel inbox"
+          git push --force-with-lease="refs/heads/panel-inbox:$OLD" origin HEAD:panel-inbox
+
+      - name: Build the entries
+        id: build
+        if: steps.inbox.outputs.has_entries == 'true'
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          FREEIMAGE_TOKEN: ${{ secrets.FREEIMAGE_TOKEN }}
+          SCRAPER_DIR: ${{ github.workspace }}/scraper
+        run: |
+          node db/.github/scripts/panel-publish.mjs build --inbox=inbox/inbox --root=db --results=panel-results.json
+          echo "built=$(jq '[.[] | select(.error == null)] | length' panel-results.json)" >> "$GITHUB_OUTPUT"
+
+      # Nothing built (every entry failed): no commit, the failures are still reported below
+      - name: Commit the folders to main
+        id: publish
+        if: steps.build.outcome == 'success'
+        working-directory: db
+        env:
+          BUILT: ${{ steps.build.outputs.built }}
+        run: |
+          if [ "$BUILT" = "0" ]; then
+            echo "No entry built: nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- ai-character-chat/characters
+          if git diff --cached --quiet; then
+            echo "The built entries changed nothing."
+            exit 0
+          fi
+          git commit -q -m "Publish $BUILT character(s) from the author panel"
+          for attempt in 1 2 3 4; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [ "$attempt" = "4" ]; then
+              echo "::error::Could not push to main"
+              exit 1
+            fi
+            git pull --rebase origin main
+          done
+
+      - name: Sync to Supabase
+        if: steps.publish.outcome == 'success' && steps.build.outputs.built != '0'
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node db/.github/scripts/sync-characters.mjs --root=db --since-synced --report=sync-report.md
+
+      - name: Upload the report
+        if: always() && steps.publish.outcome == 'success' && steps.build.outputs.built != '0'
+        uses: actions/upload-artifact@v7
+        with:
+          name: sync-report
+          path: sync-report.md
+          if-no-files-found: ignore
+          retention-days: 30
+
+      # Runs even when the sync failed: the folders are already on main, so the entries
+      # must not be built a second time. A row without its characters row is marked failed.
+      - name: Mark the submissions
+        id: finish
+        if: always() && steps.publish.outcome == 'success'
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node db/.github/scripts/panel-publish.mjs finish --results=panel-results.json
+
+      # A failed nudge is not an error: the Worker's cron catches up within 5 minutes
+      - name: Refresh the catalog
+        if: always() && steps.finish.outcome == 'success' && steps.build.outputs.built != '0'
+        env:
+          WORKER_REFRESH_SECRET: ${{ secrets.WORKER_REFRESH_SECRET }}
+        run: |
+          curl -fsS -X POST -H "X-Refresh-Secret: $WORKER_REFRESH_SECRET" https://db.characters.quest/catalog/sync \
+            || echo "::warning::The catalog nudge failed; the Worker cron will catch up within 5 minutes."
+
+      - name: Remove the processed entries from the inbox
+        if: always() && steps.finish.outcome == 'success'
+        working-directory: inbox
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          jq -r '.[].entry' ../panel-results.json | while IFS= read -r entry; do
+            git rm -r -q --ignore-unmatch -- "inbox/$entry"
+          done
+          if git diff --cached --quiet; then
+            echo "Nothing to remove."
+            exit 0
+          fi
+          git commit -q -m "Remove the processed panel entries"
+          for attempt in 1 2 3 4; do
+            if git push origin HEAD:panel-inbox; then
+              exit 0
+            fi
+            if [ "$attempt" = "4" ]; then
+              echo "::error::Could not push to panel-inbox"
+              exit 1
+            fi
+            git pull --rebase origin panel-inbox
+          done
