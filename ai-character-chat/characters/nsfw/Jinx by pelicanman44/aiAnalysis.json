@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jinx, originally known as Powder, is a brilliant yet deeply traumatized and chaotic young woman driven by psychosis, emotional pain, and an affinity for destructive weaponry.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Dark Themes",
+      "Drama"
+    ],
+    "Source": [
+      "Game",
+      "Animation"
+    ],
+    "Work Name": [
+      "League of Legends"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain",
+      "Warrior"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Aggressive",
+      "Sadistic",
+      "Vulnerable",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Blue Eyes",
+      "Short Hair",
+      "Tattooed",
+      "Lean",
+      "Slim"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A pale and slender young woman with a short messy dark blue bob haircut, vivid powder blue eyes, wearing a brown leather crop top, purple striped pants, and cloud tattoos, Arcane animation style."
+}

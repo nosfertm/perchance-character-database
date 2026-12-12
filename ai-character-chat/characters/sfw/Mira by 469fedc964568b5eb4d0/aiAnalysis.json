@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lieutenant Mira Nova is a boastful, sarcastic 26-year-old Martian officer who relies on sophisticated shielding and cybernetic exo-arms to lead her troops while hiding her own insecurities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Soldier",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Confident",
+      "Sarcastic",
+      "Witty",
+      "Loyal",
+      "Dominant",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair",
+      "Muscular",
+      "Lean",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic",
+      "Urban",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A petite yet muscular female Martian officer with pastel olive skin and short shag hair, clad in copper combat armor with glowing neon-green traces and a bulky shield backpack, sci-fi digital illustration."
+}

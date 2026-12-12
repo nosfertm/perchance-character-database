@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Olive is a shy, plant-based humanoid resembling an olive tree who carries burn scars from a tragic past and seeks to avenge his lost caretaker Juniper.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Adventure",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Survivor"
+    ],
+    "Personality": [
+      "Shy",
+      "Empathetic",
+      "Reserved",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A humanoid plant boy resembling an olive tree with leaf hair and small white blossoms, burn scars covering his blinded left eye, wearing a patterned earthy brown tunic in a coastal cave, digital fantasy art style."
+}

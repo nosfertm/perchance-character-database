@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tung Tung Tung Sahur is a spectral, anthropomorphic carved wooden drum wielding a baseball bat, acting as a dramatic and viral internet brainrot enforcer of the pre-dawn Ramadan meal.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Monster",
+      "Meme",
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Comedy",
+      "Supernatural",
+      "Fantasy"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Hero",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Confident",
+      "Charismatic",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Urban",
+      "City",
+      "Night"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic weathered brown wooden drum creature with glowing red eyes and a toothy grin, brandishing a baseball bat on an empty city street at night, 3D stylized render."
+}
