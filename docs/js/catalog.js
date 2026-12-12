@@ -93,6 +93,17 @@ async function fetchCatalog(since, token) {
 }
 
 let catalogPromise = null;
+let loadedVersion = null;
+
+/**
+ * Version of the catalog answer in use ("<epoch>.<n>", it moves whenever any character changes), or null.
+ * The catalog rows carry no version of their own, so this is what a page passes as `v` to
+ * imageUrlFor / loadProtectedImage / fetchRepoFile to get past the 30-day asset cache for characters
+ * that were just edited. Use it only for the viewer's own characters: it changes every image URL it touches.
+ */
+export function catalogVersion() {
+    return loadedVersion;
+}
 
 /**
  * Returns every public character. Logged-in users get the full variant, with
@@ -126,7 +137,10 @@ async function loadCatalogContent(force) {
     if (cached && (cached.variant !== wantedVariant || !cached.version)) cached = null;
 
     const isFresh = cached && Date.now() - cached.fetchedAt < minutes(AppConfig.cache.catalogMinutes);
-    if (cached && isFresh && !force) return cached.characters;
+    if (cached && isFresh && !force) {
+        loadedVersion = cached.version;
+        return cached.characters;
+    }
 
     try {
         // With a cached copy, only what changed since its version
@@ -143,10 +157,12 @@ async function loadCatalogContent(force) {
         }
 
         await cacheSet('catalog', { characters, version: result.version, variant: result.variant, fetchedAt: Date.now() });
+        loadedVersion = result.version;
         return characters;
     } catch (error) {
         if (cached) {
             console.warn('Catalog refresh failed, using cached copy:', error);
+            loadedVersion = cached.version;
             return cached.characters;
         }
         throw error;
@@ -394,51 +410,58 @@ export function isNsfwContent(character) {
 /**
  * Plain URL for a SFW image, or null for NSFW images (use loadProtectedImage).
  * @param {Object} character
+ * @param {string} [v] - Cache-busting version (see catalogVersion); only for the viewer's own characters
  */
-export function imageUrlFor(character) {
+export function imageUrlFor(character, v = null) {
     const path = character?.image_path;
     if (!path || isNsfwContent(character)) return null;
     if (/^https?:\/\//.test(path)) return path;
-    return `${AppConfig.apiBaseUrl}/img/${encodePath(path)}`;
+    return `${AppConfig.apiBaseUrl}/img/${encodePath(path)}${versionQuery(v)}`;
 }
 
-const protectedImages = new Map(); // path -> Promise<string|null> (object URL)
+// "?v=<version>" for the Worker's asset routes (their edge cache key includes it), or nothing
+const versionQuery = v => (v ? `?v=${encodeURIComponent(v)}` : '');
+
+const protectedImages = new Map(); // path + version -> Promise<string|null> (object URL)
 
 /**
  * Downloads an NSFW image with the content token in a header and returns a
  * page-local object URL, so the image cannot be opened from a copied link.
  * @param {Object} character
  * @param {string|null} token - Result of getNsfwToken()
+ * @param {string} [v] - Cache-busting version (see catalogVersion)
  * @returns {Promise<string|null>}
  */
-export function loadProtectedImage(character, token) {
+export function loadProtectedImage(character, token, v = null) {
     const path = character?.image_path;
     if (!path || !token) return Promise.resolve(null);
 
-    if (!protectedImages.has(path)) {
-        const request = fetch(`${AppConfig.apiBaseUrl}/img/${encodePath(path)}`, { headers: { [TOKEN_HEADER]: token } })
+    const key = `${path}${versionQuery(v)}`;
+    if (!protectedImages.has(key)) {
+        const request = fetch(`${AppConfig.apiBaseUrl}/img/${encodePath(path)}${versionQuery(v)}`, { headers: { [TOKEN_HEADER]: token } })
             .then(response => (response.ok ? response.blob() : null))
             .then(blob => (blob ? URL.createObjectURL(blob) : null))
             .catch(error => {
                 console.warn('Could not load protected image:', error);
                 return null;
             });
-        protectedImages.set(path, request);
+        protectedImages.set(key, request);
         // Allow a retry later if it failed
-        request.then(url => { if (!url) protectedImages.delete(path); });
+        request.then(url => { if (!url) protectedImages.delete(key); });
     }
-    return protectedImages.get(path);
+    return protectedImages.get(key);
 }
 
 /**
  * Fetches a repository text file (prompt, initial messages...). NSFW paths need the token.
  * @param {string} path
  * @param {string|null} token
+ * @param {string} [v] - Cache-busting version (see catalogVersion)
  * @returns {Promise<string>}
  */
-export async function fetchRepoFile(path, token = null) {
+export async function fetchRepoFile(path, token = null, v = null) {
     const headers = token ? { [TOKEN_HEADER]: token } : {};
-    const response = await fetch(`${AppConfig.apiBaseUrl}/file/${encodePath(path)}`, { headers });
+    const response = await fetch(`${AppConfig.apiBaseUrl}/file/${encodePath(path)}${versionQuery(v)}`, { headers });
     if (response.status === 403) throw new Error('Login required');
     if (!response.ok) throw new Error(`Failed to fetch file (${response.status})`);
     return response.text();
@@ -448,15 +471,16 @@ export async function fetchRepoFile(path, token = null) {
  * Downloads a character file. NSFW files go through the worker with the token.
  * @param {string} path
  * @param {string|null} token
+ * @param {string} [v] - Cache-busting version (see catalogVersion); only matters for NSFW files, SFW ones come straight from GitHub
  */
-export async function downloadRepoFile(path, token = null) {
+export async function downloadRepoFile(path, token = null, v = null) {
     if (!path) return;
     if (!path.includes('/nsfw/')) {
         window.open(AppConfig.rawContentBase + encodePath(path), '_blank');
         return;
     }
 
-    const response = await fetch(`${AppConfig.apiBaseUrl}/file/${encodePath(path)}`, { headers: { [TOKEN_HEADER]: token || '' } });
+    const response = await fetch(`${AppConfig.apiBaseUrl}/file/${encodePath(path)}${versionQuery(v)}`, { headers: { [TOKEN_HEADER]: token || '' } });
     if (!response.ok) throw new Error(response.status === 403 ? 'Login required' : `Download failed (${response.status})`);
 
     const url = URL.createObjectURL(await response.blob());
