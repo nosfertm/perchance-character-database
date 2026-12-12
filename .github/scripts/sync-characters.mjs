@@ -23,12 +23,19 @@
  * they are only listed in the report.
  *
  * Usage:
- *   node .github/scripts/sync-characters.mjs [--full | --base=<sha> --head=<sha>]
+ *   node .github/scripts/sync-characters.mjs
+ *        [--full | --base=<sha> --head=<sha> | --since-synced]
  *        [--dry-run] [--report=<file.md>]
  *
- *   --full        every folder (default when no --base is given)
- *   --base/--head only the folders changed between two commits (git diff)
- *   --dry-run     read-only: build the report, write nothing
+ *   --full          every folder (default when no --base is given)
+ *   --base/--head   only the folders changed between two commits (git diff)
+ *   --since-synced  only the folders changed since the commit stored in
+ *                   sync_state.last_commit (every folder when it is unset or
+ *                   cannot be fetched), up to --head (default HEAD). After a
+ *                   real run the stored commit moves to the head, so a push
+ *                   whose run was cancelled is picked up by the next one.
+ *   --dry-run       read-only: build the report, write nothing (the stored
+ *                   commit does not move)
  *
  * Environment: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY. In GitHub Actions the
  * report is also appended to the job summary.
@@ -330,6 +337,52 @@ export async function loadDatabase(db, ids = null) {
     return { characters, links, categories, tags, complete: ids === null };
 }
 
+/* ---------------------------- Synced commit ---------------------------- */
+
+const gitSucceeds = (root, args) => {
+    try {
+        execFileSync('git', args, { cwd: root, stdio: 'ignore' });
+        return true;
+    } catch {
+        return false;
+    }
+};
+
+// sync_state.last_commit as stored (null when unset)
+export async function readSyncedCommit(db) {
+    const rows = await db.request('GET', 'sync_state?select=last_commit&id=eq.1');
+    return rows?.[0]?.last_commit || null;
+}
+
+/**
+ * The range still to sync: { base, head }. base is sync_state.last_commit when
+ * it is set and the repository has (or can fetch) that commit, else null, which
+ * means every folder.
+ */
+export async function syncedRange(db, root, head) {
+    const last = await readSyncedCommit(db);
+    if (!last) return { base: null, head };
+    if (gitSucceeds(root, ['cat-file', '-e', `${last}^{commit}`])
+        || (gitSucceeds(root, ['fetch', '--no-tags', '--depth=1', 'origin', last])
+            && gitSucceeds(root, ['cat-file', '-e', `${last}^{commit}`]))) {
+        return { base: last, head };
+    }
+    return { base: null, head };
+}
+
+/**
+ * Moves sync_state.last_commit from base to head. The filter on the current
+ * value makes it optimistic: false when another run moved it meanwhile.
+ */
+export async function saveSyncedCommit(db, base, head) {
+    const current = base ? `eq.${base}` : 'is.null';
+    const rows = await db.request('PATCH', `sync_state?id=eq.1&last_commit=${current}`, {
+        body: { last_commit: head, updated_at: new Date().toISOString() },
+        prefer: 'return=representation'
+    });
+    return Array.isArray(rows) && rows.length > 0;
+}
+
 /* -------------------------------- Plan --------------------------------- */
 
 const normalizeCategory = name => String(name).toLowerCase().replace(/[_\s]+/g, ' ').trim();
@@ -337,6 +390,19 @@ const normalizeTag = name => String(name).trim().toLowerCase();
 // null, false, 0 and '' all mean "not set" (features, empty descriptions, is_nsfw null)
 const sameValue = (a, b) => (a === '' || a === false || a === 0 ? null : a ?? null) === (b === '' || b === false || b === 0 ? null : b ?? null);
 const imagePath = url => String(url || '').replace(IMAGE_URL_PREFIX, '');
+
+/**
+ * is_nsfw for an existing row. A row flagged NSFW whose folder is sfw/ keeps the
+ * flag (a person set it), except for folders written by the author panel
+ * (manifest.source = 'PANEL'): the author picks the rating there, so the folder
+ * wins both ways. Returns { is_nsfw, kept }.
+ */
+export function nsfwDecision(row, desired, manifest) {
+    if (row.is_nsfw === true && desired.is_nsfw === false && manifest?.source !== 'PANEL') {
+        return { is_nsfw: true, kept: true };
+    }
+    return { is_nsfw: desired.is_nsfw, kept: false };
+}
 
 /**
  * Compares folders with the database. Returns the full plan; nothing is written.
@@ -444,9 +510,14 @@ export function buildPlan({ folders, database, root, selected = null, deleted = 
             let value = desired[column];
 
             // Never clear an NSFW flag automatically: a person decides that
-            if (column === 'is_nsfw' && row.is_nsfw === true && value === false) {
-                plan.nsfwKept.push(entry.folder);
-                continue;
+            // (panel folders follow their rating, see nsfwDecision)
+            if (column === 'is_nsfw') {
+                const decision = nsfwDecision(row, desired, entry.manifest);
+                if (decision.kept) {
+                    plan.nsfwKept.push(entry.folder);
+                    continue;
+                }
+                value = decision.is_nsfw;
             }
             // Keep any image the row already points to while that file exists
             if (column === 'image_url') {
@@ -631,18 +702,38 @@ async function main() {
     const args = parseArgs(process.argv.slice(2));
     const root = path.resolve(args.root || '.');
     const dryRun = !!args['dry-run'];
-    const full = !!args.full || !args.base;
-    const mode = full ? 'full' : `changed (${String(args.base).slice(0, 7)}..${String(args.head || 'HEAD').slice(0, 7)})`;
+    const sinceSynced = !!args['since-synced'];
 
     const url = process.env.SUPABASE_URL;
     const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
     if (!url || !key) throw new Error('SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are required');
     const db = supabaseClient(url.replace(/\/+$/, ''), key);
 
+    let base = args.base;
+    let head = args.head || 'HEAD';
+    // What a real run stores afterwards: the current value (the optimistic filter) and the new one
+    let synced = null;
+    if (sinceSynced) {
+        head = execFileSync('git', ['rev-parse', head], { cwd: root, encoding: 'utf8' }).trim();
+        // The stored value, even when this checkout cannot use it as a base: it is
+        // what the save below has to match
+        synced = { base: await readSyncedCommit(db), head };
+        if (!args.full) {
+            ({ base } = await syncedRange(db, root, head));
+            console.log(base ? `Syncing since the last synced commit ${base.slice(0, 7)}` : 'No usable synced commit: syncing every folder');
+        }
+        if (base === head) {
+            console.log('Already synced up to this commit.');
+            return;
+        }
+    }
+    const full = !!args.full || !base;
+    const mode = full ? 'full' : `changed (${String(base).slice(0, 7)}..${head.slice(0, 7)})`;
+
     let selected = null;
     let deleted = new Set();
     if (!full) {
-        ({ changed: selected, deleted } = changedFolders(root, args.base, args.head || 'HEAD'));
+        ({ changed: selected, deleted } = changedFolders(root, base, head));
     }
 
     const folders = readFolders(root);
@@ -675,11 +766,16 @@ async function main() {
         console.log('Dry run: nothing written.');
         return;
     }
-    if (!plan.inserts.length && !plan.updates.length) {
+    if (plan.inserts.length || plan.updates.length) {
+        await applyPlan(db, plan);
+    } else {
         console.log('Nothing to write.');
-        return;
     }
-    await applyPlan(db, plan);
+    if (synced) {
+        const saved = await saveSyncedCommit(db, synced.base, synced.head);
+        console.log(saved ? `Synced commit is now ${synced.head.slice(0, 7)}.`
+            : 'Another run moved the synced commit; leaving it as it is.');
+    }
     console.log('Done.');
 }
 

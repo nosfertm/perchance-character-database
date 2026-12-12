@@ -5,7 +5,10 @@
 # when they differ, so counters, favorites, is_approved and the catalog deltas
 # (characters.updated_at) are left alone. Deleted folders never delete rows.
 #
-# push              only the folders changed by the push
+# push              the folders changed since the last commit this workflow synced
+#                   (sync_state.last_commit in Supabase, moved after every real
+#                   run). A pending run that GitHub cancelled in favour of a newer
+#                   push therefore loses nothing: the next run covers its folders.
 # workflow_dispatch every folder (or only the last commit), dry run by default
 #
 # Repository secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY
@@ -57,34 +60,24 @@ jobs:
         with:
           node-version: '24'
 
-      # git diff only needs both trees, not the history between them
-      - name: Pick the folders to sync
-        id: range
-        env:
-          EVENT: ${{ github.event_name }}
-          BEFORE: ${{ github.event.before }}
-          FULL: ${{ inputs.full }}
-        run: |
-          if [ "$EVENT" = "push" ]; then
-            if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] \
-               && git fetch --no-tags --depth=1 origin "$BEFORE"; then
-              echo "args=--base=$BEFORE --head=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
-            else
-              echo "Previous commit not available: syncing every folder"
-              echo "args=--full" >> "$GITHUB_OUTPUT"
-            fi
-          elif [ "$FULL" = "true" ]; then
-            echo "args=--full" >> "$GITHUB_OUTPUT"
-          else
-            echo "args=--base=HEAD~1 --head=HEAD" >> "$GITHUB_OUTPUT"
-          fi
-
+      # push: the script reads the last synced commit from Supabase and fetches it
+      # itself (git diff only needs both trees, not the history between them)
       - name: Sync
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          EVENT: ${{ github.event_name }}
+          FULL: ${{ inputs.full }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
-        run: node .github/scripts/sync-characters.mjs ${{ steps.range.outputs.args }} $DRY_RUN --report=sync-report.md
+        run: |
+          if [ "$EVENT" = "push" ]; then
+            RANGE="--since-synced"
+          elif [ "$FULL" = "true" ]; then
+            RANGE="--full"
+          else
+            RANGE="--base=HEAD~1 --head=HEAD"
+          fi
+          node .github/scripts/sync-characters.mjs $RANGE $DRY_RUN --report=sync-report.md
 
       - name: Upload the report
         if: always()
