@@ -15,6 +15,10 @@ const USER = '8b0e7f0e-1d3c-4a52-9a54-4f3f3d6f2a11';
 const AVATAR = Buffer.from('RIFF....WEBPfake-avatar');
 const IMAGE_TEXT = 'A'.repeat(200);
 
+// What "user.uploads.dev" serves per file id: every inbox entry's share file, so a plain entry matches its link
+const served = new Map();
+const fetchShare = async id => served.get(id) ?? null;
+
 const tempDir = () => fs.mkdtempSync(path.join(os.tmpdir(), 'panel-build-'));
 const dataUrl = n => `data:image/png;base64,${Buffer.from(`image-${n}-${IMAGE_TEXT}`).toString('base64')}`;
 const shareUrl = id => `https://perchance.org/ai-character-chat?data=Asoda~${id}.gz`;
@@ -58,11 +62,12 @@ function inboxEntry(overrides = {}, { share = fixture, avatar = AVATAR } = {}) {
     };
     fs.writeFileSync(path.join(dir, 'request.json'), JSON.stringify(request));
     if (share) fs.writeFileSync(path.join(dir, 'share.gz'), share);
+    if (share && id) served.set(id, share);
     if (avatar) fs.writeFileSync(path.join(dir, 'avatar.webp'), avatar);
     return dir;
 }
 
-const options = (root, extra = {}) => ({ root, now: () => NOW, upload: fakeUpload(), categories, ...extra });
+const options = (root, extra = {}) => ({ root, now: () => NOW, upload: fakeUpload(), categories, fetchShare, ...extra });
 
 /** Applies a result the way the Action will: removes first, then writes. */
 function apply(root, result) {
@@ -446,4 +451,31 @@ test('a suffixed folder name on a metadata-only move keeps downloadPath valid', 
     const moved = folders.find(f => f.manifest?.uuid === created.characterId);
     assert.equal(moved.folder, result.folder);
     assert.deepEqual(moved.errors, []);
+});
+
+test('create requires the uploaded file to be the one behind the share link', async () => {
+    const id = 'c'.repeat(32);
+    const ok = await buildEntry(inboxEntry({ shareFileId: id }), options(tempDir()));
+    assert.equal(ok.error, null);
+
+    const other = shareFile(data => { data.addCharacter.name = 'Someone else'; });
+    const mismatch = await buildEntry(inboxEntry({ shareFileId: id }), options(tempDir(), { fetchShare: async () => other }));
+    assert.equal(mismatch.error, 'share-link-mismatch');
+    assert.equal(mismatch.writes.size, 0);
+
+    const unavailable = await buildEntry(inboxEntry({ shareFileId: id }), options(tempDir(), { fetchShare: async () => null }));
+    assert.equal(unavailable.error, 'share-file-unavailable');
+});
+
+test('update with a new share file is checked against its link; a retried create is not fetched again', async () => {
+    const { root, created } = await existingFolder();
+    const other = shareFile(data => { data.addCharacter.name = 'Another'; });
+    const dir = inboxEntry(updateRequest(created, { shareUrl: shareUrl('d'.repeat(32)), shareFileId: 'd'.repeat(32) }), { avatar: null });
+    const mismatch = await buildEntry(dir, options(root, { fetchShare: async () => other }));
+    assert.equal(mismatch.error, 'share-link-mismatch');
+
+    // The same create again finds its folder first and never reaches the download
+    const again = await buildEntry(inboxEntry(), options(root, { fetchShare: async () => { throw new Error('fetched'); } }));
+    assert.equal(again.error, null);
+    assert.equal(again.characterId, created.characterId);
 });

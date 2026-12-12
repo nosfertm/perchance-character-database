@@ -136,6 +136,8 @@ const SUBMISSION_ERRORS = {
     'not-found': 'The character no longer exists.',
     'build-failed': 'The character could not be built.',
     'inbox-unavailable': 'Publishing was unavailable. Try again.',
+    'share-link-mismatch': 'The share link does not match this file. Paste the link you got when sharing this character.',
+    'share-file-unavailable': 'The share file could not be downloaded from Perchance to check the link. Try again.',
     'sync rejected the folder (see the Action summary)': 'The catalog rejected this character.'
 };
 

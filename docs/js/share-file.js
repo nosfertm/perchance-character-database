@@ -33,15 +33,32 @@ export function shareFileId(input) {
     return match ? match[1].toLowerCase() : null;
 }
 
+const MAX_DECOMPRESSED_BYTES = 50 * 1024 * 1024;
+
 /**
  * Gunzip and parse a share file. Throws Error('invalid-share-file') when it cannot be
- * decompressed or parsed, Error('not-a-character') without a roleInstruction.
+ * decompressed or parsed, or inflates past `maxBytes` (a gzip bomb); Error('not-a-character')
+ * without a roleInstruction.
  */
-export async function readShareFile(bytes) {
+export async function readShareFile(bytes, { maxBytes = MAX_DECOMPRESSED_BYTES } = {}) {
     let data;
     try {
         const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-        data = JSON.parse(await new Response(stream).text());
+        const reader = stream.getReader();
+        const decoder = new TextDecoder();
+        let size = 0;
+        let text = '';
+        for (;;) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            size += value.byteLength;
+            if (size > maxBytes) {
+                await reader.cancel();
+                throw new Error('too-big');
+            }
+            text += decoder.decode(value, { stream: true });
+        }
+        data = JSON.parse(text + decoder.decode());
     } catch {
         throw new Error('invalid-share-file');
     }

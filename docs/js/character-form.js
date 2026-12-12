@@ -19,7 +19,7 @@ export default {
     name: 'CharacterForm',
     props: {
         form: { type: Object, required: true },
-        // Computed by the page: { ratingLock, canPublish, shareUrl, needsShareLink, tagCount, maxTags, maxDescription, canSuggest }
+        // Computed by the page: { ratingLock, linkMismatch, canPublish, shareUrl, needsShareLink, tagCount, maxTags, maxDescription, canSuggest }
         view: { type: Object, required: true },
         categories: { type: Array, default: () => [] }
     },
@@ -173,6 +173,10 @@ export default {
                 </div>
 
                 <p v-if="form.shareError" class="mc-error" role="alert"><i class="fa-solid fa-circle-exclamation"></i>{{ form.shareError }}</p>
+                <p v-if="view.linkMismatch" class="mc-error" role="alert">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    The share link does not match this file. Paste the link you got when sharing this character.
+                </p>
                 <p v-if="view.needsShareLink" class="mc-error" role="alert">
                     <i class="fa-solid fa-circle-exclamation"></i>
                     Also paste the character's share link above: the catalog links to Perchance with it.

@@ -40,7 +40,7 @@ function inboxEntry(inbox, id, overrides = {}) {
     return dir;
 }
 
-const options = (root, extra = {}) => ({ root, now: () => NOW, upload: async () => null, categories, ...extra });
+const options = (root, extra = {}) => ({ root, now: () => NOW, upload: async () => null, categories, fetchShare: async () => fixture, ...extra });
 const charactersOf = (root, rating) => {
     const dir = path.join(root, 'ai-character-chat', 'characters', rating);
     return fs.existsSync(dir) ? fs.readdirSync(dir).sort() : [];

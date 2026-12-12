@@ -77,3 +77,10 @@ test('readShareFile throws invalid-share-file for text, empty and truncated inpu
     const notJson = zlib.gzipSync('not json');
     await assert.rejects(readShareFile(notJson), { message: 'invalid-share-file' });
 });
+
+test('readShareFile rejects a file that inflates past the cap', async () => {
+    const zeros = (await import('node:zlib')).gzipSync(Buffer.alloc(2048));
+    await assert.rejects(readShareFile(zeros, { maxBytes: 1024 }), { message: 'invalid-share-file' });
+    // The fixture is far below the default cap
+    assert.equal((await readShareFile(fs.readFileSync(fixture))).character.name, 'Asoda');
+});

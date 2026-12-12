@@ -186,6 +186,15 @@ document.addEventListener('DOMContentLoaded', async () => {
                 return panelShareUrl(form.linkInput, form.shareName) || panelShareUrl(form.fileName, form.shareName);
             },
 
+            // File mode: the pasted link must be the link of the dropped file (its name carries the file id)
+            linkMismatch() {
+                const form = this.form;
+                if (!form?.shareBytes || form.source !== 'file') return false;
+                const fileId = /[0-9a-f]{32}/i.exec(form.fileName)?.[0].toLowerCase();
+                const linkId = shareFileId(form.linkInput);
+                return !!fileId && !!linkId && fileId !== linkId;
+            },
+
             tagCount() {
                 return Object.values(this.form?.tags || {}).reduce((sum, list) => sum + list.length, 0);
             },
@@ -200,12 +209,13 @@ document.addEventListener('DOMContentLoaded', async () => {
                 return {
                     ratingLock: this.ratingLock,
                     needsShareLink,
+                    linkMismatch: this.linkMismatch,
                     shareUrl: this.shareUrl,
                     tagCount: this.tagCount,
                     maxTags: MAX_TAGS,
                     maxDescription: MAX_DESCRIPTION,
                     canSuggest: !!form.name && !!(form.content?.excerpt || form.description.trim()),
-                    canPublish: hasContent && hasAvatar && !needsShareLink && !form.submitting && !form.loadingShare
+                    canPublish: hasContent && hasAvatar && !needsShareLink && !this.linkMismatch && !form.submitting && !form.loadingShare
                         && form.nsfw.state !== 'checking' && this.tagCount <= MAX_TAGS
                         && form.description.length <= MAX_DESCRIPTION
                 };

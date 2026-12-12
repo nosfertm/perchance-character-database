@@ -151,6 +151,19 @@ async function countEmbeddedImages(data, replaceDataImages) {
 }
 
 /**
+ * The share file Perchance serves for a file id, or null when it cannot be fetched.
+ * The panel only trusts a pasted share link when the uploaded file is byte for byte this one.
+ */
+export async function fetchShareFile(fileId) {
+    try {
+        const response = await fetch(`https://user.uploads.dev/file/${fileId}.gz`, { signal: AbortSignal.timeout(20000) });
+        return response.ok ? Buffer.from(await response.arrayBuffer()) : null;
+    } catch {
+        return null;
+    }
+}
+
+/**
  * Builds the files of a character from its share file (create, or update with a new share.gz).
  * Returns { files: Map<relative path, content>, folderName } or { error }.
  */
@@ -232,16 +245,18 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, p
 
 /**
  * Builds one inbox entry.
- * opts: { root (repo checkout), now (Date, or function returning one), upload(buffer) -> url | null, categories (categories.json) }
+ * opts: { root (repo checkout), now (Date, or function returning one), upload(buffer) -> url | null, categories (categories.json),
+ *   fetchShare(fileId) -> Buffer | null (the file behind the share link; default downloads it from user.uploads.dev) }
  * Returns { action, submissionId, characterId, folder, writes: Map<repo path, Buffer|string>, removes: string[],
  *   hide: string|null, error: string|null }. A removes entry is a file or a whole folder; apply removes before writes.
  * A create whose submission already built a folder (manifest.panelSubmissionId) returns that folder's uuid
  * with nothing to write, and a delete of a folder that is already gone succeeds (with hide), so a retried
  * entry is harmless.
  * Errors are short codes (they reach the author): invalid-request, invalid-share-file, too-many-images,
- * image-upload-failed, data-image-left, missing-avatar, not-found, build-failed.
+ * image-upload-failed, data-image-left, missing-avatar, not-found, build-failed, share-link-mismatch,
+ * share-file-unavailable.
  */
-export async function buildEntry(entryDir, { root, now, upload = async () => null, categories = [] }) {
+export async function buildEntry(entryDir, { root, now, upload = async () => null, categories = [], fetchShare = fetchShareFile }) {
     const request = readJson(path.join(entryDir, 'request.json')) ?? {};
     const result = {
         action: request.action ?? null, submissionId: request.submissionId ?? path.basename(entryDir),
@@ -293,6 +308,13 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
         if (request.action === 'create') {
             if (!shareGz) return fail('invalid-share-file');
             if (!avatarWebp) return fail('missing-avatar');
+        }
+
+        // The uploaded file must be the one behind the share link (the Worker always sets shareFileId with a share.gz)
+        if (shareGz && request.shareFileId) {
+            const remote = await fetchShare(request.shareFileId);
+            if (!remote) return fail('share-file-unavailable');
+            if (!Buffer.from(remote).equals(shareGz)) return fail('share-link-mismatch');
         }
 
         // A folder name is taken by any other folder, under either rating
