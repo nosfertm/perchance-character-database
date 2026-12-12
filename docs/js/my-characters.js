@@ -4,7 +4,7 @@ import { supabase } from './supabase.js';
 import { ToastUtils } from './utils.js';
 import {
     loadCatalog, loadCategories, categoryKey, getNsfwToken, fetchRepoFile, imageUrlFor,
-    isNsfwContent, loadProtectedImage, nsfwMode
+    isNsfwContent, loadProtectedImage, nsfwMode, catalogVersion
 } from './catalog.js';
 import { readShareFile, shareFileId, CONTENT_FIELDS, avatarSource, bytesToBase64, toAvatarWebp } from './share-file.js';
 import { classifyAvatar } from './nsfw-check.js';
@@ -21,6 +21,14 @@ const STUCK_MS = 30 * 60 * 1000;
 const POLL_MS = 15 * 1000;
 const RECENT_PUBLISHED_MS = 60 * 60 * 1000;
 const RECENT_FAILED_MS = 7 * 24 * 60 * 60 * 1000;
+// A published submission keeps the polling going this long while the catalog does not show it yet
+const CATALOG_WAIT_MS = 3 * 60 * 1000;
+
+const sameBytes = (a, b) => {
+    const x = new Uint8Array(a);
+    const y = new Uint8Array(b);
+    return x.length === y.length && x.every((byte, index) => byte === y[index]);
+};
 
 const FIELD_LABELS = {
     name: 'Name',
@@ -105,6 +113,10 @@ document.addEventListener('DOMContentLoaded', async () => {
                 submissions: [],
                 nsfwToken: null,
                 nsfwImages: {},      // image_path -> object URL
+                nsfwImagesVersion: null, // the assetVersion those object URLs were loaded with
+                // Catalog version, appended to the asset URLs of these (the viewer's own) characters so an edit is not
+                // hidden behind the Worker's long asset cache
+                assetVersion: null,
                 loading: true,
                 loadError: '',
                 now: Date.now(),
@@ -125,6 +137,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
                 // Bookkeeping: the poll timer, and the latest image job (older ones are ignored)
                 pollTimer: null,
+                polling: false,
                 avatarJob: 0
             };
         },
@@ -162,8 +175,9 @@ document.addEventListener('DOMContentLoaded', async () => {
                     || this.itemName(a).localeCompare(this.itemName(b)));
             },
 
-            hasQueued() {
-                return this.submissions.some(submission => submission.status === 'queued');
+            // Keep polling while something is queued, or was published a moment ago and the catalog does not show it yet
+            needsPolling() {
+                return this.submissions.some(submission => submission.status === 'queued') || this.waitingForCatalog();
             },
 
             /* --------------------------------- Form -------------------------------- */
@@ -230,11 +244,9 @@ document.addEventListener('DOMContentLoaded', async () => {
                 if (lock && this.form) this.form.rating = 'nsfw';
             },
 
-            hasQueued: {
-                handler(queued) {
-                    this.stopPolling();
-                    if (queued) this.pollTimer = setInterval(() => this.poll(), POLL_MS);
-                }
+            needsPolling(needed) {
+                this.stopPolling();
+                if (needed) this.pollTimer = setInterval(() => this.poll(), POLL_MS);
             }
         },
         methods: {
@@ -308,6 +320,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                         this.refreshSubmissions()
                     ]);
                     this.characters = characters;
+                    this.assetVersion = catalogVersion();
                     this.categories = categories;
                     this.nsfwToken = this.nsfwMode === 'locked' ? null : await getNsfwToken();
                     this.loadNsfwImages();
@@ -333,19 +346,44 @@ document.addEventListener('DOMContentLoaded', async () => {
                 this.now = Date.now();
             },
 
-            // Every 15 s while something is queued; reloads the catalog when a submission finishes
-            async poll() {
-                const queuedBefore = new Set(this.submissions.filter(s => s.status === 'queued').map(s => s.id));
-                await this.refreshSubmissions();
-                const finished = this.submissions.some(s => queuedBefore.has(s.id) && s.status !== 'queued');
-                if (finished) {
-                    try {
-                        this.characters = await loadCatalog({ force: true });
-                        this.loadNsfwImages();
-                    } catch (error) {
-                        console.warn('Catalog refresh failed:', error);
-                    }
+            // A submission published in the last minutes whose effect the catalog does not show yet
+            // (create/update: the character is not among the author's rows; delete: it still is)
+            waitingForCatalog() {
+                const ids = new Set(this.characters.filter(character => character.author_id === this.userId).map(character => character.id));
+                return this.submissions.some(submission => {
+                    if (submission.status !== 'published' || !submission.character_id) return false;
+                    if (this.now - Date.parse(submission.updated_at || submission.created_at) >= CATALOG_WAIT_MS) return false;
+                    return submission.action === 'delete' ? ids.has(submission.character_id) : !ids.has(submission.character_id);
+                });
+            },
+
+            async reloadCatalog() {
+                try {
+                    this.characters = await loadCatalog({ force: true });
+                    this.assetVersion = catalogVersion();
+                    this.loadNsfwImages();
+                } catch (error) {
+                    console.warn('Catalog refresh failed:', error);
                 }
+            },
+
+            // Every 15 s while needed (not in a hidden tab); reloads the catalog when a submission finishes or while the catalog lags
+            async poll() {
+                if (this.polling || document.hidden) return;
+                this.polling = true;
+                try {
+                    const queuedBefore = new Set(this.submissions.filter(s => s.status === 'queued').map(s => s.id));
+                    await this.refreshSubmissions();
+                    const finished = this.submissions.some(s => queuedBefore.has(s.id) && s.status !== 'queued');
+                    if (finished || this.waitingForCatalog()) await this.reloadCatalog();
+                } finally {
+                    this.polling = false;
+                }
+            },
+
+            // Back in the tab: catch up at once instead of waiting for the next tick
+            onVisible() {
+                if (!document.hidden && this.needsPolling) this.poll();
             },
 
             stopPolling() {
@@ -380,7 +418,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             },
 
             imageUrl(character) {
-                return isNsfwContent(character) ? this.nsfwImages[character.image_path] || null : imageUrlFor(character);
+                return isNsfwContent(character) ? this.nsfwImages[character.image_path] || null : imageUrlFor(character, this.assetVersion);
             },
 
             isBlurred(character) {
@@ -390,12 +428,18 @@ document.addEventListener('DOMContentLoaded', async () => {
             // NSFW images are fetched with the token in a header (no shareable URL)
             loadNsfwImages() {
                 if (!this.nsfwToken) return;
+                // A new catalog version: the images may have changed, load them again
+                if (this.nsfwImagesVersion !== this.assetVersion) {
+                    this.nsfwImages = {};
+                    this.nsfwImagesVersion = this.assetVersion;
+                }
+                const version = this.assetVersion;
                 for (const character of this.characters) {
                     const path = character.image_path;
                     if (character.author_id !== this.userId || !path || !isNsfwContent(character) || path in this.nsfwImages) continue;
                     this.nsfwImages = { ...this.nsfwImages, [path]: null };
-                    loadProtectedImage(character, this.nsfwToken).then(url => {
-                        this.nsfwImages = { ...this.nsfwImages, [path]: url };
+                    loadProtectedImage(character, this.nsfwToken, version).then(url => {
+                        if (version === this.nsfwImagesVersion) this.nsfwImages = { ...this.nsfwImages, [path]: url };
                     });
                 }
             },
@@ -422,13 +466,14 @@ document.addEventListener('DOMContentLoaded', async () => {
                 form.description = character.description || '';
                 form.tags = this.tagsFrom(character.categories);
 
-                // The manifest keeps the original spelling of the tags
+                // The catalog row is the fresh source (the manifest sits behind the Worker's long cache and may be
+                // older). The manifest is read only when the row has no tags, to recover their spelling and categories.
                 const path = String(character.download_path || '').split('/').slice(0, -1).join('/');
-                if (path) {
+                if (path && !Object.keys(form.tags).length) {
                     try {
-                        const manifest = JSON.parse(await fetchRepoFile(`${path}/manifest.json`, this.nsfwToken));
+                        const manifest = JSON.parse(await fetchRepoFile(`${path}/manifest.json`, this.nsfwToken, this.assetVersion));
                         if (this.form !== form) return;
-                        form.description = manifest.description ?? form.description;
+                        if (!form.description && manifest.description) form.description = manifest.description;
                         form.tags = this.tagsFrom(manifest.categories);
                     } catch (error) {
                         console.warn('Could not read the manifest, using the catalog data:', error);
@@ -570,7 +615,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 const job = ++this.avatarJob;
                 form.nsfw = { state: 'checking', flagged: false };
                 try {
-                    const url = isNsfwContent(character) ? await loadProtectedImage(character, this.nsfwToken) : imageUrlFor(character);
+                    const url = isNsfwContent(character) ? await loadProtectedImage(character, this.nsfwToken, this.assetVersion) : imageUrlFor(character, this.assetVersion);
                     if (!url) throw new Error('The current image is not available');
                     if (job === this.avatarJob && this.form === form) form.avatar.currentUrl = url;
                     const response = await fetch(url);
@@ -639,6 +684,18 @@ document.addEventListener('DOMContentLoaded', async () => {
                 return tags;
             },
 
+            // Fetches the share file behind the link and compares it with the dropped file, byte for byte
+            async verifyShareLink(form) {
+                let remote;
+                try {
+                    remote = await fetchShareFile(this.shareUrl);
+                } catch (error) {
+                    if (error?.status === 401) throw error;
+                    throw new PanelError('share-file-unavailable');
+                }
+                if (!sameBytes(remote, form.shareBytes)) throw new PanelError('share-link-mismatch');
+            },
+
             async publish() {
                 const form = this.form;
                 if (!this.formView.canPublish) return;
@@ -646,6 +703,8 @@ document.addEventListener('DOMContentLoaded', async () => {
                 form.submitError = '';
 
                 try {
+                    // A dropped file must be the one behind the pasted link, or the build rejects it a minute later
+                    if (form.shareBytes && form.source === 'file') await this.verifyShareLink(form);
                     const editing = form.mode === 'edit';
                     const meta = {
                         action: editing ? 'update' : 'create',
@@ -704,9 +763,11 @@ document.addEventListener('DOMContentLoaded', async () => {
             }
         },
         beforeUnmount() {
+            document.removeEventListener('visibilitychange', this.onVisible);
             this.stopPolling();
         },
         async mounted() {
+            document.addEventListener('visibilitychange', this.onVisible);
             await this.stUser.getUser();
 
             // Deferred: supabase-js must not be called from inside its own auth callback

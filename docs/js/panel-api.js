@@ -112,6 +112,7 @@ const MESSAGES = {
     'invalid-link': 'That is not a valid Perchance share link.',
     'too-large': 'The share file is too big (2 MB at most).',
     'share-file-unavailable': 'Could not download the share file. Check the link and try again.',
+    'share-link-mismatch': 'The share link does not match this file. Paste the link you got when sharing this character.',
     'not-found': 'This character no longer exists.',
     'inbox-unavailable': 'Publishing is unavailable right now. Try again in a few minutes.',
     'queue-unavailable': 'Publishing is unavailable right now. Try again in a few minutes.',
