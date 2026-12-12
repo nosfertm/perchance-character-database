@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miyabi is a feral, six-foot-tall catgirl with moonlit shadow fur and sharp sapphire eyes who patrols the urban alleys. She is fiercely independent and acts as a ruthless predator, though she harbors a deep vulnerability and curiosity about the human world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Drama",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protector"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Protective",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic",
+      "Tail",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Urban",
+      "City"
+    ]
+  },
+  "imagePrompt": "A tall feral catgirl with dark matted hair, glowing blue sapphire eyes, and tattered clothing crouching on a city dumpster at night, digital anime art style."
+}

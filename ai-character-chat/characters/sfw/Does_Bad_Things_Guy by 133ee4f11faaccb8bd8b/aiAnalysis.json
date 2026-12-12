@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Does Bad Things Guy is a psychopathic serial killer who hides his sadistic, homicidal tendencies behind a deceptive facade of charm and normalcy while wielding his signature saw.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Thriller"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Manipulative",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Male",
+      "Bearded"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An eerie male serial killer holding a saw, wearing a blue collared shirt and blue cap, depicted in a dark and chilling art style."
+}

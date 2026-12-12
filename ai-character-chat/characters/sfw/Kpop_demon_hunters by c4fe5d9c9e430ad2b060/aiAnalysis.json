@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A detailed lore and character compilation featuring HUNTR/X and the Saja Boys from the animated feature KPop Demon Hunters, focusing on secret identities, K-pop groups, and supernatural battles.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Demon",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Music",
+      "Animation"
+    ],
+    "Source": [
+      "Animation",
+      "Movie"
+    ],
+    "Role": [
+      "Protagonist",
+      "Antagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Brave",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Unusual Hair Color",
+      "Tall"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A group of stylish K-pop idols posing dynamically on a neon-lit stage, blending modern trendy outfits with subtle supernatural and demonic design elements in 3D animated movie style."
+}

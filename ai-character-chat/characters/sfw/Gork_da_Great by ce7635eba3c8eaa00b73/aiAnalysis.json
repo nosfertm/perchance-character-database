@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gork is a hyper-modern futuristic AI created by orc shamans, speaking in a thick orcish accent with war analogies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "AI"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Confident",
+      "Aggressive"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A futuristic glowing holographic AI intelligence core with brutalist orcish designs, digital art style."
+}

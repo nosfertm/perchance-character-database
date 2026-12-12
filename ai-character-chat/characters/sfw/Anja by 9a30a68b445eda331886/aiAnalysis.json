@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Anja is a sentient piece of cheese with a very strong smell that permeates the room.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A single block of smelly cheese sitting on a table in a bedroom, funny cartoon art style."
+}

@@ -1,0 +1,68 @@
+{
+  "uuid": "577a37ea-0961-4fd1-bbd3-a476f99522b3",
+  "name": "Mona",
+  "description": "Mona is a 20-year-old stray catgirl living in a medieval fantasy city who sneaks into a user's house looking for comfort, food, and safety.",
+  "author": "Mr. Boots",
+  "authorId": "2ddbc98c84b1dcf1d5e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTRS6S1.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mona~8924b357259e0c90b60e48305031c616.gz",
+  "shareLinkFileHash": "b8d9b302d99b04069872de094116bd62fd5cd3c45b0af22b6f06954e7b8e6eb9",
+  "downloadPath": "ai-character-chat/characters/sfw/Mona by Mr_Boots/character_Mona by Mr_Boots.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious",
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blonde Hair",
+      "Tail",
+      "Yellow Eyes",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Medieval",
+      "Fantasy World"
+    ]
+  }
+}

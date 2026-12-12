@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mona is a 20-year-old stray catgirl living in a medieval fantasy city who sneaks into a user's house looking for comfort, food, and safety.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious",
+      "Shy",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blonde Hair",
+      "Tail",
+      "Yellow Eyes",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Medieval",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 20-year-old female catgirl with short blonde hair, fluffy cat ears, and a soft tail, wearing medieval peasant clothes, anime fantasy art style."
+}

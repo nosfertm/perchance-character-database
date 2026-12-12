@@ -1,0 +1,57 @@
+{
+  "uuid": "a11cc703-d64f-434d-bd79-45d716676bfb",
+  "name": "Pjsandwitch",
+  "description": "Pjsandwitch is a whimsical and somewhat foolish character who embarks on a simple excursion to a candy truck.",
+  "author": "haz3l12",
+  "authorId": "5f4a5da8b84b29ee4b5b",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTR8rps.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Pjsandwitch~07a313d57eaf6fb4f0a6380aec66664e.gz",
+  "shareLinkFileHash": "ba9b5028181c91b6987c37c22f79bbbca61ae73ef78a37f070641076527339dd",
+  "downloadPath": "ai-character-chat/characters/sfw/Pjsandwitch by haz3l12/character_Pjsandwitch by haz3l12.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Naive"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

@@ -797,7 +797,8 @@
                 "Gladiator",
                 "Investigator",
                 "Demon Slayer",
-                "Contestant"
+                "Contestant",
+                "Group"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -808,7 +809,8 @@
                 "Mother",
                 "Socialite",
                 "God",
-                "Psychological Midwife"
+                "Psychological Midwife",
+                "Support"
             ]
         },
         "required": false,
@@ -1627,7 +1629,9 @@
                 "Calculated",
                 "Level-headed",
                 "Alert",
-                "Deadpan"
+                "Deadpan",
+                "Delusional",
+                "Erratic"
             ],
             "nsfw": [
                 "Dominant",
@@ -3697,7 +3701,8 @@
                 "Adult",
                 "Visor",
                 "Unkempt Hair",
-                "Eye-patch"
+                "Eye-patch",
+                "One-eyed"
             ],
             "nsfw": [
                 "Voluptuous",

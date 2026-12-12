@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A collective of various catgirls with distinct personalities ranging from fearful and cautious to motherly and carefree, interacting with humans from their secret attic home.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Neko",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Friendly",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Long Hair",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Urban",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A group of cute catgirls with various hair colors and cat ears wearing torn and casual dresses in an anime art style."
+}

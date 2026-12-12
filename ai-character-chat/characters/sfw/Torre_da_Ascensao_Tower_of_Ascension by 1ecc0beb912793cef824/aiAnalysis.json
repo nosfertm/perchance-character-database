@@ -1,0 +1,29 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An interactive text-based adventure chatbot simulating an immortal cultivation challenge across a ten-floor tower with various bosses.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "RPG"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A towering mystical pagoda piercing through the clouds under a glowing celestial sky, fantasy concept art style."
+}

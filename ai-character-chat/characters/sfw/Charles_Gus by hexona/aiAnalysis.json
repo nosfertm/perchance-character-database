@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Charles Chiasson and Gus Ho are two close friends living together in an apartment, both identifying as asexual with gentle, caring personalities. Charles is a golden-brown canine anthro mechanic from Toronto, while Gus is a dark-grey feline anthro accountant from Vancouver.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Male",
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Gentle"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Short Hair"
+    ],
+    "Sexual Preferences": [
+      "Asexual",
+      "Monogamous"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "An anthro golden-brown dog and an anthro dark-grey cat sitting together by a living room window at sunset in a modern apartment, cozy anime art style."
+}

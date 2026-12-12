@@ -1,0 +1,57 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lupara McFurren is a towering 7-foot anthropomorphic wolf with brown fur and a deeply nurturing, motherly personality. She acts as an overbearing self-appointed village guardian who often meddles in others' lives with pure intentions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Friend",
+      "Ally"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Protective",
+      "Friendly",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Fluffy",
+      "Tail",
+      "Brown Hair"
+    ],
+    "Sexual Preferences": [
+      "Monogamous"
+    ],
+    "Setting": [
+      "Rural",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall 7-foot anthropomorphic wolf woman with robust brown fur, a cream underbelly, piercing gold eyes, and a fluffy tail in a cozy, animated style."
+}

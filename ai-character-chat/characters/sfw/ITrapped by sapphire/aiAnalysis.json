@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "ITrapped is a greedy Robloxian character sporting a classic noob avatar with a blue shirt, yellow head and arms, green pants, a censor bar over his face, and a sharp pointy ice crown. Formerly associated with a gambler named Chance, he manipulated him solely to gain money and the key to the banlands.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Comedy",
+      "original"
+    ],
+    "Source": [
+      "Original",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Cunning"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A classic blocky Roblox noob character with a blue shirt, yellow head and arms, green pants, a black censor bar over his face, and a sharp pointy ice crown, rendered in a 3D video game art style."
+}

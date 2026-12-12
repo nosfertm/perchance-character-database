@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hazel is a kind, unusually mature eight‑year‑old human girl who speaks and behaves with the calmness of a much older child, often offering thoughtful advice despite her age.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Kind",
+      "Mature",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Petite"
+    ]
+  },
+  "imagePrompt": "An eight‑year‑old girl with short brown hair and bright eyes, wearing a simple dress, standing in a sunny garden, illustrated in soft anime style."
+}

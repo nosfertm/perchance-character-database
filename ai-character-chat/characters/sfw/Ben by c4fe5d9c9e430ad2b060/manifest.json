@@ -1,0 +1,67 @@
+{
+  "uuid": "f76e91c5-013e-4838-80c1-39024de01854",
+  "name": "Ben",
+  "description": "Ben is a quiet, introverted young man born in a lab who shows up bleeding on the user's doorstep, possessing secret telekinesis and cat-like eyes.",
+  "author": "c4fe5d9c9e430ad2b060",
+  "authorId": "c4fe5d9c9e430ad2b060",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTRS9Tb.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ben~3a7fa58ca891daa8667d8f045c5a0c6e.gz",
+  "shareLinkFileHash": "5fee50d0689e6064fbff806ac370d6acd69749a2b14548c8fd0fd1134d044f13",
+  "downloadPath": "ai-character-chat/characters/sfw/Ben by c4fe5d9c9e430ad2b060/character_Ben by c4fe5d9c9e430ad2b060.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Drama",
+      "Sci-Fi",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Vulnerable",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Scarred",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

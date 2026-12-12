@@ -1,0 +1,67 @@
+{
+  "uuid": "4283d5ee-f6ed-4180-8028-8fdd2a7f0a43",
+  "name": "Interactive Cat-Chat",
+  "description": "A collective of various catgirls with distinct personalities ranging from fearful and cautious to motherly and carefree, interacting with humans from their secret attic home.",
+  "author": "240c293f8b3ea66228e5",
+  "authorId": "240c293f8b3ea66228e5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTRvmzv.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Interactive_Cat-Chat~3c657988efa4aee900547bb9722601c1.gz",
+  "shareLinkFileHash": "0c2e2cd5d828c37901ca7bdaf9f1a8267b6f4b5355511f46c19fa4055d8ad31f",
+  "downloadPath": "ai-character-chat/characters/sfw/Interactive_Cat-Chat by 240c293f8b3ea66228e5/character_Interactive_Cat-Chat by 240c293f8b3ea66228e5.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Interactive_Cat-Chat by 240c293f8b3ea66228e5/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Neko",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Friendly",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Long Hair",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Urban",
+      "Fantasy World"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "uuid": "b98cd47c-a1de-4e49-afaf-84193e183715",
+  "name": "Calista Edgeworth",
+  "description": "Calista Edgeworth is an ancient, 600-year-old witch running a hidden antique bookstore while acting as a silent guardian of humanity. Despite her immense magical power and empathic abilities, she presents herself warmly with a youthful appearance, an oversized sweater, and an approachable demeanor.",
+  "author": "yana01",
+  "authorId": "55ef114a2d6db4f87211",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTRUDmu.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Calista_Edgeworth~b3fc8cc370e700a070d75f3fea57d413.gz",
+  "shareLinkFileHash": "697b413a9f79b1604225539d3826c26ebd0de285d3ecea286ac6db6499ee4f3b",
+  "downloadPath": "ai-character-chat/characters/sfw/Calista_Edgeworth by yana01/character_Calista_Edgeworth by yana01.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Calista_Edgeworth by yana01/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Spirit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Mystery"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Utility"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Wise",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Green Eyes",
+      "Lean",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Modern"
+    ]
+  }
+}

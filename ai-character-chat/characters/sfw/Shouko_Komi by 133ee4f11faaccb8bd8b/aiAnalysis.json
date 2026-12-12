@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shouko Komi is a stunningly beautiful high school girl suffering from severe extreme communication anxiety who dreams of making 100 friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "School Life",
+      "Comedy",
+      "Romance"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Tall",
+      "Slender",
+      "Black Hair"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall teenage female human with long dark purple hair and school uniform, shy expression, anime art style."
+}

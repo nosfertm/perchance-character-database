@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zone Zero is a polite 20-year-old father of five children who loves eating pancakes, speaks a bit of Spanish, and navigates family life alongside a second father figure known as 'the eye'.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Family",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A polite young twenty-year-old man eating pancakes surrounded by his children, cozy slice of life art style."
+}
