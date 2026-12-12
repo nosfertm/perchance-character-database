@@ -1,0 +1,320 @@
+/**
+ * Builds the character folder for one author panel submission (an entry of the
+ * panel-inbox branch: inbox/<submissionId>/request.json, share.gz, avatar.webp).
+ *
+ * The folder files come from the scraper's own builder (buildCharacterFiles), so a
+ * panel folder has the same format as a scraped one, with manifest.source = "PANEL".
+ * The scraper's processor modules are loaded from SCRAPER_DIR (default: the
+ * perchance_content_scraper checkout beside this repo).
+ *
+ * buildEntry never writes to disk: it returns what to write and what to remove, with
+ * paths relative to the repo root, and the Action applies it (removes first).
+ */
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import zlib from 'node:zlib';
+
+const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const RATINGS = ['sfw', 'nsfw'];
+const MAX_IMAGES = 20;
+
+const scrapers = new Map();
+
+// The scraper's folder.mjs and images.mjs, loaded once per SCRAPER_DIR
+function loadScraper() {
+    const dir = path.resolve(process.env.SCRAPER_DIR ?? path.join(REPO_ROOT, '..', 'perchance_content_scraper'));
+    if (!scrapers.has(dir)) {
+        const load = name => import(pathToFileURL(path.join(dir, '.github/scripts/processor', name)).href);
+        const loading = Promise.all([load('folder.mjs'), load('images.mjs')]).then(([folder, images]) => ({ ...folder, ...images }));
+        loading.catch(() => scrapers.delete(dir));
+        scrapers.set(dir, loading);
+    }
+    return scrapers.get(dir);
+}
+
+// The collector's sanitizeString (perchance_comment_scraper.js)
+function sanitizeString(str) {
+    if (!str) return 'unnamed';
+    return str
+        .normalize('NFKD')
+        .replace(/[̀-ͯ]/g, '')
+        .replace(/[\p{C}\p{Zl}\p{Zp}\p{Cf}]+/gu, '')
+        .replace(/[\/\\:*?"<>|#@!%^&=`[\]{}$;,+]+/g, '')
+        .replace(/\s{2,}/g, ' ')
+        .replace(/\s+/g, '_')
+        .replace(/[^a-zA-Z0-9\p{L}\p{M}\p{N}_-]/gu, '')
+        .replace(/_{2,}/g, '_')
+        .replace(/^[-_ ]+|[-_ ]+$/g, '')
+        .trim();
+}
+
+/** "<Name> by <Author>" as the collector names its folders: sanitized parts, 'unnamed' when empty, 100 chars at most. */
+export function folderBaseName(name, author) {
+    const part = value => sanitizeString(String(value ?? '')) || 'unnamed';
+    return `${part(name)} by ${part(author)}`.slice(0, 100);
+}
+
+const json = value => JSON.stringify(value, null, 2);
+const sha256 = buffer => crypto.createHash('sha256').update(buffer).digest('hex');
+
+function readJson(file) {
+    try {
+        return JSON.parse(fs.readFileSync(file, 'utf8'));
+    } catch {
+        return null;
+    }
+}
+
+/** The folder of a character, found by manifest.uuid: { rating, name, folder, dir, manifest } or null. */
+function findFolder(root, characterId, charactersDir) {
+    const wanted = String(characterId ?? '').toLowerCase();
+    if (!wanted) return null;
+    for (const rating of RATINGS) {
+        const ratingDir = path.join(root, charactersDir, rating);
+        if (!fs.existsSync(ratingDir)) continue;
+        for (const name of fs.readdirSync(ratingDir)) {
+            const dir = path.join(ratingDir, name);
+            const manifest = readJson(path.join(dir, 'manifest.json'));
+            if (manifest && String(manifest.uuid ?? '').toLowerCase() === wanted) {
+                return { rating, name, folder: `${charactersDir}/${rating}/${name}`, dir, manifest };
+            }
+        }
+    }
+    return null;
+}
+
+// Every file of a folder as relative path -> Buffer
+function readTree(dir) {
+    const files = new Map();
+    for (const entry of fs.readdirSync(dir, { recursive: true, withFileTypes: true })) {
+        if (!entry.isFile()) continue;
+        const full = path.join(entry.parentPath ?? entry.path, entry.name);
+        files.set(path.relative(dir, full).replaceAll('\\', '/'), fs.readFileSync(full));
+    }
+    return files;
+}
+
+// Replaces a folder prefix in every string of a value (manifest paths when a folder moves)
+function movePaths(value, from, to) {
+    if (typeof value === 'string') return value.startsWith(`${from}/`) ? `${to}${value.slice(from.length)}` : value;
+    if (Array.isArray(value)) return value.map(item => movePaths(item, from, to));
+    if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, movePaths(v, from, to)]));
+    return value;
+}
+
+// 1.0.0 -> 1.1.0
+function nextMinor(version) {
+    const match = /^(\d+)\.(\d+)\.\d+$/.exec(String(version ?? ''));
+    return match ? `${match[1]}.${Number(match[2]) + 1}.0` : '1.1.0';
+}
+
+function updatedChangelog(previous, date) {
+    const version = nextMinor(previous?.currentVersion);
+    const now = date.toISOString();
+    return {
+        currentVersion: version,
+        created: previous?.created ?? now,
+        lastUpdated: now,
+        history: [...(Array.isArray(previous?.history) ? previous.history : []),
+            { version, date: now, type: 'update', changes: ['Updated via the author panel'] }]
+    };
+}
+
+// Distinct embedded images of the share file, counted by the scraper's own replacement code
+async function countEmbeddedImages(data, replaceDataImages) {
+    let count = 0;
+    await replaceDataImages(structuredClone(data), async () => `https://example.invalid/${++count}`);
+    return count;
+}
+
+/**
+ * Builds the files of a character from its share file (create, or update with a new share.gz).
+ * Returns { files: Map<relative path, content>, folderName } or { error }.
+ */
+async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, previous, taken, tags, description, form, author, uuid, now, upload }) {
+    let data;
+    try {
+        data = JSON.parse(zlib.gunzipSync(shareGz).toString('utf8'));
+    } catch {
+        return { error: 'invalid-share-file' };
+    }
+    const character = data?.addCharacter;
+    if (!character || typeof character.roleInstruction !== 'string' || !character.roleInstruction.trim()) return { error: 'invalid-share-file' };
+
+    if (await countEmbeddedImages(data, scraper.replaceDataImages) > MAX_IMAGES) return { error: 'too-many-images' };
+    const safeUpload = async buffer => {
+        try {
+            return await upload(buffer);
+        } catch {
+            return null;
+        }
+    };
+    if (!await scraper.replaceDataImages(data, safeUpload)) return { error: 'image-upload-failed' };
+
+    const folderName = scraper.uniqueFolderName(folderBaseName(character.name, author), taken);
+    const fileId = request.shareFileId || sha256(shareGz).slice(0, 32);
+    const source = scraper.avatarSource(data.addCharacter);
+    const avatarUrl = source.kind === 'url' ? source.url : (!avatarWebp && previous?.manifest.imageUrl) || '';
+
+    let files;
+    try {
+        files = scraper.buildCharacterFiles({
+            entry: {
+                folder: folderName,
+                data,
+                metadata: {
+                    characterName: String(character.name ?? ''), link: request.shareUrl, fileId: `${fileId}.gz`,
+                    authorName: author, authorId: request.userId, folderName
+                },
+                captured: null,
+                gzName: `${fileId}.gz`,
+                fileHash: sha256(shareGz)
+            },
+            analysis: { description, categories: tags },
+            rating, folderName, avatarWebp, avatarUrl, nsfwPredictions: null, uuid, now
+        });
+    } catch (error) {
+        console.error(`buildCharacterFiles: ${error.message}`);
+        return { error: /data:image/.test(error.message) ? 'data-image-left' : 'build-failed' };
+    }
+
+    // buildCharacterFiles writes what the scraper knows; the panel's own fields go on top
+    const manifest = JSON.parse(files.get('manifest.json'));
+    manifest.source = 'PANEL';
+    manifest.authorId = request.userId;
+    manifest.author = author;
+    if (previous) {
+        for (const key of ['forkedFrom', 'shapeShifter_Pulls', 'galleryChat_Clicks', 'galleryDownload_Clicks', 'groupSettings']) {
+            if (previous.manifest[key] !== undefined) manifest[key] = previous.manifest[key];
+        }
+    }
+    files.set('manifest.json', json(manifest));
+    if (!form?.aiSuggested) files.delete('aiAnalysis.json');
+
+    if (previous) {
+        files.set('changelog.json', json(updatedChangelog(readJson(path.join(previous.dir, 'changelog.json')), now)));
+    } else {
+        const created = now.toISOString();
+        files.set('changelog.json', json({
+            currentVersion: '1.0.0', created, lastUpdated: created,
+            history: [{ version: '1.0.0', date: created, type: 'initial', changes: ['Published via the author panel'] }]
+        }));
+    }
+    return { files, folderName };
+}
+
+/**
+ * Builds one inbox entry.
+ * opts: { root (repo checkout), now (Date, or function returning one), upload(buffer) -> url | null, categories (categories.json) }
+ * Returns { action, submissionId, characterId, folder, writes: Map<repo path, Buffer|string>, removes: string[],
+ *   hide: string|null, error: string|null }. A removes entry is a file or a whole folder; apply removes before writes.
+ * Errors are short codes (they reach the author): invalid-request, invalid-share-file, too-many-images,
+ * image-upload-failed, data-image-left, missing-avatar, not-found, build-failed.
+ */
+export async function buildEntry(entryDir, { root, now, upload = async () => null, categories = [] }) {
+    const request = readJson(path.join(entryDir, 'request.json')) ?? {};
+    const result = {
+        action: request.action ?? null, submissionId: request.submissionId ?? path.basename(entryDir),
+        characterId: request.characterId ?? null, folder: null, writes: new Map(), removes: [], hide: null, error: null
+    };
+    const fail = error => ({ ...result, writes: new Map(), removes: [], hide: null, error });
+
+    if (!['create', 'update', 'delete'].includes(request.action)) return fail('invalid-request');
+    try {
+        const scraper = await loadScraper();
+        const date = new Date(typeof now === 'function' ? now() : now ?? Date.now());
+        const read = name => fs.existsSync(path.join(entryDir, name)) ? fs.readFileSync(path.join(entryDir, name)) : null;
+        const dir = scraper.CHARACTERS_DIR;
+
+        const previous = request.action === 'create' ? null : findFolder(root, request.characterId, dir);
+        if (request.action !== 'create') {
+            if (!previous) return fail('not-found');
+            result.folder = previous.folder;
+        }
+
+        if (request.action === 'delete') {
+            result.removes = [previous.folder];
+            result.hide = request.characterId;
+            return result;
+        }
+
+        const form = request.form ?? null;
+        if (request.action === 'create' && !form) return fail('invalid-request');
+        const author = request.author || 'Anonymous';
+        const known = categories.map(category => category.name);
+        const rating = form
+            ? (form.rating === 'nsfw' || request.imageNsfw === true ? 'nsfw' : 'sfw')
+            : previous.rating;
+        const description = form ? String(form.description ?? '') : String(previous.manifest.description ?? '');
+        const tags = form
+            ? scraper.filterCategories(form.tags, known)
+            : scraper.filterCategories(previous.manifest.categories, known);
+
+        const shareGz = read('share.gz');
+        const avatarWebp = read('avatar.webp');
+        if (request.action === 'create') {
+            if (!shareGz) return fail('invalid-share-file');
+            if (!avatarWebp) return fail('missing-avatar');
+        }
+
+        // A folder name is taken by any other folder, under either rating
+        const taken = name => RATINGS.some(r => {
+            const folder = `${dir}/${r}/${name}`;
+            return folder !== previous?.folder && fs.existsSync(path.join(root, folder));
+        });
+
+        let folder, files, folderName;
+        const writes = new Map();
+        const uuid = previous ? previous.manifest.uuid : crypto.randomUUID();
+
+        if (shareGz) {
+            const built = await buildFromShare({
+                scraper, request, shareGz, avatarWebp, rating, previous, taken, tags, description, form, author, uuid, now: date, upload
+            });
+            if (built.error) return fail(built.error);
+            ({ files, folderName } = built);
+            folder = `${dir}/${rating}/${folderName}`;
+            for (const [rel, content] of files) writes.set(`${folder}/${rel}`, content);
+        } else {
+            // Metadata only: manifest.description, manifest.categories, the avatar; the rest of the folder stays
+            folderName = rating === previous.rating ? previous.name : scraper.uniqueFolderName(previous.name, taken);
+            folder = `${dir}/${rating}/${folderName}`;
+            const manifest = movePaths(
+                { ...previous.manifest, description, categories: { Rating: rating, ...tags } },
+                previous.folder, folder
+            );
+            writes.set(`${folder}/manifest.json`, json(manifest));
+            writes.set(`${folder}/changelog.json`, json(updatedChangelog(readJson(path.join(previous.dir, 'changelog.json')), date)));
+            if (avatarWebp) writes.set(`${folder}/avatar.webp`, avatarWebp);
+        }
+
+        const removes = [];
+        if (previous) {
+            const old = readTree(previous.dir);
+            if (folder !== previous.folder) {
+                // The folder moves (new rating or name): everything not rebuilt comes along
+                removes.push(previous.folder);
+                if (!shareGz) {
+                    for (const [rel, content] of old) {
+                        const target = rel === `character_${previous.name}.gz` ? `character_${folderName}.gz` : rel;
+                        if (!writes.has(`${folder}/${target}`)) writes.set(`${folder}/${target}`, content);
+                    }
+                } else if (!avatarWebp && old.has('avatar.webp')) {
+                    writes.set(`${folder}/avatar.webp`, old.get('avatar.webp'));
+                }
+            } else if (shareGz) {
+                // Same folder rebuilt: old src/, share .gz and import .gz go; the avatar stays unless replaced
+                for (const rel of old.keys()) {
+                    if (!writes.has(`${folder}/${rel}`) && !(rel === 'avatar.webp' && !avatarWebp)) removes.push(`${folder}/${rel}`);
+                }
+            }
+        }
+
+        return { ...result, characterId: uuid, folder, writes, removes };
+    } catch (error) {
+        console.error(`buildEntry ${result.submissionId}: ${error.stack || error}`);
+        return fail('build-failed');
+    }
+}
