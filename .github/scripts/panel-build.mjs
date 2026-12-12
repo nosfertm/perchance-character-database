@@ -143,6 +143,26 @@ function updatedChangelog(previous, date) {
     };
 }
 
+/**
+ * Keeps only the tags categories.json lists (spelled as listed): the general ones, plus the nsfw ones for an nsfw
+ * character. A category marked nsfw_only is dropped for an sfw character. The sync inserts tags it does not know
+ * into the global tags table, so this is what keeps a crafted request from adding arbitrary ones.
+ */
+export function restrictTags(tags, categories, rating) {
+    const result = {};
+    for (const [name, values] of Object.entries(tags)) {
+        const category = categories.find(c => c.name === name);
+        if (!category || (category.nsfw_only && rating !== 'nsfw')) continue;
+        const allowed = new Map();
+        for (const tag of [...(category.tags?.general ?? []), ...(rating === 'nsfw' ? category.tags?.nsfw ?? [] : [])]) {
+            allowed.set(tag.toLowerCase(), tag);
+        }
+        const kept = [...new Set([].concat(values).map(tag => allowed.get(String(tag).trim().toLowerCase())).filter(Boolean))];
+        if (kept.length) result[name] = kept;
+    }
+    return result;
+}
+
 // Distinct embedded images of the share file, counted by the scraper's own replacement code
 async function countEmbeddedImages(data, replaceDataImages) {
     let count = 0;
@@ -217,8 +237,9 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, p
     // buildCharacterFiles writes what the scraper knows; the panel's own fields go on top
     const manifest = JSON.parse(files.get('manifest.json'));
     manifest.source = 'PANEL';
-    manifest.authorId = request.userId;
-    manifest.author = author;
+    // An update keeps the creator, so an admin's edit does not re-attribute the character
+    manifest.authorId = previous ? previous.manifest.authorId ?? request.userId : request.userId;
+    manifest.author = previous ? previous.manifest.author ?? author : author;
     // The create's submission id marks the folder, so a retried create finds it instead of building a twin
     const createdBy = previous ? previous.manifest.panelSubmissionId : request.submissionId;
     if (createdBy) manifest.panelSubmissionId = createdBy;
@@ -254,7 +275,7 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, p
  * entry is harmless.
  * Errors are short codes (they reach the author): invalid-request, invalid-share-file, too-many-images,
  * image-upload-failed, data-image-left, missing-avatar, not-found, build-failed, share-link-mismatch,
- * share-file-unavailable.
+ * share-file-unavailable, not-panel-character.
  */
 export async function buildEntry(entryDir, { root, now, upload = async () => null, categories = [], fetchShare = fetchShareFile }) {
     const request = readJson(path.join(entryDir, 'request.json')) ?? {};
@@ -282,6 +303,8 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
             // A delete whose folder is already gone (a retried entry) still hides the character
             if (!previous && request.action === 'delete' && request.characterId) return { ...result, hide: request.characterId };
             if (!previous) return fail('not-found');
+            // The panel only edits what it published (an admin's edit of a scraped folder is refused too)
+            if (request.action === 'update' && previous.manifest.source !== 'PANEL') return fail('not-panel-character');
             result.folder = previous.folder;
         }
 
@@ -293,15 +316,15 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
 
         const form = request.form ?? null;
         if (request.action === 'create' && !form) return fail('invalid-request');
-        const author = request.author || 'Anonymous';
+        const author = previous ? (previous.manifest.author || request.author || 'Anonymous') : (request.author || 'Anonymous');
         const known = categories.map(category => category.name);
         const rating = form
             ? (form.rating === 'nsfw' || request.imageNsfw === true ? 'nsfw' : 'sfw')
             : previous.rating;
         const description = form ? String(form.description ?? '') : String(previous.manifest.description ?? '');
-        const tags = form
-            ? scraper.filterCategories(form.tags, known)
-            : scraper.filterCategories(previous.manifest.categories, known);
+        const tags = restrictTags(
+            scraper.filterCategories(form ? form.tags : previous.manifest.categories, known), categories, rating
+        );
 
         const shareGz = read('share.gz');
         const avatarWebp = read('avatar.webp');

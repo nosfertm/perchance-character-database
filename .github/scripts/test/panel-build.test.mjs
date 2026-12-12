@@ -244,7 +244,7 @@ test('an unreadable share file fails the entry', async () => {
 test('metadata-only update keeps src/ and the uuid, bumps changelog', async () => {
     const { root, created } = await existingFolder();
     const dir = inboxEntry(updateRequest(created, {
-        form: { description: 'New description.', rating: 'sfw', tags: { Species: ['Dog'] }, aiSuggested: false }
+        form: { description: 'New description.', rating: 'sfw', tags: { Species: ['Fox'] }, aiSuggested: false }
     }), { share: null, avatar: null });
     const result = await buildEntry(dir, options(root, { now: () => new Date('2026-12-12T08:00:00.000Z') }));
 
@@ -258,7 +258,7 @@ test('metadata-only update keeps src/ and the uuid, bumps changelog', async () =
     const manifest = json(result, 'manifest.json');
     assert.equal(manifest.uuid, created.characterId);
     assert.equal(manifest.description, 'New description.');
-    assert.deepEqual(manifest.categories, { Rating: 'sfw', Species: ['Dog'] });
+    assert.deepEqual(manifest.categories, { Rating: 'sfw', Species: ['Fox'] });
     assert.equal(manifest.source, 'PANEL');
     assert.equal(manifest.downloadPath, json(created, 'manifest.json').downloadPath);
 
@@ -417,7 +417,10 @@ test('a metadata-only update cannot smuggle a data:image through the form', asyn
     const viaTag = inboxEntry(updateRequest(created, {
         form: { description: 'd', rating: 'sfw', tags: { Species: [image] }, aiSuggested: false }
     }), { share: null, avatar: null });
-    assert.equal((await buildEntry(viaTag, options(root))).error, 'data-image-left');
+    // A tag that is not in the catalog never gets that far: it is dropped
+    const dropped = await buildEntry(viaTag, options(root));
+    assert.equal(dropped.error, null);
+    assert.ok(![...dropped.writes.values()].some(content => /data:image/.test(String(content))));
 });
 
 test('a share file id that is not 32 hex digits is rejected', async () => {
@@ -478,4 +481,56 @@ test('update with a new share file is checked against its link; a retried create
     const again = await buildEntry(inboxEntry(), options(root, { fetchShare: async () => { throw new Error('fetched'); } }));
     assert.equal(again.error, null);
     assert.equal(again.characterId, created.characterId);
+});
+
+test('tags the catalog does not list are dropped and the canonical spelling is applied', async () => {
+    const form = { description: 'd', rating: 'sfw', tags: { Species: ['cat', 'Totally Invented'], Personality: [' KIND '], Bogus: ['x'] }, aiSuggested: false };
+    const result = await buildEntry(inboxEntry({ form }), options(tempDir()));
+    assert.equal(result.error, null);
+    assert.deepEqual(json(result, 'manifest.json').categories, { Rating: 'sfw', Species: ['Cat'], Personality: ['Kind'] });
+});
+
+test('an nsfw tag is dropped on an sfw character and kept on an nsfw one', async () => {
+    const nsfwTag = categories.find(c => c.name === 'Species').tags.nsfw[0];
+    const tags = { Species: ['Cat', nsfwTag] };
+    const sfw = await buildEntry(inboxEntry({ form: { description: 'd', rating: 'sfw', tags, aiSuggested: false } }), options(tempDir()));
+    assert.deepEqual(json(sfw, 'manifest.json').categories.Species, ['Cat']);
+    const nsfw = await buildEntry(inboxEntry({ form: { description: 'd', rating: 'nsfw', tags, aiSuggested: false } }), options(tempDir()));
+    assert.deepEqual(json(nsfw, 'manifest.json').categories.Species, ['Cat', nsfwTag]);
+});
+
+test('an nsfw_only category is dropped on an sfw character', async () => {
+    const only = categories.find(c => c.nsfw_only);
+    const tag = only.tags.general[0];
+    const tags = { Species: ['Cat'], [only.name]: [tag] };
+    const sfw = await buildEntry(inboxEntry({ form: { description: 'd', rating: 'sfw', tags, aiSuggested: false } }), options(tempDir()));
+    assert.ok(!(only.name in json(sfw, 'manifest.json').categories));
+    const nsfw = await buildEntry(inboxEntry({ form: { description: 'd', rating: 'nsfw', tags, aiSuggested: false } }), options(tempDir()));
+    assert.deepEqual(json(nsfw, 'manifest.json').categories[only.name], [tag]);
+});
+
+test('an update keeps the creator, even when another author id sends it', async () => {
+    const { root, created } = await existingFolder();
+    const before = json(created, 'manifest.json');
+    const other = '99999999-9999-4999-8999-999999999999';
+    const meta = await buildEntry(inboxEntry(updateRequest(created, { userId: other, author: 'An Admin', form: { description: 'x', rating: 'sfw', tags: {}, aiSuggested: false } }), { share: null, avatar: null }), options(root));
+    assert.equal(json(meta, 'manifest.json').authorId, before.authorId);
+    assert.equal(json(meta, 'manifest.json').author, before.author);
+    const id = 'd'.repeat(32);
+    const rebuilt = await buildEntry(inboxEntry(updateRequest(created, { userId: other, author: 'An Admin', shareUrl: shareUrl(id), shareFileId: id, form: { description: 'x', rating: 'sfw', tags: {}, aiSuggested: false } }), { avatar: null }), options(root));
+    assert.equal(rebuilt.error, null);
+    assert.equal(rebuilt.folder, created.folder);
+    assert.equal(json(rebuilt, 'manifest.json').authorId, before.authorId);
+    assert.equal(json(rebuilt, 'manifest.json').author, before.author);
+});
+
+test('an update of a folder the panel did not publish is refused', async () => {
+    const { root, created } = await existingFolder();
+    const file = path.join(root, created.folder, 'manifest.json');
+    const manifest = JSON.parse(fs.readFileSync(file, 'utf8'));
+    manifest.source = 'SCRAPER';
+    fs.writeFileSync(file, JSON.stringify(manifest));
+    const result = await buildEntry(inboxEntry(updateRequest(created, { form: { description: 'x', rating: 'sfw', tags: {}, aiSuggested: false } }), { share: null, avatar: null }), options(root));
+    assert.equal(result.error, 'not-panel-character');
+    assert.equal(result.writes.size, 0);
 });
