@@ -33,11 +33,18 @@ export function shareFileId(input) {
     return match ? match[1].toLowerCase() : null;
 }
 
-/** Gunzip and parse a share file; throws Error('not-a-character') without a roleInstruction. */
+/**
+ * Gunzip and parse a share file. Throws Error('invalid-share-file') when it cannot be
+ * decompressed or parsed, Error('not-a-character') without a roleInstruction.
+ */
 export async function readShareFile(bytes) {
-    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-    const text = await new Response(stream).text();
-    const data = JSON.parse(text);
+    let data;
+    try {
+        const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+        data = JSON.parse(await new Response(stream).text());
+    } catch {
+        throw new Error('invalid-share-file');
+    }
     const character = data?.addCharacter;
     if (!character?.roleInstruction) throw new Error('not-a-character');
     return { data, character };
@@ -71,23 +78,33 @@ export function bytesToBase64(bytes) {
  */
 export async function toAvatarWebp(blobOrUrl) {
     const SIZE = 256;
-    const blob = typeof blobOrUrl === 'string' ? await (await fetch(blobOrUrl)).blob() : blobOrUrl;
+    let blob = blobOrUrl;
+    if (typeof blobOrUrl === 'string') {
+        const response = await fetch(blobOrUrl);
+        if (!response.ok) throw new Error('avatar-fetch-failed');
+        blob = await response.blob();
+    }
     const bitmap = await createImageBitmap(blob);
     try {
         const scale = Math.min(1, SIZE / bitmap.width, SIZE / bitmap.height);
         const width = Math.max(1, Math.round(bitmap.width * scale));
         const height = Math.max(1, Math.round(bitmap.height * scale));
+        let canvas;
         if (typeof OffscreenCanvas !== 'undefined') {
-            const canvas = new OffscreenCanvas(width, height);
-            canvas.getContext('2d').drawImage(bitmap, 0, 0, width, height);
-            return await canvas.convertToBlob({ type: 'image/webp', quality: 0.8 });
+            canvas = new OffscreenCanvas(width, height);
+        } else {
+            canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
         }
-        const canvas = document.createElement('canvas');
-        canvas.width = width;
-        canvas.height = height;
-        canvas.getContext('2d').drawImage(bitmap, 0, 0, width, height);
-        const out = await new Promise(resolve => canvas.toBlob(resolve, 'image/webp', 0.8));
-        if (!out) throw new Error('webp-unsupported');
+        const context = canvas.getContext('2d');
+        context.imageSmoothingQuality = 'high';
+        context.drawImage(bitmap, 0, 0, width, height);
+        const out = canvas.convertToBlob
+            ? await canvas.convertToBlob({ type: 'image/webp', quality: 0.8 })
+            : await new Promise(resolve => canvas.toBlob(resolve, 'image/webp', 0.8));
+        // Safari silently returns a PNG when it cannot encode webp
+        if (!out || out.type !== 'image/webp') throw new Error('webp-unsupported');
         return out;
     } finally {
         bitmap.close?.();

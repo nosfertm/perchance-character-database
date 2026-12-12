@@ -68,3 +68,12 @@ test('bytesToBase64 handles multi-MB input', () => {
     assert.equal(bytesToBase64(bytes), Buffer.from(bytes).toString('base64'));
     assert.equal(bytesToBase64(new Uint8Array([104, 105])), 'aGk=');
 });
+
+test('readShareFile throws invalid-share-file for text, empty and truncated input', async () => {
+    const gz = zlib.gzipSync(JSON.stringify({ addCharacter: { name: 'x', roleInstruction: 'y'.repeat(2000) } }));
+    for (const bytes of [new TextEncoder().encode('hello, not gzip'), new Uint8Array(0), gz.subarray(0, 20)]) {
+        await assert.rejects(readShareFile(bytes), { message: 'invalid-share-file' });
+    }
+    const notJson = zlib.gzipSync('not json');
+    await assert.rejects(readShareFile(notJson), { message: 'invalid-share-file' });
+});
