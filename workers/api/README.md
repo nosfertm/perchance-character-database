@@ -13,6 +13,10 @@ The catalog lives in the `CatalogStore` Durable Object, one row per character.
 | `GET /img/<repo path>` | Images from GitHub, cached 30 days at the edge; `/nsfw/` requires `X-Content-Token` |
 | `GET /file/<repo path>` | Character files (.txt, .json, .gz); `/nsfw/` requires `X-Content-Token` |
 | `GET /nsfw-token` | Supabase access token -> 12h content token |
+| `POST /catalog/sync` | Delta read from Supabase now (header `X-Refresh-Secret`); the panel-publish Action calls it after publishing |
+| `GET /panel/share-file?url=` | Author panel: streams the share `.gz` behind a share link (login required, max 2 MB) |
+| `POST /panel/submit` | Author panel: queues a create/update/delete on the `panel-inbox` branch (login required) |
+| `POST /panel/suggest-tags` | Author panel: description and tags suggested by Workers AI (login required) |
 | `POST /click` | Chat/download click `{ id, kind }`; per visitor (IP or IPv6 /64) and day: 3 chats and 1 download per character, 100 clicks in total; sent to Supabase every 3 min |
 
 ## Deploy
@@ -27,6 +31,7 @@ npx wrangler secret put SUPABASE_ANON_KEY
 npx wrangler secret put SUPABASE_SERVICE_KEY  # secret key (service_role)
 npx wrangler secret put NSFW_TOKEN_SECRET     # long random string
 npx wrangler secret put REFRESH_SECRET        # long random string
+npx wrangler secret put GITHUB_TOKEN          # fine-grained PAT, contents read/write on this repo (author panel)
 npx wrangler deploy
 curl https://db.characters.quest/catalog | head -c 300
 ```

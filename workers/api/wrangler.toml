@@ -27,7 +27,14 @@ GITHUB_BRANCH = "main"
 #   SUPABASE_ANON_KEY   - the same public anon key used by the site
 #   NSFW_TOKEN_SECRET   - any long random string
 #   REFRESH_SECRET      - any long random string, for POST /catalog/refresh
-#   SUPABASE_SERVICE_KEY - secret key (service_role): get_catalog_changes, get_catalog_ids and add_character_clicks
+#   SUPABASE_SERVICE_KEY - secret key (service_role): get_catalog_changes, get_catalog_ids and add_character_clicks;
+#                          also the author panel (character_submissions, user_profiles, characters)
+#   GITHUB_TOKEN         - fine-grained PAT, contents read/write on this repo only: the author panel
+#                          commits uploads to the panel-inbox branch
+
+# Free AI for POST /panel/suggest-tags (no key to manage)
+[ai]
+binding = "AI"
 
 # Chat/download click counters: summed here and sent to Supabase every 3 minutes
 # (supabase/2026-12-05_click_counters.sql must be applied first).

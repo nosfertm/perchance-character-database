@@ -17,6 +17,14 @@
  *   POST /click            Counts a chat or download click ({ id, kind }). Clicks
  *                          are summed in the ClickCounter Durable Object and sent
  *                          to Supabase in batches.
+ *   POST /catalog/sync     Delta read from Supabase now, the same as the cron does
+ *                          (header X-Refresh-Secret). Used by the panel-publish Action.
+ *
+ * Author panel (all with Authorization: Bearer <access_token>; see src/panel.js):
+ *   GET  /panel/share-file?url=  Streams the share .gz behind a Perchance share link.
+ *   POST /panel/submit           Queues a create / update / delete on the panel-inbox
+ *                                branch (multipart: meta, shareGz, avatarWebp).
+ *   POST /panel/suggest-tags     Description and tags suggested by Workers AI.
  *
  * Supabase is only read by the cron (every 5 minutes), and only for the
  * characters whose updated_at moved since the previous run.
@@ -27,6 +35,7 @@
  */
 
 import { DurableObject } from 'cloudflare:workers';
+import { handleShareFile, handleSubmit, handleSuggestTags } from './panel.js';
 
 const CATALOG_EDGE_TTL = 60;              // seconds the edge keeps a catalog response
 const SYNC_OVERLAP = 2 * 60 * 1000;       // re-read changes this far back (transactions committed late)
@@ -73,6 +82,17 @@ export default {
                 const result = await catalogStore(env).sync({ full: true });
                 return cors(json({ ok: true, ...result }));
             }
+            if (url.pathname === '/catalog/sync' && request.method === 'POST') {
+                if (!env.REFRESH_SECRET || request.headers.get('X-Refresh-Secret') !== env.REFRESH_SECRET) {
+                    return cors(json({ error: 'Unauthorized' }, 401));
+                }
+                const result = await catalogStore(env).sync();
+                return cors(json({ ok: true, ...result }));
+            }
+            if (url.pathname.startsWith('/panel/')) {
+                const response = await servePanel(request, url, env);
+                if (response) return cors(response);
+            }
             const assetKind = url.pathname.split('/')[1];
             if (ASSETS[assetKind] && request.method === 'GET') {
                 return cors(await serveAsset(request, url, assetKind, env));
@@ -95,6 +115,18 @@ export default {
         ctx.waitUntil(catalogStore(env).sync());
     }
 };
+
+/* ------------------------------- Author panel ------------------------------ */
+
+// Handlers live in panel.js (no cloudflare:workers import there, so Node tests can load it)
+function servePanel(request, url, env) {
+    // Arrow wrapper: Workers' fetch must be called without a receiver
+    const deps = { fetch: (...args) => fetch(...args), env, now: () => Date.now() };
+    if (url.pathname === '/panel/share-file' && request.method === 'GET') return handleShareFile(request, deps);
+    if (url.pathname === '/panel/submit' && request.method === 'POST') return handleSubmit(request, deps);
+    if (url.pathname === '/panel/suggest-tags' && request.method === 'POST') return handleSuggestTags(request, deps);
+    return null;
+}
 
 /* --------------------------------- Supabase -------------------------------- */
 
