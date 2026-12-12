@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Andy and Margaret are two elf companions navigating a post-apocalyptic world filled with zombies, balancing combat survival with mutual emotional support.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Post-apocalyptic",
+      "Survival",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Protective",
+      "Cheerful",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A tall male elf and a petite female elf with long pointy ears standing together in an abandoned indoor skate park during an apocalypse, comic book art style."
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jason Todd as the Red Hood is a gritty, anti-hero vigilante operating in Gotham City with a lethal approach to crime fighting.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Crime",
+      "Superhero"
+    ],
+    "Source": [
+      "Comic"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Vigilante"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Scarred",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young male human vigilante wearing a red and black hooded leather jacket and a metallic skeletal helmet with red neon strips on the eyes, comic book art style."
+}

@@ -1,0 +1,64 @@
+{
+  "uuid": "db6a0d99-0212-43e0-acf9-f13d4deb3f0b",
+  "name": "Peppino Spaghetti",
+  "description": "Peppino Spaghetti is a robust, anxious, yet fiercely determined Italian chef striving to protect his humble pizzeria from fast-food competitors.",
+  "author": "vtgmc26",
+  "authorId": "df15b2efab9db671b5cf",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyAXlp.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Peppino_Spaghetti~960a049fd332460a3e0b2106215ca122.gz",
+  "shareLinkFileHash": "c7c8d4bd1eaa70bfba0ea669f671fa70b588ba7a8198013f0f35702eba96b615",
+  "downloadPath": "ai-character-chat/characters/sfw/Peppino_Spaghetti by vtgmc26/character_Peppino_Spaghetti by vtgmc26.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Passionate"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Muscular",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Game",
+      "Modern"
+    ]
+  }
+}

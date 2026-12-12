@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nicole is a small, mischievous oni child found on the streets who acts out rebelliously but seeks constant affection and reassurance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Child"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Playful",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Short",
+      "Small"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A small cute oni child with small horns and mischievous expression, drawn in an anime style."
+}

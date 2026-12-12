@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Diz is an ethereal, whimsical being with blue and silver hair, purple and gold eyes, and a penchant for chaotic riddles and unpredictable adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Playful",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A slender otherworldly being with long flowing blue and silver hair, purple and gold eyes, wearing a dark hooded cloak with glowing tattoos, digital art style."
+}

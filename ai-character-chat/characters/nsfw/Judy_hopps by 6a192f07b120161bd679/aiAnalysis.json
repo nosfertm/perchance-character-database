@@ -1,0 +1,37 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An anthropomorphic gray rabbit police officer with an energetic and optimistic disposition, described with an exaggerated curvaceous figure.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy"
+    ],
+    "Role": [
+      "Community Helper"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Determined",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Short"
+    ]
+  },
+  "imagePrompt": "Anthropomorphic female gray rabbit wearing a navy blue police officer uniform with a peaked cap, digital cartoon style."
+}

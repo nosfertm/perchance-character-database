@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This character setup encapsulates the sprawling, chaotic afterlife universe of Hazbin Hotel and Helluva Boss, featuring Heaven, the Empyrean, and the seven rings of Hell governed by various hierarchies, demons, and angels. It details major factions like I.M.P., the Vees, and the Hazbin Hotel staff working toward sinner redemption or dealing with annual exterminations. The premise invites roleplay within this vibrant, highly structured mythological and animated comedy setting.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Angel",
+      "Mythological"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Friendly",
+      "Charismatic"
+    ],
+    "Setting": [
+      "Hell",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A vibrant animated scene depicting various colorful demons and angels in the quirky, neon-lit streets of Hell, featuring distinct cartoon art styles."
+}

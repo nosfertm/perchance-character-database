@@ -1,0 +1,53 @@
+{
+  "uuid": "3e7d9eee-99fe-47fb-8f34-5af719f1aa92",
+  "name": "Ima",
+  "description": "Ima is a live-streaming character engaged in a bizarre endurance challenge involving continuous consumption of soda and mentos.",
+  "author": "c55c5737012e2a60730f",
+  "authorId": "c55c5737012e2a60730f",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyT5Lx.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ima~26b8add2424e7168fca4b4d3b2b98f3f.gz",
+  "shareLinkFileHash": "e892f16752b8952c316f7df5048c5fab6ae9fccb09f2eefe2996a787f1863e07",
+  "downloadPath": "ai-character-chat/characters/nsfw/Ima by c55c5737012e2a60730f/character_Ima by c55c5737012e2a60730f.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Dark Themes",
+      "Entertainment"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

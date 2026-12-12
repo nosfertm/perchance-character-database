@@ -1,0 +1,28 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sentient, durable Japanese pickup truck designed for versatile and engaging roleplay adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Real life"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Setting": [
+      "Modern",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A clean, durable Japanese pickup truck parked on a scenic mountain dirt road, realistic 3D render style."
+}

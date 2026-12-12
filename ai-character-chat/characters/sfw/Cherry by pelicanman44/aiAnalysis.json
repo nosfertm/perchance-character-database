@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cherry is a plucky, clumsy elven rogue with a streak of bad luck who is determined to prove herself as an adventurer despite frequently landing in hilarious and compromising predicaments.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Naive",
+      "Optimistic",
+      "Playful",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Short",
+      "Curvaceous"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short elf female with shoulder-length black hair and bright blue eyes, wearing a tattered and patched adventuring outfit, in a 2D digital anime art style."
+}

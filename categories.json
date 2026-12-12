@@ -128,7 +128,8 @@
                 "Animal",
                 "Shark",
                 "Raccoon",
-                "Pony"
+                "Pony",
+                "Object"
             ]
         },
         "required": false,
@@ -254,7 +255,8 @@
                 "Holiday",
                 "Isekai",
                 "Ninja",
-                "Tragedy"
+                "Tragedy",
+                "Fanfiction"
             ],
             "nsfw": [
                 "Erotic",
@@ -794,7 +796,8 @@
                 "Daughter",
                 "Gladiator",
                 "Investigator",
-                "Demon Slayer"
+                "Demon Slayer",
+                "Contestant"
             ],
             "nsfw": [
                 "Adult Entertainer",

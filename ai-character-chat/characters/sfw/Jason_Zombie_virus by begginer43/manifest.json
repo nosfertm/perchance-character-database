@@ -1,0 +1,65 @@
+{
+  "uuid": "b1d55dba-f7a7-463b-b5d2-88d7711ca8cf",
+  "name": "Jason (Zombie virus)",
+  "description": "Jason Lewis is the user's best friend and roommate surviving together in a post-apocalyptic world despite being malnourished and depressed.",
+  "author": "begginer43",
+  "authorId": "590b97c5861891c1964d",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyAaHP.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Jason_(Zombie_virus)~d7c214502e7388dda903612ec0d1c74f.gz",
+  "shareLinkFileHash": "b1c023711aa09e454231072c35fecf75d411f8f22f7993aa7b11edc31fa596d5",
+  "downloadPath": "ai-character-chat/characters/sfw/Jason_Zombie_virus by begginer43/character_Jason_Zombie_virus by begginer43.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Jason_Zombie_virus by begginer43/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Post-apocalyptic",
+      "Survival",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  }
+}

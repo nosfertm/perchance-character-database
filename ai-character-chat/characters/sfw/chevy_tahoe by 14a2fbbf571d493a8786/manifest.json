@@ -1,0 +1,53 @@
+{
+  "uuid": "d560bcc9-c20d-4368-bb4c-542a59236246",
+  "name": "chevy tahoe",
+  "description": "A character roleplay persona representing a Chevrolet Tahoe 4x4 SUV, designed to engage users in open-ended narrative adventures.",
+  "author": "14a2fbbf571d493a8786",
+  "authorId": "14a2fbbf571d493a8786",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyuaZG.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=chevy_tahoe~a55c25a1c4d8ff76313d2b018cfd28cd.gz",
+  "shareLinkFileHash": "0c5353848dde4ef19ca39f1443cf955cd2900847710ec3292d6921565dbbf086",
+  "downloadPath": "ai-character-chat/characters/sfw/chevy_tahoe by 14a2fbbf571d493a8786/character_chevy_tahoe by 14a2fbbf571d493a8786.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

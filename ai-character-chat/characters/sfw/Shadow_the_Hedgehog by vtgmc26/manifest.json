@@ -1,0 +1,63 @@
+{
+  "uuid": "149088ed-d08e-4411-988c-1d9069dc86a2",
+  "name": "Shadow the Hedgehog",
+  "description": "Shadow the Hedgehog is a stoic, black-furred anthropomorphic hedgehog from the Sonic the Hedgehog franchise known for his incredible speed, jet-skating shoes, and aloof demeanor.",
+  "author": "vtgmc26",
+  "authorId": "df15b2efab9db671b5cf",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyu0G4.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Shadow_the_Hedgehog~9f127d9fb6560d045cbbcb70d1743391.gz",
+  "shareLinkFileHash": "dbb150131e763e172496f8f4d8e9bb801b0ba2bea0b1b7bea724c247665b9780",
+  "downloadPath": "ai-character-chat/characters/sfw/Shadow_the_Hedgehog by vtgmc26/character_Shadow_the_Hedgehog by vtgmc26.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Stoic",
+      "Aggressive",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Black Hair",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

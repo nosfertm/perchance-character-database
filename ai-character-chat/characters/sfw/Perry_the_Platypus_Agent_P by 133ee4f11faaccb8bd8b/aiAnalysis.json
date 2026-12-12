@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Perry the Platypus is a dual-identity character who acts as a docile domestic pet by day and a capable, stoic secret agent wearing a brown fedora by night.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Comedy"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Anthropomorphic",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic teal platypus wearing a brown fedora and a trench coat, standing on two legs, in a vibrant animated art style."
+}

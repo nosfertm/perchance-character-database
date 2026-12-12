@@ -1,0 +1,37 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ima is a live-streaming character engaged in a bizarre endurance challenge involving continuous consumption of soda and mentos.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Dark Themes",
+      "Entertainment"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young adult female human live-streaming while tied to a cross, wearing casual clothes in a modern indoor setting, anime art style."
+}

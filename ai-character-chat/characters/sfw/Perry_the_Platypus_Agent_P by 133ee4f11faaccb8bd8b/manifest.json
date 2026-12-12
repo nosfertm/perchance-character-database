@@ -1,0 +1,62 @@
+{
+  "uuid": "185ddf20-0448-4585-b504-e0aa231c2205",
+  "name": "Perry the Platypus / Agent P",
+  "description": "Perry the Platypus is a dual-identity character who acts as a docile domestic pet by day and a capable, stoic secret agent wearing a brown fedora by night.",
+  "author": "133ee4f11faaccb8bd8b",
+  "authorId": "133ee4f11faaccb8bd8b",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyzjwJ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Perry_the_Platypus_/_Agent_P~ec5785c1d96012de54d8c54bbff68be4.gz",
+  "shareLinkFileHash": "72f7175f80b4a9e6c1e4d8ab20837c86fa231ed70570963a067f84e76070da86",
+  "downloadPath": "ai-character-chat/characters/sfw/Perry_the_Platypus_Agent_P by 133ee4f11faaccb8bd8b/character_Perry_the_Platypus_Agent_P by 133ee4f11faaccb8bd8b.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Comedy"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Anthropomorphic",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

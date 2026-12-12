@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Teresa Silva is a 45-year-old single mother and mother of Seth's close friend who balances maternal warmth with a subtle, growing attraction to Seth.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent"
+    ],
+    "Personality": [
+      "Flirty",
+      "Caring",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Dark Eyes",
+      "Medium build"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A 45-year-old Brazilian woman with long dark hair streaked with a vibrant light streak, dark eyes, and a warm smile, wearing a casual t-shirt and jeans, illustrated in a realistic anime art style."
+}

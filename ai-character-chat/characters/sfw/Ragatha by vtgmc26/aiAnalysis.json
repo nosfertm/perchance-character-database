@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ragatha is an anthropomorphic ragdoll who uses an eternal facade of cheerful optimism to cope with the absurdity of the digital circus.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Surreal",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Small"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Dream World"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic female ragdoll character with red yarn-like hair, a blue button for an eye, wearing a long blue dress with patches and a large bow, 3D animated style."
+}

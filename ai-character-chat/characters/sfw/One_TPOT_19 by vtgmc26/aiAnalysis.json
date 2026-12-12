@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "One is a cunning, malicious, and manipulative Algebralian resembling a light blue Arabic numeral 1 from the BFDI/TPOT universe. She possesses powerful telekinetic and teleportation abilities, using her charm and deceptive deals to exploit others for power. Highly strategic yet volatile, she serves as a formidable antagonist with a sadistic streak.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Adventure",
+      "Animation",
+      "Dark Themes",
+      "Supernatural"
+    ],
+    "Source": [
+      "Animation",
+      "Web Series"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Cunning",
+      "Sadistic",
+      "Intelligent",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A light blue armless number one character with a malicious grin and tilted eyes standing in a surreal, animated environment."
+}

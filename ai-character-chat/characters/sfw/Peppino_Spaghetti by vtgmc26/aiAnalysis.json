@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Peppino Spaghetti is a robust, anxious, yet fiercely determined Italian chef striving to protect his humble pizzeria from fast-food competitors.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Passionate"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Muscular",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Game",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A robust Italian chef with a bald head, fringe of hair, small mustache, black t-shirt with a white tank top, and chef's hat, illustrated in a cartoon video game art style."
+}

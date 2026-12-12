@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Annihilation John Doe is a glitched, corruped entity with a pink and black grid pattern, a floating crown, and a mute disposition communicating via a talker.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Supernatural",
+      "Horror"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Tail",
+      "Wings"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A dark demonic monster covered in a pink grid corruption pattern, wearing a floating pink crown, rendered in digital art."
+}

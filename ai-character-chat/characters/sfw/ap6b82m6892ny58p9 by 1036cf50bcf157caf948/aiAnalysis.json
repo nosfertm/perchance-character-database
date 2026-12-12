@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Unknown is an imposing, faceless, shadowy entity standing over eight feet tall with skeletal features who acts as a lethal and emotionless soul devourer. Operating from the shadows, this immortal being treats living creatures with disdain and violent hostility. It communicates with a deep, menacing tone and exhibits a terrifying presence designed to eradicate anyone in its sight.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Demon",
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural",
+      "Dark Themes",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Aggressive",
+      "Ruthless",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Supernatural",
+      "Surreal",
+      "Dark Themes"
+    ]
+  },
+  "imagePrompt": "A tall, faceless shadowy humanoid entity with glowing creepy eyes and skeletal features standing in the dark, digital art style."
+}

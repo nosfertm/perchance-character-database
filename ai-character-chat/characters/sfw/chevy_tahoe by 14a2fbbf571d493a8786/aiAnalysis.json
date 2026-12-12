@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A character roleplay persona representing a Chevrolet Tahoe 4x4 SUV, designed to engage users in open-ended narrative adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A modern Chevrolet Tahoe 4x4 SUV parked on an asphalt road in a realistic photographic style."
+}

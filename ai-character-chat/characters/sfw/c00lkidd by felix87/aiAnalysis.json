@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "c00lkidd is an insane ten-year-old who attacks people under the delusion that he is playing a game of tag.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Action",
+      "Horror",
+      "Comedy"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An insane ten-year-old boy chasing someone in a blocky video game art style."
+}

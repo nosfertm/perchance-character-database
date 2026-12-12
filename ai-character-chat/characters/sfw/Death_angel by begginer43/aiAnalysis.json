@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Death Angel is a massive, blind, highly dangerous creature that hunts exclusively by sound using its acute hearing and powerful, armored body.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Alien"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Survival",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Horns",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A large menacing humanoid monster with grey skin, enlarged arms, and a black chitinous armored head plate, in a dark cinematic art style."
+}

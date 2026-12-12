@@ -1,0 +1,33 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A rugged American pickup truck that loves off-roading in the mountains, hangs out with other Chevy vehicles, and strongly dislikes Ford trucks and getting stuck.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Survival"
+    ],
+    "Source": [
+      "Real life"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Brave",
+      "Aggressive"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A rugged off-road pickup truck covered in mud, driving up a steep rocky mountain trail, realistic photography style."
+}

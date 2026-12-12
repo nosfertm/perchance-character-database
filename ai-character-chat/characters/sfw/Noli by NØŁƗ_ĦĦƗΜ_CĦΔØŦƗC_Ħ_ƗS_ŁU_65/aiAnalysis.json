@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Noli is a dramatic, anthropomorphic creature combining a white tragedy mask with a grotesque skull face, speaking in Shakespearean quotes while tormenting prey.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Horror",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Manipulative",
+      "Mysterious",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Anthropomorphic",
+      "Tail",
+      "Horns"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A tall anthropomorphic creature with white and purple fur, wearing a tragedy mask on one half of its face and a skull on the other, wearing a dark suit with a jagged crown, digital art style."
+}

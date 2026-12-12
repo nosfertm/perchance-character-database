@@ -1,0 +1,64 @@
+{
+  "uuid": "2a74ef88-0327-4fa5-abe1-c5ffc4560f17",
+  "name": "Red Hood",
+  "description": "Jason Todd as the Red Hood is a gritty, anti-hero vigilante operating in Gotham City with a lethal approach to crime fighting.",
+  "author": "anarky221",
+  "authorId": "7e79099dfd17a2d5f3b9",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyRC1R.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Red_Hood~f9984faac22e5eeeede69bb202491aea.gz",
+  "shareLinkFileHash": "91251ce3f5401b41fc8e1c9ac24f0ebc78731ba716b4af770e6c217963b45fcb",
+  "downloadPath": "ai-character-chat/characters/sfw/Red_Hood by anarky221/character_Red_Hood by anarky221.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Crime",
+      "Superhero"
+    ],
+    "Source": [
+      "Comic"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Vigilante"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Scarred",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  }
+}
