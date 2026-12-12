@@ -109,11 +109,16 @@ async function authenticate(request, deps) {
 
 /* ------------------------------ Submission checks ------------------------- */
 
-// Submissions of the user in the last 24 h (every status counts)
+// Failures that are not the author's doing (the inbox or the queue was down, the link did not match the file
+// before it could cost the author anything real): they do not use up a daily slot
+const FREE_FAILURES = ['share-link-mismatch', 'share-file-unavailable', 'inbox-unavailable', 'queue-unavailable'];
+
+// Submissions of the user in the last 24 h (every status counts, except the FREE_FAILURES)
 function countRecent(user, deps) {
     const since = new Date(deps.now() - DAY_MS).toISOString();
+    const counted = `or=(status.neq.failed,error.is.null,error.not.in.(${FREE_FAILURES.join(',')}))`;
     return rest(
-        deps, `character_submissions?user_id=eq.${user.id}&created_at=gte.${since}&select=id&limit=1`, { count: true }
+        deps, `character_submissions?user_id=eq.${user.id}&created_at=gte.${since}&${counted}&select=id&limit=1`, { count: true }
     );
 }
 

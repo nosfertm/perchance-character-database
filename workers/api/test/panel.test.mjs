@@ -148,6 +148,23 @@ test('daily limit returns 429 at 10', async () => {
     assert.equal(call.headers.Authorization, undefined);
 });
 
+test('the daily count skips failures outside the author control and keeps every other row', async () => {
+    const d = deps(supabase({ count: 0 }));
+    await checkSubmission(createMeta, { id: USER }, d);
+    const url = decodeURIComponent(d.fetch.calls[0].url);
+    assert.ok(url.includes(
+        '&or=(status.neq.failed,error.is.null,error.not.in.(share-link-mismatch,share-file-unavailable,inbox-unavailable,queue-unavailable))&'
+    ));
+});
+
+test('the re-count after the insert carries the same filter', async () => {
+    const d = deps(supabase({ count: [0, 0] }), github());
+    await handleSubmit(submitRequest(), d);
+    const counts = d.fetch.calls.filter(c => c.headers?.Prefer === 'count=exact');
+    assert.equal(counts.length, 2);
+    for (const call of counts) assert.ok(decodeURIComponent(call.url).includes('error.not.in.(share-link-mismatch,'));
+});
+
 test('nine submissions in the last day still pass', async () => {
     const result = await checkSubmission(createMeta, { id: USER }, deps(supabase({ count: 9 })));
     assert.equal(result.ok, true);
