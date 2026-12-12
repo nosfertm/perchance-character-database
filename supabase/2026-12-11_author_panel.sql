@@ -37,12 +37,16 @@ create table if not exists public.character_submissions (
 create index if not exists character_submissions_user_created_idx
     on public.character_submissions (user_id, created_at);
 
--- The sync Action matches queued rows by the share file or the character
-create index if not exists character_submissions_queued_share_idx
+-- The sync Action matches queued rows by the share file or the character. They are
+-- UNIQUE so the Worker's duplicate and busy checks cannot be raced: the second of
+-- two concurrent submissions fails the insert (a delete carries no new share file).
+drop index if exists public.character_submissions_queued_share_idx;
+create unique index character_submissions_queued_share_idx
     on public.character_submissions (share_file_id)
-    where status = 'queued';
+    where status = 'queued' and action <> 'delete';
 
-create index if not exists character_submissions_queued_character_idx
+drop index if exists public.character_submissions_queued_character_idx;
+create unique index character_submissions_queued_character_idx
     on public.character_submissions (character_id)
     where status = 'queued';
 
@@ -165,6 +169,14 @@ begin
             insert into public.character_submissions (user_id, action, status) values (me, 'update', 'done');
             raise exception 'CHECK FAILED: character_submissions accepted an unknown status';
         exception when check_violation then null;
+        end;
+
+        -- At most one queued row per share file (the Worker maps this to a 409 duplicate)
+        begin
+            insert into public.character_submissions (user_id, share_file_id, action)
+            values (me, 'selftest-share-file', 'create');
+            raise exception 'CHECK FAILED: a second queued submission with the same share file was accepted';
+        exception when unique_violation then null;
         end;
 
         -- The owner sees its own row

@@ -42,8 +42,9 @@ function fakeFetch(...routers) {
 // Supabase REST/Auth routes for the checks; every option is a row set or a flag
 function supabase({
     count = 0, profile = { nickname: 'Ann', is_admin: false }, characterAuthor = USER, characterMissing = false,
-    queuedForCharacter = [], duplicates = [], queuedShare = [], insertStatus = 201
+    queuedForCharacter = [], duplicates = [], queuedShare = [], insertStatus = 201, insertBody = ''
 } = {}) {
+    let countCalls = 0; // `count` may be a list: the answer of each successive count query
     return (url, init) => {
         if (!url.startsWith(ENV.SUPABASE_URL)) return null;
         const path = url.slice(ENV.SUPABASE_URL.length);
@@ -51,10 +52,14 @@ function supabase({
             return init.headers.Authorization === 'Bearer good' ? reply({ id: USER }) : reply({}, { status: 401 });
         }
         if ((init.method || 'GET') === 'POST' && path.startsWith('/rest/v1/character_submissions')) {
-            return new Response(null, { status: insertStatus });
+            return new Response(insertBody || null, { status: insertStatus });
+        }
+        if (['PATCH', 'DELETE'].includes(init.method) && path.startsWith('/rest/v1/character_submissions?id=eq.')) {
+            return new Response(null, { status: 204 });
         }
         if (path.startsWith('/rest/v1/character_submissions?user_id=eq.')) {
-            return reply([], { headers: { 'content-range': count ? `0-${count - 1}/${count}` : '*/0' } });
+            const total = Array.isArray(count) ? count[Math.min(countCalls++, count.length - 1)] : count;
+            return reply([], { headers: { 'content-range': total ? `0-${total - 1}/${total}` : '*/0' } });
         }
         if (path.startsWith('/rest/v1/user_profiles')) return reply(profile ? [profile] : []);
         if (path.startsWith('/rest/v1/characters?id=eq.')) {
@@ -188,7 +193,7 @@ test('a create whose share file id is already in the catalog is 409 duplicate', 
     const result = await checkSubmission(createMeta, { id: USER }, d);
     assert.deepEqual(result, { ok: false, status: 409, error: 'duplicate' });
     const lookup = d.fetch.calls.find(c => c.url.includes('characters?share_url=ilike.'));
-    assert.ok(lookup.url.includes(`share_url=ilike.*~${ID}.gz*`));
+    assert.ok(lookup.url.includes(`share_url=ilike.*${ID}.gz*`));
     assert.ok(!lookup.url.includes('id=neq.'));
 });
 
@@ -285,7 +290,7 @@ test('submit without a token is 401 Login required, with a bad one Invalid sessi
     assert.deepEqual(await bodyOf(r2), { error: 'Invalid session' });
 });
 
-test('submit queues a create: inbox commit first, then the submission row', async () => {
+test('submit queues a create: row first, then the inbox commit', async () => {
     const gh = github();
     const d = deps(supabase(), gh);
     const response = await handleSubmit(submitRequest(), d);
@@ -305,10 +310,12 @@ test('submit queues a create: inbox commit first, then the submission row', asyn
     assert.ok(gh.state.blobs.includes('{"content":"QUJD","encoding":"base64"}'));
     assert.ok(gh.state.blobs.includes('{"content":"REVG","encoding":"base64"}'));
 
+    // The row is inserted first (it reserves the share file and the character), then re-counted, then committed
     const urls = d.fetch.calls.map(c => `${c.method} ${c.url}`);
     const commitAt = urls.findIndex(u => u.startsWith('PATCH https://api.github.com'));
     const insertAt = urls.findIndex(u => u.startsWith('POST https://sb.test/rest/v1/character_submissions'));
-    assert.ok(commitAt > 0 && insertAt > commitAt);
+    const recountAt = urls.findLastIndex(u => u.includes('character_submissions?user_id=eq.'));
+    assert.ok(insertAt > 0 && recountAt > insertAt && commitAt > recountAt);
 
     const insert = d.fetch.calls[insertAt];
     assert.deepEqual(JSON.parse(insert.body), {
@@ -324,13 +331,70 @@ test('author falls back to Anonymous', async () => {
     assert.equal(JSON.parse(JSON.parse(gh.state.blobs[0]).content).author, 'Anonymous');
 });
 
-test('a commit failure is 502 and nothing is inserted', async () => {
+test('a commit failure marks the row failed and answers 502', async () => {
     const gh = github([500]);
     const d = deps(supabase(), gh);
     const response = await handleSubmit(submitRequest(), d);
     assert.equal(response.status, 502);
     assert.deepEqual(await bodyOf(response), { error: 'inbox-unavailable' });
-    assert.ok(!d.fetch.calls.some(c => c.method === 'POST' && c.url.includes('/rest/v1/character_submissions')));
+
+    const insert = d.fetch.calls.find(c => c.method === 'POST' && c.url.includes('/rest/v1/character_submissions'));
+    const { id } = JSON.parse(insert.body);
+    const patch = d.fetch.calls.find(c => c.method === 'PATCH' && c.url.includes('/rest/v1/'));
+    assert.equal(patch.url, `https://sb.test/rest/v1/character_submissions?id=eq.${id}`);
+    assert.deepEqual(JSON.parse(patch.body), { status: 'failed', error: 'inbox-unavailable', updated_at: new Date(NOW).toISOString() });
+    assert.equal(patch.headers.apikey, 'sb_secret_key');
+});
+
+test('a re-count over the daily limit deletes the row, answers 429 and commits nothing', async () => {
+    const gh = github();
+    const d = deps(supabase({ count: [9, 11] }), gh);
+    const response = await handleSubmit(submitRequest(), d);
+    assert.equal(response.status, 429);
+    assert.deepEqual(await bodyOf(response), { error: 'daily-limit' });
+
+    const insert = d.fetch.calls.find(c => c.method === 'POST' && c.url.includes('/rest/v1/character_submissions'));
+    const { id } = JSON.parse(insert.body);
+    const removal = d.fetch.calls.find(c => c.method === 'DELETE');
+    assert.equal(removal.url, `https://sb.test/rest/v1/character_submissions?id=eq.${id}`);
+    assert.equal(gh.state.blobs.length, 0);
+    assert.ok(!d.fetch.calls.some(c => c.method === 'PATCH'));
+});
+
+test('a re-count of exactly 10 (this submission included) is allowed', async () => {
+    const response = await handleSubmit(submitRequest(), deps(supabase({ count: [9, 10] }), github()));
+    assert.equal(response.status, 202);
+});
+
+test('an insert rejected by the unique share file index is 409 duplicate and commits nothing', async () => {
+    const gh = github();
+    const body = JSON.stringify({
+        code: '23505', details: 'Key (share_file_id)=(x) already exists.',
+        message: 'duplicate key value violates unique constraint "character_submissions_queued_share_idx"'
+    });
+    const response = await handleSubmit(submitRequest(), deps(supabase({ insertStatus: 409, insertBody: body }), gh));
+    assert.equal(response.status, 409);
+    assert.deepEqual(await bodyOf(response), { error: 'duplicate' });
+    assert.equal(gh.state.blobs.length, 0);
+});
+
+test('an insert rejected by the unique character index is 409 busy', async () => {
+    const body = JSON.stringify({
+        code: '23505', details: 'Key (character_id)=(x) already exists.',
+        message: 'duplicate key value violates unique constraint "character_submissions_queued_character_idx"'
+    });
+    const meta = { action: 'delete', characterId: CHARACTER };
+    const request = submitRequest({ meta, shareGz: null, avatarWebp: null });
+    const response = await handleSubmit(request, deps(supabase({ insertStatus: 409, insertBody: body }), github()));
+    assert.equal(response.status, 409);
+    assert.deepEqual(await bodyOf(response), { error: 'busy' });
+});
+
+test('any other insert failure is 502 and commits nothing', async () => {
+    const gh = github();
+    const response = await handleSubmit(submitRequest(), deps(supabase({ insertStatus: 500 }), gh));
+    assert.equal(response.status, 502);
+    assert.equal(gh.state.blobs.length, 0);
 });
 
 test('check failures come back with their status and commit nothing', async () => {
@@ -415,9 +479,40 @@ test('a delete needs only characterId and commits only request.json', async () =
     assert.equal(requestJson.shareFileId, null);
 });
 
-test('a failed row insert after the commit still answers 202', async () => {
-    const response = await handleSubmit(submitRequest(), deps(supabase({ insertStatus: 500 }), github()));
+test('only a perchance.org share link is accepted as shareUrl', async () => {
+    const hostile = [
+        `javascript:alert(document.domain)//~${ID}.gz`,
+        `https://evil.example/login?x=~${ID}.gz`,
+        `https://user.uploads.dev/file/${ID}.gz`,
+        `http://perchance.org/ai-character-chat?data=Name~${ID}.gz`,
+        `https://perchance.org.evil.example/ai-character-chat?data=Name~${ID}.gz`,
+        `https://perchance.org/ai-character-chat?data=Name~${ID}.gz&x=1`,
+        `https://perchance.org/ai-character-chat?data=Name~${ID}.gz#frag`,
+        'https://perchance.org/ai-character-chat?data=Name~abc123.gz'
+    ];
+    for (const shareUrl of hostile) {
+        for (const action of ['create', 'update']) {
+            const meta = metaOf({ action, shareUrl, characterId: action === 'update' ? CHARACTER : undefined });
+            const gh = github();
+            const response = await handleSubmit(submitRequest({ meta }), deps(supabase(), gh));
+            assert.equal(response.status, 400, `${action} ${shareUrl}`);
+            assert.deepEqual(await bodyOf(response), { error: 'invalid', detail: 'share-link' }, shareUrl);
+            assert.equal(gh.state.blobs.length, 0);
+        }
+    }
+});
+
+test('a %7E share link is accepted and its id is lower-cased', async () => {
+    const gh = github();
+    const shareUrl = `https://perchance.org/ai-character-chat?data=Some%20Name%7E${ID.toUpperCase()}.gz`;
+    const d = deps(supabase(), gh);
+    const response = await handleSubmit(submitRequest({ meta: metaOf({ shareUrl }) }), d);
     assert.equal(response.status, 202);
+    const requestJson = JSON.parse(JSON.parse(gh.state.blobs[0]).content);
+    assert.equal(requestJson.shareFileId, ID);
+    assert.equal(requestJson.shareUrl, shareUrl);
+    const lookup = d.fetch.calls.find(c => c.url.includes('characters?share_url=ilike.'));
+    assert.ok(lookup.url.includes(`share_url=ilike.*${ID}.gz*`));
 });
 
 /* --------------------------- GET /panel/share-file ------------------------ */

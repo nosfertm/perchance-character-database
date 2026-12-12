@@ -71,6 +71,16 @@ export function shareFileId(input) {
     return match ? match[1].toLowerCase() : null;
 }
 
+/**
+ * File id of a share link the panel accepts for a character: exactly the link Perchance
+ * gives out ("https://perchance.org/ai-character-chat?data=<name>~<32 hex>.gz", "%7E" too).
+ * The link is stored and later opened by the site, so nothing else (other hosts, other
+ * schemes, direct file links) may pass. Returns the lower-case id or null.
+ */
+const PANEL_SHARE_LINK = /^https:\/\/perchance\.org\/ai-character-chat\?data=[^&#\s]*(?:~|%7E)([0-9a-f]{32})\.gz$/i;
+
+export const panelShareLinkId = input => PANEL_SHARE_LINK.exec(String(input ?? '').trim())?.[1].toLowerCase() ?? null;
+
 // Decoded size of a base64 text, estimated without decoding it
 const decodedSize = base64 => Math.floor(base64.length * 3 / 4);
 
@@ -99,16 +109,22 @@ async function authenticate(request, deps) {
 
 /* ------------------------------ Submission checks ------------------------- */
 
+// Submissions of the user in the last 24 h (every status counts)
+function countRecent(user, deps) {
+    const since = new Date(deps.now() - DAY_MS).toISOString();
+    return rest(
+        deps, `character_submissions?user_id=eq.${user.id}&created_at=gte.${since}&select=id&limit=1`, { count: true }
+    );
+}
+
 /**
  * Daily limit, owner, busy and duplicate checks (network I/O only, in that order).
+ * These give the clear answer in the common case; the unique indexes on queued rows
+ * and the re-count after the insert (handleSubmit) settle concurrent submissions.
  * Returns { ok: true, profile } or { ok: false, status, error }.
  */
 export async function checkSubmission(meta, user, deps) {
-    const since = new Date(deps.now() - DAY_MS).toISOString();
-    const used = await rest(
-        deps, `character_submissions?user_id=eq.${user.id}&created_at=gte.${since}&select=id&limit=1`, { count: true }
-    );
-    if (used >= DAILY_LIMIT) return { ok: false, status: 429, error: 'daily-limit' };
+    if (await countRecent(user, deps) >= DAILY_LIMIT) return { ok: false, status: 429, error: 'daily-limit' };
 
     const [profile = { nickname: null, is_admin: false }] = await rest(
         deps, `user_profiles?id=eq.${user.id}&select=nickname,is_admin`
@@ -125,11 +141,11 @@ export async function checkSubmission(meta, user, deps) {
     }
 
     if (meta.action !== 'delete') {
-        const fileId = shareFileId(meta.shareUrl);
+        const fileId = panelShareLinkId(meta.shareUrl);
         if (fileId) {
             const exclude = meta.action === 'update' ? `&id=neq.${characterId}` : '';
             const [inCatalog, inQueue] = await Promise.all([
-                rest(deps, `characters?share_url=ilike.*~${fileId}.gz*${exclude}&select=id&limit=1`),
+                rest(deps, `characters?share_url=ilike.*${fileId}.gz*${exclude}&select=id&limit=1`),
                 rest(deps, `character_submissions?share_file_id=eq.${fileId}&status=eq.queued&select=id&limit=1`)
             ]);
             if (inCatalog.length || inQueue.length) return { ok: false, status: 409, error: 'duplicate' };
@@ -275,8 +291,9 @@ export async function handleSubmit(request, deps) {
 
     let shareId = null;
     if (shareGz) {
-        shareId = shareFileId(meta.shareUrl);
-        if (!shareId || !FILE_ID_PATTERN.test(shareId)) return invalid('shareUrl is not a valid share link');
+        shareId = panelShareLinkId(meta.shareUrl);
+        if (!shareId) return invalid('share-link');
+        meta.shareUrl = meta.shareUrl.trim();
         if (decodedSize(shareGz) > MAX_SHARE_BYTES) return invalid('share file is over 2 MB');
         if (!BASE64_PATTERN.test(shareGz)) return invalid('shareGz is not base64');
     }
@@ -310,33 +327,55 @@ export async function handleSubmit(request, deps) {
     if (shareGz) files.push({ path: `${folder}/share.gz`, base64: shareGz });
     if (avatarWebp) files.push({ path: `${folder}/avatar.webp`, base64: avatarWebp });
 
+    // The queued row goes in first: the unique indexes on queued rows reject a concurrent submission
+    // for the same share file or character, and the re-count below settles the daily limit
+    const inserted = await deps.fetch(`${deps.env.SUPABASE_URL}/rest/v1/character_submissions`, {
+        method: 'POST',
+        headers: serviceHeaders(deps.env, { 'Content-Type': 'application/json', Prefer: 'return=minimal' }),
+        body: JSON.stringify({
+            id: submissionId,
+            user_id: user.id,
+            character_id: meta.characterId,
+            share_file_id: shareId,
+            action: meta.action,
+            status: 'queued'
+        })
+    });
+    if (!inserted.ok) {
+        const body = await inserted.text();
+        if (inserted.status === 409 || body.includes('23505')) {
+            return json({ error: body.includes('queued_character_idx') ? 'busy' : 'duplicate' }, 409);
+        }
+        console.error(`character_submissions insert failed: ${inserted.status} ${body}`);
+        return json({ error: 'queue-unavailable' }, 502);
+    }
+
     try {
+        if (await countRecent(user, deps) > DAILY_LIMIT) {
+            await writeRow(deps, 'DELETE', submissionId);
+            return json({ error: 'daily-limit' }, 429);
+        }
         await commitToInbox(files, `Queue ${meta.action} submission ${submissionId}`, deps);
     } catch (error) {
         console.error(error);
+        // A queued row without an inbox entry would block the share file and the character
+        await writeRow(deps, 'PATCH', submissionId, {
+            status: 'failed', error: 'inbox-unavailable', updated_at: new Date(deps.now()).toISOString()
+        }).catch(console.error);
         return json({ error: 'inbox-unavailable' }, 502);
     }
 
-    // The upload is already queued: a failed row only loses the daily count and the status for the author
-    try {
-        const response = await deps.fetch(`${deps.env.SUPABASE_URL}/rest/v1/character_submissions`, {
-            method: 'POST',
-            headers: serviceHeaders(deps.env, { 'Content-Type': 'application/json', Prefer: 'return=minimal' }),
-            body: JSON.stringify({
-                id: submissionId,
-                user_id: user.id,
-                character_id: meta.characterId,
-                share_file_id: shareId,
-                action: meta.action,
-                status: 'queued'
-            })
-        });
-        if (!response.ok) console.error(`character_submissions insert failed: ${response.status} ${await response.text()}`);
-    } catch (error) {
-        console.error(error);
-    }
-
     return json({ submissionId }, 202);
+}
+
+// PATCH or DELETE of one character_submissions row (throws when Supabase refuses)
+async function writeRow(deps, method, id, body) {
+    const response = await deps.fetch(`${deps.env.SUPABASE_URL}/rest/v1/character_submissions?id=eq.${id}`, {
+        method,
+        headers: serviceHeaders(deps.env, { 'Content-Type': 'application/json', Prefer: 'return=minimal' }),
+        body: body === undefined ? undefined : JSON.stringify(body)
+    });
+    if (!response.ok) throw new Error(`character_submissions ${method} failed: ${response.status}`);
 }
 
 /* --------------------------- GET /panel/share-file ------------------------ */
