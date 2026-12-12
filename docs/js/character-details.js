@@ -3,8 +3,9 @@ import { mountPage } from './app-shell.js';
 import { ToastUtils } from './utils.js';
 import {
     loadCatalog, loadFavoriteIds, toggleFavorite, nsfwMode, getNsfwToken, imageUrlFor,
-    isNsfwContent, loadProtectedImage, fetchRepoFile, downloadRepoFile, trackClick
+    isNsfwContent, loadProtectedImage, fetchRepoFile, downloadRepoFile, trackClick, catalogVersion
 } from './catalog.js';
+import { formatMessageContent } from './message-format.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
     await mountPage({
@@ -231,9 +232,16 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             isNsfwContent,
 
+            // The catalog version for the viewer's own character (it just edited it, so the Worker's long asset
+            // cache must not serve the old files); null for everyone else's, which keep their cached URLs
+            ownVersion(character) {
+                const userId = this.stUser.userData?.id;
+                return userId && character?.author_id === userId ? catalogVersion() : null;
+            },
+
             imageUrl(character) {
                 if (!character) return null;
-                return isNsfwContent(character) ? this.nsfwImages[character.image_path] || null : imageUrlFor(character);
+                return isNsfwContent(character) ? this.nsfwImages[character.image_path] || null : imageUrlFor(character, this.ownVersion(character));
             },
 
             // NSFW images are fetched with the token in a header (no shareable URL)
@@ -243,7 +251,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     const path = character?.image_path;
                     if (!path || !isNsfwContent(character) || path in this.nsfwImages) continue;
                     this.nsfwImages = { ...this.nsfwImages, [path]: null };
-                    loadProtectedImage(character, this.nsfwToken).then(url => {
+                    loadProtectedImage(character, this.nsfwToken, this.ownVersion(character)).then(url => {
                         this.nsfwImages = { ...this.nsfwImages, [path]: url };
                     });
                 }
@@ -275,7 +283,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 if (this.contentLocked) return this.openLogin();
                 try {
                     if (!this.characterData?.download_path) return;
-                    await downloadRepoFile(this.characterData.download_path, this.nsfwToken);
+                    await downloadRepoFile(this.characterData.download_path, this.nsfwToken, this.ownVersion(this.characterData));
                     trackClick(this.characterData, 'download', this.stUser.userData?.id);
                 } catch (error) {
                     console.error('Download failed:', error);
@@ -367,7 +375,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     }, 200);
 
                     // Fetch file content (NSFW files need the content token)
-                    const text = await fetchRepoFile(fileDir, isNsfwContent(this.characterData) ? this.nsfwToken : null);
+                    const text = await fetchRepoFile(fileDir, isNsfwContent(this.characterData) ? this.nsfwToken : null, this.ownVersion(this.characterData));
 
                     // Process response based on output format
                     const data = tabInfo.outputFormat === "decodeBase64" ? atob(text) : text;
@@ -393,25 +401,8 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             },
 
-            /**
-             * Formats message content to preserve line breaks and special formatting
-             * 
-             * @param {string} content - The raw message content
-             * @returns {string} - Formatted HTML content
-             */
-            formatMessageContent(content) {
-                if (!content) return '';
-
-                // Preserva o HTML existente, mas também garante que quebras de linha funcionem
-                // e que caracteres especiais sejam exibidos corretamente
-                const formattedContent = content
-                    // Preserva quebras de linha que não estão dentro de tags HTML
-                    .replace(/(?<=>|^)([^<]+)(?=<|$)/g, (match) => {
-                        return match.replace(/\n/g, '<br>');
-                    });
-
-                return formattedContent;
-            },
+            // Escaped first, then line breaks: see message-format.js
+            formatMessageContent,
 
             /**
              * Determines if the content is valid JSON
