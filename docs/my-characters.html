@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My characters · Perchance DB</title>
+
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Apply the saved theme before the first paint -->
+    <script src="js/theme-boot.js"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Font Awesome via CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link href="css/main.css" rel="stylesheet">
+    <link href="css/theme.css" rel="stylesheet">
+    <link href="css/auth.css" rel="stylesheet">
+    <link href="css/user-settings.css" rel="stylesheet">
+    <link href="css/my-characters.css" rel="stylesheet">
+
+    <!-- Vue 3 and Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.3.4/dist/vue.global.prod.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Pinia and VueDemi -->
+    <script src="https://cdn.jsdelivr.net/npm/vue-demi@0.14.6/lib/index.iife.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/pinia@2.1.7/dist/pinia.iife.prod.js"></script>
+
+    <!-- nsfwjs and tfjs are loaded by js/nsfw-check.js, only when an image must be checked -->
+</head>
+
+<body>
+    <!-- Vue 3 App Container -->
+    <div id="app" v-cloak class="d-flex flex-column min-vh-100">
+
+        <!-- Login modal component -->
+        <login-modal-component></login-modal-component>
+
+        <!-- Navigation bar component -->
+        <navbar-component></navbar-component>
+
+        <!-- Main Content -->
+        <main class="page-main mc-page">
+
+            <!-- Logged out -->
+            <div v-if="!stUser.userIsLoggedIn" class="empty-state">
+                <i class="fa-solid fa-pen-to-square empty-icon"></i>
+                <h2>Log in to manage your characters</h2>
+                <p>Publish your Perchance characters, edit their details or remove them.</p>
+                <button type="button" class="btn btn-primary" @click="openLogin">
+                    <i class="fas fa-arrow-right-to-bracket me-2"></i>Log in
+                </button>
+            </div>
+
+            <template v-else>
+                <header class="mc-head">
+                    <div>
+                        <h1 class="page-title">
+                            <template v-if="view === 'list'">My characters</template>
+                            <template v-else>{{ form.mode === 'edit' ? 'Edit character' : 'New character' }}</template>
+                        </h1>
+                        <p v-if="view === 'form' && form.mode === 'edit'" class="page-subtitle">{{ form.name }}</p>
+                        <p v-else-if="view === 'list' && !loading && items.length" class="page-subtitle">
+                            {{ items.length }} {{ items.length === 1 ? 'character' : 'characters' }}
+                        </p>
+                    </div>
+                    <button v-if="view === 'list'" type="button" class="btn btn-primary" @click="startCreate">
+                        <i class="fa-solid fa-plus me-2"></i>New character
+                    </button>
+                </header>
+
+                <!-- Form -->
+                <character-form v-if="view === 'form'" :form="form" :view="formView" :categories="categories"
+                    @load-link="loadLink" @load-file="loadFile" @avatar-file="onAvatarFile" @suggest="suggest"
+                    @publish="publish" @cancel="closeForm"></character-form>
+
+                <!-- List -->
+                <template v-else>
+                    <div v-if="loading" class="mc-list placeholder-glow" aria-hidden="true">
+                        <div v-for="n in 3" :key="n" class="mc-item">
+                            <span class="mc-thumb placeholder"></span>
+                            <div class="mc-body"><span class="placeholder col-4"></span></div>
+                        </div>
+                    </div>
+
+                    <div v-else-if="loadError" class="notice" role="alert">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span>{{ loadError }} <a href="#" @click.prevent="init">Try again</a></span>
+                    </div>
+
+                    <div v-else-if="!items.length" class="empty-state">
+                        <i class="fa-solid fa-user-pen empty-icon"></i>
+                        <h2>No characters yet</h2>
+                        <p>Share a character from Perchance and paste its link to publish it here.</p>
+                        <button type="button" class="btn btn-primary" @click="startCreate">
+                            <i class="fa-solid fa-plus me-2"></i>New character
+                        </button>
+                    </div>
+
+                    <ul v-else class="mc-list">
+                        <li v-for="item in items" :key="item.key" class="mc-item">
+                            <div class="mc-thumb" :class="{ blurred: item.character && isBlurred(item.character) }">
+                                <img v-if="item.character && imageUrl(item.character)" :src="imageUrl(item.character)" alt=""
+                                    loading="lazy" onerror="this.onerror=null; this.src='assets/empty_avatar.png'">
+                                <i v-else-if="item.character && isNsfwContent(item.character)" class="fa-solid fa-fire-flame-curved"></i>
+                                <i v-else class="fa-solid fa-user"></i>
+                            </div>
+
+                            <div class="mc-body">
+                                <h2 class="mc-name">
+                                    <a v-if="item.character" :href="'character-details.html?uuid=' + item.character.id">{{ itemName(item) }}</a>
+                                    <template v-else>{{ itemName(item) }}</template>
+                                    <span v-if="item.character?.is_nsfw" class="mc-nsfw">NSFW</span>
+                                </h2>
+                                <p v-if="item.submission" class="mc-meta">
+                                    {{ item.submission.action === 'delete' ? 'Removal' : item.submission.action === 'update' ? 'Update' : 'Submission' }}
+                                    sent {{ when(item.submission.created_at) }}
+                                </p>
+                                <span v-if="badge(item)" class="mc-badge" :class="'is-' + badge(item).kind"
+                                    :title="badge(item).kind === 'stuck' ? 'The publish did not finish. Wait a little or contact the site owner.' : ''">
+                                    <span v-if="badge(item).kind === 'queued'" class="spinner-border spinner-border-sm"></span>
+                                    <i v-else-if="badge(item).kind === 'published'" class="fa-solid fa-check"></i>
+                                    <i v-else class="fa-solid fa-triangle-exclamation"></i>
+                                    {{ badge(item).label }}
+                                </span>
+                            </div>
+
+                            <div v-if="item.character" class="mc-actions-row">
+                                <button type="button" class="btn btn-tonal" :disabled="isBusy(item)" @click="startEdit(item)">
+                                    <i class="fa-solid fa-pen-to-square me-2"></i>Edit
+                                </button>
+                                <button type="button" class="btn btn-ghost" :disabled="isBusy(item)" aria-label="Delete"
+                                    @click="askDelete(item)">
+                                    <i class="fa-solid fa-trash"></i>
+                                </button>
+                            </div>
+                        </li>
+                    </ul>
+                </template>
+            </template>
+        </main>
+
+        <!-- Delete confirmation -->
+        <div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true" ref="deleteModal">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="deleteModalLabel">Delete this character?</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-1"><strong>{{ deleteTarget ? itemName(deleteTarget) : '' }}</strong> will be removed from the catalog.</p>
+                        <p class="settings-hint mb-0">A removal counts toward today's limit of 10 changes.</p>
+                        <p v-if="deleteError" class="mc-error mt-3 mb-0" role="alert"><i class="fa-solid fa-circle-exclamation"></i>{{ deleteError }}</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ghost" data-bs-dismiss="modal" :disabled="deleting">Cancel</button>
+                        <button type="button" class="btn btn-danger" :disabled="deleting" @click="confirmDelete">
+                            <span v-if="deleting" class="spinner-border spinner-border-sm me-2"></span>Delete
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer component -->
+        <footer-component></footer-component>
+
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script type="module" src="js/my-characters.js"></script>
+</body>
+
+</html>
