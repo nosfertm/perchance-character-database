@@ -169,7 +169,7 @@ test('create keeps aiAnalysis.json only when the tags were AI suggested', async 
 
 test('a taken folder name gets a numeric suffix', async () => {
     const { root, created } = await existingFolder();
-    const second = await buildEntry(inboxEntry({ shareFileId: 'b'.repeat(32), shareUrl: shareUrl('b'.repeat(32)) }), options(root));
+    const second = await buildEntry(inboxEntry({ submissionId: 'sub-2', shareFileId: 'b'.repeat(32), shareUrl: shareUrl('b'.repeat(32)) }), options(root));
     assert.equal(second.folder, `${created.folder}_2`);
     assert.notEqual(second.characterId, created.characterId);
 });
@@ -355,8 +355,38 @@ test('delete removes the folder and hides the uuid', async () => {
     assert.equal(result.folder, created.folder);
 
     const missing = await buildEntry(inboxEntry({ action: 'delete', characterId: '11111111-1111-4111-8111-111111111111', shareUrl: null, shareFileId: null }, { share: null, avatar: null }), options(root));
-    assert.equal(missing.error, 'not-found');
-    assert.equal(missing.hide, null);
+    // A folder that is already gone (a retried delete) succeeds and hides the character again
+    assert.equal(missing.error, null);
+    assert.equal(missing.hide, '11111111-1111-4111-8111-111111111111');
+    assert.deepEqual(missing.removes, []);
+    assert.equal(missing.writes.size, 0);
+    assert.equal(missing.folder, null);
+});
+
+test('a create rebuilt after its folder exists writes nothing and returns the same uuid', async () => {
+    const { root, created } = await existingFolder();
+    assert.equal(json(created, 'manifest.json').panelSubmissionId, 'sub-1');
+    const again = await buildEntry(inboxEntry(), options(root));
+    assert.equal(again.error, null);
+    assert.equal(again.action, 'create');
+    assert.equal(again.characterId, created.characterId);
+    assert.equal(again.folder, created.folder);
+    assert.equal(again.writes.size, 0);
+    assert.deepEqual(again.removes, []);
+    assert.equal(again.hide, null);
+    // A different submission with the same share file is still a new character
+    const other = await buildEntry(inboxEntry({ submissionId: 'sub-9' }), options(root));
+    assert.notEqual(other.characterId, created.characterId);
+    assert.equal(json(other, 'manifest.json').panelSubmissionId, 'sub-9');
+});
+
+test('an update keeps manifest.panelSubmissionId, with or without a new share file', async () => {
+    const { root, created } = await existingFolder();
+    const meta = await buildEntry(inboxEntry(updateRequest(created, { form: { description: 'New', rating: 'sfw', tags: {}, aiSuggested: false } }), { share: null, avatar: null }), options(root));
+    assert.equal(json(meta, 'manifest.json').panelSubmissionId, 'sub-1');
+    const rebuilt = await buildEntry(inboxEntry(updateRequest(created, { form: { description: 'New', rating: 'sfw', tags: {}, aiSuggested: false } }), { avatar: null }), options(root));
+    assert.equal(rebuilt.error, null);
+    assert.equal(json(rebuilt, 'manifest.json').panelSubmissionId, 'sub-1');
 });
 
 test('buildEntry never writes to the repo root', async () => {

@@ -83,22 +83,27 @@ function readJson(file) {
     }
 }
 
-/** The folder of a character, found by manifest.uuid: { rating, name, folder, dir, manifest } or null. */
-function findFolder(root, characterId, charactersDir) {
-    const wanted = String(characterId ?? '').toLowerCase();
-    if (!wanted) return null;
+/** The first character folder whose manifest matches: { rating, name, folder, dir, manifest } or null. */
+function findFolderBy(root, charactersDir, matches) {
     for (const rating of RATINGS) {
         const ratingDir = path.join(root, charactersDir, rating);
         if (!fs.existsSync(ratingDir)) continue;
         for (const name of fs.readdirSync(ratingDir)) {
             const dir = path.join(ratingDir, name);
             const manifest = readJson(path.join(dir, 'manifest.json'));
-            if (manifest && String(manifest.uuid ?? '').toLowerCase() === wanted) {
+            if (manifest && matches(manifest)) {
                 return { rating, name, folder: `${charactersDir}/${rating}/${name}`, dir, manifest };
             }
         }
     }
     return null;
+}
+
+/** The folder of a character, found by manifest.uuid. */
+function findFolder(root, characterId, charactersDir) {
+    const wanted = String(characterId ?? '').toLowerCase();
+    if (!wanted) return null;
+    return findFolderBy(root, charactersDir, manifest => String(manifest.uuid ?? '').toLowerCase() === wanted);
 }
 
 // Every file of a folder as relative path -> Buffer
@@ -201,6 +206,9 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, p
     manifest.source = 'PANEL';
     manifest.authorId = request.userId;
     manifest.author = author;
+    // The create's submission id marks the folder, so a retried create finds it instead of building a twin
+    const createdBy = previous ? previous.manifest.panelSubmissionId : request.submissionId;
+    if (createdBy) manifest.panelSubmissionId = createdBy;
     manifest.downloadPath = `${scraper.CHARACTERS_DIR}/${rating}/${folderName}/character_${folderName}.gz`;
     if (previous) {
         for (const key of ['forkedFrom', 'shapeShifter_Pulls', 'galleryChat_Clicks', 'galleryDownload_Clicks', 'groupSettings']) {
@@ -227,6 +235,9 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, p
  * opts: { root (repo checkout), now (Date, or function returning one), upload(buffer) -> url | null, categories (categories.json) }
  * Returns { action, submissionId, characterId, folder, writes: Map<repo path, Buffer|string>, removes: string[],
  *   hide: string|null, error: string|null }. A removes entry is a file or a whole folder; apply removes before writes.
+ * A create whose submission already built a folder (manifest.panelSubmissionId) returns that folder's uuid
+ * with nothing to write, and a delete of a folder that is already gone succeeds (with hide), so a retried
+ * entry is harmless.
  * Errors are short codes (they reach the author): invalid-request, invalid-share-file, too-many-images,
  * image-upload-failed, data-image-left, missing-avatar, not-found, build-failed.
  */
@@ -246,8 +257,15 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
         const read = name => fs.existsSync(path.join(entryDir, name)) ? fs.readFileSync(path.join(entryDir, name)) : null;
         const dir = scraper.CHARACTERS_DIR;
 
+        if (request.action === 'create' && request.submissionId) {
+            const built = findFolderBy(root, dir, manifest => manifest.panelSubmissionId === request.submissionId);
+            if (built) return { ...result, characterId: built.manifest.uuid, folder: built.folder };
+        }
+
         const previous = request.action === 'create' ? null : findFolder(root, request.characterId, dir);
         if (request.action !== 'create') {
+            // A delete whose folder is already gone (a retried entry) still hides the character
+            if (!previous && request.action === 'delete' && request.characterId) return { ...result, hide: request.characterId };
             if (!previous) return fail('not-found');
             result.folder = previous.folder;
         }

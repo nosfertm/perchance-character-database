@@ -8,9 +8,17 @@
 # entries from the inbox.
 #
 # push (panel-inbox) the inbox changed: process it
-# schedule           weekly: when the inbox is empty, replace panel-inbox with a single
-#                    orphan commit (inbox/.gitkeep) so its history does not grow forever
+# schedule           weekly: process whatever is left in the inbox (the retry path for
+#                    entries a failed run kept), then, only if the inbox is empty AFTER
+#                    that, replace panel-inbox with a single orphan commit
+#                    (inbox/.gitkeep) so its history does not grow forever
 # workflow_dispatch  process the inbox by hand
+#
+# Retries are safe: a create's folder carries manifest.panelSubmissionId, so rebuilding
+# the same entry finds it instead of building a twin, and a delete of a folder that is
+# already gone still succeeds. An entry leaves the inbox only once its submission row is
+# published or failed (the "concluded" entries of panel-results.json); entries whose sync
+# did not finish (pending) or whose row could not be updated stay for the next run.
 #
 # Pushes made with GITHUB_TOKEN do not start other workflows, so the sync runs here
 # (sync-characters.mjs --since-synced) instead of through its own push trigger.
@@ -90,23 +98,6 @@ jobs:
             echo "The inbox is empty." >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      # Weekly reset. The lease makes the push fail if the Worker committed an entry
-      # since the checkout, so nothing is ever thrown away.
-      - name: Reset the inbox history
-        if: steps.inbox.outputs.has_entries == 'false' && github.event_name == 'schedule'
-        working-directory: inbox
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          OLD="$(git rev-parse HEAD)"
-          git checkout --orphan reset
-          git rm -rf -q .
-          mkdir inbox
-          touch inbox/.gitkeep
-          git add inbox/.gitkeep
-          git commit -q -m "Reset the panel inbox"
-          git push --force-with-lease="refs/heads/panel-inbox:$OLD" origin HEAD:panel-inbox
-
       - name: Build the entries
         id: build
         if: steps.inbox.outputs.has_entries == 'true'
@@ -151,6 +142,7 @@ jobs:
           done
 
       - name: Sync to Supabase
+        id: sync
         if: steps.publish.outcome == 'success' && steps.build.outputs.built != '0'
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -166,32 +158,49 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
-      # Runs even when the sync failed: the folders are already on main, so the entries
-      # must not be built a second time. A row without its characters row is marked failed.
+      # Runs even when the sync failed (the folders are already on main). With a failed sync,
+      # a row without its characters row stays queued (pending) instead of failing.
+      # Rewrites panel-results.json with the status and concluded flag of each entry.
       - name: Mark the submissions
         id: finish
         if: always() && steps.publish.outcome == 'success'
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: node db/.github/scripts/panel-publish.mjs finish --results=panel-results.json
+          SYNC_OUTCOME: ${{ steps.sync.outcome }}
+        run: |
+          SYNC_FLAG=""
+          if [ "$SYNC_OUTCOME" = "failure" ] || [ "$SYNC_OUTCOME" = "cancelled" ]; then
+            SYNC_FLAG="--sync-failed"
+          fi
+          node db/.github/scripts/panel-publish.mjs finish --results=panel-results.json $SYNC_FLAG
+
+      - name: Upload the results
+        if: always() && steps.build.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: panel-results
+          path: panel-results.json
+          if-no-files-found: ignore
+          retention-days: 30
 
       # A failed nudge is not an error: the Worker's cron catches up within 5 minutes
       - name: Refresh the catalog
-        if: always() && steps.finish.outcome == 'success' && steps.build.outputs.built != '0'
+        if: always() && steps.publish.outcome == 'success' && steps.build.outputs.built != '0'
         env:
           WORKER_REFRESH_SECRET: ${{ secrets.WORKER_REFRESH_SECRET }}
         run: |
           curl -fsS -X POST -H "X-Refresh-Secret: $WORKER_REFRESH_SECRET" https://db.characters.quest/catalog/sync \
             || echo "::warning::The catalog nudge failed; the Worker cron will catch up within 5 minutes."
 
+      # Only the concluded entries (row published or failed): the others are retried next run
       - name: Remove the processed entries from the inbox
-        if: always() && steps.finish.outcome == 'success'
+        if: always() && steps.publish.outcome == 'success'
         working-directory: inbox
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          jq -r '.[].entry' ../panel-results.json | while IFS= read -r entry; do
+          jq -r '.[] | select(.concluded == true) | .entry' ../panel-results.json | while IFS= read -r entry; do
             git rm -r -q --ignore-unmatch -- "inbox/$entry"
           done
           if git diff --cached --quiet; then
@@ -209,3 +218,27 @@ jobs:
             fi
             git pull --rebase origin panel-inbox
           done
+
+      # Weekly reset, only when the inbox is empty after the processing above. The lease
+      # makes the push fail if the Worker committed an entry since this fetch, so nothing
+      # is ever thrown away.
+      - name: Reset the inbox history
+        if: always() && github.event_name == 'schedule' && steps.inbox.outcome == 'success'
+        working-directory: inbox
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q --depth=1 origin panel-inbox
+          git reset -q --hard FETCH_HEAD
+          if [ -n "$(find inbox -mindepth 1 -maxdepth 1 -type d 2>/dev/null)" ]; then
+            echo "The inbox still has entries: no reset."
+            exit 0
+          fi
+          OLD="$(git rev-parse HEAD)"
+          git checkout -q --orphan reset
+          git rm -rf -q .
+          mkdir inbox
+          touch inbox/.gitkeep
+          git add inbox/.gitkeep
+          git commit -q -m "Reset the panel inbox"
+          git push --force-with-lease="refs/heads/panel-inbox:$OLD" origin HEAD:panel-inbox

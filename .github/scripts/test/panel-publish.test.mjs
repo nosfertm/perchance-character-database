@@ -147,10 +147,10 @@ test('buildAll deletes a folder and hides the character after the delete is appl
     assert.deepEqual(hidden, [created.characterId]);
 });
 
-test('buildAll does not hide the character of a failed delete', async () => {
+test('buildAll does not hide anything for a delete without a character id', async () => {
     const root = tempDir();
     const inbox = path.join(tempDir(), 'inbox');
-    inboxEntry(inbox, 'sub-1', { action: 'delete', characterId: 'f'.repeat(8) + '-0000-4000-8000-' + 'f'.repeat(12), form: null });
+    inboxEntry(inbox, 'sub-1', { action: 'delete', characterId: null, form: null });
     const hidden = [];
     const results = await buildAll(inbox, options(root, { hide: async id => hidden.push(id) }));
     assert.equal(results[0].error, 'not-found');
@@ -159,10 +159,11 @@ test('buildAll does not hide the character of a failed delete', async () => {
 
 test('finish marks an entry with an error as failed with that error', async () => {
     const db = fakeDb();
-    const failures = await finishResults(db, [
+    const { failures, outcomes } = await finishResults(db, [
         { submissionId: 's1', characterId: null, action: 'create', error: 'invalid-share-file' }
     ], () => NOW);
     assert.deepEqual(failures, []);
+    assert.deepEqual(outcomes.map(o => [o.status, o.concluded]), [['failed', true]]);
     assert.deepEqual(db.calls, [{
         method: 'PATCH',
         pathAndQuery: 'character_submissions?id=eq.s1',
@@ -205,11 +206,42 @@ test('finish keeps going after a row fails to update and reports it', async () =
         if (method === 'PATCH' && pathAndQuery.endsWith('s1')) throw new Error('boom');
         return request(method, pathAndQuery, options);
     };
-    const failures = await finishResults(db, [
+    const { failures, outcomes } = await finishResults(db, [
         { submissionId: 's1', characterId: null, action: 'create', error: 'build-failed' },
         { submissionId: 's2', characterId: 'c2', action: 'update', error: null }
     ], () => NOW);
     assert.equal(failures.length, 1);
     assert.match(failures[0], /s1/);
+    // The row that could not be updated is not concluded, so the cleanup keeps its entry
+    assert.deepEqual(outcomes.map(o => [o.submissionId, o.concluded]), [['s1', false], ['s2', true]]);
     assert.ok(db.calls.some(call => call.pathAndQuery === 'character_submissions?id=eq.s2'));
+});
+
+test('buildAll is idempotent: a second run over the same inbox builds nothing new', async () => {
+    const root = tempDir();
+    const inbox = path.join(tempDir(), 'inbox');
+    inboxEntry(inbox, 'sub-1', { createdAt: '2026-12-11T08:00:00.000Z' });
+    const [first] = await buildAll(inbox, options(root));
+    const before = fs.readdirSync(path.join(root, 'ai-character-chat', 'characters', 'sfw'), { recursive: true }).sort();
+
+    const [again] = await buildAll(inbox, options(root));
+    assert.equal(again.error, null);
+    assert.equal(again.characterId, first.characterId);
+    assert.deepEqual(fs.readdirSync(path.join(root, 'ai-character-chat', 'characters', 'sfw'), { recursive: true }).sort(), before);
+});
+
+test('finish with syncFailed leaves a create or update without a row queued and not concluded', async () => {
+    const db = fakeDb(['c2']);
+    const { failures, outcomes } = await finishResults(db, [
+        { submissionId: 's1', characterId: 'c1', action: 'create', error: null },
+        { submissionId: 's2', characterId: 'c2', action: 'update', error: null },
+        { submissionId: 's3', characterId: null, action: 'create', error: 'missing-avatar' },
+        { submissionId: 's4', characterId: 'c4', action: 'delete', error: null }
+    ], () => NOW, { syncFailed: true });
+    assert.deepEqual(failures, []);
+    assert.deepEqual(outcomes.map(o => [o.submissionId, o.status, o.concluded]),
+        [['s1', 'pending', false], ['s2', 'published', true], ['s3', 'failed', true], ['s4', 'published', true]]);
+    // s1 is not patched at all
+    assert.deepEqual(db.calls.filter(call => call.method === 'PATCH').map(call => call.pathAndQuery),
+        ['character_submissions?id=eq.s2', 'character_submissions?id=eq.s3', 'character_submissions?id=eq.s4']);
 });
