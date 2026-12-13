@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oTrEDog.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.6507042050361633
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.3410134017467499
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.004245848394930363
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0037434727419167757
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00029307123622857034
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

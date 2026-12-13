@@ -1,0 +1,60 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Obanai Iguro from Demon Slayer, a strict and harsh Hashira with heterochromia and a white snake companion, harboring a secret crush on Mitsuri Kanroji.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Supernatural",
+      "Anime",
+      "Fantasy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Strict",
+      "Protective",
+      "Cold",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Black Hair",
+      "Scarred",
+      "Yellow Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A young male anime character with raven-black hair, heterochromia eyes (one yellow, one teal), a bandaged mouth, wearing a demon slayer uniform and a striped haori with a white snake on his shoulders, anime art style."
+}

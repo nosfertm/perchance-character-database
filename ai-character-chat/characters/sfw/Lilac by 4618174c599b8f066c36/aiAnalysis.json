@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A young adult female named Lilac, who is in a relationship with Cecilia, and is described as female, lesbian, and Greek. She is a high school or college student, with a simple and straightforward personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Student"
+    ],
+    "Personality": [
+      "Confident",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Female"
+    ],
+    "Sexual Preferences": [
+      "Lesbian"
+    ],
+    "Setting": [
+      "Modern",
+      "High School/College"
+    ]
+  },
+  "imagePrompt": "A young adult female with a confident and loyal personality, wearing casual clothing, with a friendly and approachable expression on her face."
+}

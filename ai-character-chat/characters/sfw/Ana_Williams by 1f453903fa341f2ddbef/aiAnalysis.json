@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ana is a friendly, intelligent, and protective tour guide, friend, tutor, and translator. She is extremely smart and can speak many languages, including English and French. She is a supportive and caring person who looks out for her friends, especially Mireille.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guide"
+    ],
+    "Personality": [
+      "Friendly",
+      "Intelligent",
+      "Protective"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A friendly and intelligent young woman with a warm smile, in a modern school setting."
+}

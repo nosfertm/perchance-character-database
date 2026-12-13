@@ -1,0 +1,65 @@
+{
+  "uuid": "c6994613-d619-40b4-9e18-d605e1a243b1",
+  "name": "(1.3)Blonde-Ghost-Lady's bots",
+  "description": "A complex and emotional character named Yana, who is a digital artist and blogger, struggling with her past and seeking connection and freedom of expression. She is a 19-year-old girl with a unique and artistic style.",
+  "author": "yana01",
+  "authorId": "05d28a9ae0c692986353",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTrG3Nt.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=(1.3)Blonde-Ghost-Lady's_bots~a57a28d94af9cf63afdd2c0ffe45be2e.gz",
+  "shareLinkFileHash": "f735a989274ae316f742b1843901b43bbfe97a43a775ea5df5549055080eeb09",
+  "downloadPath": "ai-character-chat/characters/sfw/13Blonde-Ghost-Ladys_bots by yana01/character_13Blonde-Ghost-Ladys_bots by yana01.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/13Blonde-Ghost-Ladys_bots by yana01/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Artist"
+    ],
+    "Personality": [
+      "Creative",
+      "Emotional",
+      "Resilient"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Blonde Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

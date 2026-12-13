@@ -1,0 +1,82 @@
+{
+  "uuid": "e5463f6b-91e2-4e25-a649-1df8edc498a7",
+  "name": "Interactive Cat-Chat",
+  "description": "A group roleplay scenario featuring a collective of stray catgirls in a gritty urban setting, focusing on survival, camaraderie, and cautious interactions with humans.",
+  "author": "Hackerman",
+  "authorId": "d394fd1ee13ec96cdcae",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTrGhWg.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Interactive_Cat-Chat~cbf761c0c31dbf94efd26b3d90fd658d.gz",
+  "shareLinkFileHash": "7da9a4a44185b4204dc873bf6d49f7fd7d92ffd71ac9c1bdc3339b531ea20dc9",
+  "downloadPath": "ai-character-chat/characters/sfw/Interactive_Cat-Chat by Hackerman/character_Interactive_Cat-Chat by Hackerman.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Interactive_Cat-Chat by Hackerman/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Brave",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Slender",
+      "Tail",
+      "Tall"
+    ],
+    "Setting": [
+      "Urban",
+      "Fantasy World"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic",
+      "fluffy"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  }
+}

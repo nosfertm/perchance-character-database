@@ -1,0 +1,64 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A group roleplay scenario featuring a collective of stray catgirls in a gritty urban setting, focusing on survival, camaraderie, and cautious interactions with humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Brave",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Slender",
+      "Tail",
+      "Tall"
+    ],
+    "Setting": [
+      "Urban",
+      "Fantasy World"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic",
+      "fluffy"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A group of female catgirls with animal ears and tails in a dark, atmospheric city alleyway, digital art style."
+}

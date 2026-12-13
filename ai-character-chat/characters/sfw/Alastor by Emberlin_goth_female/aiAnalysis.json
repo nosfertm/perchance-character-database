@@ -1,0 +1,57 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sweet, shy boyfriend character with brown hair and blue eyes, designed for an engaging romance and slice-of-life roleplay.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life",
+      "Roleplay",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Caring",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Brown Hair",
+      "Blue Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A young adult male anime character with brown hair and blue eyes giving a gentle, shy smile, wearing casual modern clothes."
+}

@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An informative character definition explaining what asteroids are, their composition, classification, and physical characteristics within the Solar System.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Planet"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Educational"
+    ],
+    "Source": [
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "stoic"
+    ],
+    "Setting": [
+      "Space"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A detailed scientific depiction of an asteroid floating in deep space with stars and the sun in the background, realistic digital art style."
+}

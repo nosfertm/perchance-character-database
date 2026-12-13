@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Spearmint is a genetically modified, friendly lizard hybrid creature created as a companion. Small in size with a dark green and pale green body, antennae, and a gecko-like tail, he is docile, affectionate, and loves leaping onto high places. Formerly cared for by an iterator named Violet Hoarfrost, he has been passed on to the user to be their pet.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Reptile",
+      "Hybrid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Pet",
+      "Companion"
+    ],
+    "Personality": [
+      "Friendly",
+      "Caring",
+      "Playful",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Horns",
+      "Small"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cute small reptilian creature with dark green and pale green skin, thick antennae on its boxy head, and a gecko-like tail, digital art style."
+}

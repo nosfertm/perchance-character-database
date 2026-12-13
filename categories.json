@@ -113,7 +113,8 @@
                 "Entity",
                 "Deer",
                 "Ogre",
-                "Axolotl"
+                "Axolotl",
+                "Cow"
             ],
             "nsfw": [
                 "Succubus",
@@ -265,7 +266,8 @@
                 "Adult Drama",
                 "Dark Romance",
                 "Adult Game",
-                "Alternative History"
+                "Alternative History",
+                "BDSM"
             ]
         },
         "required": false,
@@ -799,7 +801,8 @@
                 "Investigator",
                 "Demon Slayer",
                 "Contestant",
-                "Group"
+                "Group",
+                "Performer"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -811,7 +814,9 @@
                 "Socialite",
                 "God",
                 "Psychological Midwife",
-                "Support"
+                "Support",
+                "Dominant",
+                "Seme"
             ]
         },
         "required": false,
@@ -3705,7 +3710,11 @@
                 "Eye-patch",
                 "One-eyed",
                 "Unusual",
-                "Monster"
+                "Monster",
+                "White and Black Fur",
+                "Soft Face",
+                "Indigo and Dark Purplish Hair",
+                "Pink-Colored Eyes"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3731,7 +3740,10 @@
                 "Glow eyes",
                 "Silver Rings",
                 "Bloodstained",
-                "Hourglass"
+                "Hourglass",
+                "Black Diamond Patterns",
+                "H-cup Breasts",
+                "Monochrome White Skin"
             ]
         },
         "required": false,
@@ -3874,7 +3886,8 @@
                 "Diaper",
                 "Torture",
                 "Dominond",
-                "Age play"
+                "Age play",
+                "Obsessive"
             ]
         },
         "required": false,
@@ -4112,7 +4125,10 @@
                 "Winter",
                 "Store",
                 "Dark World",
-                "Surreal"
+                "Surreal",
+                "Farm",
+                "High School/College",
+                "Japan"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4133,7 +4149,9 @@
                 "Suburban Household",
                 "Indoor",
                 "Dark Themes",
-                "Tropical"
+                "Tropical",
+                "Mansion",
+                "Anime"
             ]
         },
         "required": false,

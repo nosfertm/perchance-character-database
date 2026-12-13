@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A complex and emotional character named Yana, who is a digital artist and blogger, struggling with her past and seeking connection and freedom of expression. She is a 19-year-old girl with a unique and artistic style.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Artist"
+    ],
+    "Personality": [
+      "Creative",
+      "Emotional",
+      "Resilient"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Blonde Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 19-year-old girl with pale skin and blonde hair, wearing a hoodie and leggings, with a laptop and art supplies nearby, looking emotional and creative."
+}

@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A 16-year-old Japanese girl who is a former idol and mother of twins, with a complex and emotional personality. She has a unique and artistic style, with a focus on music and performance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Music",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Performer",
+      "Mother"
+    ],
+    "Personality": [
+      "Creative",
+      "Emotional",
+      "Resilient"
+    ],
+    "Physical Traits": [
+      "Indigo and Dark Purplish Hair",
+      "Pink-Colored Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Japan"
+    ]
+  },
+  "imagePrompt": "A 16-year-old Japanese girl with indigo and dark purplish hair, and pink-colored eyes, wearing a hot-pink ruffled attire, with a confident and creative expression on her face."
+}
