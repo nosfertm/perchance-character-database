@@ -162,6 +162,13 @@ export async function checkSubmission(meta, user, deps) {
 
 /* ------------------------------- Inbox commit ----------------------------- */
 
+const githubHeaders = env => ({
+    Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+    Accept: 'application/vnd.github+json',
+    'X-GitHub-Api-Version': '2022-11-28',
+    'User-Agent': 'perchance-db-api'
+});
+
 /**
  * One commit on the panel-inbox branch with the Git Data API. `files` are
  * { path, base64 } (binary, sent as given) or { path, text }. Retries from the
@@ -170,12 +177,7 @@ export async function checkSubmission(meta, user, deps) {
 export async function commitToInbox(files, message, deps) {
     const { env } = deps;
     const api = `https://api.github.com/repos/${env.GITHUB_REPO}/git`;
-    const headers = {
-        Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-        Accept: 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28',
-        'User-Agent': 'perchance-db-api'
-    };
+    const headers = githubHeaders(env);
     const call = (path, method = 'GET', body) => deps.fetch(`${api}/${path}`, {
         method,
         headers: body === undefined ? headers : { ...headers, 'Content-Type': 'application/json' },
@@ -217,6 +219,26 @@ export async function commitToInbox(files, message, deps) {
         if (update.status !== 422) throw new Error(`inbox ref update failed: ${update.status}`);
     }
     throw new Error('inbox ref kept moving');
+}
+
+/**
+ * Starts the panel-publish workflow. The inbox commit cannot: GitHub runs a push-triggered
+ * workflow from the pushed branch, and panel-inbox holds no workflows. A repository_dispatch
+ * runs the default branch's workflow (the token's Contents: write covers it). A failure is
+ * only logged: the workflow's hourly run picks the entry up.
+ */
+export async function startPublish(deps) {
+    const { env } = deps;
+    try {
+        const response = await deps.fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/dispatches`, {
+            method: 'POST',
+            headers: { ...githubHeaders(env), 'Content-Type': 'application/json' },
+            body: JSON.stringify({ event_type: 'panel-inbox' })
+        });
+        if (!response.ok) console.error(`panel-publish dispatch failed: ${response.status}`);
+    } catch (error) {
+        console.error(error);
+    }
 }
 
 /* ------------------------------ POST /panel/submit ------------------------ */
@@ -372,6 +394,7 @@ export async function handleSubmit(request, deps) {
         return json({ error: 'inbox-unavailable' }, 502);
     }
 
+    await startPublish(deps);
     return json({ submissionId }, 202);
 }
 

@@ -7,11 +7,16 @@
 # (panel-publish.mjs finish), nudges the Worker's catalog and removes the processed
 # entries from the inbox.
 #
-# push (panel-inbox) the inbox changed: process it
-# schedule           weekly: process whatever is left in the inbox (the retry path for
-#                    entries a failed run kept), then, only if the inbox is empty AFTER
-#                    that, replace panel-inbox with a single orphan commit
-#                    (inbox/.gitkeep) so its history does not grow forever
+# repository_dispatch (panel-inbox)
+#                    sent by the Worker right after its inbox commit: process the inbox.
+#                    A push to panel-inbox cannot start this: GitHub runs a push-triggered
+#                    workflow from the pushed branch, and panel-inbox holds no workflows.
+# schedule           hourly: process whatever is left in the inbox (entries whose dispatch
+#                    failed, and the retry path for entries a failed run kept); an empty
+#                    inbox ends the run after the checkouts.
+#                    Mondays 04:00 also: only if the inbox is empty AFTER that, replace
+#                    panel-inbox with a single orphan commit (inbox/.gitkeep) so its
+#                    history does not grow forever
 # workflow_dispatch  process the inbox by hand
 #
 # Retries are safe: a create's folder carries manifest.panelSubmissionId, so rebuilding
@@ -36,11 +41,12 @@
 name: Publish author panel submissions
 
 on:
-  push:
-    branches:
+  repository_dispatch:
+    types:
       - panel-inbox
   schedule:
     - cron: '0 4 * * 1'
+    - cron: '23 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -230,7 +236,7 @@ jobs:
       # makes the push fail if the Worker committed an entry since this fetch, so nothing
       # is ever thrown away.
       - name: Reset the inbox history
-        if: always() && github.event_name == 'schedule' && steps.inbox.outcome == 'success'
+        if: always() && github.event.schedule == '0 4 * * 1' && steps.inbox.outcome == 'success'
         working-directory: inbox
         run: |
           git config user.name "github-actions[bot]"

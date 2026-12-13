@@ -74,8 +74,12 @@ function supabase({
 
 // GitHub Git Data API routes; `patchStatuses` is consumed one per PATCH of the ref
 function github(patchStatuses = [200]) {
-    const state = { blobs: [], trees: [], commits: [], patches: [] };
+    const state = { blobs: [], trees: [], commits: [], patches: [], dispatches: [] };
     const router = (url, init) => {
+        if (url === 'https://api.github.com/repos/owner/repo/dispatches') {
+            state.dispatches.push(JSON.parse(init.body));
+            return new Response(null, { status: 204 });
+        }
         const match = /^https:\/\/api\.github\.com\/repos\/owner\/repo\/git\/(.*)$/.exec(url);
         if (!match) return null;
         const route = match[1];
@@ -333,6 +337,11 @@ test('submit queues a create: row first, then the inbox commit', async () => {
     const insertAt = urls.findIndex(u => u.startsWith('POST https://sb.test/rest/v1/character_submissions'));
     const recountAt = urls.findLastIndex(u => u.includes('character_submissions?user_id=eq.'));
     assert.ok(insertAt > 0 && recountAt > insertAt && commitAt > recountAt);
+
+    // Then the publish workflow is started
+    const dispatchAt = urls.indexOf('POST https://api.github.com/repos/owner/repo/dispatches');
+    assert.ok(dispatchAt > commitAt);
+    assert.deepEqual(gh.state.dispatches, [{ event_type: 'panel-inbox' }]);
 
     const insert = d.fetch.calls[insertAt];
     assert.deepEqual(JSON.parse(insert.body), {
