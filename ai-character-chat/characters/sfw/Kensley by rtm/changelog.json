@@ -1,7 +1,7 @@
 {
-  "currentVersion": "1.0.0",
+  "currentVersion": "1.1.0",
   "created": "2026-12-13T15:23:02.681Z",
-  "lastUpdated": "2026-12-13T15:23:02.681Z",
+  "lastUpdated": "2026-12-13T15:25:10.544Z",
   "history": [
     {
       "version": "1.0.0",
@@ -9,6 +9,14 @@
       "type": "initial",
       "changes": [
         "Published via the author panel"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-13T15:25:10.544Z",
+      "type": "update",
+      "changes": [
+        "Updated via the author panel"
       ]
     }
   ]
