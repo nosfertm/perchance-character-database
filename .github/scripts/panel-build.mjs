@@ -183,11 +183,72 @@ export async function fetchShareFile(fileId) {
     }
 }
 
+// Near copies: word 5-grams of the role instruction (the scraper's normalizeText), Jaccard at or over this
+export const SIMILAR_THRESHOLD = 0.9;
+const SHINGLE_WORDS = 5;
+
+const normalizeRole = text => String(text ?? '').normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
+
+function shingles(words) {
+    const set = new Set();
+    for (let i = 0; i + SHINGLE_WORDS <= Math.max(words.length, SHINGLE_WORDS); i++) {
+        set.add(words.slice(i, i + SHINGLE_WORDS).join(' '));
+    }
+    return set;
+}
+
+function jaccard(a, b) {
+    let shared = 0;
+    for (const item of a) if (b.has(item)) shared++;
+    return shared / (a.size + b.size - shared);
+}
+
+/**
+ * A published character whose role instruction is the same as `roleInstruction` (exact, after
+ * normalizing case and spaces), or at least SIMILAR_THRESHOLD alike and from another author.
+ * An author may publish variations of their own template; a copy of anyone's character is refused.
+ * Returns { folder, exact, score } or null. `exclude` is the folder being updated.
+ */
+export function findCopy(root, charactersDir, roleInstruction, { exclude = null, authorId = null } = {}) {
+    const text = normalizeRole(roleInstruction);
+    if (!text) return null;
+    const words = text.split(' ');
+    let mine = null;
+    let best = null;
+    for (const rating of RATINGS) {
+        const ratingDir = path.join(root, charactersDir, rating);
+        if (!fs.existsSync(ratingDir)) continue;
+        for (const name of fs.readdirSync(ratingDir)) {
+            const folder = `${charactersDir}/${rating}/${name}`;
+            if (folder === exclude) continue;
+            let other;
+            try {
+                other = normalizeRole(fs.readFileSync(path.join(ratingDir, name, 'src', 'roleInstruction.txt'), 'utf8'));
+            } catch {
+                continue;
+            }
+            if (!other) continue;
+            if (other === text) return { folder, exact: true, score: 1 };
+
+            // Jaccard at or over the threshold needs word counts at least that close
+            const otherWords = other.split(' ');
+            if (Math.min(words.length, otherWords.length) < SIMILAR_THRESHOLD * Math.max(words.length, otherWords.length)) continue;
+            mine ??= shingles(words);
+            const score = jaccard(mine, shingles(otherWords));
+            if (score < SIMILAR_THRESHOLD || (best && score <= best.score)) continue;
+            const owner = readJson(path.join(ratingDir, name, 'manifest.json'))?.authorId;
+            if (authorId && owner != null && String(owner) === String(authorId)) continue;
+            best = { folder, exact: false, score };
+        }
+    }
+    return best;
+}
+
 /**
  * Builds the files of a character from its share file (create, or update with a new share.gz).
  * Returns { files: Map<relative path, content>, folderName } or { error }.
  */
-async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, visibility, previous, taken, tags, description, form, author, uuid, now, upload }) {
+async function buildFromShare({ scraper, root, request, shareGz, avatarWebp, rating, visibility, previous, taken, tags, description, form, author, uuid, now, upload }) {
     let data;
     try {
         data = JSON.parse(zlib.gunzipSync(shareGz).toString('utf8'));
@@ -196,6 +257,16 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, v
     }
     const character = data?.addCharacter;
     if (!character || typeof character.roleInstruction !== 'string' || !character.roleInstruction.trim()) return { error: 'invalid-share-file' };
+
+    // Already in the catalog: the same character re-shared under a new link, or a near copy of someone else's
+    const copy = findCopy(root, scraper.CHARACTERS_DIR, character.roleInstruction, {
+        exclude: previous?.folder ?? null,
+        authorId: previous ? previous.manifest.authorId ?? request.userId : request.userId
+    });
+    if (copy) {
+        console.log(`${request.submissionId}: ${copy.exact ? 'same as' : `${Math.round(copy.score * 100)}% like`} ${copy.folder}`);
+        return { error: copy.exact ? 'duplicate-content' : 'similar-content' };
+    }
 
     if (await countEmbeddedImages(data, scraper.replaceDataImages) > MAX_IMAGES) return { error: 'too-many-images' };
     const safeUpload = async buffer => {
@@ -276,7 +347,7 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, v
  * entry is harmless.
  * Errors are short codes (they reach the author): invalid-request, invalid-share-file, too-many-images,
  * image-upload-failed, data-image-left, missing-avatar, not-found, build-failed, share-link-mismatch,
- * share-file-unavailable, not-panel-character.
+ * share-file-unavailable, not-panel-character, duplicate-content, similar-content.
  */
 export async function buildEntry(entryDir, { root, now, upload = async () => null, categories = [], fetchShare = fetchShareFile }) {
     const request = readJson(path.join(entryDir, 'request.json')) ?? {};
@@ -357,7 +428,7 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
 
         if (shareGz) {
             const built = await buildFromShare({
-                scraper, request, shareGz, avatarWebp, rating, visibility, previous, taken, tags, description, form, author, uuid, now: date, upload
+                scraper, root, request, shareGz, avatarWebp, rating, visibility, previous, taken, tags, description, form, author, uuid, now: date, upload
             });
             if (built.error) return fail(built.error);
             ({ files, folderName } = built);

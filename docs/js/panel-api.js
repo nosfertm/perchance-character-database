@@ -138,6 +138,8 @@ const SUBMISSION_ERRORS = {
     'not-found': 'The character no longer exists.',
     'build-failed': 'The character could not be built.',
     'not-panel-character': 'This character was not published through the panel, so it cannot be edited here.',
+    'duplicate-content': 'This character is already in the catalog: its role instruction is the same as another one.',
+    'similar-content': "This character is almost the same as another author's character in the catalog.",
     'inbox-unavailable': 'Publishing was unavailable. Try again.',
     'share-link-mismatch': 'The share link does not match this file. Paste the link you got when sharing this character.',
     'share-file-unavailable': 'The share file could not be downloaded from Perchance to check the link. Try again.',

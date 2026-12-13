@@ -5,7 +5,7 @@ import path from 'node:path';
 import test from 'node:test';
 import zlib from 'node:zlib';
 
-import { buildEntry, folderBaseName } from '../panel-build.mjs';
+import { SIMILAR_THRESHOLD, buildEntry, findCopy, folderBaseName } from '../panel-build.mjs';
 import { readFolders } from '../sync-characters.mjs';
 
 const fixture = fs.readFileSync(new URL('./fixtures/share-small.gz', import.meta.url));
@@ -174,7 +174,8 @@ test('create keeps aiAnalysis.json only when the tags were AI suggested', async 
 
 test('a taken folder name gets a numeric suffix', async () => {
     const { root, created } = await existingFolder();
-    const second = await buildEntry(inboxEntry({ submissionId: 'sub-2', shareFileId: 'b'.repeat(32), shareUrl: shareUrl('b'.repeat(32)) }), options(root));
+    const share = shareFile(data => { data.addCharacter.roleInstruction = 'Another Asoda altogether, with a role instruction of her own.'; });
+    const second = await buildEntry(inboxEntry({ submissionId: 'sub-2', shareFileId: 'b'.repeat(32), shareUrl: shareUrl('b'.repeat(32)) }, { share }), options(root));
     assert.equal(second.folder, `${created.folder}_2`);
     assert.notEqual(second.characterId, created.characterId);
 });
@@ -388,10 +389,9 @@ test('a create rebuilt after its folder exists writes nothing and returns the sa
     assert.equal(again.writes.size, 0);
     assert.deepEqual(again.removes, []);
     assert.equal(again.hide, null);
-    // A different submission with the same share file is still a new character
+    // A different submission with the same share file is a copy of the published character
     const other = await buildEntry(inboxEntry({ submissionId: 'sub-9' }), options(root));
-    assert.notEqual(other.characterId, created.characterId);
-    assert.equal(json(other, 'manifest.json').panelSubmissionId, 'sub-9');
+    assert.equal(other.error, 'duplicate-content');
 });
 
 test('an update keeps manifest.panelSubmissionId, with or without a new share file', async () => {
@@ -565,4 +565,51 @@ test('visibility goes in the manifest and reaches the sync as is_private', async
 test('visibility defaults to public', async () => {
     const result = await buildEntry(inboxEntry(), options(tempDir()));
     assert.equal(json(result, 'manifest.json').visibility, 'public');
+});
+
+/* --------------------------------- Copies --------------------------------- */
+
+const ROLE = Array.from({ length: 60 }, (_, i) => `sentence ${i} about the character and her world`).join('. ');
+// The same text with one word changed in every 30th sentence: well over the threshold
+const NEAR = ROLE.split('. ').map((line, i) => (i % 30 === 0 ? line.replace('world', 'town') : line)).join('. ');
+const withRole = text => shareFile(data => { data.addCharacter.roleInstruction = text; });
+
+test('a re-shared copy of a published character is refused, whatever the case and spacing', async () => {
+    const { root } = await existingFolder({}, { share: withRole(ROLE) });
+    const copy = withRole(`  ${ROLE.toUpperCase().replaceAll(' ', '   ')} `);
+    const result = await buildEntry(inboxEntry({ submissionId: 'sub-2', shareFileId: 'b'.repeat(32), shareUrl: shareUrl('b'.repeat(32)) }, { share: copy }), options(root));
+    assert.equal(result.error, 'duplicate-content');
+    assert.equal(result.writes.size, 0);
+});
+
+test("a near copy of another author's character is refused", async () => {
+    const { root } = await existingFolder({ userId: '11111111-1111-4111-8111-111111111111' }, { share: withRole(ROLE) });
+    const result = await buildEntry(inboxEntry({ submissionId: 'sub-2', shareFileId: 'b'.repeat(32), shareUrl: shareUrl('b'.repeat(32)) }, { share: withRole(NEAR) }), options(root));
+    assert.equal(result.error, 'similar-content');
+});
+
+test('an author may publish a near copy of their own character', async () => {
+    const { root } = await existingFolder({}, { share: withRole(ROLE) });
+    const result = await buildEntry(inboxEntry({ submissionId: 'sub-2', shareFileId: 'b'.repeat(32), shareUrl: shareUrl('b'.repeat(32)) }, { share: withRole(NEAR) }), options(root));
+    assert.equal(result.error, null);
+});
+
+test('an update is not compared with its own folder', async () => {
+    const { root, created } = await existingFolder({}, { share: withRole(ROLE) });
+    const dir = inboxEntry(updateRequest(created, {
+        shareFileId: 'c'.repeat(32), shareUrl: shareUrl('c'.repeat(32)),
+        form: { description: 'd', rating: 'sfw', tags: {}, aiSuggested: false }
+    }), { share: withRole(NEAR), avatar: null });
+    const result = await buildEntry(dir, options(root));
+    assert.equal(result.error, null);
+});
+
+test('findCopy scores near copies and ignores unrelated text', async () => {
+    const { root, created } = await existingFolder({}, { share: withRole(ROLE) });
+    const near = findCopy(root, 'ai-character-chat/characters', NEAR);
+    assert.equal(near.folder, created.folder);
+    assert.equal(near.exact, false);
+    assert.ok(near.score >= SIMILAR_THRESHOLD && near.score < 1);
+    assert.equal(findCopy(root, 'ai-character-chat/characters', 'A completely different character with nothing in common.'), null);
+    assert.equal(findCopy(root, 'ai-character-chat/characters', ROLE, { exclude: created.folder }), null);
 });

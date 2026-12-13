@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
+import zlib from 'node:zlib';
 
 import { applyBuild, buildAll, finishResults, listInboxEntries } from '../panel-publish.mjs';
 
@@ -13,9 +14,17 @@ const USER = '8b0e7f0e-1d3c-4a52-9a54-4f3f3d6f2a11';
 const AVATAR = Buffer.from('RIFF....WEBPfake-avatar');
 
 const tempDir = () => fs.mkdtempSync(path.join(os.tmpdir(), 'panel-publish-'));
+const shares = new Map(); // file id -> share file served for it
+
+// The fixture with another role instruction: a different character with the same name
+function otherShare(text) {
+    const data = JSON.parse(zlib.gunzipSync(fixture).toString('utf8'));
+    data.addCharacter.roleInstruction = text;
+    return zlib.gzipSync(JSON.stringify(data));
+}
 
 /** Writes inbox/<id>/ (request.json, share.gz, avatar.webp) into `inbox` and returns its directory. */
-function inboxEntry(inbox, id, overrides = {}) {
+function inboxEntry(inbox, id, overrides = {}, share = fixture) {
     const dir = path.join(inbox, id);
     fs.mkdirSync(dir, { recursive: true });
     const fileId = overrides.shareFileId === undefined ? 'a'.repeat(32) : overrides.shareFileId;
@@ -34,13 +43,14 @@ function inboxEntry(inbox, id, overrides = {}) {
     };
     fs.writeFileSync(path.join(dir, 'request.json'), JSON.stringify(request));
     if (request.action === 'create') {
-        fs.writeFileSync(path.join(dir, 'share.gz'), fixture);
+        fs.writeFileSync(path.join(dir, 'share.gz'), share);
+        if (fileId) shares.set(fileId, share);
         fs.writeFileSync(path.join(dir, 'avatar.webp'), AVATAR);
     }
     return dir;
 }
 
-const options = (root, extra = {}) => ({ root, now: () => NOW, upload: async () => null, categories, fetchShare: async () => fixture, ...extra });
+const options = (root, extra = {}) => ({ root, now: () => NOW, upload: async () => null, categories, fetchShare: async id => shares.get(id) ?? fixture, ...extra });
 const charactersOf = (root, rating) => {
     const dir = path.join(root, 'ai-character-chat', 'characters', rating);
     return fs.existsSync(dir) ? fs.readdirSync(dir).sort() : [];
@@ -99,7 +109,8 @@ test('buildAll builds two same-name creates into distinct folders, in order', as
     const inbox = path.join(tempDir(), 'inbox');
     // sub-a is older but sorts after: createdAt decides
     inboxEntry(inbox, 'sub-z', { createdAt: '2026-12-11T08:00:00.000Z' });
-    inboxEntry(inbox, 'sub-a', { createdAt: '2026-12-11T09:00:00.000Z', shareFileId: 'b'.repeat(32) });
+    inboxEntry(inbox, 'sub-a', { createdAt: '2026-12-11T09:00:00.000Z', shareFileId: 'b'.repeat(32) },
+        otherShare('Another Asoda altogether, with a role instruction of her own.'));
 
     const results = await buildAll(inbox, options(root));
     assert.deepEqual(results.map(r => [r.submissionId, r.action, r.error, r.entry]),
