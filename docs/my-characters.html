@@ -83,7 +83,7 @@
 
                 <!-- Form -->
                 <character-form v-if="view === 'form'" :form="form" :view="formView" :categories="categories"
-                    @load-link="loadLink" @load-file="loadFile" @avatar-file="onAvatarFile" @suggest="suggest"
+                    @load-link="loadLink" @avatar-file="onAvatarFile" @suggest="suggest"
                     @publish="publish" @cancel="closeForm"></character-form>
 
                 <!-- List -->
@@ -123,6 +123,7 @@
                                     <a v-if="item.character" :href="'character-details.html?uuid=' + item.character.id">{{ itemName(item) }}</a>
                                     <template v-else>{{ itemName(item) }}</template>
                                     <span v-if="item.character?.is_nsfw" class="mc-nsfw">NSFW</span>
+                                    <span v-if="item.character?.is_private" class="mc-private" title="Only you see it"><i class="fa-solid fa-lock me-1"></i>Private</span>
                                 </h2>
                                 <p v-if="item.submission" class="mc-meta">
                                     {{ item.submission.action === 'delete' ? 'Removal' : item.submission.action === 'update' ? 'Update' : 'Submission' }}

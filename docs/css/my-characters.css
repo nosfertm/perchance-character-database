@@ -102,6 +102,18 @@
     vertical-align: middle;
 }
 
+.mc-private {
+    margin-left: 0.5rem;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink-muted);
+    border: 1px solid var(--line-strong);
+    vertical-align: middle;
+}
+
 .mc-meta {
     margin: 0 0 0.35rem;
     color: var(--ink-muted);
@@ -200,39 +212,6 @@
     margin-bottom: 0.35rem;
 }
 
-.mc-drop {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    margin-top: 0.75rem;
-    padding: 1rem 1.1rem;
-    border: 1.5px dashed var(--line-strong);
-    border-radius: var(--radius);
-    color: var(--ink-muted);
-    font-size: 0.9rem;
-    transition: border-color 0.15s, background-color 0.15s;
-}
-
-.mc-drop.over {
-    border-color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 10%, transparent);
-}
-
-.mc-drop > i {
-    font-size: 1.3rem;
-}
-
-.mc-pick {
-    color: var(--link);
-    font-weight: 600;
-    text-decoration: underline;
-    cursor: pointer;
-}
-
-.mc-pick:hover {
-    color: var(--link-hover);
-}
-
 .mc-error {
     display: flex;
     align-items: baseline;
@@ -302,6 +281,17 @@
 
 .mc-rating {
     max-width: 12rem;
+}
+
+/* Rating and visibility, side by side when there is room */
+.mc-selects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+}
+
+.mc-selects > div {
+    flex: 1 1 14rem;
 }
 
 /* Tags */

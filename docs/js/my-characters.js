@@ -24,12 +24,6 @@ const RECENT_FAILED_MS = 7 * 24 * 60 * 60 * 1000;
 // A published submission keeps the polling going this long while the catalog does not show it yet
 const CATALOG_WAIT_MS = 3 * 60 * 1000;
 
-const sameBytes = (a, b) => {
-    const x = new Uint8Array(a);
-    const y = new Uint8Array(b);
-    return x.length === y.length && x.every((byte, index) => byte === y[index]);
-};
-
 // An NSFW image is loaded again when the character's files change (new asset_version)
 const imageKey = character => `${character.image_path}#${character.asset_version || ''}`;
 
@@ -82,11 +76,12 @@ function newForm(mode, character = null) {
         mode,
         character,
         // Share file
-        linkInput: '', source: null, loadedLink: '', fileName: '', shareBytes: null, shareName: '',
+        linkInput: '', loadedLink: '', shareBytes: null, shareName: '',
         content: null, loadingShare: false, shareError: '',
-        // Details
+        // Card
         name: character ? decodeText(character.name || '') : '',
         description: '', rating, originalRating: rating, tags: {},
+        visibility: character?.is_private ? 'private' : 'public',
         aiSuggested: false, suggesting: false, suggestError: '',
         // Image: `blob` is the avatar to send (null keeps the current one on an edit)
         avatar: { blob: null, previewUrl: '', currentUrl: '', error: '' },
@@ -194,18 +189,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
             shareUrl() {
                 const form = this.form;
-                if (!form?.shareBytes) return null;
-                if (form.source === 'link') return panelShareUrl(form.loadedLink, form.shareName);
-                return panelShareUrl(form.linkInput, form.shareName) || panelShareUrl(form.fileName, form.shareName);
-            },
-
-            // File mode: the pasted link must be the link of the dropped file (its name carries the file id)
-            linkMismatch() {
-                const form = this.form;
-                if (!form?.shareBytes || form.source !== 'file') return false;
-                const fileId = /[0-9a-f]{32}/i.exec(form.fileName)?.[0].toLowerCase();
-                const linkId = shareFileId(form.linkInput);
-                return !!fileId && !!linkId && fileId !== linkId;
+                return form?.shareBytes ? panelShareUrl(form.loadedLink, form.shareName) : null;
             },
 
             tagCount() {
@@ -216,19 +200,15 @@ document.addEventListener('DOMContentLoaded', async () => {
                 const form = this.form;
                 if (!form) return {};
 
-                const needsShareLink = !!form.shareBytes && !this.shareUrl;
                 const hasAvatar = !!form.avatar.blob || form.mode === 'edit';
                 const hasContent = form.mode === 'edit' || !!form.shareBytes;
                 return {
                     ratingLock: this.ratingLock,
-                    needsShareLink,
-                    linkMismatch: this.linkMismatch,
-                    shareUrl: this.shareUrl,
                     tagCount: this.tagCount,
                     maxTags: MAX_TAGS,
                     maxDescription: MAX_DESCRIPTION,
                     canSuggest: !!form.name && !!(form.content?.excerpt || form.description.trim()),
-                    canPublish: hasContent && hasAvatar && !needsShareLink && !this.linkMismatch && !form.submitting && !form.loadingShare
+                    canPublish: hasContent && hasAvatar && (!form.shareBytes || !!this.shareUrl) && !form.submitting && !form.loadingShare
                         && form.nsfw.state !== 'checking' && this.tagCount <= MAX_TAGS
                         && form.description.length <= MAX_DESCRIPTION
                 };
@@ -311,7 +291,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 this.loadError = '';
                 try {
                     const [characters, categories] = await Promise.all([
-                        loadCatalog({ force: true }),
+                        this.fetchCharacters(),
                         loadCategories().catch(error => {
                             console.error('Failed to load categories:', error);
                             return [];
@@ -355,9 +335,22 @@ document.addEventListener('DOMContentLoaded', async () => {
                 });
             },
 
+            // The catalog plus the user's private characters, which the catalog leaves out
+            async fetchCharacters() {
+                const [catalog, { data: mine, error }] = await Promise.all([
+                    loadCatalog({ force: true }),
+                    supabase.rpc('get_my_private_characters')
+                ]);
+                if (error) console.error('Failed to load your private characters:', error);
+                const priv = Array.isArray(mine) ? mine : [];
+                // Read straight from the database, so fresher than the catalog while a visibility change syncs
+                const ids = new Set(priv.map(character => character.id));
+                return [...catalog.filter(character => !ids.has(character.id)), ...priv];
+            },
+
             async reloadCatalog() {
                 try {
-                    this.characters = await loadCatalog({ force: true });
+                    this.characters = await this.fetchCharacters();
                     this.loadNsfwImages();
                 } catch (error) {
                     console.warn('Catalog refresh failed:', error);
@@ -513,7 +506,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 form.loadingShare = true;
                 try {
                     const bytes = await fetchShareFile(link);
-                    await this.applyShare(form, bytes, { source: 'link', link });
+                    await this.applyShare(form, bytes, link);
                 } catch (error) {
                     this.fail(error, form, 'shareError', () => this.loadLink());
                 } finally {
@@ -521,22 +514,8 @@ document.addEventListener('DOMContentLoaded', async () => {
                 }
             },
 
-            async loadFile(file) {
-                const form = this.form;
-                form.shareError = '';
-                form.loadingShare = true;
-                try {
-                    if (file.size > MAX_SHARE_BYTES) throw new PanelError('too-large');
-                    await this.applyShare(form, await file.arrayBuffer(), { source: 'file', fileName: file.name });
-                } catch (error) {
-                    this.fail(error, form, 'shareError', null);
-                } finally {
-                    form.loadingShare = false;
-                }
-            },
-
             // Parse the share file, show its content and take its image
-            async applyShare(form, bytes, { source, link = '', fileName = '' }) {
+            async applyShare(form, bytes, link) {
                 if (bytes.byteLength > MAX_SHARE_BYTES) throw new PanelError('too-large');
 
                 let character;
@@ -547,9 +526,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 }
 
                 form.shareBytes = bytes;
-                form.source = source;
                 form.loadedLink = link;
-                form.fileName = fileName;
                 form.shareName = String(character.name ?? '');
                 form.content = describeContent(character);
                 if (form.mode === 'create') form.name = decodeText(form.shareName);
@@ -675,18 +652,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                 return tags;
             },
 
-            // Fetches the share file behind the link and compares it with the dropped file, byte for byte
-            async verifyShareLink(form) {
-                let remote;
-                try {
-                    remote = await fetchShareFile(this.shareUrl);
-                } catch (error) {
-                    if (error?.status === 401) throw error;
-                    throw new PanelError('share-file-unavailable');
-                }
-                if (!sameBytes(remote, form.shareBytes)) throw new PanelError('share-link-mismatch');
-            },
-
             async publish() {
                 const form = this.form;
                 if (!this.formView.canPublish) return;
@@ -694,8 +659,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                 form.submitError = '';
 
                 try {
-                    // A dropped file must be the one behind the pasted link, or the build rejects it a minute later
-                    if (form.shareBytes && form.source === 'file') await this.verifyShareLink(form);
                     const editing = form.mode === 'edit';
                     const meta = {
                         action: editing ? 'update' : 'create',
@@ -704,6 +667,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                         form: {
                             description: form.description.trim(),
                             rating: form.rating,
+                            visibility: form.visibility,
                             tags: this.payloadTags(form),
                             aiSuggested: form.aiSuggested
                         },
