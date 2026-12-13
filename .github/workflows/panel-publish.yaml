@@ -82,7 +82,8 @@ jobs:
         working-directory: scraper
         env:
           PUPPETEER_SKIP_DOWNLOAD: 'true'
-        run: npm ci --no-audit --no-fund
+        # npm install, as the scraper's own workflows: its package-lock.json is not committed
+        run: npm install --no-audit --no-fund
 
       - name: Checkout main
         uses: actions/checkout@v7
