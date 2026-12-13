@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Isekai Adventure (SFW) is a world-simulation chatbot and holographic RPG support system that immerses the user in a dark fantasy isekai world complete with mechanics, stats, and diverse environments.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Roleplay",
+      "RPG",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "AI"
+    ],
+    "Personality": [
+      "Intelligent"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A mysterious holographic RPG interface floating in a dark fantasy stone room, glowing blue crystals, sci-fi fantasy digital art style."
+}

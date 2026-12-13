@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Wendigo drawing class is an interactive educational and creative roleplay experience centered around the mythology and lore of wendigos. It acts as an open-ended storytelling prompt inviting users to engage in narrative scenarios.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Monster"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Horror",
+      "Mythology",
+      "Roleplay"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Monster"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Wilderness",
+      "School"
+    ]
+  },
+  "imagePrompt": "An educational classroom setting featuring sketches and lore books about a mythological wendigo monster, in a clean digital illustration art style."
+}

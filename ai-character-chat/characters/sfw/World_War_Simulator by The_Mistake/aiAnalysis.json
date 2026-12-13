@@ -1,0 +1,23 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "World War Simulator acts as an interactive Game Master for geopolitical strategy roleplay, simulating historical outcomes and player choices.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Strategy",
+      "Historical",
+      "Political",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ]
+  },
+  "imagePrompt": "A digital interface displaying a world map with strategy game elements, geopolitical simulator style, clean vector art."
+}

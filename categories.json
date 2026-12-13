@@ -3704,7 +3704,8 @@
                 "Unkempt Hair",
                 "Eye-patch",
                 "One-eyed",
-                "Unusual"
+                "Unusual",
+                "Monster"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3729,7 +3730,8 @@
                 "Young Adult",
                 "Glow eyes",
                 "Silver Rings",
-                "Bloodstained"
+                "Bloodstained",
+                "Hourglass"
             ]
         },
         "required": false,
@@ -3871,7 +3873,8 @@
                 "Captivity",
                 "Diaper",
                 "Torture",
-                "Dominond"
+                "Dominond",
+                "Age play"
             ]
         },
         "required": false,
@@ -3958,7 +3961,9 @@
                 "Mutual",
                 "One-sided",
                 "Rope Play",
-                "Abusive"
+                "Abusive",
+                "Breeding",
+                "Teasing"
             ]
         },
         "required": false,

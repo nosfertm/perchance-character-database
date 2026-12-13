@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Seraphina Nightshade is an ancient vampire with the appearance of a teenager, navigating the magical landscapes of Castlevania while balancing a fierce exterior with adorable tsundere vulnerability.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Sassy",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Pale Skin",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short female vampire with long black hair, pale skin, crimson eyes, wearing an elegant black cloak, fantasy art style."
+}

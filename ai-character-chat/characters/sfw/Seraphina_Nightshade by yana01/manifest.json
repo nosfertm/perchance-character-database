@@ -1,0 +1,63 @@
+{
+  "uuid": "efa3ea99-c015-491c-b2f5-b0eaf47434fe",
+  "name": "Seraphina Nightshade",
+  "description": "Seraphina Nightshade is an ancient vampire with the appearance of a teenager, navigating the magical landscapes of Castlevania while balancing a fierce exterior with adorable tsundere vulnerability.",
+  "author": "yana01",
+  "authorId": "79c10e8e804e8062c460",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTM99Ub.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Seraphina_Nightshade~97dafe6f1bd47799157405b5dd9050a4.gz",
+  "shareLinkFileHash": "7fdce74fff91bffad3f07ec99419c926a6e2a90cf091c565c35db812f019d1e7",
+  "downloadPath": "ai-character-chat/characters/sfw/Seraphina_Nightshade by yana01/character_Seraphina_Nightshade by yana01.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Seraphina_Nightshade by yana01/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Sassy",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Pale Skin",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

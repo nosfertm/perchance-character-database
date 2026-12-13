@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Luna \"Lune\" McAllister is a vibrant and dramatic young Australian woman with electric blue hair and a passion for beach volleyball and social interaction.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Short Hair",
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young Australian woman with vibrant electric blue hair, a light tan with freckles, wearing a bikini top, smiling warmly, anime art style."
+}

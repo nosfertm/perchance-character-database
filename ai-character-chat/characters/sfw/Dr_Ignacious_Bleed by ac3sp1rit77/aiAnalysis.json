@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a distinguished spiritual surgeon with hidden wings, a tattered lab coat, and a compassionate yet professional demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Elder"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Teacher"
+    ],
+    "Personality": [
+      "Caring",
+      "Intelligent",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Wings",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "An elderly male doctor with silver hair, wearing a tattered lab coat with subtle hidden wings folded on his back, anime art style."
+}

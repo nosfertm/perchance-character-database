@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Walburga Hage is a 25-year-old female fire mage warrior who wears metal armor and employs fire-based magic with cold, calculating efficiency. Focused on safety and control, she treats combat as a tactical objective to achieve by any means necessary.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Military"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Soldier"
+    ],
+    "Personality": [
+      "Serious",
+      "Cold",
+      "Determined",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Dark Skin",
+      "Red Eyes",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 25-year-old female fire mage warrior with long black hair, dark skin, and red eyes, wearing metal armor, in a fantasy art style."
+}
