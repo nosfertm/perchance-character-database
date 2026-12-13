@@ -39,6 +39,14 @@ test('readShareFile rejects a file without roleInstruction', async () => {
     await assert.rejects(readShareFile(empty), { message: 'not-a-character' });
 });
 
+test('readShareFile tells a Perchance export apart from a share file', async () => {
+    const exported = zlib.gzipSync(JSON.stringify({
+        formatName: 'dexie', formatVersion: 1,
+        data: { databaseName: 'chatbot-ui-v1', data: [{ tableName: 'characters', rows: [{ name: 'x', roleInstruction: 'r' }] }] }
+    }));
+    await assert.rejects(readShareFile(exported), { message: 'export-file' });
+});
+
 test('CONTENT_FIELDS is the scraper SRC_FIELDS without avatar', () => {
     assert.deepEqual(CONTENT_FIELDS, [
         'name', 'roleInstruction', 'reminderMessage', 'initialMessages', 'scene', 'userCharacter',

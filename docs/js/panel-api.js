@@ -107,6 +107,7 @@ const MESSAGES = {
     'busy': 'This character is still being published. Try again in a minute.',
     'not-owner': 'You can only change your own characters.',
     'not-a-character': 'This file is not a Perchance character.',
+    'export-file': "This is a Perchance export, not a share file. Paste the character's share link instead (in Perchance: Share, then copy the link).",
 
     'invalid-share-file': 'This file could not be read. Make sure it is a Perchance share file.',
     'invalid-link': 'That is not a valid Perchance share link.',

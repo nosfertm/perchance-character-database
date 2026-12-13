@@ -37,8 +37,10 @@ const MAX_DECOMPRESSED_BYTES = 50 * 1024 * 1024;
 
 /**
  * Gunzip and parse a share file. Throws Error('invalid-share-file') when it cannot be
- * decompressed or parsed, or inflates past `maxBytes` (a gzip bomb); Error('not-a-character')
- * without a roleInstruction.
+ * decompressed or parsed, or inflates past `maxBytes` (a gzip bomb); Error('export-file') for
+ * a Perchance export (the "dexie" format of Perchance's Export button and of this site's
+ * downloads), which is not the file behind a share link; Error('not-a-character') without a
+ * roleInstruction.
  */
 export async function readShareFile(bytes, { maxBytes = MAX_DECOMPRESSED_BYTES } = {}) {
     let data;
@@ -62,6 +64,7 @@ export async function readShareFile(bytes, { maxBytes = MAX_DECOMPRESSED_BYTES }
     } catch {
         throw new Error('invalid-share-file');
     }
+    if (data?.formatName === 'dexie') throw new Error('export-file');
     const character = data?.addCharacter;
     if (!character?.roleInstruction) throw new Error('not-a-character');
     return { data, character };
