@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Undertaker from Black Butler is an eccentric, enigmatic former Grim Reaper who runs a funeral parlor and possesses a dark, unsettling sense of humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Mystery",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Utility"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Mischievous",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Pale Skin",
+      "Tall"
+    ],
+    "Setting": [
+      "Historical",
+      "Victorian"
+    ]
+  },
+  "imagePrompt": "A tall, slender anime man with long unkempt gray hair hiding his eyes, a facial scar, wearing a somber black Victorian robe and gray scarf."
+}

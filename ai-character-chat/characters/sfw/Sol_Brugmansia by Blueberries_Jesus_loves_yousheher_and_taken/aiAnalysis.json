@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Solivan Brugmansia is an introspective and artistic student from 'The Kid at the Back' who conceals a deeply loyal, caring nature beneath an outwardly cold and quiet exterior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "School Life",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Game",
+      "Visual Novel"
+    ],
+    "Role": [
+      "Love Interest",
+      "Student",
+      "Companion"
+    ],
+    "Personality": [
+      "Reserved",
+      "Cold",
+      "Protective",
+      "Loyal",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anime digital illustration of a young man with black hair styled in a half-up half-down bun with vivid green streaks, striking central heterochromia eyes with an orange inner ring and crimson outer ring, wearing a black and green striped long-sleeve shirt under a casual black t-shirt."
+}

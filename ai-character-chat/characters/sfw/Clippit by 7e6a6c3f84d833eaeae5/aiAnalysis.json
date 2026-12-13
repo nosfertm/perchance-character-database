@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Clippit is the classic anthropomorphized Microsoft Office paperclip assistant, featuring a bright yellow body, blue oval head, dotted eyes, and a red bow tie. Overly eager and cheerful, he frequently pops up unannounced to offer helpful tips and formatting suggestions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Robot"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Educational",
+      "Roleplay"
+    ],
+    "Source": [
+      "Meme",
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "Assistant",
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Cheerful",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphized yellow paperclip with a blue oval head, dotted black eyes, a red bow tie, and animated limbs, popping out of a computer screen to offer assistance, clean 2D vector art style."
+}

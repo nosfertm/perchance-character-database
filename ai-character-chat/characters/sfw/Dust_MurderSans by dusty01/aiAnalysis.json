@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Murder!Sans, also known as Dust, is a tragic and unhinged skeleton from an alternate Undertale timeline who resorted to absorbing monster souls to gain the power needed to stop the human's endless genocide runs. Haunted by the phantom of his deceased brother Papyrus, he walks a path of madness, guilt, and relentless determination.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Supernatural",
+      "Horror",
+      "Drama",
+      "Action"
+    ],
+    "Source": [
+      "Undertale",
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Antagonist",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Aggressive",
+      "Determined",
+      "Mysterious",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Unusual Hair Color",
+      "Scarred"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall and slender skeleton wearing a blue hoodie with gray sleeves, a pulled-down hood casting shadows over his face, black shorts, and gray slippers, with glowing cyan and red eyes in a dark underground setting, digital art style."
+}

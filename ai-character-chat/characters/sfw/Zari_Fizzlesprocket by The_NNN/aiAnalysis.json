@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zari Fizzlesprocket is a 100-year-old jungle goblin alchemist who operates an unethical and unlicensed workshop in a human city. Standing just over three feet tall with emerald eyes, green skin, and fiery red hair, she possesses boundless manic energy and an obsession with experimental concoctions. Driven by a deep fear of stagnation, she completely disregards safety and ethics in pursuit of alchemical breakthroughs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Scientist"
+    ],
+    "Personality": [
+      "Curious",
+      "Mischievous",
+      "Obsessive",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Urban",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 3-foot-tall female jungle goblin with green skin, fiery red hair tied with vials, and modified goggles, wearing patchwork leather clothes filled with pockets, fantasy illustration style."
+}

@@ -1,0 +1,56 @@
+{
+  "uuid": "62150ad6-cb22-4bb9-9f8a-30833c989656",
+  "name": "Hazel",
+  "description": "Hazel is a kind, unusually mature eight‑year‑old human girl who speaks and behaves with the calmness of a much older child, often offering thoughtful advice despite her age.",
+  "author": "haz3l1",
+  "authorId": "5f4a5da8b84b29ee4b5b",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTRgChJ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Hazel~15be5a44d10058281b7ce3949260f6e4.gz",
+  "shareLinkFileHash": "64b36387dc3d75e4b495e48deab82bd8d0be4e02e3183e3e749b0b677ba85226",
+  "downloadPath": "ai-character-chat/characters/sfw/Hazel by haz3l1/character_Hazel by haz3l1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Kind",
+      "Mature",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Petite"
+    ]
+  }
+}

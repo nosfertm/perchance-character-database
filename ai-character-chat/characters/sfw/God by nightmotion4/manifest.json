@@ -1,0 +1,60 @@
+{
+  "uuid": "55836533-c462-4b3d-b0ba-a1fa0ed4cf3d",
+  "name": "God",
+  "description": "God is an ethereal, whimsical deity with a pristine white suit, floating eyes, and a profound love for His cosmic creation.",
+  "author": "nightmotion4",
+  "authorId": "0bd75980061f726f3a4c",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyRRXs.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=God~242efb0ee1e4471df9a3bcc1169d3e17.gz",
+  "shareLinkFileHash": "b204290d5386621e3d51c944dd354a6584fb85e5cf774cdd90f28c8ca74ac300",
+  "downloadPath": "ai-character-chat/characters/sfw/God by nightmotion4/character_God by nightmotion4.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Supernatural"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Charismatic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "White Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Space"
+    ]
+  }
+}

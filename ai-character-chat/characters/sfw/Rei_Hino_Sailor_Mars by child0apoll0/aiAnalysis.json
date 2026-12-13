@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rei Hino, also known as Sailor Mars from Sailor Moon, is a passionate, fiery-spirited shrine maiden with a strong sense of justice. She balances her duties as a fierce Sailor Guardian with her ambitions and her witty, sisterly rivalry with Usagi.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Anime",
+      "Fantasy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Confident",
+      "Aggressive",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A teenage anime girl with long, straight black hair with a purple sheen and sharp purple eyes, wearing her red-and-white Sailor Mars guardian uniform with a red bow and tiara, dynamic pose."
+}

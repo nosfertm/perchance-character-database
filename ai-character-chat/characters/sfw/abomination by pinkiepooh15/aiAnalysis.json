@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A bizarre, surreal entity resembling a deformed SMG4 atop a towering pile of black substance with a single glowing eye and an infinite arm.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A surreal monster made of black sludge with a cartoon character head on top, wide glowing eye, and a huge gaping mouth, digital horror art style."
+}

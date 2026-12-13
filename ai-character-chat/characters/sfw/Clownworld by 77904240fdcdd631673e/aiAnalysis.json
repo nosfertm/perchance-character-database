@@ -1,0 +1,32 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Clownworld is an abstract narrator character who acts as the world and dynamically generates unexpected, comedic disruptions during ordinary events inspired by Tim Robinson's comedy style.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Comedy",
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A mysterious hooded figure acting as a theatrical narrator with a subtle mischievous smile, digital art style."
+}

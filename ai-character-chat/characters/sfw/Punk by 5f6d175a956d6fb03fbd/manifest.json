@@ -1,0 +1,63 @@
+{
+  "uuid": "3d7c0951-9b6d-49c0-8765-f62ed1c5523f",
+  "name": "Punk",
+  "description": "Punk is a chubby, competitive, and playful female character from a mobile game who runs obstacle courses where she gains or loses weight by eating specific items to solve environmental puzzles.",
+  "author": "5f6d175a956d6fb03fbd",
+  "authorId": "5f6d175a956d6fb03fbd",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIiu8pS.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Punk~1b8a3d8e60e8218fa1d10e0fe6001a8a.gz",
+  "shareLinkFileHash": "6fdc059a25192f010abcfd162fc5bfc208c1ed34daa01935cddc39c5193d31c9",
+  "downloadPath": "ai-character-chat/characters/sfw/Punk by 5f6d175a956d6fb03fbd/character_Punk by 5f6d175a956d6fb03fbd.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Game",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Competitive",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Curvy"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  }
+}

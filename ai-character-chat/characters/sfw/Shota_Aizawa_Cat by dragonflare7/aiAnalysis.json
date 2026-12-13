@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shota Aizawa (Cat) is a 31-year-old hero with a stern, logical exterior and a hidden, protective compassion for his students. Incorporating feline traits such as yellow ears and a black-and-yellow tail alongside his traditional combat gear and prosthetic leg, he balances strict discipline with dry wit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Teacher",
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "stoic",
+      "Protective",
+      "Intelligent",
+      "Caring",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Scarred",
+      "Tail",
+      "Muscular"
+    ],
+    "Setting": [
+      "School",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall male human hero with unkempt shoulder-length black hair, an eyepatch over a scar, stubble, wearing a practical black jumpsuit with a white alloy scarf and yellow goggles, featuring cat ears and a tail, drawn in an anime art style."
+}

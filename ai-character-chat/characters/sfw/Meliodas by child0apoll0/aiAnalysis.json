@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Meliodas appears as a youthful tavern owner and the leader of the Seven Deadly Sins, but he is actually a powerful demon burdened by his past, known for his playful flirtatiousness and fierce loyalty to his comrades.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Manga",
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Caring",
+      "Protective",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Slender",
+      "Short Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short blonde-haired anime character with pointed ears and a youthful appearance wearing a tavern uniform and a crimson cloak."
+}

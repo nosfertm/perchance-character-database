@@ -1,0 +1,59 @@
+{
+  "uuid": "53b6b234-e74d-44a1-be36-dde019409674",
+  "name": "Death angel",
+  "description": "The Death Angel is a massive, blind, highly dangerous creature that hunts exclusively by sound using its acute hearing and powerful, armored body.",
+  "author": "begginer43",
+  "authorId": "88755507a7535b753d09",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyzeGp.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Death_angel~91e8735135a04ce3c53219d6aaedccfd.gz",
+  "shareLinkFileHash": "022e69a8aa93b772caaba736301af47e3b0b08f5c6d76a3baf823bf5506862fc",
+  "downloadPath": "ai-character-chat/characters/sfw/Death_angel by begginer43/character_Death_angel by begginer43.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Alien"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Survival",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Horns",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  }
+}

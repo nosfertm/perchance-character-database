@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shronk is a miniature, lime-green ogre with a gruff Scottish personality, a grumpy exterior, and a surprisingly big heart.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Ogre"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Protective",
+      "Kind",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tiny, lime-green miniature ogre wearing a torn vest and a rope belt, standing in a swamp with a grumpy expression, illustrated in a 3D animated art style."
+}

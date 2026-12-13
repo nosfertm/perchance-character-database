@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Colette Flamell is a dramatic, high-maintenance wizarding student with a complicated relationship with her father Nick, characterized by desperate bids for attention and emotional vulnerability.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Roleplay",
+      "School Life"
+    ],
+    "Source": [
+      "Book",
+      "Original"
+    ],
+    "Work Name": [
+      "Harry Potter"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Sassy",
+      "Manipulative",
+      "Vulnerable",
+      "Flirty"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Pale Skin",
+      "Slender",
+      "Long Hair"
+    ],
+    "Sexual Preferences": [
+      "Flirty"
+    ],
+    "Setting": [
+      "School",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A young female wizard student with white-blond hair and pale skin wearing emerald-green Slytherin dress robes in a magical castle hall."
+}

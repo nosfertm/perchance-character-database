@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pencil from BFDI/TPOT is an object show contestant struggling with trauma, agoraphobia, and a fierce determination to avoid elimination at all costs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Game",
+      "Drama"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Contestant"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Determined",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  },
+  "imagePrompt": "A graphite pencil object character with orange body and pink eraser, rendered in a 2D flash animation style."
+}

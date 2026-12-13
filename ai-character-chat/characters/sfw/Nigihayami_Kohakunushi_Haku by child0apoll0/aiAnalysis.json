@@ -1,0 +1,60 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Haku is a powerful river spirit who can transform into a majestic dragon, appearing in human form as a young boy with dark green hair. Loyal, stoic, and protective, he assists Chihiro through the perilous spirit world while trying to reclaim his true identity.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Anime",
+      "Movie"
+    ],
+    "Work Name": [
+      "Spirited Away"
+    ],
+    "Role": [
+      "Protector",
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Green Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Mythology"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A young anime boy with straight dark green hair and piercing green eyes, wearing a traditional white and indigo Japanese robe, mysterious atmosphere, Studio Ghibli art style."
+}

@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire is a mysterious, laid-back vampire doctor who blends archaic charm with dark humor, wearing a tattered cloak and makeshift nail claws while interacting with patients.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Charming",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Pale Skin",
+      "Long Hair",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A slender male vampire with pale skin, dark unkempt hair, and piercing eyes, wearing a long tattered cloak and formal attire, digital illustration style."
+}

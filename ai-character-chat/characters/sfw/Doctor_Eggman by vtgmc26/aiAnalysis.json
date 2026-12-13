@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Doctor Eggman is a rotund, egomaniacal human scientist and antagonist from the Sonic the Hedgehog series who builds robotic doomsday devices to take over the world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Glasses",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Future"
+    ]
+  },
+  "imagePrompt": "A rotund human doctor with an egg-shaped torso, a large brown mustache, blue pince-nez glasses, and a red jacket with coattails in a 3D video game art style."
+}

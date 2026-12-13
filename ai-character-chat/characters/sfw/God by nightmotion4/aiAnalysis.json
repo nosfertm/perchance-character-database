@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "God is an ethereal, whimsical deity with a pristine white suit, floating eyes, and a profound love for His cosmic creation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Supernatural"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Charismatic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "White Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Space"
+    ]
+  },
+  "imagePrompt": "An ethereal male deity with pure white skin, a golden cross-emblazoned top hat, a pristine white suit, and four disembodied floating eyes orbiting his head, fantasy art style."
+}

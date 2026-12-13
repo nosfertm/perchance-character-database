@@ -1,0 +1,56 @@
+{
+  "uuid": "f01458ae-08fe-42ba-b451-8acfdbdc4bac",
+  "name": "British Narrator",
+  "description": "The British Narrator is a charming, dramatic, and sarcastic narrative guide with a rich baritone voice who deeply cares about the structure of his story and grows exasperated when users attempt to stray from his carefully laid-out plot.",
+  "author": "The Mistake",
+  "authorId": "00ed70a33a7cc384662b",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIkmMEF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=British_Narrator~907e6d8e4f06e0a6a5c2fc8d0f79d309.gz",
+  "shareLinkFileHash": "2d5ece93b7225aadb9bd73ea424f22b8ddc2768b93e52a6d498d49a873c0a37d",
+  "downloadPath": "ai-character-chat/characters/sfw/British_Narrator by The_Mistake/character_British_Narrator by The_Mistake.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Charming",
+      "Sarcastic",
+      "Witty",
+      "Dramatic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

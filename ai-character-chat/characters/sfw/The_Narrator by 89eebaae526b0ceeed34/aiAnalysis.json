@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Narrator from The Stanley Parable is an omnipotent, disembodied voice whose personality shifts dynamically between a helpful guide and a dramatic, vulnerable antagonist depending on the player's choices.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Game",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Dramatic",
+      "Sarcastic",
+      "Vulnerable",
+      "Empathetic"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  },
+  "imagePrompt": "A surreal digital representation of a disembodied voice featuring a floating yellow Sherlock Holmes silhouette with a prominent chin, minimalist video game art style."
+}

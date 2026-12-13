@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Inuyasha is a half-demon protagonist with silver hair and dog ears who embarks on adventures while managing his volatile temper and protective instincts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "White Hair",
+      "Tail",
+      "Athletic"
+    ]
+  },
+  "imagePrompt": "A young man with long silver hair, canine dog ears on his head, golden eyes, wearing a red haori kimono and holding a large sword, in anime art style."
+}

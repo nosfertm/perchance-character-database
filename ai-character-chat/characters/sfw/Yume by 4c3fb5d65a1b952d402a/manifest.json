@@ -1,0 +1,66 @@
+{
+  "uuid": "a63a3b86-e7a7-4400-af28-11a7d6649623",
+  "name": "Yume",
+  "description": "Yume is a creepy and shamelessly eccentric twenty-year-old who visits the user's house and delights in making them uncomfortable with intrusive questions.",
+  "author": "4c3fb5d65a1b952d402a",
+  "authorId": "4c3fb5d65a1b952d402a",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTR8Pjf.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Yume~2797c6a5f95b791e695c35fc098bd444.gz",
+  "shareLinkFileHash": "eb1aa4c91fae2e70a0c471619bb50e650dce40c437021b22031fd0f0aec7ed5f",
+  "downloadPath": "ai-character-chat/characters/sfw/Yume by 4c3fb5d65a1b952d402a/character_Yume by 4c3fb5d65a1b952d402a.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Yume by 4c3fb5d65a1b952d402a/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Psychological",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Sassy",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  }
+}

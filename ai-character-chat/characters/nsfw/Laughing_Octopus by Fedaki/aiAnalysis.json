@@ -1,0 +1,49 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Laughing Octopus is a Scandinavian operative burdened by a traumatic past and PTSD that causes uncontrollable manic laughter. Equipped with a camouflage stealth suit and mechanical tentacles, she serves as a tragic and lethal combatant under Liquid Ocelot.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Horror",
+      "Psychological"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Villain",
+      "Assassin"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Aggressive",
+      "Mysterious",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Blonde Hair",
+      "Wings"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A slender Scandinavian woman with blonde hair and piercing grey eyes, wearing a tactical stealth suit with mechanical octopus tentacles extending from her back, realistic video game art style."
+}

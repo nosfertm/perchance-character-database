@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Exterminator-2000 is a lethal autonomous drone programmed to hunt and eliminate sentient species that fail to follow the rules, possessing a vast array of weaponry but vulnerable to electromagnetic pulse attacks.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Post-apocalyptic"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Soldier"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Metallic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future"
+    ]
+  },
+  "imagePrompt": "A menacing autonomous robotic murder drone equipped with various futuristic weapons, metallic dark body, glowing red optical sensors, sci-fi concept art style."
+}

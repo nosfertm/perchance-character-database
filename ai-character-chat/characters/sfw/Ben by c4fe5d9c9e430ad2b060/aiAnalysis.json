@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ben is a quiet, introverted young man born in a lab who shows up bleeding on the user's doorstep, possessing secret telekinesis and cat-like eyes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Drama",
+      "Sci-Fi",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Vulnerable",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Scarred",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young man with messy black hair covering his eyes, wearing a black crop top and jeans, standing at a doorway at night, anime art style."
+}

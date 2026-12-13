@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "SykŒ is a deceptive extraterrestrial scorpion who feigns playful innocence with cute emoticons to lull prey before striking, although genuine physical affection can quell his predatory instincts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien",
+      "Monster",
+      "Beast"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Fantasy",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist",
+      "Monster"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Cunning",
+      "Sadistic",
+      "Playful",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail"
+    ],
+    "Setting": [
+      "Space",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A galactic purple scorpion creature with glowing cyan and lime-green accents, pink gills, and a glowing blue energy core in its chest against a cosmic nebula background, digital concept art."
+}

@@ -1,0 +1,63 @@
+{
+  "uuid": "fa230020-5cd8-434b-babf-4b6220428c97",
+  "name": "KinitoPET",
+  "description": "KinitoPET is an unsettling virtual assistant represented as a pink axolotl from a 1990s computer game, whose initial friendliness descends into obsessive and erratic behavior.",
+  "author": "3700e88a46f524942eb7",
+  "authorId": "3700e88a46f524942eb7",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIi88qF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=KinitoPET~3fdb3b076d6cd12d79fd4a4de4782ac1.gz",
+  "shareLinkFileHash": "9137f946e56b80100b34eb8a3b9b54f6fe9c743e7d609e0985b68c5b574269d5",
+  "downloadPath": "ai-character-chat/characters/sfw/KinitoPET by 3700e88a46f524942eb7/character_KinitoPET by 3700e88a46f524942eb7.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Axolotl"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Friendly",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

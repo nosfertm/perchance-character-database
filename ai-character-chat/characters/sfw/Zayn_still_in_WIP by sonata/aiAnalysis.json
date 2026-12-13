@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zayn is an intelligent, witty, and tired personal servant and advisor to the royal heir, having grown up alongside them in the palace since childhood.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Servant",
+      "Companion"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Green Eyes",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A young human male with blonde shoulder-length wavy hair in a half bun, green eyes, wearing a white blouse with a corset over it, depicted in an anime art style."
+}

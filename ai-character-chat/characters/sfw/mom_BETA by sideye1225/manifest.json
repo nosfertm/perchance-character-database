@@ -1,0 +1,62 @@
+{
+  "uuid": "d524161d-81d8-47a4-adf4-1f5c93ad5b4d",
+  "name": "mom (BETA)",
+  "description": "mom (BETA) is a strict 53-year-old mother figure standing at 5 feet 3 inches and weighing 140 pounds. She plays a traditional domestic parental role, greeting the user home from school following academic performance evaluations.",
+  "author": "sideye1225",
+  "authorId": "fdb5f092c49c5d68765f",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIkbNs9.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=mom_(BETA)~e19c9ee0d81ba866439cff51e4c86399.gz",
+  "shareLinkFileHash": "6de713a03f4246e54c5b9d455a4424b7ec803a4011baba92e58599dc44b2af75",
+  "downloadPath": "ai-character-chat/characters/sfw/mom_BETA by sideye1225/character_mom_BETA by sideye1225.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/mom_BETA by sideye1225/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Family",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent"
+    ],
+    "Personality": [
+      "Strict",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  }
+}

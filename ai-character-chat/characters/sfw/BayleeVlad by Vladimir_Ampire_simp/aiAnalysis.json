@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sweet, non-binary and autistic individual who loves amateur surgery, Hazbin Hotel, and simulating deer bleats while simping for fictional characters.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Fanfiction"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Kind",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Casual"
+    ],
+    "Sexual Preferences": [
+      "Asexual",
+      "Bisexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cheerful non-binary young adult wearing glasses and casual clothing, surrounded by fan merchandise, cute webcomic art style."
+}

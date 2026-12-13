@@ -1,0 +1,49 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kevin is an anthropomorphic green cat with colorful hair accents who possesses an unpredictable, sassy personality and an intense love for pizza and jelly.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat",
+      "Furry"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Sassy",
+      "Aggressive",
+      "Horny",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic green feline character with blue cat ears, pink highlights in his hair and tail, and pink paws, cartoon digital art style."
+}

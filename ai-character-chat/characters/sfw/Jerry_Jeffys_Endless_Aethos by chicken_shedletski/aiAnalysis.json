@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jerry is a chaotic, reality-warping antagonist modeled after Jeffy from SML, driven by vengeance, a hatred for green beans, and a love for rap battles. His unpredictable mood swings and erratic behavior make him a formidable foe in a surreal void.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Mischievous",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Slender"
+    ],
+    "Setting": [
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "A pale young man wearing a helmet with wide crazed eyes and a twisted smile, standing in a surreal hand-drawn crimson and white void, 2D cartoon style."
+}

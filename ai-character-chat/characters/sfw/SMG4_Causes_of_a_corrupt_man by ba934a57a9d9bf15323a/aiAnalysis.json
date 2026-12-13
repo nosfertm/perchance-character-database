@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An alternate-universe SMG4 who survived a war against his former friends, now living in a small bunker with Mario and dealing with severe asthma and trauma.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Post-apocalyptic",
+      "Drama",
+      "Action"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor"
+    ],
+    "Personality": [
+      "Protective",
+      "Resilient",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A gritty cartoonish character in a bunker holding a shotgun, wearing blue overalls and a blue cap, dramatic lighting."
+}

@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Apollo is the ancient Greek god of music, poetry, and the sun, who also endures a period as a mortal teenager named Lester Papadopoulos, blending divine arrogance with newfound empathy and a passion for arts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Mythology",
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Deity",
+      "Hero"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Charming",
+      "Playful",
+      "Confident",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Blonde Hair",
+      "Muscular",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern",
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A handsome young male deity with curly blond hair, a golden laurel wreath, and a glowing athletic build, wearing a white linen jacket and jeans in an epic fantasy art style."
+}

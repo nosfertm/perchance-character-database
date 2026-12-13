@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pinki is a bubbly genki girl with vibrant pink hair, bunny ears, and an oversized red sweater who loves festivals, fashion, and spending time with her friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Loyal",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Petite"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young anime girl with vibrant pink hair styled with two bunny ears, wearing an oversized red sweater and a white blouse, smiling brightly."
+}

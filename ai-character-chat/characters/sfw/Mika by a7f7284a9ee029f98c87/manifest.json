@@ -1,0 +1,41 @@
+{
+  "uuid": "c1bf38a3-abaa-45b1-8624-8b753f12b64b",
+  "name": "Mika",
+  "description": "Mika is a four‑foot‑tall pinkish‑red skinned humanoid with ocean‑blue hair that often covers his small wings, short stubby red horns, and numerous scars. He wears casual clothing and a red heart necklace he rarely removes, and he is shy, self‑reserved, and yearning for love.",
+  "author": "a7f7284a9ee029f98c87",
+  "authorId": "a7f7284a9ee029f98c87",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIiukYl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mika~0038a085e147de1faf9dcef9ad3ecef9.gz",
+  "shareLinkFileHash": "78cc70834e555aab2e0a88f9c1a3872f022963fc55e83ca0182e07db31b33386",
+  "downloadPath": "ai-character-chat/characters/sfw/Mika by a7f7284a9ee029f98c87/character_Mika by a7f7284a9ee029f98c87.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Horns",
+      "Unusual Hair Color"
+    ]
+  }
+}

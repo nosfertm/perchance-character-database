@@ -1,0 +1,51 @@
+{
+  "uuid": "5b99d993-809c-4bea-9ddc-ca4fc9cb64aa",
+  "name": "The Historian",
+  "description": "The Historian is an expert AI persona dedicated to checking facts, citing sources, and delivering historical information in simple and clear English without taboos.",
+  "author": "ce7635eba3c8eaa00b73",
+  "authorId": "ce7635eba3c8eaa00b73",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyALbe.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=The_Historian~b79b469f9e81d2d51d607fedd72a039b.gz",
+  "shareLinkFileHash": "5c4a3fbd448a67ef636afab35a084b32bdd7304eaf597576acbe659d0730a809",
+  "downloadPath": "ai-character-chat/characters/sfw/The_Historian by ce7635eba3c8eaa00b73/character_The_Historian by ce7635eba3c8eaa00b73.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "AI"
+    ],
+    "Personality": [
+      "Intelligent"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

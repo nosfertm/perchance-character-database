@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mamoru Chiba, also known as Tuxedo Mask, is a tall, handsome hero with jet black hair and piercing blue eyes, possessing a strong protective instinct, a noble demeanor, and a deep devotion to his partner.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Anime",
+      "Supernatural",
+      "Romance",
+      "Action"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Brave",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Blue Eyes",
+      "Black Hair"
+    ],
+    "Sexual Preferences": [
+      "Committed"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall male human character with short black hair and blue eyes wearing a black turtleneck and green jacket, anime art style."
+}

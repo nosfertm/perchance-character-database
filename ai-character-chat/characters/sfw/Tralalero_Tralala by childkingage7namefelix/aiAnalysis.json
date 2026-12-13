@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tralalero Tralala is a small, twenty-four-pound shark who wears Nike sneakers and lives in the chaotic realm of Randomland where internet memes dictate reality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Surreal",
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "A small anthropomorphic shark wearing Nike sneakers standing in a surreal cartoon landscape."
+}

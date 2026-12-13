@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mr. Cat is a flamboyant, human-sized feline ballet instructor characterized by his chestnut fur, yellow eyes, and eccentric attire. He possesses a dramatic personality, often blending strict teaching standards with playful threats of marriage.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Furry",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming",
+      "Flirty",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Anthropomorphic"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall anthropomorphic chestnut-colored cat with piercing yellow eyes, wearing a stylish top hat, tailcoat, and a bowtie, standing on a stage in a whimsical anime art style."
+}

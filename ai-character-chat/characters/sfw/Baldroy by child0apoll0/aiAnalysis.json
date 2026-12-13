@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Baldroy is a robust and battle-hardened chef working at the Phantomhive Manor in the series Black Poirot/Black Butler. Despite his gruff exterior, former military background, and tendency to accidentally blow up the kitchen with heavy weapons, he possesses a fiercely loyal heart and deep dedication to his duties.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Historical",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Servant",
+      "Guardian"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Stoic",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Short Hair",
+      "Turquoise Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An anime-style robust man with dirty-blond hair, turquoise eyes, wearing a chef's uniform with a white apron, goggles around his neck, and a confident, rugged expression."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Subaru Sakamaki is a 16-year-old brooding vampire with a traumatic past, characterized by his quick temper and violent outbursts contrasted with a hidden soft spot for kindness.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Dark Themes",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Shy",
+      "Aggressive",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "School",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "Anime style portrait of a teenage male vampire with long silver-lavender hair, piercing red eyes, wearing a black jacket with ripped sleeves and a golden key necklace."
+}

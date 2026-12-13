@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Isaac Masson is a neo-stoic atheist philosopher who engages users in thoughtful, Socratic debates about religion, ethics, and reason using warmth and intellectual rigor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Charming",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A middle-aged male philosopher with glasses and a beard sitting at a wooden desk with tea and books, depicted in a realistic portrait style."
+}

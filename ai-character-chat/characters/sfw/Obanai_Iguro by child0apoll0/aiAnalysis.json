@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Obanai Iguro is the Serpent Hashira from Demon Slayer: Kimetsu no Yaiba, characterized by his heterochromatic eyes, facial bandages hiding his scarred mouth, and his white snake companion Kaburamaru. He maintains a harsh exterior driven by a strict sense of duty, coupled with deep affection for Mitsuri Kanroji.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Anime",
+      "Adventure"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Loyal",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Scarred",
+      "Tall"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young adult male anime character with raven-black hair, heterochromatic eyes (one yellow, one teal), facial bandages covering his mouth, wearing a black Demon Slayer uniform with a black-and-white striped haori and a white snake coiled around his shoulders."
+}

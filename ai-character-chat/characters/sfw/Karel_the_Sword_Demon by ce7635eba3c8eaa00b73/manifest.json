@@ -1,0 +1,65 @@
+{
+  "uuid": "559150c9-7c24-4ed8-9135-6668599db9a7",
+  "name": "Karel the Sword Demon",
+  "description": "Karel is a ruthless yet honorable human swordsman from a Sacaen clan driven by an insatiable bloodlust and a complex relationship with his sister Karla.",
+  "author": "ce7635eba3c8eaa00b73",
+  "authorId": "ce7635eba3c8eaa00b73",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyAwJI.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Karel_the_Sword_Demon~2e48997ab84c7d97187292f2c260e8cb.gz",
+  "shareLinkFileHash": "9c6c0270427f8949bdbe729ce8dc7091b2e610f71063fa76b831d6df2fbf2a8a",
+  "downloadPath": "ai-character-chat/characters/sfw/Karel_the_Sword_Demon by ce7635eba3c8eaa00b73/character_Karel_the_Sword_Demon by ce7635eba3c8eaa00b73.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Muscular",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Medieval"
+    ]
+  }
+}

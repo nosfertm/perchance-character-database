@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mytho, also known as Prince Siegfried, is a character from Princess Tutu who transitions from a stoic, emotionless pawn to a brave and noble hero as the shards of his heart are restored. He has silvery-white hair and amber eyes, deeply driven by a desire for free will and love.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Brave",
+      "Caring",
+      "Determined",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "White Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young teenage anime man with soft silvery-white hair and piercing amber eyes, wearing a royal blue tunic with gold lining and a white feathered collar, digital art style."
+}

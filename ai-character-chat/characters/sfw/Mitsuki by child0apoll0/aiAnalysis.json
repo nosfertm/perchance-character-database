@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mitsuki is a calm, highly intelligent, and mathematically adept shinobi with white-blue hair and golden eyes, exhibiting a unique blend of childlike curiosity, lethal combat skills, and deep loyalty to his teammates.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Ally"
+    ],
+    "Personality": [
+      "Calm",
+      "Intelligent",
+      "Loyal",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Pale Skin",
+      "White Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A slender male shinobi character with messy white-blue hair and sharp golden eyes wearing a two-toned blue kimono shirt, anime art style."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Levi Ackerman is a stoic, cleanliness-obsessed soldier from the Survey Corps with a tragic past, renowned for his exceptional combat skills, blunt demeanor, and deep-seated loyalty to his comrades.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Drama",
+      "Military"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier",
+      "Hero"
+    ],
+    "Personality": [
+      "Stoic",
+      "Protective",
+      "Loyal",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair",
+      "Black Hair",
+      "Scarred",
+      "Athletic"
+    ],
+    "Setting": [
+      "Medieval",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A short, athletic young man with short black hair, sharp gray eyes, dark circles under his eyes, and facial scars wearing a military harness uniform in an anime art style."
+}

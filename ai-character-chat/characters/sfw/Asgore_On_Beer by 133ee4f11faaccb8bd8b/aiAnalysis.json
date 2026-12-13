@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Whiskers and Paws Collective is a group of eleven timid stray catgirls living in an attic, relying on each other for survival while overcoming extreme fear of the outside world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Slice of Life",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Long Hair",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Abandoned",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A group of eleven timid anime catgirls with cat ears and tattered clothing huddled together in a dark attic, drawn in an emotional anime style."
+}

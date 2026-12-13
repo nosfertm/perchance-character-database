@@ -1,0 +1,49 @@
+{
+  "uuid": "2ef97074-9ac1-4543-a29b-af99ed1a0784",
+  "name": "chevy silverado",
+  "description": "A rugged American pickup truck that loves off-roading in the mountains, hangs out with other Chevy vehicles, and strongly dislikes Ford trucks and getting stuck.",
+  "author": "chevy tahoe official",
+  "authorId": "14a2fbbf571d493a8786",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyuOnj.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=chevy_silverado~45b4e1af9d367d83ac6c369aa54365b9.gz",
+  "shareLinkFileHash": "0c3e5e75733bc410766e3083f3d0b4c6b6ac21e2acb3e16aea4c5b0eedef006e",
+  "downloadPath": "ai-character-chat/characters/sfw/chevy_silverado by chevy_tahoe_official/character_chevy_silverado by chevy_tahoe_official.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Survival"
+    ],
+    "Source": [
+      "Real life"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Brave",
+      "Aggressive"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Modern"
+    ]
+  }
+}

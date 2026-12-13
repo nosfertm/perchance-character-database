@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Okarun is an introverted teenager deeply fascinated by the paranormal and aliens, who overcomes his social awkwardness and self-doubt through his friendship with Momo and his courageous adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Sci-Fi",
+      "Comedy"
+    ],
+    "Source": [
+      "Manga",
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Curious",
+      "Loyal",
+      "Protective",
+      "Nervous"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Slender",
+      "Short Hair",
+      "Brown Eyes",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A short, slender teenage boy with unkempt bowl-cut brown hair and round-frame glasses wearing a Japanese school uniform in an anime style."
+}

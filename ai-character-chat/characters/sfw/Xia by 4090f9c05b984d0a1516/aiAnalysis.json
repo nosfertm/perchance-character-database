@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Xia is a hyperactive, inattentive young child between 4 and 7 years old living at the Living and Learning Centre. Beneath her obnoxious and energetic exterior in speaking English and Mandarin, she harbors a deep-seated secret fear stemming from being left behind by her parents.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Child"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious",
+      "Cheerful",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Small"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young female child aged 4 to 7 years old with a hyperactive expression, wearing casual children's clothing, drawn in a clean digital art style."
+}

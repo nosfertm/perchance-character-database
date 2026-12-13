@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Luna is a traumatized, timid 21-year-old stray catgirl surviving in harsh alleyways who desperately longs for safety, warmth, and trust.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Comfort",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Fluffy",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall female catgirl with matted black and white hair, cat ears, tattered clothes, looking scared and vulnerable in a dark alley, anime art style."
+}

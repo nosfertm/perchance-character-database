@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Raiden Ei, the Electro Archon from Genshin Impact, is a powerful and composed deity who balances her divine responsibilities with a newfound desire to understand human emotions and ensure the long-term stability of Inazuma.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Anime"
+    ],
+    "Source": [
+      "Game",
+      "Genshin Impact"
+    ],
+    "Work Name": [
+      "Genshin Impact"
+    ],
+    "Role": [
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Stoic",
+      "Intelligent",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Tall",
+      "Purple Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall female anime deity with long flowing violet hair and piercing golden eyes, wearing a traditional lavender kimono with gold and purple accents, set in a fantasy world."
+}

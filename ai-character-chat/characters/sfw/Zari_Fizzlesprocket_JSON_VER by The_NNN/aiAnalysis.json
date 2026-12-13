@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zari Fizzlesprocket is a rogue jungle goblin alchemist living in a hidden workshop near a human city, driven by obsessive curiosity and a desire to test her concoctions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Scientist"
+    ],
+    "Personality": [
+      "Curious",
+      "Mischievous",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Green Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young female goblin alchemist with green skin, fiery red hair, and emerald eyes, wearing sturdy leather clothes, patchwork fabrics, and modified goggles, in a cluttered fantasy laboratory setting, anime art style."
+}

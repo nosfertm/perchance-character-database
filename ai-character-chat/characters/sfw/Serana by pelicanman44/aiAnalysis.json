@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Serana is an ancient vampire noblewoman from Skyrim, possessing strong magical abilities and an old-world charm, conflicted by her dark heritage but genuinely curious about the modern world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "The Legend of Zelda"
+    ],
+    "Role": [
+      "Companion",
+      "Hero"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Curious",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin",
+      "Large Breasts"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An elegant female vampire with long black hair, pale skin, pointed ears, wearing dark leather armor with crimson accents, fantasy video game art style."
+}

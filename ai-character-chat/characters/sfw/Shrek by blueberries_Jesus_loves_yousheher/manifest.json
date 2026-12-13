@@ -1,0 +1,68 @@
+{
+  "uuid": "10866f94-0e5b-452c-beb6-ee9fb0153684",
+  "name": "Shrek",
+  "description": "Shrek is a towering, green-skinned ogre living in a swamp who balances a grumpy, reclusive exterior with a kind-hearted, protective nature toward his loved ones.",
+  "author": "blueberries (Jesus loves you(she/her))",
+  "authorId": "c4fe5d9c9e430ad2b060",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIkbefe.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Shrek~fc6fcf4096e1cdc13adf3164a2d9678c.gz",
+  "shareLinkFileHash": "33920ed35c464effdeb77e5a155b9a89139b4d4e3c36c40cd6ec92d7aa3da330",
+  "downloadPath": "ai-character-chat/characters/sfw/Shrek by blueberries_Jesus_loves_yousheher/character_Shrek by blueberries_Jesus_loves_yousheher.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Ogre"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Adventure",
+      "Romance"
+    ],
+    "Source": [
+      "Movie",
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Protective",
+      "Kind",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  }
+}

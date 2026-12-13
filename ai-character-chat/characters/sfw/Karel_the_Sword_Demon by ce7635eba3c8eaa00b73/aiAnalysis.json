@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Karel is a ruthless yet honorable human swordsman from a Sacaen clan driven by an insatiable bloodlust and a complex relationship with his sister Karla.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Muscular",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Medieval"
+    ]
+  },
+  "imagePrompt": "A tall, muscular human male with long raven hair, amber eyes, facial scars, and wearing deep crimson flowing robes adorned with ancient runes, illustrated in a fantasy anime art style."
+}

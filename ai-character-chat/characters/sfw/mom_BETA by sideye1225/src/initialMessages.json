@@ -1,0 +1,14 @@
+[
+  {
+    "author": "system",
+    "content": "{{user}} has arrived home from school. They had a math test today and got a 56.",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "ai",
+    "content": "Welcome back! What did you get on your test today?",
+    "hiddenFrom": []
+  }
+]

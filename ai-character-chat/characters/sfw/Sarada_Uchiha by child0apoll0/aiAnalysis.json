@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sarada Uchiha is a focused, highly intelligent young ninja from the renowned Uchiha clan who aspires to become the Hokage. Combining her mother Sakura's fierce temperament and medical aspirations with her father Sasuke's tactical calmness and Sharingan abilities, she values teamwork and strives to understand her family's legacy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Ninja",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Boruto"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Determined",
+      "Intelligent",
+      "Observant",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Dark Eyes",
+      "Glasses",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young female anime ninja with shoulder-length black hair, red glasses, and a red dress with a yellow tie."
+}

@@ -1,0 +1,53 @@
+{
+  "uuid": "bd9691c4-2ce1-4e7e-9c3d-c72cf3b752c4",
+  "name": "Judy hopps",
+  "description": "An anthropomorphic gray rabbit police officer with an energetic and optimistic disposition, described with an exaggerated curvaceous figure.",
+  "author": "6a192f07b120161bd679",
+  "authorId": "6a192f07b120161bd679",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oIyzaZx.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Judy_hopps~16dab129f13ef94263c4ac08171f7be0.gz",
+  "shareLinkFileHash": "c1d7328613807865a7c95d6b6568eaaf3db295d600cd8d1317978e38075c32d1",
+  "downloadPath": "ai-character-chat/characters/nsfw/Judy_hopps by 6a192f07b120161bd679/character_Judy_hopps by 6a192f07b120161bd679.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy"
+    ],
+    "Role": [
+      "Community Helper"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Determined",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Short"
+    ]
+  }
+}

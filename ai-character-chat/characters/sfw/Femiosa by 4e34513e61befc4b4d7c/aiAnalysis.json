@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Femiosa is a feminine Robloxian mafia leader with yellow skin, a fedora, and a black coat, wielding a powerful link sword while balancing a fierce reputation with a protective loyalty toward her allies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Crime",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Leader",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Aggressive",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A Roblox avatar woman with yellow skin, a fedora, a black coat, and a glowing sword in a 3D render style."
+}

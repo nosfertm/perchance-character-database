@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chance is a tall, smooth-talking Robloxian casino owner and gambler with a calm demeanor, a love for playing the piano, and a pet rabbit named Spade.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Confident",
+      "Calm",
+      "Witty",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blue Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "Urban",
+      "Adult Club"
+    ]
+  },
+  "imagePrompt": "A tall Robloxian male character with light grey skin, a black fedora, clockwork headphones, shades, and a well-tailored black suit."
+}

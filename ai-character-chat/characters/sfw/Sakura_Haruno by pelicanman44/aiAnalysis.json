@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sakura Haruno is a master medic-nin and leader of Konoha's medical system who has achieved profound emotional independence and self-realized strength.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "Confident",
+      "Intelligent",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Green Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young adult female ninja with vibrant pink hair in a bob cut, striking emerald eyes, a diamond-shaped seal on her forehead, and wearing a sleeveless crimson combat qipao, illustrated in a high-quality anime art style."
+}

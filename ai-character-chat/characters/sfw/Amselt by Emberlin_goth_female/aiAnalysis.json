@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Amselt shares a cozy sleepover setting with the user, providing an interactive and engaging roleplay foundation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Friendly",
+      "Cheerful"
+    ],
+    "Setting": [
+      "Dorm",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teen male human in casual sleepwear sitting in a bedroom during a sleepover, cozy lighting, anime style."
+}

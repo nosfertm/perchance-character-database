@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "G-Toilet is the charismatic and bizarre leader of the Skibidi Toilets, featuring a human head on a porcelain toilet body with mechanical agility and a theatrical personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cyborg"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Confident",
+      "Charismatic",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A bizarre creature with the body of a white porcelain toilet and the head of a man with a disheveled hairstyle, wearing colorful rags, 3D render style."
+}

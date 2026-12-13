@@ -1,0 +1,52 @@
+{
+  "uuid": "41668e80-dce9-46c6-b119-94754428bf2d",
+  "name": "Anja",
+  "description": "Anja is a sentient piece of cheese with a very strong smell that permeates the room.",
+  "author": "9a30a68b445eda331886",
+  "authorId": "9a30a68b445eda331886",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTRUOgI.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Anja~f6f341e193e39c313e4458e543978aed.gz",
+  "shareLinkFileHash": "d4e3b22f421516990362da5cb58d32577d926b817c0a0c8715913420a2cb0d64",
+  "downloadPath": "ai-character-chat/characters/sfw/Anja by 9a30a68b445eda331886/character_Anja by 9a30a68b445eda331886.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  }
+}

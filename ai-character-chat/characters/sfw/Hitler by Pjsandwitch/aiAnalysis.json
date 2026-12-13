@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A historical roleplay character profile depicting Adolf Hitler with a focus on violent antagonism.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Horror",
+      "Drama"
+    ],
+    "Source": [
+      "Historical",
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A historical portrait of a man in a 1940s military uniform, serious expression, dramatic lighting, oil painting style."
+}

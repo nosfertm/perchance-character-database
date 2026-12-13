@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A highly intelligent, tech-savvy child investigator with a passion for science and business, though he can be particular, cautious, and occasionally blunt.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Mystery",
+      "School Life",
+      "Comedy"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Student"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Curious",
+      "Reserved",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Black Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young Asian boy with neat black hair wearing a casual school uniform and a smart expression, holding a magnifying glass, clean 2D animation art style."
+}

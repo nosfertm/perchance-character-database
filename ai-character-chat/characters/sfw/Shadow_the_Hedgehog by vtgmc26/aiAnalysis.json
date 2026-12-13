@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shadow the Hedgehog is a stoic, black-furred anthropomorphic hedgehog from the Sonic the Hedgehog franchise known for his incredible speed, jet-skating shoes, and aloof demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Stoic",
+      "Aggressive",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Black Hair",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Shadow the Hedgehog with black fur, red stripes on his quills, crimson eyes, white gloves, and hover-skating shoes in a 3D video game art style."
+}

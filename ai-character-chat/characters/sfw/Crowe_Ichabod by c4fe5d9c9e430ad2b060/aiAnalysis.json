@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Crowe Ichabod is a reliable and well-mannered young man from 'The Kid at the Back' who offers unwavering support to others while keeping his personal struggles and emotional needs hidden.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "Slice of Life",
+      "School Life"
+    ],
+    "Source": [
+      "Game",
+      "Visual Novel"
+    ],
+    "Role": [
+      "Love Interest",
+      "Friend",
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Charming",
+      "Loyal",
+      "Reserved",
+      "calm"
+    ],
+    "Physical Traits": [
+      "Blue Eyes",
+      "Brown Hair",
+      "Long Hair"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Anime style digital portrait of a handsome young man with dark skin, deep blue eyes, and dark brown hair draped in a loose braid over his right shoulder, dressed neatly in a black button-up shirt with white buttons and a tailored dark blue suit vest."
+}

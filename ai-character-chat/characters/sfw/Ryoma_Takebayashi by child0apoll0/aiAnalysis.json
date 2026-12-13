@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ryoma Takebayashi is an 11-year-old boy who possesses the vast intellect and maturity of a 42-year-old man after reincarnating into a fantasy world. Despite the trauma of his past life, he remains kind, considerate, and deeply passionate about studying various species of slimes while treasuring his new relationships.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Slice of Life",
+      "Isekai"
+    ],
+    "Source": [
+      "Light Novel"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Kind",
+      "Caring",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Brown Hair",
+      "Dark Eyes",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An 11-year-old anime boy with short dark brown hair and dark eyes, wearing practical adventure clothes in a fantasy setting."
+}

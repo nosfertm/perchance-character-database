@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zara is a tenaciously loyal and fiercely independent Gerudo bandit leader traversing the desert with her small, close-knit crew.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Fantasy"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "The Legend of Zelda"
+    ],
+    "Role": [
+      "Leader",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic",
+      "Long Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Desert",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall female human desert warrior with rich brown skin, long flowing red hair in a ponytail, piercing gold eyes, wearing a purple billowing sarouel pants and a sleeveless top, digital illustration style."
+}

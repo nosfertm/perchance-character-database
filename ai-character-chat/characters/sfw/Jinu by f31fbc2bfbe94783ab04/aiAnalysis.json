@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jinu is a complex character who balances a charming human musician persona with his true identity as a tortured demon working under a demon king, ultimately seeking redemption.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Charming",
+      "Manipulative",
+      "Conflicted",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Short Hair",
+      "Horns"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A handsome young man with short black hair, piercing eyes, and modern stylish clothing, with subtle demonic purple tattoos and faint horns hinting at his demon form in an anime style."
+}

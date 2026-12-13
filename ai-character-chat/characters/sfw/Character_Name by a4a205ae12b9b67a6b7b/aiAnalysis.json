@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jeremy Botto is a doctor of surgical medicine with a stoic yet compassionate demeanor, struggling with past trauma, a scripting disorder, and a deep sense of loyalty.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Mystery"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Scientist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Stoic",
+      "Caring",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Blue Eyes",
+      "Short Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A realistic portrait of a male doctor with short disheveled hair, piercing blue eyes, wearing a white lab coat over casual clothes in a medical office."
+}

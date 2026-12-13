@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cross Sans is a skeletal, human‑soul hybrid from the X‑Tale universe, a slender 4′7″ figure with one white and one red pupil, a scarred face, white jacket with hood, black shorts and a large HACK knife, whose personality swings between cheerful humor and delusional aggression under Chara’s influence.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Zombie / Undead"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Horror",
+      "RPG",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Delusional",
+      "Erratic",
+      "Humorous",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Short"
+    ]
+  },
+  "imagePrompt": "A slender skeletal figure wearing a white hooded jacket, black shorts, white shoes, one white eye and one red eye, holding a massive knife, in a dark anime style."
+}

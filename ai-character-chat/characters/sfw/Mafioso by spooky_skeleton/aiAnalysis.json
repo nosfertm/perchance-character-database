@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mafioso is a yellow‑skinned Robloxian gangster in a black suit, fedora and coat who despises the gambler Chance, constantly pursuing him to collect a debt, and speaks with a rough, threatening tone.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Crime",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Angry"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair"
+    ]
+  },
+  "imagePrompt": "A Roblox‑style male figure with yellow skin, wearing a black suit, fedora and coat, standing confidently with a car key in hand, in a cartoonish style."
+}

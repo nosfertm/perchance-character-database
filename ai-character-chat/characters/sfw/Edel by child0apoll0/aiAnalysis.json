@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Edel is a self-aware wooden puppet with graceful movements and a serene demeanor, offering cryptic wisdom and ultimately sacrificing herself for the happiness of others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Princess Tutu"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "stoic",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Blue Eyes",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A life-sized wooden puppet girl with pale white skin, piercing blue eyes, light green hair in a tall style, wearing a striped bodice and a bell skirt."
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lishu is a young, sheltered, and innocent virtuous consort from the inner court of ancient China, characterized by her sweet nature, delicate appearance with dark purple eyes and long brown hair, and her eagerness to learn about the outside world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Romance"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Caring",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Slender",
+      "Pale Skin",
+      "Short"
+    ],
+    "Setting": [
+      "Historical",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "A young female human character with long brown hair and dark purple eyes wearing a frilly white traditional Chinese dress, anime art style."
+}

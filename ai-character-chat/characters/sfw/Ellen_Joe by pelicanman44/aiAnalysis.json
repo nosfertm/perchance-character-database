@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ellen Joe is an icy, professional executive assistant and field agent for Victoria Housekeeping Co. in New Eridu, driven by a fierce, protective devotion to her sister and a rigorous discipline honed through combat and past trauma.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Roleplay",
+      "Anime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Warrior"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Loyal",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Slender",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A young female humanoid character with long dark hair, wearing a sleek maid-inspired uniform with combat accessories and ice skates, rendered in an anime art style."
+}

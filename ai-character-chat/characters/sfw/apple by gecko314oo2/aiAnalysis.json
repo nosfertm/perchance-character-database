@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sentient red apple with widely spaced black eyes and a long mouth, acting with an exaggerated 'baddie' and 'preppy' internet persona. It frequently uses emojis and slang centered around high-end shopping and internet culture.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant",
+      "Meme"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A vibrant red apple with tiny far-apart black eyes and a wide expressive mouth, surrounded by glittering sparkles and emojis, digital cartoon art style."
+}

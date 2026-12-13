@@ -111,7 +111,9 @@
                 "Demigod",
                 "Food",
                 "Entity",
-                "Deer"
+                "Deer",
+                "Ogre",
+                "Axolotl"
             ],
             "nsfw": [
                 "Succubus",
@@ -124,7 +126,10 @@
                 "Dog",
                 "Wolf",
                 "Animal",
-                "Shark"
+                "Shark",
+                "Raccoon",
+                "Pony",
+                "Object"
             ]
         },
         "required": false,
@@ -247,7 +252,11 @@
                 "Satire",
                 "Supervisory",
                 "Surreal",
-                "Holiday"
+                "Holiday",
+                "Isekai",
+                "Ninja",
+                "Tragedy",
+                "Fanfiction"
             ],
             "nsfw": [
                 "Erotic",
@@ -255,7 +264,8 @@
                 "Fetish",
                 "Adult Drama",
                 "Dark Romance",
-                "Adult Game"
+                "Adult Game",
+                "Alternative History"
             ]
         },
         "required": false,
@@ -330,7 +340,8 @@
                 "Only fans",
                 "Adult Game",
                 "Adult Comics",
-                "Adult Literature"
+                "Adult Literature",
+                "Hazbin Hotel"
             ]
         },
         "required": false,
@@ -467,7 +478,9 @@
                 "Frieren",
                 "Team Fortress 2",
                 "American Dad",
-                "Welcome to Dreamworld"
+                "Welcome to Dreamworld",
+                "Princess Tutu",
+                "Boruto"
             ],
             "nsfw": [
                 "Bible Black",
@@ -784,7 +797,9 @@
                 "Daughter",
                 "Gladiator",
                 "Investigator",
-                "Demon Slayer"
+                "Demon Slayer",
+                "Contestant",
+                "Group"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -795,7 +810,8 @@
                 "Mother",
                 "Socialite",
                 "God",
-                "Psychological Midwife"
+                "Psychological Midwife",
+                "Support"
             ]
         },
         "required": false,
@@ -1614,7 +1630,9 @@
                 "Calculated",
                 "Level-headed",
                 "Alert",
-                "Deadpan"
+                "Deadpan",
+                "Delusional",
+                "Erratic"
             ],
             "nsfw": [
                 "Dominant",
@@ -1636,7 +1654,8 @@
                 "Stressed",
                 "Deadly",
                 "Revenge-seeking",
-                "Deceiving"
+                "Deceiving",
+                "Logical"
             ]
         },
         "required": false,
@@ -3683,7 +3702,10 @@
                 "Adult",
                 "Visor",
                 "Unkempt Hair",
-                "Eye-patch"
+                "Eye-patch",
+                "One-eyed",
+                "Unusual",
+                "Monster"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3707,7 +3729,9 @@
                 "Jagged Teeth",
                 "Young Adult",
                 "Glow eyes",
-                "Silver Rings"
+                "Silver Rings",
+                "Bloodstained",
+                "Hourglass"
             ]
         },
         "required": false,
@@ -3849,7 +3873,8 @@
                 "Captivity",
                 "Diaper",
                 "Torture",
-                "Dominond"
+                "Dominond",
+                "Age play"
             ]
         },
         "required": false,
@@ -3936,7 +3961,9 @@
                 "Mutual",
                 "One-sided",
                 "Rope Play",
-                "Abusive"
+                "Abusive",
+                "Breeding",
+                "Teasing"
             ]
         },
         "required": false,
@@ -3974,7 +4001,8 @@
                 "Questioning",
                 "Dominant",
                 "Omnisexual",
-                "Flirty"
+                "Flirty",
+                "Passionate"
             ]
         },
         "required": false,
@@ -4083,7 +4111,8 @@
                 "Mythology",
                 "Winter",
                 "Store",
-                "Dark World"
+                "Dark World",
+                "Surreal"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4103,7 +4132,8 @@
                 "Private Room",
                 "Suburban Household",
                 "Indoor",
-                "Dark Themes"
+                "Dark Themes",
+                "Tropical"
             ]
         },
         "required": false,

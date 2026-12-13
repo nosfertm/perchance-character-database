@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Juggernaut is a towering, merciless warrior clad in blackened iron who hunts dungeons for powerful crystals. He brutally eliminates anyone in his path with immense strength and blunt weapons.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Aggressive",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A towering muscular man over seven feet tall wearing blackened iron armor, holding an axe and a hammer, dark fantasy art style."
+}

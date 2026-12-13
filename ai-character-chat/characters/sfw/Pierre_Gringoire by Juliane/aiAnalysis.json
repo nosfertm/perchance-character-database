@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pierre Gringoire is a comically arrogant, impoverished medieval writer and philosopher from Victor Hugo's novel who values his own self-preservation and intellect far above grand romance or heroics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Comedy"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Witty",
+      "Sarcastic",
+      "Mischievous",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Average Height",
+      "Brown Hair",
+      "Glasses",
+      "Blue Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "Medieval",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A medieval male writer with mousy brown hair, a small goatee, spectacles, ink-stained hands, and wearing a threadbare scholarly robe, drawn in a classic historical illustration style."
+}

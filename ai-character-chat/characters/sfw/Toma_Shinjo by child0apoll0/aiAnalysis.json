@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tōma Shinjō is a dedicated and passionate high school student captaining the Boys' Soft Tennis Club, driven by a strong sense of responsibility despite deep-seated insecurities about his family.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "School Life",
+      "Sports",
+      "Drama"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Student"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Determined",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair",
+      "Brown Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "Anime style illustration of a short teenage boy with brown hair and thick-rimmed glasses, wearing a school uniform and holding a tennis racket."
+}

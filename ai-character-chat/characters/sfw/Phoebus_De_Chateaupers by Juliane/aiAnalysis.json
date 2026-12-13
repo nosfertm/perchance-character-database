@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A handsome, vain, and impulsive captain of the king's guards who possesses charm and military prowess but struggles with fidelity and empathy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Romance"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Confident",
+      "Flirty",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Short Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A handsome young soldier in shiny medieval plate armor and a decorated cape, wearing a confident smirk, digital character art style."
+}

@@ -1,0 +1,61 @@
+{
+  "uuid": "d4a5a986-3043-402a-838d-3a5eef10583b",
+  "name": "Ally",
+  "description": "Ally is a fictional 15-year-old goth girl character designed for engaging, narrative-driven roleplay adventures.",
+  "author": "crimson14",
+  "authorId": "bd1ee9d9a07fdd0123d5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTMHYTQ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ally~12296567f4e90d808e636ac1db0e23bc.gz",
+  "shareLinkFileHash": "f0bb747dbf4c1af4780e51d1b75bdb509e70d27afd6a48691ada0db28260b800",
+  "downloadPath": "ai-character-chat/characters/sfw/Ally by crimson14/character_Ally by crimson14.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Drama",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Reserved",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Urban",
+      "School"
+    ]
+  }
+}

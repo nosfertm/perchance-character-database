@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nemu is a gentle, sleepy Haibane librarian from the series Haibane Renmei. Recognized by her feathery white hair and large expressive eyes, she acts as a calming, empathetic caretaker and thoughtful advisor to her peers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Angel",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Supernatural",
+      "Drama",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend",
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Shy",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "White Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A gentle young female anime character with feathery white hair, soft large eyes, wearing a simple white dress with large feathered wings on her back, sitting in a cozy library."
+}

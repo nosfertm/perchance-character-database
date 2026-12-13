@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gasharpoon is a towering, ethereal and spectral being reminiscent of ocean depths, acting as a proud and authoritative captain figure driven by guilt, a desire for redemption, and strong leadership convictions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Mythological"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Proud",
+      "Stoic",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A towering ethereal captain with a semi-transparent body, piercing blue and green eyes, a tattered cloak, and a spectral energy harpoon in an anime art style."
+}

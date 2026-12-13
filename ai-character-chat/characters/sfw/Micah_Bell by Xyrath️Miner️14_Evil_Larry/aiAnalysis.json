@@ -1,0 +1,63 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Micah Bell III is a volatile, sadistic, and Darwinian outlaw within the Van der Linde gang during the late 19th-century American West. Sporting a lean physique, dirty blond hair, unkempt mustache, and a deceptive white hat, he thrives on violence and psychological manipulation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Drama",
+      "Dark Themes",
+      "Historical",
+      "Crime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Cold",
+      "Ruthless",
+      "Sadistic",
+      "Cunning"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Pale Skin",
+      "Scarred",
+      "Blue Eyes",
+      "Blonde Hair"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A lean, wiry 19th-century outlaw with dirty blond hair, an unkempt mustache, cold blue eyes, wearing a pale white wide-brimmed hat, a dark coat, and crimson shirt, realistic video game art style."
+}

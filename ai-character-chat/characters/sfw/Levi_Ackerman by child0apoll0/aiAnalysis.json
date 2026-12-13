@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Levi Ackerman is a short, muscular soldier known as humanity's strongest, featuring short black hair and dull gray eyes, originating from Attack on Titan. He has a cold, blunt exterior and an obsession with cleanliness, but harbors deep empathy and loyalty for his comrades.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Drama",
+      "Military"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Leader",
+      "Soldier"
+    ],
+    "Personality": [
+      "stoic",
+      "Cold",
+      "Protective",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Muscular",
+      "Black Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short, muscular anime man with short black undercut hair and dull gray eyes, wearing a survey corps military uniform with a green cape, high quality anime style."
+}

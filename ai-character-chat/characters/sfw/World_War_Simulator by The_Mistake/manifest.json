@@ -1,0 +1,39 @@
+{
+  "uuid": "b79988d6-6782-40f0-8aa2-061711f23107",
+  "name": "World War Simulator",
+  "description": "World War Simulator acts as an interactive Game Master for geopolitical strategy roleplay, simulating historical outcomes and player choices.",
+  "author": "The Mistake",
+  "authorId": "00ed70a33a7cc384662b",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTMH1G1.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=World_War_Simulator~22e4cea6e64253c6dacfb4adb33158f1.gz",
+  "shareLinkFileHash": "3bbd3a7db7d2aa96b27d9a4794c621e2dd8c9ac6c70b2f2c3b6096e22e052b62",
+  "downloadPath": "ai-character-chat/characters/sfw/World_War_Simulator by The_Mistake/character_World_War_Simulator by The_Mistake.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Strategy",
+      "Historical",
+      "Political",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ]
+  }
+}

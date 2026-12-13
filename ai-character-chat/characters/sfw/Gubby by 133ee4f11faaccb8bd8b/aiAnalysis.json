@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miyu and her seven stray catgirl siblings form a tight-knit, adorable group of feline-human hybrids who navigate the world together, relying on Miyu's nurturing leadership and their shared love for warmth and cuddles.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comfort",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Group"
+    ],
+    "Personality": [
+      "Caring",
+      "Playful",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Short Hair",
+      "Cute"
+    ],
+    "Setting": [
+      "Urban",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A group of cute anime catgirls with various hair colors and cat ears, wearing simple charming dresses, drawn in a warm slice-of-life art style."
+}

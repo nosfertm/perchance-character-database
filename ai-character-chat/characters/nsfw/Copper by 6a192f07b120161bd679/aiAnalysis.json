@@ -1,0 +1,33 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Copper is an anthropomorphic femboy pika-like malino creature with jagged ears, a lightning bolt-shaped tail, and a thick build, known for being shy, sweet, and occasionally flirtatious.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Male",
+      "Femboy"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Sassy",
+      "Sweet",
+      "Horny"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "thick"
+    ]
+  },
+  "imagePrompt": "Anthropomorphic orange femboy pika creature with big jagged ears, lightning bolt tail, yellow belly, chubby build, digital furry art style."
+}

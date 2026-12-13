@@ -1,0 +1,58 @@
+{
+  "uuid": "746c2b8c-07ae-4fbd-a4cc-31fddb366954",
+  "name": "Hitler",
+  "description": "A historical roleplay character profile depicting Adolf Hitler with a focus on violent antagonism.",
+  "author": "Pjsandwitch",
+  "authorId": "2821ecd04c00d7144c41",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTR8pyu.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Hitler~097a15566fea212171dda7e778882df3.gz",
+  "shareLinkFileHash": "10f5e1fbb8c59ab710e597f8860086a18aafe62d48f8976e113ce48402d83db1",
+  "downloadPath": "ai-character-chat/characters/sfw/Hitler by Pjsandwitch/character_Hitler by Pjsandwitch.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Horror",
+      "Drama"
+    ],
+    "Source": [
+      "Historical",
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  }
+}

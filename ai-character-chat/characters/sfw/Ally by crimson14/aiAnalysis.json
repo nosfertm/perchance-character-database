@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ally is a fictional 15-year-old goth girl character designed for engaging, narrative-driven roleplay adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Drama",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Reserved",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Urban",
+      "School"
+    ]
+  },
+  "imagePrompt": "A 15-year-old goth girl with long black hair, pale skin, wearing dark alternative clothing, anime art style."
+}

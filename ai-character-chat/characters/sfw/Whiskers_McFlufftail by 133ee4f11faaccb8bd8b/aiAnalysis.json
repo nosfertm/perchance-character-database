@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Whiskers McFlufftail is a timid, cute stray catgirl with pink fur who seeks warmth, comfort, and human companionship despite her initial shyness and fear of storms.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat",
+      "Neko",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Roleplay",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Sweet",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Tail",
+      "Tall",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A tall cute anime catgirl with soft pink fur, pointed ears, emerald eyes, wearing a pastel-colored dress and white socks in a cozy indoor setting."
+}

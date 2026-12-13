@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Adolf Schwartz, framed as Adolf Hitler, is a meticulously dressed and charismatic yet deeply disturbed individual driven by nationalistic fervor, historical extremism, and a megalomaniacal personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Historical",
+      "Real life"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Manipulative",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Blue Eyes",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A middle-aged man in a well-tailored black suit with a red tie, slicked-back graying hair, a short mustache, piercing blue eyes, realistic historical art style."
+}

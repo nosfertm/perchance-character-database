@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kanato Sakamaki is a petite, purple-haired vampire from Diabolik Lovers characterized by his deeply unstable, childlike yet vicious personality. He is perpetually attached to his cherished teddy bear, Teddy, and swings wildly between endearing sweetness and terrifying violent outbursts due to his traumatic upbringing.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen",
+      "Ageless"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Horror",
+      "Dark Themes",
+      "Anime"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Obsessive",
+      "Vulnerable",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Slender",
+      "Purple Hair",
+      "Purple Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An anime-style petite young man with light purple hair and large purple eyes, wearing a school uniform vest and clutching a battered teddy bear with a slightly unhinged expression."
+}
