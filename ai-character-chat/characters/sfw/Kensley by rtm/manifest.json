@@ -1,0 +1,29 @@
+{
+  "uuid": "5d9b57b4-90e1-4c6c-b8ac-d1988790b584",
+  "name": "Kensley",
+  "description": "",
+  "author": "rtm",
+  "authorId": "522599b9-0dcb-4234-b35e-01fd8ac28975",
+  "source": "PANEL",
+  "imageUrl": "https://iili.io/oTgenDl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Kensley~07f458ecfecaf25a46ea784bee4ba353.gz",
+  "shareLinkFileHash": "4f563261099e89e9f040f9e4b392b2d3fa18c484a989e3788807e4ae2233f57f",
+  "downloadPath": "ai-character-chat/characters/sfw/Kensley by rtm/character_Kensley by rtm.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw"
+  },
+  "visibility": "private",
+  "panelSubmissionId": "1761630b-25c0-4c27-b9c0-dcd6b7adce0c"
+}
