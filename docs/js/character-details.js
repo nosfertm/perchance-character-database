@@ -1,6 +1,7 @@
 import { piniaUser, piniaTheme, piniaSiteConfig } from './store.js';
 import { mountPage } from './app-shell.js';
 import { ToastUtils } from './utils.js';
+import { supabase } from './supabase.js';
 import {
     loadCatalog, loadFavoriteIds, toggleFavorite, nsfwMode, getNsfwToken, imageUrlFor,
     isNsfwContent, loadProtectedImage, fetchRepoFile, downloadRepoFile, trackClick
@@ -192,6 +193,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                     // Maybe added after our cached copy: re-validate once
                     if (!character) {
                         character = (await loadCatalog({ force: true })).find(item => item.id === uuid);
+                    }
+                    // Private characters are not in the catalog; their author still sees them
+                    if (!character) {
+                        const { data } = await supabase.rpc('get_my_private_characters');
+                        character = (Array.isArray(data) ? data : []).find(item => item.id === uuid);
                     }
                     if (!character) {
                         ToastUtils.showToast('Character not found.', 'Error', 'error');

@@ -322,7 +322,7 @@ test('submit queues a create: row first, then the inbox commit', async () => {
     const requestJson = JSON.parse(JSON.parse(gh.state.blobs[0]).content);
     assert.deepEqual(requestJson, {
         submissionId, action: 'create', userId: USER, author: 'Ann', characterId: null, shareUrl: SHARE_URL,
-        shareFileId: ID, form: metaOf().form, imageNsfw: false, createdAt: new Date(NOW).toISOString()
+        shareFileId: ID, form: { ...metaOf().form, visibility: 'public' }, imageNsfw: false, createdAt: new Date(NOW).toISOString()
     });
     assert.ok(gh.state.blobs.includes('{"content":"QUJD","encoding":"base64"}'));
     assert.ok(gh.state.blobs.includes('{"content":"REVG","encoding":"base64"}'));
@@ -441,6 +441,7 @@ test('invalid meta is 400 invalid with a detail', async () => {
     const cases = {
         'action': metaOf({ action: 'merge' }),
         'rating': metaOf({ form: { ...metaOf().form, rating: 'mature' } }),
+        'visibility': metaOf({ form: { ...metaOf().form, visibility: 'hidden' } }),
         'description': metaOf({ form: { ...metaOf().form, description: 'x'.repeat(2001) } }),
         'tags (41)': metaOf({ form: { ...metaOf().form, tags: { A: Array.from({ length: 41 }, (_, i) => `t${i}`) } } }),
         'tags (shape)': metaOf({ form: { ...metaOf().form, tags: { A: 'x' } } }),
@@ -456,6 +457,14 @@ test('invalid meta is 400 invalid with a detail', async () => {
         assert.ok(body.detail, name);
     }
     assert.equal((await handleSubmit(submitRequest({ meta: '{not json' }), deps(supabase(), github()))).status, 400);
+});
+
+test('a private character keeps its visibility in request.json', async () => {
+    const gh = github();
+    const meta = metaOf({ form: { ...metaOf().form, visibility: 'private' } });
+    const response = await handleSubmit(submitRequest({ meta }), deps(supabase(), gh));
+    assert.equal(response.status, 202);
+    assert.equal(JSON.parse(JSON.parse(gh.state.blobs[0]).content).form.visibility, 'private');
 });
 
 test('create requires shareGz and avatarWebp, and they must be base64', async () => {

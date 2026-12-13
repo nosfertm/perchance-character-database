@@ -187,7 +187,7 @@ export async function fetchShareFile(fileId) {
  * Builds the files of a character from its share file (create, or update with a new share.gz).
  * Returns { files: Map<relative path, content>, folderName } or { error }.
  */
-async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, previous, taken, tags, description, form, author, uuid, now, upload }) {
+async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, visibility, previous, taken, tags, description, form, author, uuid, now, upload }) {
     let data;
     try {
         data = JSON.parse(zlib.gunzipSync(shareGz).toString('utf8'));
@@ -237,6 +237,7 @@ async function buildFromShare({ scraper, request, shareGz, avatarWebp, rating, p
     // buildCharacterFiles writes what the scraper knows; the panel's own fields go on top
     const manifest = JSON.parse(files.get('manifest.json'));
     manifest.source = 'PANEL';
+    manifest.visibility = visibility;
     // An update keeps the creator, so an admin's edit does not re-attribute the character
     manifest.authorId = previous ? previous.manifest.authorId ?? request.userId : request.userId;
     manifest.author = previous ? previous.manifest.author ?? author : author;
@@ -322,6 +323,8 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
             ? (form.rating === 'nsfw' || request.imageNsfw === true ? 'nsfw' : 'sfw')
             : previous.rating;
         const description = form ? String(form.description ?? '') : String(previous.manifest.description ?? '');
+        // "private": left out of the catalog, listed only to the author
+        const visibility = (form ? form.visibility : previous.manifest.visibility) === 'private' ? 'private' : 'public';
         const tags = restrictTags(
             scraper.filterCategories(form ? form.tags : previous.manifest.categories, known), categories, rating
         );
@@ -354,18 +357,18 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
 
         if (shareGz) {
             const built = await buildFromShare({
-                scraper, request, shareGz, avatarWebp, rating, previous, taken, tags, description, form, author, uuid, now: date, upload
+                scraper, request, shareGz, avatarWebp, rating, visibility, previous, taken, tags, description, form, author, uuid, now: date, upload
             });
             if (built.error) return fail(built.error);
             ({ files, folderName } = built);
             folder = `${dir}/${rating}/${folderName}`;
             for (const [rel, content] of files) writes.set(`${folder}/${rel}`, content);
         } else {
-            // Metadata only: manifest.description, manifest.categories, the avatar; the rest of the folder stays
+            // Metadata only: manifest.description, .categories and .visibility, the avatar; the rest of the folder stays
             folderName = rating === previous.rating ? previous.name : scraper.uniqueFolderName(previous.name, taken);
             folder = `${dir}/${rating}/${folderName}`;
             const manifest = movePaths(
-                { ...previous.manifest, description, categories: { Rating: rating, ...tags } },
+                { ...previous.manifest, description, visibility, categories: { Rating: rating, ...tags } },
                 previous.folder, folder
             );
             // The import file keeps its name unless the folder moves; then it is renamed after the folder

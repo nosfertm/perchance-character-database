@@ -248,6 +248,8 @@ function parseMeta(raw) {
         return { detail: `description must be text up to ${MAX_DESCRIPTION} characters` };
     }
     if (form.rating !== 'sfw' && form.rating !== 'nsfw') return { detail: 'rating must be sfw or nsfw' };
+    const visibility = form.visibility ?? 'public';
+    if (visibility !== 'public' && visibility !== 'private') return { detail: 'visibility must be public or private' };
     if (!form.tags || typeof form.tags !== 'object' || Array.isArray(form.tags)) return { detail: 'tags must be an object' };
 
     let total = 0;
@@ -263,7 +265,7 @@ function parseMeta(raw) {
     }
     if (total > MAX_TAGS) return { detail: `at most ${MAX_TAGS} tags` };
 
-    value.form = { description: form.description, rating: form.rating, tags, aiSuggested: form.aiSuggested === true };
+    value.form = { description: form.description, rating: form.rating, visibility, tags, aiSuggested: form.aiSuggested === true };
     value.shareUrl = typeof meta.shareUrl === 'string' ? meta.shareUrl : null;
     return { value };
 }

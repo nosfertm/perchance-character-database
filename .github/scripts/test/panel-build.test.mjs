@@ -543,3 +543,26 @@ test('an update of a folder the panel did not publish is refused', async () => {
     assert.equal(result.error, 'not-panel-character');
     assert.equal(result.writes.size, 0);
 });
+
+test('visibility goes in the manifest and reaches the sync as is_private', async () => {
+    const { root, created } = await existingFolder({
+        form: { description: 'd', rating: 'sfw', visibility: 'private', tags: {}, aiSuggested: false }
+    });
+    assert.equal(json(created, 'manifest.json').visibility, 'private');
+    assert.equal(readFolders(root)[0].desired.is_private, true);
+
+    // A metadata-only update makes it public again
+    const dir = inboxEntry(updateRequest(created, {
+        form: { description: 'd', rating: 'sfw', visibility: 'public', tags: {}, aiSuggested: false }
+    }), { share: null, avatar: null });
+    const result = await buildEntry(dir, options(root));
+    assert.equal(result.error, null);
+    assert.equal(json(result, 'manifest.json').visibility, 'public');
+    apply(root, result);
+    assert.equal(readFolders(root)[0].desired.is_private, false);
+});
+
+test('visibility defaults to public', async () => {
+    const result = await buildEntry(inboxEntry(), options(tempDir()));
+    assert.equal(json(result, 'manifest.json').visibility, 'public');
+});

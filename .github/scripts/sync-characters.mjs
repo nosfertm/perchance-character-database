@@ -66,9 +66,10 @@ export const FEATURE_COLUMNS = [
     'features_avatar', 'features_roleInstruction', 'features_initialMessages', 'features_scene',
     'features_userCharacter', 'features_systemCharacter', 'features_lorebooks'
 ];
-// asset_version: see assetVersion
+// asset_version: see assetVersion. is_private: manifest.visibility "private" (author panel), left out of the catalog
 export const CONTENT_COLUMNS = [
-    'name', 'description', 'author', 'share_url', 'download_path', 'image_url', 'is_nsfw', 'asset_version', ...FEATURE_COLUMNS
+    'name', 'description', 'author', 'share_url', 'download_path', 'image_url', 'is_nsfw', 'is_private', 'asset_version',
+    ...FEATURE_COLUMNS
 ];
 // Read to decide and to report, never updated
 const READ_ONLY_COLUMNS = ['id', 'author_id', 'is_approved'];
@@ -223,6 +224,7 @@ function readFolder(root, rating, name, dir) {
         download_path: downloadPath,
         image_url: avatar ? `${folder}/${avatar}` : null,
         is_nsfw: rating === 'nsfw',
+        is_private: manifest.visibility === 'private',
         ...deriveFeatures(dir, manifest)
     };
     return entry;
