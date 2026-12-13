@@ -4,7 +4,7 @@ import { supabase } from './supabase.js';
 import { ToastUtils } from './utils.js';
 import {
     loadCatalog, loadCategories, categoryKey, getNsfwToken, fetchRepoFile, imageUrlFor,
-    isNsfwContent, loadProtectedImage, nsfwMode, catalogVersion
+    isNsfwContent, loadProtectedImage, nsfwMode
 } from './catalog.js';
 import { readShareFile, shareFileId, CONTENT_FIELDS, avatarSource, bytesToBase64, toAvatarWebp } from './share-file.js';
 import { classifyAvatar } from './nsfw-check.js';
@@ -29,6 +29,9 @@ const sameBytes = (a, b) => {
     const y = new Uint8Array(b);
     return x.length === y.length && x.every((byte, index) => byte === y[index]);
 };
+
+// An NSFW image is loaded again when the character's files change (new asset_version)
+const imageKey = character => `${character.image_path}#${character.asset_version || ''}`;
 
 const FIELD_LABELS = {
     name: 'Name',
@@ -112,11 +115,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 categories: [],
                 submissions: [],
                 nsfwToken: null,
-                nsfwImages: {},      // image_path -> object URL
-                nsfwImagesVersion: null, // the assetVersion those object URLs were loaded with
-                // Catalog version, appended to the asset URLs of these (the viewer's own) characters so an edit is not
-                // hidden behind the Worker's long asset cache
-                assetVersion: null,
+                nsfwImages: {},      // imageKey(character) -> object URL
                 loading: true,
                 loadError: '',
                 now: Date.now(),
@@ -320,7 +319,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                         this.refreshSubmissions()
                     ]);
                     this.characters = characters;
-                    this.assetVersion = catalogVersion();
                     this.categories = categories;
                     this.nsfwToken = this.nsfwMode === 'locked' ? null : await getNsfwToken();
                     this.loadNsfwImages();
@@ -360,7 +358,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             async reloadCatalog() {
                 try {
                     this.characters = await loadCatalog({ force: true });
-                    this.assetVersion = catalogVersion();
                     this.loadNsfwImages();
                 } catch (error) {
                     console.warn('Catalog refresh failed:', error);
@@ -418,7 +415,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             },
 
             imageUrl(character) {
-                return isNsfwContent(character) ? this.nsfwImages[character.image_path] || null : imageUrlFor(character, this.assetVersion);
+                return isNsfwContent(character) ? this.nsfwImages[imageKey(character)] || null : imageUrlFor(character);
             },
 
             isBlurred(character) {
@@ -428,18 +425,12 @@ document.addEventListener('DOMContentLoaded', async () => {
             // NSFW images are fetched with the token in a header (no shareable URL)
             loadNsfwImages() {
                 if (!this.nsfwToken) return;
-                // A new catalog version: the images may have changed, load them again
-                if (this.nsfwImagesVersion !== this.assetVersion) {
-                    this.nsfwImages = {};
-                    this.nsfwImagesVersion = this.assetVersion;
-                }
-                const version = this.assetVersion;
                 for (const character of this.characters) {
-                    const path = character.image_path;
-                    if (character.author_id !== this.userId || !path || !isNsfwContent(character) || path in this.nsfwImages) continue;
-                    this.nsfwImages = { ...this.nsfwImages, [path]: null };
-                    loadProtectedImage(character, this.nsfwToken, version).then(url => {
-                        if (version === this.nsfwImagesVersion) this.nsfwImages = { ...this.nsfwImages, [path]: url };
+                    const key = imageKey(character);
+                    if (character.author_id !== this.userId || !character.image_path || !isNsfwContent(character) || key in this.nsfwImages) continue;
+                    this.nsfwImages = { ...this.nsfwImages, [key]: null };
+                    loadProtectedImage(character, this.nsfwToken).then(url => {
+                        this.nsfwImages = { ...this.nsfwImages, [key]: url };
                     });
                 }
             },
@@ -471,7 +462,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 const path = String(character.download_path || '').split('/').slice(0, -1).join('/');
                 if (path && !Object.keys(form.tags).length) {
                     try {
-                        const manifest = JSON.parse(await fetchRepoFile(`${path}/manifest.json`, this.nsfwToken, this.assetVersion));
+                        const manifest = JSON.parse(await fetchRepoFile(`${path}/manifest.json`, this.nsfwToken, character.asset_version));
                         if (this.form !== form) return;
                         if (!form.description && manifest.description) form.description = manifest.description;
                         form.tags = this.tagsFrom(manifest.categories);
@@ -615,7 +606,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 const job = ++this.avatarJob;
                 form.nsfw = { state: 'checking', flagged: false };
                 try {
-                    const url = isNsfwContent(character) ? await loadProtectedImage(character, this.nsfwToken, this.assetVersion) : imageUrlFor(character, this.assetVersion);
+                    const url = isNsfwContent(character) ? await loadProtectedImage(character, this.nsfwToken) : imageUrlFor(character);
                     if (!url) throw new Error('The current image is not available');
                     if (job === this.avatarJob && this.form === form) form.avatar.currentUrl = url;
                     const response = await fetch(url);

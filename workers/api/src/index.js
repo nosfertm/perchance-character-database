@@ -35,7 +35,7 @@
  */
 
 import { DurableObject } from 'cloudflare:workers';
-import { assetCacheKey } from './assets.js';
+import { assetUpstream } from './assets.js';
 import { handleShareFile, handleSubmit, handleSuggestTags } from './panel.js';
 
 const CATALOG_EDGE_TTL = 60;              // seconds the edge keeps a catalog response
@@ -429,10 +429,12 @@ async function serveAsset(request, url, kind, env) {
 
     // The token is not part of the upstream URL, so every user shares the same edge cache entry
     const encodedPath = path.split('/').map(encodeURIComponent).join('/');
-    const upstream = `https://raw.githubusercontent.com/${env.GITHUB_REPO}/${env.GITHUB_BRANCH}/${encodedPath}`;
-    // The site adds ?v=<catalog version> to the URLs of the viewer's own characters, so an edit is not hidden behind the 30-day entry
-    const cacheKey = assetCacheKey(upstream, url.searchParams.get('v'));
-    const origin = await fetch(upstream, { cf: { cacheEverything: true, cacheTtl: ASSET_EDGE_TTL, cacheKey } });
+    // The site adds ?v=<asset_version>, so an edited character is not hidden behind the 30-day entry
+    const upstream = assetUpstream(
+        `https://raw.githubusercontent.com/${env.GITHUB_REPO}/${env.GITHUB_BRANCH}/${encodedPath}`,
+        url.searchParams.get('v')
+    );
+    const origin = await fetch(upstream, { cf: { cacheEverything: true, cacheTtl: ASSET_EDGE_TTL } });
 
     if (!origin.ok) {
         return new Response('Not found', { status: origin.status === 404 ? 404 : 502 });

@@ -44,6 +44,7 @@
  */
 
 import { execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -65,8 +66,9 @@ export const FEATURE_COLUMNS = [
     'features_avatar', 'features_roleInstruction', 'features_initialMessages', 'features_scene',
     'features_userCharacter', 'features_systemCharacter', 'features_lorebooks'
 ];
+// asset_version: see assetVersion
 export const CONTENT_COLUMNS = [
-    'name', 'description', 'author', 'share_url', 'download_path', 'image_url', 'is_nsfw', ...FEATURE_COLUMNS
+    'name', 'description', 'author', 'share_url', 'download_path', 'image_url', 'is_nsfw', 'asset_version', ...FEATURE_COLUMNS
 ];
 // Read to decide and to report, never updated
 const READ_ONLY_COLUMNS = ['id', 'author_id', 'is_approved'];
@@ -405,6 +407,25 @@ export function nsfwDecision(row, desired, manifest) {
 }
 
 /**
+ * Short hash of the files the site loads through the Worker: the avatars, the
+ * import file and manifest.json. The site adds it to their URLs (?v=), so a
+ * changed file is not hidden behind the Worker's 30-day asset cache.
+ * manifest.json is hashed with LF line endings, the same on every checkout.
+ */
+export function assetVersion(root, entry) {
+    const hash = crypto.createHash('sha256');
+    const files = [...AVATAR_FILES.map(file => path.join(entry.dir, file)), path.join(entry.dir, 'manifest.json')];
+    if (entry.desired.download_path) files.push(path.join(root, entry.desired.download_path));
+    for (const file of files) {
+        if (!fs.existsSync(file)) continue;
+        let bytes = fs.readFileSync(file);
+        if (path.basename(file) === 'manifest.json') bytes = Buffer.from(bytes.toString('utf8').replace(/\r\n/g, '\n'));
+        hash.update(`${path.basename(file)}\0${bytes.length}\0`).update(bytes);
+    }
+    return hash.digest('hex').slice(0, 12);
+}
+
+/**
  * Compares folders with the database. Returns the full plan; nothing is written.
  * A database value that is `undefined` (column not read) is never compared.
  */
@@ -453,6 +474,8 @@ export function buildPlan({ folders, database, root, selected = null, deleted = 
         }
 
         const desired = { ...entry.desired };
+        // Read here, for the selected folders only: it hashes their largest files
+        if (entry.dir) desired.asset_version = assetVersion(root, entry);
         const row = rows.get(desired.id);
 
         // Tags -> ids (existing tag in the same category, else a new one)

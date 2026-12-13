@@ -96,16 +96,6 @@ let catalogPromise = null;
 let loadedVersion = null;
 
 /**
- * Version of the catalog answer in use ("<epoch>.<n>", it moves whenever any character changes), or null.
- * The catalog rows carry no version of their own, so this is what a page passes as `v` to
- * imageUrlFor / loadProtectedImage / fetchRepoFile to get past the 30-day asset cache for characters
- * that were just edited. Use it only for the viewer's own characters: it changes every image URL it touches.
- */
-export function catalogVersion() {
-    return loadedVersion;
-}
-
-/**
  * Returns every public character. Logged-in users get the full variant, with
  * NSFW content; everyone else gets NSFW characters without their content.
  * @param {Object} options
@@ -410,16 +400,16 @@ export function isNsfwContent(character) {
 /**
  * Plain URL for a SFW image, or null for NSFW images (use loadProtectedImage).
  * @param {Object} character
- * @param {string} [v] - Cache-busting version (see catalogVersion); only for the viewer's own characters
  */
-export function imageUrlFor(character, v = null) {
+export function imageUrlFor(character) {
     const path = character?.image_path;
     if (!path || isNsfwContent(character)) return null;
     if (/^https?:\/\//.test(path)) return path;
-    return `${AppConfig.apiBaseUrl}/img/${encodePath(path)}${versionQuery(v)}`;
+    return `${AppConfig.apiBaseUrl}/img/${encodePath(path)}${versionQuery(character.asset_version)}`;
 }
 
-// "?v=<version>" for the Worker's asset routes (their edge cache key includes it), or nothing
+// "?v=<asset_version>" for the Worker's asset routes, or nothing. The catalog row's asset_version changes
+// with the character's files, so an edit gets a new URL instead of the Worker's 30-day cached copy.
 const versionQuery = v => (v ? `?v=${encodeURIComponent(v)}` : '');
 
 const protectedImages = new Map(); // path + version -> Promise<string|null> (object URL)
@@ -429,16 +419,15 @@ const protectedImages = new Map(); // path + version -> Promise<string|null> (ob
  * page-local object URL, so the image cannot be opened from a copied link.
  * @param {Object} character
  * @param {string|null} token - Result of getNsfwToken()
- * @param {string} [v] - Cache-busting version (see catalogVersion)
  * @returns {Promise<string|null>}
  */
-export function loadProtectedImage(character, token, v = null) {
+export function loadProtectedImage(character, token) {
     const path = character?.image_path;
     if (!path || !token) return Promise.resolve(null);
 
-    const key = `${path}${versionQuery(v)}`;
+    const key = `${path}${versionQuery(character.asset_version)}`;
     if (!protectedImages.has(key)) {
-        const request = fetch(`${AppConfig.apiBaseUrl}/img/${encodePath(path)}${versionQuery(v)}`, { headers: { [TOKEN_HEADER]: token } })
+        const request = fetch(`${AppConfig.apiBaseUrl}/img/${encodePath(path)}${versionQuery(character.asset_version)}`, { headers: { [TOKEN_HEADER]: token } })
             .then(response => (response.ok ? response.blob() : null))
             .then(blob => (blob ? URL.createObjectURL(blob) : null))
             .catch(error => {
@@ -456,7 +445,7 @@ export function loadProtectedImage(character, token, v = null) {
  * Fetches a repository text file (prompt, initial messages...). NSFW paths need the token.
  * @param {string} path
  * @param {string|null} token
- * @param {string} [v] - Cache-busting version (see catalogVersion)
+ * @param {string} [v] - The character's asset_version (see versionQuery)
  * @returns {Promise<string>}
  */
 export async function fetchRepoFile(path, token = null, v = null) {
@@ -471,7 +460,7 @@ export async function fetchRepoFile(path, token = null, v = null) {
  * Downloads a character file. NSFW files go through the worker with the token.
  * @param {string} path
  * @param {string|null} token
- * @param {string} [v] - Cache-busting version (see catalogVersion); only matters for NSFW files, SFW ones come straight from GitHub
+ * @param {string} [v] - The character's asset_version (see versionQuery); only matters for NSFW files, SFW ones come straight from GitHub
  */
 export async function downloadRepoFile(path, token = null, v = null) {
     if (!path) return;

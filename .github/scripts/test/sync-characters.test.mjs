@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 
-import { buildPlan, nsfwDecision, readSyncedCommit, saveSyncedCommit, syncedRange } from '../sync-characters.mjs';
+import { assetVersion, buildPlan, nsfwDecision, readSyncedCommit, saveSyncedCommit, syncedRange } from '../sync-characters.mjs';
 
 const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8' }).trim();
 
@@ -114,4 +114,53 @@ test('buildPlan keeps is_nsfw for a scraper folder and reports it', () => {
     const plan = planFor('SCRAPER');
     assert.equal(plan.updates.length, 0);
     assert.deepEqual(plan.nsfwKept, ['f/sfw/X']);
+});
+
+// A character folder with an avatar, an import file and a manifest
+function assetFolder() {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), 'sync-assets-'));
+    const folder = 'ai-character-chat/characters/sfw/X by Y';
+    const dir = path.join(root, folder);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'avatar.webp'), 'avatar-1');
+    fs.writeFileSync(path.join(dir, 'character_X by Y.gz'), 'gz-1');
+    fs.writeFileSync(path.join(dir, 'manifest.json'), '{\n  "name": "X"\n}');
+    const entry = { folder, rating: 'sfw', dir, desired: { download_path: `${folder}/character_X by Y.gz` } };
+    return { root, dir, entry };
+}
+
+test('assetVersion is a short hash that moves with the avatar, the import file and the manifest', () => {
+    const { root, dir, entry } = assetFolder();
+    const first = assetVersion(root, entry);
+    assert.match(first, /^[0-9a-f]{12}$/);
+    assert.equal(assetVersion(root, entry), first);
+
+    for (const [file, content] of [['avatar.webp', 'avatar-2'], ['character_X by Y.gz', 'gz-2'], ['manifest.json', '{"name": "Z"}']]) {
+        const before = assetVersion(root, entry);
+        fs.writeFileSync(path.join(dir, file), content);
+        assert.notEqual(assetVersion(root, entry), before, file);
+    }
+});
+
+test('assetVersion ignores the line endings of manifest.json', () => {
+    const { root, dir, entry } = assetFolder();
+    const lf = assetVersion(root, entry);
+    fs.writeFileSync(path.join(dir, 'manifest.json'), '{\r\n  "name": "X"\r\n}');
+    assert.equal(assetVersion(root, entry), lf);
+});
+
+test('buildPlan writes asset_version on inserts and when it changed', () => {
+    const { root, entry } = assetFolder();
+    entry.desired = { ...entry.desired, id: 'b'.repeat(8) + '-bbbb-bbbb-bbbb-' + 'b'.repeat(12), name: 'X', share_url: 'u', is_nsfw: false };
+    Object.assign(entry, { manifest: {}, tags: [], errors: [], warnings: [] });
+    const version = assetVersion(root, entry);
+    const empty = { characters: [], links: [], categories: [], tags: [], complete: false };
+    assert.equal(buildPlan({ folders: [entry], database: empty, root }).inserts[0].desired.asset_version, version);
+
+    const row = { id: entry.desired.id, asset_version: 'old' };
+    const changed = buildPlan({ folders: [entry], database: { ...empty, characters: [row] }, root });
+    assert.deepEqual(changed.updates[0].changes, { asset_version: version });
+
+    const same = buildPlan({ folders: [entry], database: { ...empty, characters: [{ ...row, asset_version: version }] }, root });
+    assert.deepEqual(same.updates, []);
 });

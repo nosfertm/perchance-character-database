@@ -1,9 +1,10 @@
 /**
- * Cache key of an asset (image or repository file) served by the Worker.
- * `v` is the version the site appends to the URLs of the viewer's own characters, so an edited
- * character gets a fresh edge entry instead of the 30-day old one; without it (or with anything
- * that is not a plain version string) the key is the upstream URL itself, shared by everyone.
+ * Upstream URL of an asset (image or repository file) served by the Worker.
+ * `v` is the character's asset_version, which the site appends to the asset URLs. It goes on the
+ * upstream URL, which is the edge cache key (cf.cacheKey needs an Enterprise plan), so a changed
+ * file gets a fresh entry instead of the 30-day old one; GitHub ignores the query string. Without
+ * it (or with anything that is not a plain version string) every caller shares one entry.
  */
-export function assetCacheKey(upstream, v) {
+export function assetUpstream(upstream, v) {
     return /^[\w.-]{1,64}$/.test(v ?? '') ? `${upstream}?v=${v}` : upstream;
 }
