@@ -179,6 +179,15 @@ test('a taken folder name gets a numeric suffix', async () => {
     assert.notEqual(second.characterId, created.characterId);
 });
 
+test('a folder name taken in another case also gets a numeric suffix', async () => {
+    const root = tempDir();
+    const other = path.join(root, 'ai-character-chat/characters/sfw/ASODA BY ZOE_AUTHOR');
+    fs.mkdirSync(other, { recursive: true });
+    fs.writeFileSync(path.join(other, 'note.txt'), 'taken');
+    const result = await buildEntry(inboxEntry(), options(root));
+    assert.equal(result.folder, 'ai-character-chat/characters/sfw/Asoda by Zoe_Author_2');
+});
+
 test('imageNsfw forces the nsfw folder', async () => {
     const result = await buildEntry(inboxEntry({ imageNsfw: true }), options(tempDir()));
     assert.equal(result.folder, 'ai-character-chat/characters/nsfw/Asoda by Zoe_Author');

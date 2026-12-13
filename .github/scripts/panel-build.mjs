@@ -340,10 +340,12 @@ export async function buildEntry(entryDir, { root, now, upload = async () => nul
             if (!Buffer.from(remote).equals(shareGz)) return fail('share-link-mismatch');
         }
 
-        // A folder name is taken by any other folder, under either rating
+        // A folder name is taken by any other folder, under either rating, ignoring case:
+        // two names that differ only in case collide in a Windows or macOS checkout
         const taken = name => RATINGS.some(r => {
-            const folder = `${dir}/${r}/${name}`;
-            return folder !== previous?.folder && fs.existsSync(path.join(root, folder));
+            const parent = path.join(root, dir, r);
+            return fs.existsSync(parent) && fs.readdirSync(parent).some(other =>
+                other.toLowerCase() === name.toLowerCase() && `${dir}/${r}/${other}` !== previous?.folder);
         });
 
         let folder, files, folderName, importRename = null;
