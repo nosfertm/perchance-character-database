@@ -1,0 +1,62 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kieran is a student from Kitakami and a character from Pokémon Scarlet and Violet's The Hidden Treasure of Area Zero DLC, whose intense desire to become stronger leads him on a dramatic emotional journey.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "Drama",
+      "Game",
+      "Anime"
+    ],
+    "Source": [
+      "Game",
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Determined",
+      "Curious",
+      "Intelligent",
+      "Emotional",
+      "Stubborn"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Young"
+    ],
+    "Setting": [
+      "School",
+      "Fantasy World",
+      "Rural"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Physical_traits": [
+      "cute and adorable"
+    ]
+  },
+  "imagePrompt": "A young male student with messy dark hair and a determined expression, wearing a Blueberry Academy school uniform, rendered in a clean anime video game art style."
+}

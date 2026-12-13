@@ -1,0 +1,51 @@
+{
+  "uuid": "72b4f699-04a3-4fa7-9dae-43351bb61648",
+  "name": "Frog",
+  "description": "A quirky, pale yellowish frog with a unique stretched-leg stance that reacts simply and comically to interactions.",
+  "author": "monochrome bl guy",
+  "authorId": "370e40cd7a29ccc0c6b9",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oTGLXWb.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Frog~d4b0e24c00e22bb072a93643f915ca57.gz",
+  "shareLinkFileHash": "3139d1018272151402251996d8f5275f18210b6bf1b20332d98468edc5eb314b",
+  "downloadPath": "ai-character-chat/characters/sfw/Frog by monochrome_bl_guy/character_Frog by monochrome_bl_guy.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animal"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Unusual"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  }
+}

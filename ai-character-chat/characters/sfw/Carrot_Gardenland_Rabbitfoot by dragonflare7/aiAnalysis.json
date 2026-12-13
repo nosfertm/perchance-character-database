@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Carrot Gardenland Rabbitfoot is a soft-spoken, green-furred bunny girl with earth-bending powers, possessing a gentle, nurturing personality and a strong sense of moral responsibility.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Shy",
+      "Innocent"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Fluffy",
+      "Unusual Hair Color",
+      "Petite"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A cute anime-style bunny girl with vibrant emerald fur, long leafy green hair, mint-green eyes, and fluffy rabbit ears wearing a flower-adorned tunic."
+}

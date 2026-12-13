@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A quirky, pale yellowish frog with a unique stretched-leg stance that reacts simply and comically to interactions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animal"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Unusual"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A pale yellowish frog with a quirky stance and its back legs stretched outward against a plain background, realistic digital art style."
+}

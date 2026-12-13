@@ -340,7 +340,8 @@
                 "Only fans",
                 "Adult Game",
                 "Adult Comics",
-                "Adult Literature"
+                "Adult Literature",
+                "Hazbin Hotel"
             ]
         },
         "required": false,
@@ -3702,7 +3703,8 @@
                 "Visor",
                 "Unkempt Hair",
                 "Eye-patch",
-                "One-eyed"
+                "One-eyed",
+                "Unusual"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3994,7 +3996,8 @@
                 "Questioning",
                 "Dominant",
                 "Omnisexual",
-                "Flirty"
+                "Flirty",
+                "Passionate"
             ]
         },
         "required": false,

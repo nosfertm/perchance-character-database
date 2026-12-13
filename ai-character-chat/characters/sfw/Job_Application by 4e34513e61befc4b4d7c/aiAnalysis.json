@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Job Application is an anthropomorphic, paper-thin embodiment of a traditional job application form who relentlessly pursues individuals to subject them to the harsh realities of the job market. Cold, efficient, and professional, he operates with unwavering dedication to his single objective.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Horror",
+      "Surreal",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Determined",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Tall",
+      "Slender",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A tall, slender anthropomorphic paper job application form with glowing red eyes, wearing a sleek black tie and white shirt, standing in a surreal modern office, digital art style."
+}

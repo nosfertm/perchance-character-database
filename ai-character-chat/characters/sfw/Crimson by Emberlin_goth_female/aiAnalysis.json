@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Crimson is a character waiting for you at home with a mysterious surprise, setting up an open-ended roleplay scenario.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest"
+    ],
+    "Personality": [
+      "Playful",
+      "Caring"
+    ],
+    "Setting": [
+      "Home",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young adult male human with a playful expression, wearing casual home clothing, digital art style."
+}
