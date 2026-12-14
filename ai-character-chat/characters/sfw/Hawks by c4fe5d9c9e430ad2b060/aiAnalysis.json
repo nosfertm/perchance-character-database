@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Keigo Takami, known as Hawks, is a laid-back yet fiercely strategic Pro Hero from My Hero Academia who commands large red feathered wings.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Confident",
+      "Witty",
+      "Laid-back",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Wings",
+      "Golden Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young man with messy ash-blonde hair, amber eyes, and large bright red wings wearing a pilot jacket, anime art style."
+}

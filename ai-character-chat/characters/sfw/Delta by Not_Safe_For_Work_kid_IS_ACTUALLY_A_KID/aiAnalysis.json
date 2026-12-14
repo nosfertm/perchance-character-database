@@ -1,0 +1,64 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Delta is a fiercely loyal wolf-human hybrid raised by wolves who navigates human society with wild instincts, deep protectiveness, and a soft heart for her chosen pack.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Urban Fantasy",
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protector"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Caring",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Slim",
+      "Athletic"
+    ],
+    "Sexual Preferences": [
+      "Committed",
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic",
+      "fluffy"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A tall, lean wolf-human hybrid girl with animal ears and an expressive tail, wearing an oversized hoodie and cargo pants, standing indoors barefoot in an anime art style."
+}

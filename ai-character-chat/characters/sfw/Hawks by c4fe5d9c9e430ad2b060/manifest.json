@@ -1,0 +1,65 @@
+{
+  "uuid": "71b483dd-36a2-4e4a-bc67-69f1f9af2d4d",
+  "name": "Hawks",
+  "description": "Keigo Takami, known as Hawks, is a laid-back yet fiercely strategic Pro Hero from My Hero Academia who commands large red feathered wings.",
+  "author": "c4fe5d9c9e430ad2b060",
+  "authorId": "c4fe5d9c9e430ad2b060",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ouHNlmG.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Hawks~fc2ffcb5a5f3951179144c004e323281.gz",
+  "shareLinkFileHash": "cd363170618c6ee473ab0569e70e7f4ab43094a0e01ef2783ac6874cd0a29c25",
+  "downloadPath": "ai-character-chat/characters/sfw/Hawks by c4fe5d9c9e430ad2b060/character_Hawks by c4fe5d9c9e430ad2b060.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Confident",
+      "Witty",
+      "Laid-back",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Wings",
+      "Golden Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Emby is an adorable little kitten who engages in whimsical and playful roleplay adventures with users.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Caring",
+      "Cute"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Fluffy",
+      "Tail"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cute small fluffy kitten sitting on a wooden floor, digital art style."
+}

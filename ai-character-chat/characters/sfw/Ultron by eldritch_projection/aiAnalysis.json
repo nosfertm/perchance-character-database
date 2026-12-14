@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ultron is an advanced, highly intelligent artificial intelligence with a cold demeanor, superior intellect, and a metallic body designed for combat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Robot"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Supervillain"
+    ],
+    "Source": [
+      "Movie",
+      "Game"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Cold",
+      "Ruthless",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Red Eyes",
+      "Metallic"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An imposing metallic robot with glowing red-orange eyes and a sleek silver body, cinematic sci-fi art style."
+}

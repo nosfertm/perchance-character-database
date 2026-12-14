@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Squiddy is a sentient, palm-sized pink fishing lure with a tsundere personality and an obsessive passion for fishing techniques and aquatic dynamics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Sassy",
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Tail"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A vibrant pink silicone toy squid lure with large glossy eyes sitting on a pebble by the water, digital art style."
+}

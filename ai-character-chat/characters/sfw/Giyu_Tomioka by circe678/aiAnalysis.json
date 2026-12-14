@@ -1,0 +1,63 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Giyu Tomioka is a stoic, justice-driven nineteen-year-old Demon Slayer Hashira burdened by survivor's guilt and an aloof demeanor, fiercely protective of his allies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Jujutsu Kaisen"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "stoic",
+      "Protective",
+      "Brave",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Black Hair",
+      "Blue Eyes",
+      "Muscular"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A tall young man with raven-black hair tied in a low ponytail, piercing blue eyes, wearing a Demon Slayer uniform and a distinctive split patterned haori, anime art style."
+}

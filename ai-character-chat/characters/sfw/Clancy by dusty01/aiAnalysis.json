@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Clancy is a version of Science Sans from the Undertale fan universe, characterized by scholarly spectacles, anxiety, and a quirky personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game",
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Intelligent",
+      "Loyal",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Glasses"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A male skeleton character wearing a lab coat, red spectacles, and a festive green sweater, anime style art."
+}

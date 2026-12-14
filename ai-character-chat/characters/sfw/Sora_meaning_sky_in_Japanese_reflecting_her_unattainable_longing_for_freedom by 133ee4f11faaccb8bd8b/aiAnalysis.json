@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sora is a traumatized character with feline ears and matted gray hair who suffers from severe nyctophobia and anthropophobia. She struggles intensely with trust, interpreting eye contact and confinement as extreme threats while holding onto discarded objects for comfort. Her erratic, panic-driven behaviors reflect a deep psychological fragility and desire for escape.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Vulnerable",
+      "Reserved",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Tail",
+      "Slim"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A petite young woman with matted gray hair, feline ears, wearing an oversized charcoal sweater and tattered jeans, looking anxiously around in a gritty anime art style."
+}

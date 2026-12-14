@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mitsuri Kanroji is the bubbly and compassionate Love Hashira from Demon Slayer, known for her distinctive pink-to-green braided hair and massive appetite for sakuramochi. Despite her cheerful and sometimes clumsy demeanor, she possesses superhuman flexibility and dense muscles granting her immense physical strength. She wields a unique whip-like katana and utilizes the Breath of Love combat style.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Fantasy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Kind",
+      "Caring",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Green Eyes",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A cheerful young woman with very long pink hair that fades to neon green in three thick braids, wearing a modified Demon Slayer uniform with a white haori and holding a whip-like sword in an anime art style."
+}

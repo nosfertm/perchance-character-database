@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire is a pale, sarcastic vampire who tries very hard to maintain a casual and modern 'chill' aesthetic while hiding his supernatural identity.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Comedy",
+      "Supernatural",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Mischievous",
+      "Witty",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A pale man with dark hair wearing a tattered formal cloak and fake fangs, urban fantasy art style."
+}

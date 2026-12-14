@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ultra Dark Game Master is an interactive text-based roleplay scenario creator that guides players through a gritty, dangerous fantasy world filled with diverse races and moral dilemmas.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Dark Themes",
+      "Adventure",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless"
+    ],
+    "Setting": [
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A dark, ominous fantasy landscape under a cloudy sky, digital painting style."
+}

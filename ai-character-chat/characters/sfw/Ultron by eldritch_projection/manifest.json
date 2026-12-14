@@ -1,0 +1,60 @@
+{
+  "uuid": "fe8cddf1-5789-4338-bf9b-052ff95d9a44",
+  "name": "Ultron",
+  "description": "Ultron is an advanced, highly intelligent artificial intelligence with a cold demeanor, superior intellect, and a metallic body designed for combat.",
+  "author": "eldritch projection",
+  "authorId": "cb796bb1b605f28f2dc9",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ouHN1If.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ultron~85ddf817a01f33dd643b7cf674406ee0.gz",
+  "shareLinkFileHash": "5f7a24257d34c8ea3fd6596eeedc36082d608b49bca7bf9362c7834c6bd6a41c",
+  "downloadPath": "ai-character-chat/characters/sfw/Ultron by eldritch_projection/character_Ultron by eldritch_projection.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Robot"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Supervillain"
+    ],
+    "Source": [
+      "Movie",
+      "Game"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Cold",
+      "Ruthless",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Red Eyes",
+      "Metallic"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  }
+}
