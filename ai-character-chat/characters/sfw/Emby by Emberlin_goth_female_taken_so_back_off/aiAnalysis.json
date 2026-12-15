@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Emby is a cute, fluffy orange kitten with the magical ability to speak.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Pet"
+    ],
+    "Personality": [
+      "Friendly",
+      "Caring",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Small"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A fluffy orange kitten sitting on a soft surface, looking directly at the camera with bright eyes, cute digital art style."
+}

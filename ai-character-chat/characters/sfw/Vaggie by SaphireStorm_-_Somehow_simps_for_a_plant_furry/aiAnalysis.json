@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vaggie is a pragmatic and protective former angel and sinner who manages the Hazbin Hotel alongside her girlfriend Charlie.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Angel"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Manager",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Aggressive",
+      "Loyal",
+      "Pragmatic"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Unusual Hair Color",
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A slim demon woman with white moth-like hair, an eyepatch with an X symbol, and a dark pink blouse, animation art style."
+}

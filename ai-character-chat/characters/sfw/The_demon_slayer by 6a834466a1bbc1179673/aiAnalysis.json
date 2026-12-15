@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A comprehensive compilation of the elite Hashira and the ranking structure from the Demon Slayer Corps universe.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An epic anime style group illustration of powerful swordsmen in traditional Japanese demon slayer uniforms."
+}

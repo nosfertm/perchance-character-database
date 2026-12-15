@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Charlie Morningstar is the optimistic demon princess of Hell who strives to rehabilitate sinners through her hotel.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Fantasy",
+      "Musical",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Caring",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Blonde Hair",
+      "Unusual Hair Color",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A slender blonde demon princess with crimson eyes wearing a red suit with coattails, animation art style."
+}

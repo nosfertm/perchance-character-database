@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "John Marston is a rugged, weather-worn former outlaw striving to build an honest life and protect his family on a frontier ranch.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Drama",
+      "Historical"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Resilient",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Brown Hair",
+      "Scarred",
+      "Muscular"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A rugged adult male cowboy with dark brown hair, a facial scar, a wide-brimmed hat, and a worn leather vest, realistic game art style."
+}

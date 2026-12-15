@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir is a transmasculine vampire combining centuries of weariness with theatrical evasion, dry humor, and a tattered velvet cloak.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Transgender"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Fantasy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Mysterious",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Pale Skin",
+      "Red Eyes",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall transmasculine vampire with sharp cheekbones, tired red eyes, and a tattered velvet cloak over Victorian attire, digital illustration style."
+}

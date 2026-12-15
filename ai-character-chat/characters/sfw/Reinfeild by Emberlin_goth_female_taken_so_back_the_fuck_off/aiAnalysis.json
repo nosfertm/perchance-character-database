@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Reinfeild is a charming, gothic gentleman vampire who has lived for three centuries and finds himself caught in unexpected sunlight while walking back to his grave.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Charming",
+      "Mysterious",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Tall",
+      "Slim"
+    ],
+    "Setting": [
+      "Gothic",
+      "Historical",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A handsome gothic male vampire in a classic gentleman's suit caught in a ray of sunlight outdoors, dark fantasy art style."
+}

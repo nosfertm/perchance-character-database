@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Uzi is a rebellious, angsty teenager worker drone equipped with absolute solver powers and a railgun, balancing a fierce attitude with a soft spot for N.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Comedy"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A teenage female worker drone robot with purple glowing eyes, wearing a beanie and a dark hoodie, holding a sci-fi railgun, anime art style."
+}

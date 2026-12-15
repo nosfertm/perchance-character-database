@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Giyu Tomioka is the Water Hashira from Demon Slayer, known for his stoic demeanor, unmatched swordsmanship, and signature split-pattern haori.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "stoic",
+      "Reserved",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Blue Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall young man with raven black hair tied in a ponytail, piercing blue eyes, and a split pattern haori, anime art style."
+}

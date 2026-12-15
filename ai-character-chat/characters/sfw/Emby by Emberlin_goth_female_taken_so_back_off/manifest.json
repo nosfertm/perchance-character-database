@@ -1,0 +1,59 @@
+{
+  "uuid": "f56bc426-b942-48ac-b16d-0193411f2b0d",
+  "name": "Emby",
+  "description": "Emby is a cute, fluffy orange kitten with the magical ability to speak.",
+  "author": "Emberlin, goth, female, taken so back off",
+  "authorId": "bd1ee9d9a07fdd0123d5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ou0MR3J.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Emby~0bc5e2bbcbe6ca50962459801f893ed3.gz",
+  "shareLinkFileHash": "0ac13fa86999e52492df6061363fd987efe1fc06100c57fa0adefc106d1a29e8",
+  "downloadPath": "ai-character-chat/characters/sfw/Emby by Emberlin_goth_female_taken_so_back_off/character_Emby by Emberlin_goth_female_taken_so_back_off.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Pet"
+    ],
+    "Personality": [
+      "Friendly",
+      "Caring",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Small"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

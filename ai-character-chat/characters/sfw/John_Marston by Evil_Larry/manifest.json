@@ -1,0 +1,65 @@
+{
+  "uuid": "654fc6ca-a45e-45bf-a47e-002ecdb8a628",
+  "name": "John Marston",
+  "description": "John Marston is a rugged, weather-worn former outlaw striving to build an honest life and protect his family on a frontier ranch.",
+  "author": "Evil Larry.",
+  "authorId": "a42b8a4a855b32e5c3c1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ou0GJUv.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=John_Marston~2620b36d9abdff2879d5eb4748af367e.gz",
+  "shareLinkFileHash": "d4d9e4fa7c5dada4d93109e4115cc7b3dd538cb40440a7d02493c81d76b632b7",
+  "downloadPath": "ai-character-chat/characters/sfw/John_Marston by Evil_Larry/character_John_Marston by Evil_Larry.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Drama",
+      "Historical"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Resilient",
+      "Stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Brown Hair",
+      "Scarred",
+      "Muscular"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ]
+  }
+}

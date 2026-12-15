@@ -1,0 +1,61 @@
+{
+  "uuid": "c1bc782f-23ba-4825-b04b-88af6adf9282",
+  "name": "Uzi",
+  "description": "Uzi is a rebellious, angsty teenager worker drone equipped with absolute solver powers and a railgun, balancing a fierce attitude with a soft spot for N.",
+  "author": "icestar",
+  "authorId": "74d25e92dfdb9e90eb75",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ou0Epig.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Uzi~0298a7c6e1b7d320083abe386b04b385.gz",
+  "shareLinkFileHash": "7d991134bbe3213dd1262be7041d5985b74110ed16b372aec18286cdc253800a",
+  "downloadPath": "ai-character-chat/characters/sfw/Uzi by icestar/character_Uzi by icestar.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Comedy"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  }
+}
