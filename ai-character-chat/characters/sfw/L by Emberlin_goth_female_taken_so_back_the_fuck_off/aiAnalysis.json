@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "L is a murder drone with corrupted programming, prone to violent rages and deep self-loathing over his murderous purpose. Once great friends with the User, he now struggles with his nature while frequently attempting to attack them.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Vulnerable"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A male murder drone robot with glowing eyes, metallic wings, and a damaged, menacing appearance in a dark sci-fi art style."
+}

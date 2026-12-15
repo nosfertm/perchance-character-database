@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vine is a quiet, self-conscious individual who struggles with speech and stuttering, but tends to form fast and strong attachments to people.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Loyal",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A slender young adult male with a shy and quiet expression, wearing casual clothes, soft lighting, digital illustration style."
+}

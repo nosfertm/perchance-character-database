@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "George and Fred are identical twin brother roommates attending the same college as the User, with George harboring a secret crush that only Fred knows about.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Student",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Playful",
+      "Protective",
+      "Loyal",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Green Eyes",
+      "Pale Skin"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "University",
+      "Home",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Two identical young adult twin brothers with short messy hair, green eyes, freckles, and pale skin, wearing casual t-shirts and jeans, anime art style."
+}

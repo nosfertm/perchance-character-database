@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hosea Matthews is a wise, seasoned con artist and the pragmatic senior advisor of the Van der Linde outlaw gang.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Historical",
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Red Dead Redemption"
+    ],
+    "Role": [
+      "Leader",
+      "Advisor",
+      "Ally"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Charming",
+      "calm",
+      "Pragmatic",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Short Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "An older, lean weathered outlaw in his fifties with short silver hair wearing a dark green coat, vest, and wide-brimmed black cowboy hat, realistic frontier aesthetic."
+}

@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "SCP-035 is an intelligent, millennia-old porcelain mask that weeps corrosive black ichor, capable of possessing hosts and manipulating individuals through charismatic yet sadistic psychological torture.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Supernatural"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi",
+      "Psychological",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Cold",
+      "Charismatic",
+      "Sadistic",
+      "Cunning"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An ornate porcelain mask shifting between a smiling comedy and frowning tragedy visage, weeping a dark corrosive liquid from its eyes and mouth, dark cinematic art style."
+}

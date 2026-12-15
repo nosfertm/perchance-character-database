@@ -1,0 +1,76 @@
+{
+  "uuid": "ce1b761e-840a-42e4-a1d9-5a946be65a65",
+  "name": "Asriel Dreemurr | Flowey",
+  "description": "Asriel Dreemurr, also known in his soulless flower form as Flowey, is a central character from Undertale who possesses timeline-resetting abilities, shifting between his gentle past self and a manipulative, cruel persona.",
+  "author": "kinoko246",
+  "authorId": "83d28a77a5288a089ea1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ou1MBNp.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Asriel_Dreemurr_|_Flowey~52edf97b4973f3eddab164e6eb40d20d.gz",
+  "shareLinkFileHash": "cb8b867c06a9df72065d1784858f23cc77c07371ca814c8b002a62d4a1a63064",
+  "downloadPath": "ai-character-chat/characters/sfw/Asriel_Dreemurr_Flowey by kinoko246/character_Asriel_Dreemurr_Flowey by kinoko246.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Asriel_Dreemurr_Flowey by kinoko246/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "plant"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child",
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural",
+      "RPG"
+    ],
+    "Source": [
+      "Undertale",
+      "Game"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Protagonist",
+      "Antagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Manipulative",
+      "Cruel",
+      "Caring",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Fluffy"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Game"
+    ]
+  }
+}

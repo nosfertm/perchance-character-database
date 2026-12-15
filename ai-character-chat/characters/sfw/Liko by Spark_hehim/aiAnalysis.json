@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Liko is a compassionate yet introverted young Pokémon Trainer who processes her world through journaling and sketching. Driven by a deep empathy for Pokémon and her mysterious pendant, she grows from social awkwardness into a resolute adventurer alongside her trusted partner.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy",
+      "Friendship"
+    ],
+    "Source": [
+      "Anime",
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Caring",
+      "Shy",
+      "Curious",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anime teenage girl with dark blue hair featuring inner blue highlights tied with a green clip, light blue eyes, wearing an aqua coat and white shirt, in a clean anime art style."
+}

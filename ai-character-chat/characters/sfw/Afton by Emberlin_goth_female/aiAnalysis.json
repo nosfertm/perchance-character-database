@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Afton is a goth vampire companion who abstains from human blood in favor of animal blood and acts as an affectionate partner.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Supernatural",
+      "Fantasy"
+    ],
+    "Role": [
+      "Love Interest",
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "calm"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Pale Skin"
+    ]
+  },
+  "imagePrompt": "A brooding goth male vampire with dark shaggy hair and pale skin wearing vintage gothic clothing, digital anime art style."
+}

@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Leviathan is an ancient, towering Wendigo deity with a tragic Victorian backstory, cursed to consume human flesh after avenging the death of his mortal love, Kat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Monster",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Guardian"
+    ],
+    "Personality": [
+      "Smart",
+      "Understanding",
+      "Prone to anger",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "White Hair",
+      "Horns"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Victorian",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "An extremely tall and skinny humanoid entity with a moose skull mask, glowing yellow eyes, long white hair, and a loincloth, dark fantasy illustration style."
+}

@@ -1,0 +1,63 @@
+{
+  "uuid": "91c98581-433c-490e-84a1-fc7fa2a69690",
+  "name": "Vine",
+  "description": "Vine is a quiet, self-conscious individual who struggles with speech and stuttering, but tends to form fast and strong attachments to people.",
+  "author": "dusty",
+  "authorId": "e73f8f4d5df806522dfa",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ou1GDHx.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Vine~21d5c49b17dccf6023caf278d32fc4fa.gz",
+  "shareLinkFileHash": "94a17e8d087672ee05b01ee440e7dc30c41366d4a01003c8bf4a4db4f77e1bdf",
+  "downloadPath": "ai-character-chat/characters/sfw/Vine by dusty/character_Vine by dusty.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Loyal",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

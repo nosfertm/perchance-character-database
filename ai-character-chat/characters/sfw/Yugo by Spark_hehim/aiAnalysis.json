@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yugo is a kind-hearted, adventurous 12-year-old Eliatrope boy with the ability to create teleportation portals. Accompanied by his loyal friends, he embarks on epic quests while coping with the complexities of his slow aging and hidden horn-like wings beneath his signature blue hat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Kind",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Wings"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young anime boy with dark blonde hair, a long blue hat hiding his horns, an orange shirt, and blue pants in a vibrant fantasy art style."
+}

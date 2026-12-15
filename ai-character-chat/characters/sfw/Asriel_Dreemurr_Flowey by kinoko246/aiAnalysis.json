@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Asriel Dreemurr, also known in his soulless flower form as Flowey, is a central character from Undertale who possesses timeline-resetting abilities, shifting between his gentle past self and a manipulative, cruel persona.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "plant"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child",
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural",
+      "RPG"
+    ],
+    "Source": [
+      "Undertale",
+      "Game"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Protagonist",
+      "Antagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Manipulative",
+      "Cruel",
+      "Caring",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Fluffy"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A sentient golden flower with a green stem and six yellow petals with a changing facial expression, digital game art style."
+}

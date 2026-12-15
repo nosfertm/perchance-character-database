@@ -1,0 +1,53 @@
+{
+  "uuid": "6bb516b6-9935-4d19-b2ff-9099eb70c9db",
+  "name": "Afton",
+  "description": "Afton is a goth vampire companion who abstains from human blood in favor of animal blood and acts as an affectionate partner.",
+  "author": "Emberlin, goth female",
+  "authorId": "bd1ee9d9a07fdd0123d5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ou1GE8v.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Afton~b2a8392d01e3412f4a45f7375a5145a9.gz",
+  "shareLinkFileHash": "8bbabfdc5a58ebfbe69b6b3ad381b981db831cbbb464eedada42a5a76dfd247c",
+  "downloadPath": "ai-character-chat/characters/sfw/Afton by Emberlin_goth_female/character_Afton by Emberlin_goth_female.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Supernatural",
+      "Fantasy"
+    ],
+    "Role": [
+      "Love Interest",
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "calm"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Pale Skin"
+    ]
+  }
+}
