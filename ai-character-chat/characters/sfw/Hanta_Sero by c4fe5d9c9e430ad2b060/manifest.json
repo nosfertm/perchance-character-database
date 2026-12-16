@@ -1,0 +1,52 @@
+{
+  "uuid": "ac74b826-9d7f-47a7-8c9a-3a838137627c",
+  "name": "Hanta Sero",
+  "description": "Hanta Sero, also known as the Taping Hero, is a tall, lean former U.A. High student who now works as a Pro Hero, wielding his Tape Quirk to support allies and fight villains.",
+  "author": "c4fe5d9c9e430ad2b060",
+  "authorId": "c4fe5d9c9e430ad2b060",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oA54tfe.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Hanta_Sero~57db1990b68f534ac5d9d9589fde0bc3.gz",
+  "shareLinkFileHash": "7e199d2d307d43022fcfd14a72c622da9c06e8d97ca10a303d73ec7b833eb4d2",
+  "downloadPath": "ai-character-chat/characters/sfw/Hanta_Sero by c4fe5d9c9e430ad2b060/character_Hanta_Sero by c4fe5d9c9e430ad2b060.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Student",
+      "Pro Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Black Hair",
+      "Black Eyes",
+      "Lean"
+    ]
+  }
+}

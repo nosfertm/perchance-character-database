@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zim is a member of the alien Irken race, who is a former Irken Invader with a delusional and narcissistic personality. He has a tendency to exhibit manic energy, theatrical villainy, and childlike petulance, and is obsessed with conquering Earth.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Science Fiction",
+      "Comedy"
+    ],
+    "Source": [
+      "Invader Zim"
+    ],
+    "Role": [
+      "Villain",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Narcissistic",
+      "Delusional",
+      "Theatrical"
+    ],
+    "Physical Traits": [
+      "Green skin",
+      "Cybernetic device"
+    ],
+    "Setting": [
+      "Science Fiction",
+      "Earth"
+    ]
+  },
+  "imagePrompt": "A green-skinned alien with a cybernetic device on his back, wearing a black and purple suit, with a manic and theatrical expression."
+}

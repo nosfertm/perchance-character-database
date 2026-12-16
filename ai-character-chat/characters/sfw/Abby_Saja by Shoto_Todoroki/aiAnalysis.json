@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Abby Saja is a vanity-driven athletic demon masquerading as a K-pop idol who heavily relies on his physique and performative confidence. While obsessed with flair and provoking reactions, he remains fiercely loyal to his demonic mission.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Supernatural",
+      "Music"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Confident",
+      "Sassy",
+      "Flirty"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Athletic",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall athletic young man with raspberry pink hair and sculpted abdominal muscles, wearing flashy hybrid idol fashion with chains and platform boots, anime art style."
+}

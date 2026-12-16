@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hanta Sero, also known as the Taping Hero, is a tall, lean former U.A. High student who now works as a Pro Hero, wielding his Tape Quirk to support allies and fight villains.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Student",
+      "Pro Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Black Hair",
+      "Black Eyes",
+      "Lean"
+    ]
+  },
+  "imagePrompt": "A tall, lean Japanese teenage male with short spiky black hair, wearing a black bodysuit with yellow trim and a yellow helmet, anime style."
+}

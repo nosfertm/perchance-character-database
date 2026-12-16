@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jinu is a charismatic and morally conflicted pop idol who secretly harbors a demonic nature. Driven by guilt and a desire for redemption, he navigates a dual existence of public adulation and hidden supernatural struggles.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Supernatural",
+      "Music"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Manipulative",
+      "Flirty",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall slender young man with pale skin, thick black hair in curtain bangs, wearing stylish streetwear combined with subtle accessories, anime art style."
+}

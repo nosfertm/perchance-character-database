@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kaito Ryujin is a male water dragon-human with aqua-green hair and deep blue eyes, who has a superiority complex and a deep protectiveness. He is calmly analytical, but has a dry sense of humor and a tendency to indulge in chaos.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Confident",
+      "Dry sense of humor"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Horns"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A male water dragon-human with aqua-green hair and deep blue eyes, wearing a tailored dark blue and aquamarine suit, with a calm and confident expression."
+}

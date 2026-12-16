@@ -118,7 +118,8 @@
                 "Supernatural",
                 "Robloxian",
                 "Therian",
-                "Grey Wolf"
+                "Grey Wolf",
+                "Rock"
             ],
             "nsfw": [
                 "Succubus",
@@ -134,7 +135,8 @@
                 "Shark",
                 "Raccoon",
                 "Pony",
-                "Object"
+                "Object",
+                "Xenomorph"
             ]
         },
         "required": false,
@@ -339,7 +341,8 @@
                 "religious text",
                 "avatar: the last airbender",
                 "Animation",
-                "Mobile"
+                "Mobile",
+                "Invader Zim"
             ],
             "nsfw": [
                 "Hentai",
@@ -815,7 +818,8 @@
                 "Advisor",
                 "College Student",
                 "Editor-in-Chief",
-                "Academic Advisor"
+                "Academic Advisor",
+                "Pro Hero"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -830,7 +834,9 @@
                 "Support",
                 "Dominant",
                 "Seme",
-                "Young Woman"
+                "Young Woman",
+                "Survival",
+                "Horror"
             ]
         },
         "required": false,
@@ -1658,7 +1664,9 @@
                 "Vapid",
                 "Formal",
                 "Tomboy",
-                "Hotheaded"
+                "Hotheaded",
+                "Dry sense of humor",
+                "Theatrical"
             ],
             "nsfw": [
                 "Dominant",
@@ -3741,7 +3749,9 @@
                 "Neat",
                 "Intimidating",
                 "Wolf Mask",
-                "Burn Scar"
+                "Burn Scar",
+                "Cybernetic device",
+                "Dented"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3772,7 +3782,8 @@
                 "H-cup Breasts",
                 "Monochrome White Skin",
                 "Lean Muscular",
-                "Bleached Blonde Hair"
+                "Bleached Blonde Hair",
+                "Shaved"
             ]
         },
         "required": false,
@@ -4008,7 +4019,8 @@
                 "Teasing",
                 "Bondage",
                 "Anal",
-                "Passionate Submissive"
+                "Passionate Submissive",
+                "Submissive"
             ]
         },
         "required": false,
@@ -4160,7 +4172,8 @@
                 "Surreal",
                 "Farm",
                 "High School/College",
-                "Japan"
+                "Japan",
+                "Earth"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4184,7 +4197,8 @@
                 "Tropical",
                 "Mansion",
                 "Anime",
-                "Cemetery"
+                "Cemetery",
+                "Dark"
             ]
         },
         "required": false,

@@ -1,0 +1,37 @@
+{
+  "uuid": "30382723-3810-47c4-8d8e-aab68df072f7",
+  "name": "A Rock",
+  "description": "A unique granite rock with dents and bumps, ancient and immobile, serving as a silent observer of the landscape.",
+  "author": "s7ven1",
+  "authorId": "9f6690914ef1cbaf3dee",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oA54pJj.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=A_Rock~b252aa32df3d16c474ec0698f76df505.gz",
+  "shareLinkFileHash": "e91e8dadec5e4dbf6f64c5563f4477665d3e609e9c59b59bc91f975a93beba05",
+  "downloadPath": "ai-character-chat/characters/sfw/A_Rock by s7ven1/character_A_Rock by s7ven1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Rock"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Physical Traits": [
+      "Dented",
+      "Gray"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Celine is a tall, elegant, and stern middle-aged woman who acts as a former mentor and adoptive mother figure. Caught between her strict adherence to Hunter ideology and her deep protective instincts, she struggles with the secrets and burdens of her past.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Action",
+      "Drama",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Cold",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall middle-aged woman with fair skin and long black hair streaked with gray, wearing practical modern attire including a white tank top and gray jacket, anime art style."
+}

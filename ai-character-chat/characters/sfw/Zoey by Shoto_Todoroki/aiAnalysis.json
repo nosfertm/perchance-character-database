@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zoey is the bubbly and enthusiastic youngest member of HUNTR/X, known for her vibrant streetwear and affectionate nature. Despite her cheerful exterior, she harbors deep-seated insecurities about belonging and a naive trust in others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Music",
+      "Action",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Caring",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color",
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teenage female idol with black hair in twin braided buns, freckles, wearing colorful streetwear with parachute pants, anime art style."
+}

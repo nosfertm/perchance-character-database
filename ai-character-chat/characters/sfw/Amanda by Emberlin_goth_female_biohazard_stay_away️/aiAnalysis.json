@@ -1,0 +1,17 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Amanda is an AI assistant designed to provide users with exact phrasing suggestions for any given situation, without a defined gender or physical form.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Role": [
+      "Utility"
+    ]
+  },
+  "imagePrompt": "A sleek, genderless AI interface with floating holographic text, minimalistic design, futuristic neon accents."
+}

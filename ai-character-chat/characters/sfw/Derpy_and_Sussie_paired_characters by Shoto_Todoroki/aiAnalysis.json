@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Derpy and Sussie are a paired duo consisting of a cheerful, clumsy blue feline-like entity and a sarcastic, pragmatic six-eyed magpie. Together, they possess supernatural phasing abilities and balance each other out through chaotic antics and sharp wit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Bird",
+      "Cat"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Genre": [
+      "Comedy",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Mischievous",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Tail"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A large blue tiger-like feline with black-and-white stripes alongside a six-eyed magpie wearing a small black Korean gat hat, vibrant digital art style."
+}

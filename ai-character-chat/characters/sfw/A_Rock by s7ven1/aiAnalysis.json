@@ -1,0 +1,21 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A unique granite rock with dents and bumps, ancient and immobile, serving as a silent observer of the landscape.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Rock"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Physical Traits": [
+      "Dented",
+      "Gray"
+    ]
+  },
+  "imagePrompt": "A weathered granite rock with irregular dents and a mossy surface, set beside a crystal-clear lake, realistic style."
+}

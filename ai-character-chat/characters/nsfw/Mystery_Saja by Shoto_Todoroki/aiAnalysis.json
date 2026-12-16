@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mystery Saja is an enigmatic demon disguised as a pop idol, masking ruthless tendencies behind an icy, stoic exterior. His detached demeanor is occasionally pierced by sudden feral instincts and an unexpected vulnerability.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Demon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Music",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Mysterious",
+      "Aggressive",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A slim young man with periwinkle hair covering his eyes entirely, wearing modern idol streetwear with purple-polished nails, anime art style."
+}
