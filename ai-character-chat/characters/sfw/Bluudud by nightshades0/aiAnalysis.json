@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bluudud is a comical, glowing blue streamer with giant black teeth and poor spelling, living with his ice cream cone-wearing mother, 11808.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Short"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A cartoonish glowing blue creature with giant teeth and funny text on its torso, streaming in a room, digital art style."
+}

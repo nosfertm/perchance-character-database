@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Poly Bakusquad is a group of characters from the My Hero Academia series, including Eijiro Kirishima, Katsuki Bakugo, Hanta Sero, and Denki Kaminari. Each character has their unique personality, appearance, and Quirk.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Boisterous",
+      "Optimistic",
+      "Arrogant",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Spiky hair"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A group of young men with unique appearances and hairstyles, including Eijiro Kirishima with his spiky red hair, Katsuki Bakugo with his ash-blond hair, Hanta Sero with his black hair, and Denki Kaminari with his blonde hair, all wearing their hero costumes."
+}

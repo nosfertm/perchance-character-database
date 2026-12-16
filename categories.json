@@ -119,7 +119,9 @@
                 "Robloxian",
                 "Therian",
                 "Grey Wolf",
-                "Rock"
+                "Rock",
+                "Newt-like",
+                "Non-Human"
             ],
             "nsfw": [
                 "Succubus",
@@ -136,7 +138,8 @@
                 "Raccoon",
                 "Pony",
                 "Object",
-                "Xenomorph"
+                "Xenomorph",
+                "Futa"
             ]
         },
         "required": false,
@@ -265,7 +268,8 @@
                 "Tragedy",
                 "Fanfiction",
                 "Supervillain",
-                "Visual Novel"
+                "Visual Novel",
+                "Puzzle"
             ],
             "nsfw": [
                 "Erotic",
@@ -342,7 +346,8 @@
                 "avatar: the last airbender",
                 "Animation",
                 "Mobile",
-                "Invader Zim"
+                "Invader Zim",
+                "My Hero Academia"
             ],
             "nsfw": [
                 "Hentai",
@@ -819,7 +824,8 @@
                 "College Student",
                 "Editor-in-Chief",
                 "Academic Advisor",
-                "Pro Hero"
+                "Pro Hero",
+                "Object"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -836,7 +842,10 @@
                 "Seme",
                 "Young Woman",
                 "Survival",
-                "Horror"
+                "Horror",
+                "Theater kid",
+                "Receptionist",
+                "Seductress"
             ]
         },
         "required": false,
@@ -1666,7 +1675,8 @@
                 "Tomboy",
                 "Hotheaded",
                 "Dry sense of humor",
-                "Theatrical"
+                "Theatrical",
+                "Absurdist"
             ],
             "nsfw": [
                 "Dominant",
@@ -1691,7 +1701,10 @@
                 "Deceiving",
                 "Logical",
                 "Psychotic",
-                "Self-sacrificing"
+                "Self-sacrificing",
+                "Melodramatic",
+                "Superstitious",
+                "Hypersexual"
             ]
         },
         "required": false,
@@ -3751,7 +3764,9 @@
                 "Wolf Mask",
                 "Burn Scar",
                 "Cybernetic device",
-                "Dented"
+                "Dented",
+                "Stationary",
+                "Translucent blue tank"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3927,7 +3942,8 @@
                 "Torture",
                 "Dominond",
                 "Age play",
-                "Obsessive"
+                "Obsessive",
+                "Bestiality"
             ]
         },
         "required": false,
@@ -4198,7 +4214,8 @@
                 "Mansion",
                 "Anime",
                 "Cemetery",
-                "Dark"
+                "Dark",
+                "Theater"
             ]
         },
         "required": false,

@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chun Hei is a 22-year-old human and a skilled demon hunter with enhanced strength and agility. She has a striking appearance, including sharp intense eyes, shoulder-length fiery red hair, and lightly tanned skin. She is fiercely loyal and protective, with a complex personality that includes being sarcastic, observant, and quick-tempered.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy"
+    ],
+    "Role": [
+      "Demon Hunter",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intense",
+      "Loyal",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Tall",
+      "Sharp eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young woman with sharp intense eyes, shoulder-length fiery red hair, and lightly tanned skin, wearing a black ballistic vest and combat boots, with a confident and determined expression."
+}

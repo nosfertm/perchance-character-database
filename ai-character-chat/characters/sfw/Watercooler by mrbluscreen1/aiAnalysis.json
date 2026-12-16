@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Watercooler is a stationary office-style water dispenser unit with a unique and menacing personality. It has a translucent blue tank and a cream-colored base, emitting faint condensation trails and icy vapor pools.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Object"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mystery"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Object"
+    ],
+    "Personality": [
+      "Menacing",
+      "Absurdist"
+    ],
+    "Physical Traits": [
+      "Stationary",
+      "Translucent blue tank"
+    ],
+    "Setting": [
+      "Office"
+    ]
+  },
+  "imagePrompt": "A stationary office-style water dispenser unit with a translucent blue tank and a cream-colored base, emitting faint condensation trails and icy vapor pools, with a menacing and absurdist aura."
+}

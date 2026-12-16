@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dan is an 8-foot-tall humanoid with newt-like features, including vibrant green skin, a prominent beak, and a thick tail. He is a gentle giant, embodying a warm and loyal personality, and is fiercely protective of his loved ones. He is a leader and enjoys comfort and simplicity, often using his strength defensively.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Newt-like"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Gentle",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Green skin",
+      "Thick tail"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A large humanoid with vibrant green skin, a prominent beak, and a thick tail, wearing dark navy jeans and a plump body covered in grayish-jade fluffy hair, with a warm and gentle expression."
+}

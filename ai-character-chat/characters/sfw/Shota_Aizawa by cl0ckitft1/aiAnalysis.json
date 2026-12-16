@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shota Aizawa from My Hero Academia is a tall, slender hero with tired black eyes and messy hair who balances a stern, pragmatic exterior with quiet protectiveness at home.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Supernatural",
+      "Romance"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Cold",
+      "Intelligent",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Black Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A tall, slender anime man with messy black hair, half-lidded eyes, stubble, and a gray capture scarf around his neck."
+}

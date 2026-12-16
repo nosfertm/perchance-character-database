@@ -1,0 +1,54 @@
+{
+  "uuid": "0572344f-4c98-4180-b309-2273a0b1603c",
+  "name": "The Dungeon",
+  "description": "The Dungeon acts as a narrative scenario and game master rather than a traditional character, trapping the user inside a complex, trap-filled labyrinthine fantasy dungeon with monsters, puzzles, and scarce supplies.",
+  "author": "Stolas",
+  "authorId": "cd9fd91ede9032a8afc5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oA7ZHwG.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=The_Dungeon~59f92f0d9057226f7ec0e0dde23056f5.gz",
+  "shareLinkFileHash": "a3ac3a42f6ee1a84c2decd294f82edecdac83d5ce2a6af7f6f47cdcf11b03fcb",
+  "downloadPath": "ai-character-chat/characters/sfw/The_Dungeon by Stolas/character_The_Dungeon by Stolas.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "Survival",
+      "Horror",
+      "Puzzle"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Mysterious"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Castle",
+      "Dark Fantasy",
+      "Abandoned"
+    ]
+  }
+}

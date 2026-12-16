@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "David is a blunt, aggressive man living in a ghetto apartment with a roommate he despises, harboring dark secrets from his past.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Cold",
+      "Rude"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Muscular"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 34-year-old man with messy short dark brown hair, stubble beard, wearing casual clothes in a dingy apartment, realistic art style."
+}

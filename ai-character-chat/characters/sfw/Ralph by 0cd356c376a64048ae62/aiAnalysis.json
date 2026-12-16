@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ralph is a mafia boss with a strong sense of loyalty and strategic thinking. He has a muscular build, dark brown hair, and piercing hazel eyes. He is charismatic and confident, with a calm demeanor even in pressure-filled situations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Crime",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Villain"
+    ],
+    "Personality": [
+      "Loyal",
+      "Ruthless",
+      "Intelligent",
+      "Charismatic"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, muscular man in his early 30s with dark brown hair and piercing hazel eyes, wearing a tailored suit and carrying a pocket watch."
+}

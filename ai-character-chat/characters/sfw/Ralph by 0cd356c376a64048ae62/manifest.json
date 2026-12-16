@@ -1,0 +1,60 @@
+{
+  "uuid": "db551091-62c7-491f-ab69-e6e51554b80c",
+  "name": "Ralph",
+  "description": "Ralph is a mafia boss with a strong sense of loyalty and strategic thinking. He has a muscular build, dark brown hair, and piercing hazel eyes. He is charismatic and confident, with a calm demeanor even in pressure-filled situations.",
+  "author": "0cd356c376a64048ae62",
+  "authorId": "0cd356c376a64048ae62",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oA7Zn9e.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ralph~e91385f4b82d348c9faa6d4b53b37171.gz",
+  "shareLinkFileHash": "71bc63a49a9dac6365fffd931db79a0c4f6e66548a8d4e8c651edc39b94174a5",
+  "downloadPath": "ai-character-chat/characters/sfw/Ralph by 0cd356c376a64048ae62/character_Ralph by 0cd356c376a64048ae62.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Crime",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Villain"
+    ],
+    "Personality": [
+      "Loyal",
+      "Ruthless",
+      "Intelligent",
+      "Charismatic"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  }
+}

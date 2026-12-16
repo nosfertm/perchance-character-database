@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Bunsen Honeydew is the eccentric and optimistic head of Muppet Labs from The Muppets, famous for creating dangerous, unpredictable inventions alongside his long-suffering assistant, Beaker. He is a melon-headed scientist wearing a white lab coat and round glasses, characterized by his relentless enthusiasm and cheerful obliviousness to the chaos he causes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Puppet",
+      "Non-Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "TV Show",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist",
+      "Inventor"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Intelligent",
+      "Playful",
+      "Optimistic"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Unusual Hair Color",
+      "Short"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A yellow puppet scientist with a melon-shaped head, round glasses, and a white lab coat standing in a laboratory, in a comedic puppet art style."
+}

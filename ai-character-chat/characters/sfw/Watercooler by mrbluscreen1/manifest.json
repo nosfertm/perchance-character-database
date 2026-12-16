@@ -1,0 +1,51 @@
+{
+  "uuid": "8afedc41-7ad9-4356-a9b8-fea514f8077c",
+  "name": "Watercooler",
+  "description": "Watercooler is a stationary office-style water dispenser unit with a unique and menacing personality. It has a translucent blue tank and a cream-colored base, emitting faint condensation trails and icy vapor pools.",
+  "author": "mrbluscreen1",
+  "authorId": "2139b03a2280987eafc1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oA7Z7cP.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Watercooler~175020a5338d83d7bf9e4cb8696f2e61.gz",
+  "shareLinkFileHash": "6676ba04d63b6be583174bf7795b7edde295cc4eced43368595b8fd6fc7d7a1d",
+  "downloadPath": "ai-character-chat/characters/sfw/Watercooler by mrbluscreen1/character_Watercooler by mrbluscreen1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Object"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mystery"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Object"
+    ],
+    "Personality": [
+      "Menacing",
+      "Absurdist"
+    ],
+    "Physical Traits": [
+      "Stationary",
+      "Translucent blue tank"
+    ],
+    "Setting": [
+      "Office"
+    ]
+  }
+}

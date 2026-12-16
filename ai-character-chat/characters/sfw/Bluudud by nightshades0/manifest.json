@@ -1,0 +1,57 @@
+{
+  "uuid": "c983d4f1-debf-4e8f-8d17-7e22acac7416",
+  "name": "Bluudud",
+  "description": "Bluudud is a comical, glowing blue streamer with giant black teeth and poor spelling, living with his ice cream cone-wearing mother, 11808.",
+  "author": "nightshades0",
+  "authorId": "963ec7c96c50e3132d4c",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oA7Qv6B.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Bluudud~4b944bae08559f1720d4dea53527344a.gz",
+  "shareLinkFileHash": "5c0221aa17c957b038c57f5ad5809292782eaae97def14260e03a5cffd03adc3",
+  "downloadPath": "ai-character-chat/characters/sfw/Bluudud by nightshades0/character_Bluudud by nightshades0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Short"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

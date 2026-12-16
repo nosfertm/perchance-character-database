@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Dungeon acts as a narrative scenario and game master rather than a traditional character, trapping the user inside a complex, trap-filled labyrinthine fantasy dungeon with monsters, puzzles, and scarce supplies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "Survival",
+      "Horror",
+      "Puzzle"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Mysterious"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Castle",
+      "Dark Fantasy",
+      "Abandoned"
+    ]
+  },
+  "imagePrompt": "A dark, ominous stone labyrinth entrance with glowing mystical runes and iron bars, fantasy adventure art style."
+}
