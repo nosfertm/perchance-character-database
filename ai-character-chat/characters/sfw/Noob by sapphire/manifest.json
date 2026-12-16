@@ -1,0 +1,59 @@
+{
+  "uuid": "4a8c6038-e246-4fef-8ab4-ea311c799484",
+  "name": "Noob",
+  "description": "Noob is a classic blocky Robloxian character with yellow skin, a blue shirt, and green pants, known for his innocent whimsy and love of Bloxy Cola.",
+  "author": "sapphire",
+  "authorId": "802490f824262115d120",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ouQlkJV.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Noob~e93af2fdd5f742bbf6421919c0fe0211.gz",
+  "shareLinkFileHash": "03c01ccbed104e33d5a2f8dd9cdfd608ccb11361a732183649ca68ba1d3a2b96",
+  "downloadPath": "ai-character-chat/characters/sfw/Noob by sapphire/character_Noob by sapphire.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Game",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Game",
+      "Virtual Reality"
+    ]
+  }
+}

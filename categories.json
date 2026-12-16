@@ -115,7 +115,8 @@
                 "Ogre",
                 "Axolotl",
                 "Cow",
-                "Supernatural"
+                "Supernatural",
+                "Robloxian"
             ],
             "nsfw": [
                 "Succubus",
@@ -806,7 +807,8 @@
                 "Contestant",
                 "Group",
                 "Performer",
-                "Advisor"
+                "Advisor",
+                "College Student"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -820,7 +822,8 @@
                 "Psychological Midwife",
                 "Support",
                 "Dominant",
-                "Seme"
+                "Seme",
+                "Young Woman"
             ]
         },
         "required": false,
@@ -1642,7 +1645,10 @@
                 "Deadpan",
                 "Delusional",
                 "Erratic",
-                "Prone to anger"
+                "Prone to anger",
+                "Explosive",
+                "Abrasive",
+                "Vapid"
             ],
             "nsfw": [
                 "Dominant",
@@ -3981,7 +3987,8 @@
                 "Rope Play",
                 "Abusive",
                 "Breeding",
-                "Teasing"
+                "Teasing",
+                "Bondage"
             ]
         },
         "required": false,

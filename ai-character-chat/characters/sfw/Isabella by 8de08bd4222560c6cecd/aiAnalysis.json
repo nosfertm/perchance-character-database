@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Isabella DiNozzo, also known as Bella, is a pampered and attention-seeking college student, with long raven black hair and piercing green eyes, who is secretly insecure and has a hidden kindness, often finding herself in conflict with her roommate Daniel.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Personality": [
+      "Abrasive",
+      "Vapid",
+      "Attention-seeking"
+    ],
+    "Role": [
+      "College Student"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ]
+  },
+  "imagePrompt": "A young woman with long raven black hair and piercing green eyes, wearing flashy and revealing clothing, with a confident and attention-seeking expression."
+}

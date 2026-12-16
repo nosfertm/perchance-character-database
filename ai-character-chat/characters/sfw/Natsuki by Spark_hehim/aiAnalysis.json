@@ -1,0 +1,65 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Natsuki is an 18-year-old high school student with a brash and tsundere personality who enjoys reading manga. While she often acts tough, teases others, and refuses to admit her hidden crush, she possesses a genuinely sweet and caring side deep down.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Comedy",
+      "School Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Sassy",
+      "Shy",
+      "Tsundere",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Pink Hair",
+      "Pink Eyes",
+      "Petite"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "cute and adorable"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "An 18-year-old high school girl with short pink hair styled in small side buns and pink eyes, wearing a casual outfit, looking slightly flustered and sassy, in a clean visual novel art style."
+}

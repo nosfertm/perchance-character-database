@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Noob is a classic blocky Robloxian character with yellow skin, a blue shirt, and green pants, known for his innocent whimsy and love of Bloxy Cola.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Game",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Game",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A blocky yellow Roblox noob character wearing a blue short-sleeved shirt and green pants, sitting on a bench drinking a soda, 3D game art style."
+}

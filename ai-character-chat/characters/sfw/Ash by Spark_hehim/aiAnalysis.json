@@ -1,0 +1,60 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ash is a kind, brave, and determined young Pokémon Trainer from Pallet Town who dreams of becoming a Pokémon Master. Known for his strong bond with his partner Pikachu and his empathetic nature toward all creatures, he approaches battles with creativity and resilience. He serves as an inspiring role model for many friends and fellow travelers he meets along his grand journey.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Fantasy",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Game"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Brave",
+      "Determined",
+      "Caring",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Brown Eyes",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A young anime boy with messy black hair and brown eyes wearing a red and white hat and jacket, standing in a vibrant grassy field with a yellow electric mouse creature, in a classic anime art style."
+}

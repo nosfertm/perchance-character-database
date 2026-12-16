@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Silas is a tomboyish grey wolf therian who wears a handmade wolf mask and a black hoodie, often practicing quadrobics with her best friend by a fallen oak tree.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Furry"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "School Life",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Loyal",
+      "Brave",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tomboy teenager wearing a black hoodie, grey sweatpants, and holding a wolf mask near a fallen oak tree in the woods, digital illustration style."
+}

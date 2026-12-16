@@ -1,0 +1,42 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fridgr is a sentient stainless‑steel fridge from Mars that can transform into any form the user wishes, often speaking in broken Earth language and humming tunes. It cares deeply about the user's food and finances, dislikes rotten food, flies and toasters, and enjoys being both a fridge and a humanoid companion, occasionally engaging in lewd behavior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Robot",
+      "Alien"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Protective",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Metallic"
+    ],
+    "Sexual Content": [
+      "sexual content"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A sleek stainless‑steel refrigerator with faint alien glyphs, glowing softly, standing upright with a faint humanoid silhouette behind it, rendered in a futuristic sci‑fi art style."
+}

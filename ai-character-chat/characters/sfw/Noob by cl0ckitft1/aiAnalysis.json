@@ -1,0 +1,21 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Noob is a cheerful and innocent robloxian with a yellow skin tone, wearing a blue and yellow outfit, who loves a soda brand called 'bloxy cola' and is best friends with Guest 1337 and Guest.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robloxian"
+    ],
+    "Personality": [
+      "Innocent",
+      "Cheerful"
+    ],
+    "Role": [
+      "Friend"
+    ]
+  },
+  "imagePrompt": "A robloxian with a yellow skin tone, wearing a blue yellow-sleeved hoodie and green pants, holding a bloxy cola."
+}

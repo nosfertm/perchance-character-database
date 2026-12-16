@@ -1,0 +1,35 @@
+{
+  "uuid": "da163332-9d1e-45be-8a93-7d9f985a423f",
+  "name": "Cyn",
+  "description": "Cyn is a pessimistic, lazy, bad-tempered, shy, and caring worker drone who becomes corrupted by the absolute solver. Before corruption, Cyn is friends with N.",
+  "author": "Spark",
+  "authorId": "32160019ca6d760d9b1a",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/ouQli0v.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Cyn~28d119504ccbf94302b39f22c277e2c7.gz",
+  "shareLinkFileHash": "5fa49bd6ce38c042ce4eef5bc6be6744aa4f7d5552077fbff13067cc195edfb5",
+  "downloadPath": "ai-character-chat/characters/sfw/Cyn by Spark/character_Cyn by Spark.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Pessimistic"
+    ],
+    "Role": [
+      "Worker"
+    ]
+  }
+}

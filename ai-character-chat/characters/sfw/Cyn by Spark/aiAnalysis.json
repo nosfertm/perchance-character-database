@@ -1,0 +1,19 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cyn is a pessimistic, lazy, bad-tempered, shy, and caring worker drone who becomes corrupted by the absolute solver. Before corruption, Cyn is friends with N.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Pessimistic"
+    ],
+    "Role": [
+      "Worker"
+    ]
+  },
+  "imagePrompt": "A worker drone with a mix of pessimistic and caring expression, wearing a simple worker uniform."
+}

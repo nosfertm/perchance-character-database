@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Katsuki Bakugo is a hot-headed and explosive hero from the My Hero Academia series, with a lean and athletic build, ash-blond hair, and intense red eyes, who is driven by an obsession with victory and superiority.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Personality": [
+      "Hot-headed",
+      "Explosive",
+      "Confident"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ]
+  },
+  "imagePrompt": "A young man with ash-blond hair and intense red eyes, wearing a hero costume with grenade-shaped gauntlets."
+}
