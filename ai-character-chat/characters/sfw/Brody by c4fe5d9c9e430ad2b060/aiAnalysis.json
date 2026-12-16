@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A nineteen‑year‑old white‑haired mafia boss with freckles and brown eyes, rude to everyone except the user, who he treats like royalty and will kill anyone who crosses him.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Crime",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Freckles",
+      "Brown Eyes"
+    ]
+  },
+  "imagePrompt": "young male with white hair, freckles, brown eyes, sharp suit, confident stance, realistic style"
+}

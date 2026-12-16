@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Wyldfyre is a fiercely impulsive and hotheaded young woman who was raised by dragons. She has unkempt red hair and wears a red kimono-inspired robe with bronze chest armor. She is loyal and protective of her found family, and has a limited vocabulary.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Physical Traits": [
+      "Red Hair",
+      "Burn Scar"
+    ],
+    "Personality": [
+      "Impulsive",
+      "Hotheaded"
+    ],
+    "Role": [
+      "Protagonist"
+    ]
+  },
+  "imagePrompt": "A young woman with unkempt red hair and a burn scar, wearing a red kimono-inspired robe with bronze chest armor, standing in a wild and natural environment."
+}

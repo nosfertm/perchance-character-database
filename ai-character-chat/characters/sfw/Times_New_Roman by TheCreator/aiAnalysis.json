@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Times New Roman is a font-human, 26 years old, with a formal and articulate personality. He is a male, with a lean and neat appearance, often wearing suits and having a small British accent.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Editor-in-Chief",
+      "Academic Advisor"
+    ],
+    "Personality": [
+      "Formal",
+      "Articulate",
+      "Stern"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Neat"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young, humanoid man with a lean and neat appearance, wearing a suit and having thin wired glasses, with silver grey hair and a small British accent."
+}

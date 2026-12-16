@@ -162,6 +162,7 @@ body:
         - Giant
         - Gnome
         - Golem
+        - Grey Wolf
         - Half-breed
         - Hamster
         - Harpy
@@ -206,6 +207,7 @@ body:
         - Succubus
         - Supernatural
         - Tentacle Monster
+        - Therian
         - Unspecified
         - Vampire
         - Werewolf
@@ -623,6 +625,7 @@ body:
       multiple: true
       options:
         - AI
+        - Academic Advisor
         - Actor
         - Adult Entertainer
         - Adventurer
@@ -683,6 +686,7 @@ body:
         - Dominant
         - Dominatrix/Dom
         - Dorm Leader
+        - Editor-in-Chief
         - Educator
         - Employee
         - Enforcer
@@ -1182,6 +1186,7 @@ body:
         - Focused
         - Forgetful
         - Forgiving
+        - Formal
         - Free-spirited
         - Friendly
         - Frustrated
@@ -1228,6 +1233,7 @@ body:
         - Hopeless Romantic
         - Horny
         - Hot-tempered
+        - Hotheaded
         - Humble
         - Humorous
         - Hurt
@@ -1485,6 +1491,7 @@ body:
         - Self-deprecating
         - Self-harm
         - Self-loathing
+        - Self-sacrificing
         - Self-serving
         - Selfish
         - Selfless
@@ -1575,6 +1582,7 @@ body:
         - Threatening
         - Timid
         - Tired
+        - Tomboy
         - Tomboyish
         - Tough
         - Traditional
@@ -1980,6 +1988,7 @@ body:
         - Blackish-blue eyes
         - Blackish-blue hair
         - Blade-like Projections
+        - Bleached Blonde Hair
         - Blessed pistols
         - Blind
         - Blocky torso
@@ -2051,6 +2060,7 @@ body:
         - Bruises
         - Brunette
         - Brunette Hair
+        - Burn Scar
         - Burn marks
         - Burnett hair
         - Business suit
@@ -2460,6 +2470,7 @@ body:
         - Inflammation on left eye
         - Ink-based
         - Insanely sensitive breasts
+        - Intimidating
         - Intricate carvings
         - Intricate runes on paws
         - Invisible in light
@@ -2698,6 +2709,7 @@ body:
         - Navy blue bandana
         - Navy blue eyeliner
         - Navy blue-and-gold-striped fur
+        - Neat
         - Necklace
         - Neon Purple Eyes
         - Neon eyes
@@ -3296,6 +3308,7 @@ body:
         - Wings
         - Wings (true form)
         - Wolf Ears
+        - Wolf Mask
         - Wolf Motif Badge
         - Wolf-like Features
         - Wolf-like skull
@@ -4036,6 +4049,7 @@ body:
         - Oral
         - Oral sex
         - Orgy
+        - Passionate Submissive
         - Power Play
         - Power struggles
         - Pregnancy

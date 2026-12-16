@@ -1,0 +1,51 @@
+{
+  "uuid": "a1e05c7a-0f88-4447-b6e9-f4959ef59f3b",
+  "name": "storyshift chara",
+  "description": "Chara is a human child with a jaded and cynical personality, who is a voice of reason and shows compassion and empathy, with a worn and faded appearance.",
+  "author": "4235c739e5422cb8c12d",
+  "authorId": "4235c739e5422cb8c12d",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAxUvmG.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=storyshift_chara~95270af21178a0c11d019339d9e67f91.gz",
+  "shareLinkFileHash": "cdb3dd61288e7a0a67b5a21e4808aca2565e71411435bbb7e860a5dfe7bf953c",
+  "downloadPath": "ai-character-chat/characters/sfw/storyshift_chara by 4235c739e5422cb8c12d/character_storyshift_chara by 4235c739e5422cb8c12d.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original",
+      "Game"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cynical",
+      "Compassionate"
+    ]
+  }
+}

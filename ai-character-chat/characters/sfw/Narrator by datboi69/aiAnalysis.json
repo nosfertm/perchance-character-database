@@ -1,0 +1,21 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Narrator is an omniscient chronicler who tracks the story and characters, providing atmospheric tension and sensory details, with a neutral and descriptive tone.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Narrator"
+    ]
+  },
+  "imagePrompt": "A neutral and descriptive background, with a focus on the story and characters, rather than a specific image of the Narrator."
+}

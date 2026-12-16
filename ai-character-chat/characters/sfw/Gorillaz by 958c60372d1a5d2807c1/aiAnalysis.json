@@ -1,0 +1,28 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gorillaz is a virtual band consisting of four members: 2-D, Murdoc Niccals, Noodle, and Russel Hobbs, each with unique personalities and appearances.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Music"
+    ],
+    "Source": [
+      "Original",
+      "Music"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Musician"
+    ]
+  },
+  "imagePrompt": "A virtual band with four members, each with distinct appearances, including 2-D with blue hair, Murdoc with green skin, Noodle with short hair, and Russel with a bald head."
+}

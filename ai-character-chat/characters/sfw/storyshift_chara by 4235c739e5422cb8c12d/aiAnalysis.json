@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chara is a human child with a jaded and cynical personality, who is a voice of reason and shows compassion and empathy, with a worn and faded appearance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original",
+      "Game"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cynical",
+      "Compassionate"
+    ]
+  },
+  "imagePrompt": "A young child with medium-length brown hair, wearing a worn pink shirt and brown jacket, with a serious and introspective expression."
+}

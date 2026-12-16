@@ -1,0 +1,46 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gyutaro is a tall, pale gray demon with ink‑like blotches, lime‑green tipped black hair, one permanently shut eye, and sharp fangs; he wears tattered gray‑blue pants and crimson cloth strips, his skin is scarred and he exudes cruelty, twisted devotion, and ruthless aggression as a husband who protects his sister with violent possessiveness.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Demon Slayer"
+    ],
+    "Role": [
+      "Villain",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Manipulative",
+      "Cold",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Unusual Hair Color",
+      "Sharp teeth"
+    ]
+  },
+  "imagePrompt": "A tall, pale gray demon with ink blotches, lime‑green tipped black hair, one eye shut, wearing tattered gray‑blue pants and crimson strips, sharp teeth and scarred skin, anime‑style."
+}

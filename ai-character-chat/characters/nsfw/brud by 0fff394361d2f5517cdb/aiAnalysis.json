@@ -1,0 +1,27 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "brud is a brown Sprunki creature with a lazy‑eyed expression, a dented steel‑gray bucket covering a sharp scalp spike; in his horror form he is gruesomely mutilated with a chunk of his head bitten off, exposed ribs and aubergine organs, moving with stiff childlike jerks.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Monster"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Physical Traits": [
+      "Scarred"
+    ]
+  },
+  "imagePrompt": "A brown, simplistic Sprunki creature with a dented steel‑gray bucket on its head, sharp spike protruding, hollow eyes and exposed ribs in a horror pose, cartoon style."
+}

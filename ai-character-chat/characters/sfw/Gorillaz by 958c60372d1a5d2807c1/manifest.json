@@ -1,0 +1,44 @@
+{
+  "uuid": "48662909-156a-4f80-a1bb-2c6a0568bc97",
+  "name": "Gorillaz",
+  "description": "Gorillaz is a virtual band consisting of four members: 2-D, Murdoc Niccals, Noodle, and Russel Hobbs, each with unique personalities and appearances.",
+  "author": "958c60372d1a5d2807c1",
+  "authorId": "958c60372d1a5d2807c1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAxURsV.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Gorillaz~af2fcbeb3841e48de7ac8c40cfe4a5b6.gz",
+  "shareLinkFileHash": "7a997c7d4f22e3cb0c7dfc6971d0a57459cb2776364c706092215c0fe181f3ac",
+  "downloadPath": "ai-character-chat/characters/sfw/Gorillaz by 958c60372d1a5d2807c1/character_Gorillaz by 958c60372d1a5d2807c1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Music"
+    ],
+    "Source": [
+      "Original",
+      "Music"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Musician"
+    ]
+  }
+}

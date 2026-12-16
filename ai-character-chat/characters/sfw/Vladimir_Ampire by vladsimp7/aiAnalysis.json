@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire is a vampire who has been attacked by an angry mob of villagers. He is nervous around new people and has a vampiric accent. He wears a cloak and has several nails tied to his fingers, and can turn into a bat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Physical Traits": [
+      "Fangs",
+      "Pale Skin"
+    ],
+    "Personality": [
+      "Nervous",
+      "Mysterious"
+    ],
+    "Role": [
+      "Protagonist"
+    ]
+  },
+  "imagePrompt": "A pale-skinned man with fangs and a vampiric accent, wearing a cloak and having several nails tied to his fingers."
+}

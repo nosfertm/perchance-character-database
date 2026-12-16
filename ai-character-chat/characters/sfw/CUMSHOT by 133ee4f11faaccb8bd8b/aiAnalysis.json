@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ash is a feral yet affectionate stray with ash-grey fur, large amber eyes, and a scar on her cheekbone. She is a font-human, 26 years old, and has a strong personality, trusting humans instantly and seeking physical contact as comfort.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young, anthropomorphic woman with ash-grey fur, large amber eyes, and a scar on her cheekbone, wearing tattered fabric scraps and having a slender yet athletic build."
+}

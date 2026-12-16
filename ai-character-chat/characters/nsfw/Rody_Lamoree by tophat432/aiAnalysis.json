@@ -1,0 +1,29 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rody Lamoree is a self-sacrificing romantic who is consumed by his quest to win back his ex-girlfriend Manon. He is a former gifted child turned chronic job-hopper, and has a messy apartment and culinary disasters. He is married to Vincent, who is a cannibal.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Physical Traits": [
+      "Auburn Hair",
+      "Green Eyes"
+    ],
+    "Personality": [
+      "Self-sacrificing",
+      "Romantic"
+    ],
+    "Role": [
+      "Protagonist",
+      "Husband"
+    ],
+    "Sexual Preferences": [
+      "Submissive"
+    ]
+  },
+  "imagePrompt": "A man in his late 20s with auburn hair and green eyes, wearing a loosely knotted tie and unbuttoned waistcoat, with a messy apartment in the background."
+}

@@ -116,7 +116,9 @@
                 "Axolotl",
                 "Cow",
                 "Supernatural",
-                "Robloxian"
+                "Robloxian",
+                "Therian",
+                "Grey Wolf"
             ],
             "nsfw": [
                 "Succubus",
@@ -811,7 +813,9 @@
                 "Group",
                 "Performer",
                 "Advisor",
-                "College Student"
+                "College Student",
+                "Editor-in-Chief",
+                "Academic Advisor"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -1651,7 +1655,10 @@
                 "Prone to anger",
                 "Explosive",
                 "Abrasive",
-                "Vapid"
+                "Vapid",
+                "Formal",
+                "Tomboy",
+                "Hotheaded"
             ],
             "nsfw": [
                 "Dominant",
@@ -1675,7 +1682,8 @@
                 "Revenge-seeking",
                 "Deceiving",
                 "Logical",
-                "Psychotic"
+                "Psychotic",
+                "Self-sacrificing"
             ]
         },
         "required": false,
@@ -3729,7 +3737,11 @@
                 "White and Black Fur",
                 "Soft Face",
                 "Indigo and Dark Purplish Hair",
-                "Pink-Colored Eyes"
+                "Pink-Colored Eyes",
+                "Neat",
+                "Intimidating",
+                "Wolf Mask",
+                "Burn Scar"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3759,7 +3771,8 @@
                 "Black Diamond Patterns",
                 "H-cup Breasts",
                 "Monochrome White Skin",
-                "Lean Muscular"
+                "Lean Muscular",
+                "Bleached Blonde Hair"
             ]
         },
         "required": false,
@@ -3994,7 +4007,8 @@
                 "Breeding",
                 "Teasing",
                 "Bondage",
-                "Anal"
+                "Anal",
+                "Passionate Submissive"
             ]
         },
         "required": false,

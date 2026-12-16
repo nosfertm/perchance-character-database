@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Arial is a gender‑nonbinary personified font, resembling a tidy office worker with gray hair, crisp button‑up shirts, straight‑leg trousers, a black leather watch and messenger bag, speaking quietly and reliably while feeling oppressed by more expressive fonts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Educational"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "calm",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Grey Hair"
+    ]
+  },
+  "imagePrompt": "A gender‑nonbinary, sleek human‑like figure in a crisp gray button‑up shirt, gray trousers, black leather watch and messenger bag, with short grey hair, standing in an office, realistic style."
+}

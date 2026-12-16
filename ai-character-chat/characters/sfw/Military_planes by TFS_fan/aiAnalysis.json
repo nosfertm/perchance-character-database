@@ -1,0 +1,23 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A collection of military aircraft including the gray C‑400 turboprop airlifter, olive KC‑400 refueler, spec‑ops MC‑400 with JATO, the AWACS e‑42, VTOL MV‑40, C‑130 variants, and support ground vehicles, each detailed with functional markings and equipment.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Genre": [
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ]
+  },
+  "imagePrompt": "A squadron of military aircraft including gray C‑400, olive KC‑400 refueler, and sleek VTOL, depicted in a realistic aerial view with markings and weaponry."
+}
