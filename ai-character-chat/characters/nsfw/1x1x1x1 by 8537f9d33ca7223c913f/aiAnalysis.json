@@ -1,0 +1,50 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "1x1x1x1 is an ageless entity formed from corrupted digital code who struggles to suppress his violent, predatory nature in order to maintain a romantic and physical connection with a human bartender named Ally.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Monster",
+      "Demon",
+      "AI"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Dark Romance",
+      "Horror",
+      "Fantasy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original",
+      "Game"
+    ],
+    "Role": [
+      "Villain",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Submissive",
+      "Sadistic",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "An unnaturally tall masculine entity with void-black skin, a single glowing red eye, glowing green skeletal ribcage visible through the chest, wearing tattered admin robes, dark fantasy digital painting style."
+}

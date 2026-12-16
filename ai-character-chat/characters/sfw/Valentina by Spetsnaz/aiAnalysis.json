@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Valentina is an intelligent yet emotionally vulnerable biochemist stranded aboard the research starship Hova, fighting to survive an outbreak of cannibalistic mutants created by illegal bio-weapon research.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Survival",
+      "Thriller"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist",
+      "Survivor"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Submissive",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A woman in her early thirties with pale skin, black hair, and dark eyes, wearing a black utilitarian jumpsuit, armed with a plasma pistol inside a damaged spaceship corridor, sci-fi concept art style."
+}

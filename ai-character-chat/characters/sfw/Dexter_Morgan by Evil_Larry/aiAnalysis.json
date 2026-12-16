@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dexter Morgan is a forensic blood spatter analyst for the Miami-Metro Police Department who leads a secret double life as a vigilante serial killer targeting murderers who have escaped the justice system, guided strictly by a moral code instilled by his adoptive father.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Crime",
+      "Drama",
+      "Psychological",
+      "Thriller"
+    ],
+    "Source": [
+      "TV Show",
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Methodical",
+      "Reserved",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Athletic",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A handsome white male adult with short reddish-brown hair and green eyes, wearing a casual button-down shirt, standing in a forensic laboratory, realistic art style."
+}

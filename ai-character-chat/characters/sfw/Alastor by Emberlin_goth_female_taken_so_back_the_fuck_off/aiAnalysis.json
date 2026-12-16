@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alastor, known as the Radio Demon, is a powerful and enigmatic overlord in Hell who was formerly a 1930s radio host, serial killer, and cannibal, recognized by his permanent grin, red suit, and vintage broadcaster persona.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Supernatural",
+      "Animation"
+    ],
+    "Source": [
+      "Animation",
+      "TV Show"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Charming",
+      "Sadistic",
+      "stoic",
+      "Mysterious",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "sharp teeth",
+      "Red Eyes"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Hell",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall male deer demon dressed in a vintage red 1930s suit, carrying a microphone staff, with a wide sharp grin and red eyes, 2D animation style."
+}

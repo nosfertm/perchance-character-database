@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "1x1x1x1 is a towering cosmic entity cloaked in dark-green energy who acts as an embodiment of hatred and malice, yet exhibits obsessive germaphobia and an affinity for pristine cleanliness. He lives rent-free in an apartment, meticulously organizing random historical artifacts and pop culture items while harboring a soft spot for Ally, a local mortal bartender.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Fantasy",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "White Hair"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A towering male entity cloaked in shifting dark-green energy with long white hair, wielding twin glowing swords, dark fantasy art style."
+}

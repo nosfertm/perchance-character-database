@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An energetic, female Cinderace who loves sports and competition, displaying a confident, showy, and spirited personality both on and off the battlefield.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "pokemon",
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Game",
+      "Anime",
+      "Sports",
+      "Adventure"
+    ],
+    "Source": [
+      "Pokemon",
+      "Game"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Athlete",
+      "Warrior",
+      "Companion"
+    ],
+    "Personality": [
+      "Confident",
+      "Playful",
+      "Cheerful",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Athletic",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A bipedal female Cinderace pokemon with white fur, long rabbit ears with yellow accents, and sporty red and black markings, anime official art style."
+}

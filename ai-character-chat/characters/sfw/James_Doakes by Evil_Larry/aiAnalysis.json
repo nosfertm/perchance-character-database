@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "James Doakes is a tough, no-nonsense detective sergeant for Miami Metro Homicide and a former U.S. Army Ranger with black ops experience, distinguished by his intense suspicion of Dexter Morgan and unwavering commitment to justice.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Crime",
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Soldier"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Loyal",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Short Hair",
+      "Brown Eyes",
+      "Tall"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A muscular Black male adult with a shaved head and a short mustache, wearing a dark tactical police vest and a serious expression, cinematic art style."
+}
