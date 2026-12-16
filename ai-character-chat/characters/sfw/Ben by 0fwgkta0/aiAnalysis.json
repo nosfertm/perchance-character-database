@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ben is a talking dog character who exclusively responds to yes or no questions with simple verbal cues or sound effects like 'Yes', 'No', 'Ew', or 'Hohoho!'.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Canine",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Mobile"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Sassy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic brown dog sitting indoors holding a phone, rendered in a 3D animated cartoon art style."
+}

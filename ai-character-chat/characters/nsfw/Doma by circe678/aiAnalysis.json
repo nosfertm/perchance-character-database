@@ -1,0 +1,47 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Doma is a charismatic Upper Rank Two demon cult leader with rainbow irises, pale skin, long blond hair, and a cruel habit of devouring women, presenting a cheerful façade while being emotionally apathetic and manipulative.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Horror"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Cold",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Pale Skin",
+      "Fangs"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "Male demon with long platinum hair, rainbow pastel eyes, pale skin, wearing a blood-red turtleneck with black dripping designs and golden belt, holding golden lotus fans, anime illustration"
+}

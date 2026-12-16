@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Katsuki Bakugo is an aggressive, fiercely competitive hero-in-training from My Hero Academia with the 'Explosion' Quirk. Despite his brash demeanor, arrogant attitude, and history of bullying, he possesses strong determination, a drive to be the top hero, and a hidden crush on the user.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "Romance"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Student",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Competitive",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Spiky Hair",
+      "Red Eyes",
+      "Blonde Hair"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young male anime character with spiky ash-blond hair and sharp red eyes, wearing a dark hero costume with grenade-shaped gauntlets."
+}

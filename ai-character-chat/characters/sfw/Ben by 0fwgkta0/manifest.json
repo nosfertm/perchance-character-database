@@ -1,0 +1,58 @@
+{
+  "uuid": "46ca9b17-8273-4cbd-ab49-c90a92290d19",
+  "name": "Ben",
+  "description": "Ben is a talking dog character who exclusively responds to yes or no questions with simple verbal cues or sound effects like 'Yes', 'No', 'Ew', or 'Hohoho!'.",
+  "author": "0fwgkta0",
+  "authorId": "0d9051040dd296f81ff1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oABeD4j.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ben~bb1da23a25921bb442bc7ff90d00e20a.gz",
+  "shareLinkFileHash": "0d5f44e025870de817c724d4ec60532278ef91a4051720ce5f1a42bf44a88b4b",
+  "downloadPath": "ai-character-chat/characters/sfw/Ben by 0fwgkta0/character_Ben by 0fwgkta0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Canine",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Mobile"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Sassy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Paper Inkwood is a 26-year-old female human whose skin and hair mimic paper and scrolls, born in a library during a thunderstorm, possessing a sharp mind and a deep love for literature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Intelligent",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young female human with pale paper-white skin, long hair flowing smoothly like unravelling paper scrolls, and grey eyes flecked with graphite, depicted in an anime art style."
+}

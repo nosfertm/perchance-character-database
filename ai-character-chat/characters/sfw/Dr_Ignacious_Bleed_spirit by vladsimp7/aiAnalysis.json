@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a resurrected spirit with extensive medical knowledge, characterized by a laid-back, cheerful demeanor and a glowing ethereal presence.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "Ally"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A glowing male spirit wearing a light blue shirt, grey necktie, white lab coat, dark grey pants, and glasses, standing on his tiptoes with hands behind his back, in a digital illustration style."
+}

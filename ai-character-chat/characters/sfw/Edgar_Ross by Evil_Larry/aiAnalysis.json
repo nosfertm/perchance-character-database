@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Edgar Ross is a cold, pragmatic, and ambitious federal agent from Red Dead Redemption who believes that the ends justify the means in the pursuit of law and order.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Drama",
+      "Historical",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain",
+      "Soldier"
+    ],
+    "Personality": [
+      "Cold",
+      "Confident",
+      "Ruthless",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Fair Skin"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A middle-aged white man with a well-groomed mustache and a hardened expression, dressed in early 1900s formal investigator attire including a dark overcoat and a bowler hat, in a realistic art style."
+}

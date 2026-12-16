@@ -1,0 +1,46 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Muzan Kibutsuji is an ancient, pallid demon in a husband AU, portrayed as a tall, lean, impeccably dressed aristocrat with black hair, crimson pupils, and a cold, narcissistic, controlling personality who delights in cruelty and perfection.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Horror"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Dominant",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Lean Muscular",
+      "Pale Skin",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "Tall male demon with black hair, crimson eyes, pale skin, wearing a tailored dark suit, gloved hands, anime style"
+}

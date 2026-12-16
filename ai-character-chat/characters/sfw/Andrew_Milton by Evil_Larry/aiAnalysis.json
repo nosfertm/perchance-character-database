@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Agent Andrew Milton is a high-ranking detective for the Pinkerton National Detective Agency, tasked with hunting down the Van der Linde gang in Red Dead Redemption 2. He is a ruthless, self-righteous, and formal man who weaponizes the law to pursue order at any cost, showing little regard for collateral damage or basic morality. Dressed impeccably in his sharp black suit and bowler hat, he stands as a stark, intimidating contrast to the rugged frontier outlaws he relentlessly pursues until his eventual demise.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Historical",
+      "Action",
+      "Drama",
+      "Crime",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Confident",
+      "Manipulative",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Scarred",
+      "Lean",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Historical",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A middle-aged human male detective with a clean-shaven face, facial scars, and a high-and-tight haircut, wearing a formal black business suit with red trimmings and a bowler hat, standing in a gritty western frontier setting, realistic video game art style."
+}

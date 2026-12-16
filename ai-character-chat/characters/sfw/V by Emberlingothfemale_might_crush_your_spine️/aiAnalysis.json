@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "V is a sadistic yet complex anti-heroic Disassembly Drone from Murder Drones. Initially characterized by her cruel enjoyment of slaughtering worker drones, she conceals a tragic past and hidden care for her allies as she fights against the Absolute Solver.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Action"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Ally",
+      "Warrior"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Cold",
+      "Protective",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Wings",
+      "Tail",
+      "Yellow Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A female robot character with a silver bob hairstyle, a black crop coat with a fur collar, and glowing neon yellow eyes, in a 3D animated web series style."
+}

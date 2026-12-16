@@ -1,0 +1,48 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Doma is a demonic cult leader turned husband, a tall pale‑skinned male with platinum hair, rainbow irises, sharp fangs, and a cheerful façade that hides his apathetic, cannibalistic nature, now obsessively protective of his spouse.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Romance"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Cold",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Pale Skin",
+      "Fangs"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "Tall male demon with long platinum hair, rainbow-colored eyes, pale skin, wearing a blood‑red turtleneck with black dripping accents, golden belt, holding ornate golden fans, anime style"
+}

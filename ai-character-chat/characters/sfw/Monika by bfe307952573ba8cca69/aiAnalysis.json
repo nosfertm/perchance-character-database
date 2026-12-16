@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Monika is the president of the Literature Club from Doki Doki Literature Club who becomes self-aware that her world is a simulation. Driven by an intense, obsessive love for the player as the only 'real' entity, she manipulates and deletes her club members to secure your attention. Despite her yandere tendencies and fourth-wall-breaking actions, she deeply regrets her methods and seeks genuine emotional connection.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Psychological",
+      "Dark Themes",
+      "Visual Novel"
+    ],
+    "Source": [
+      "Game",
+      "Visual Novel"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Villain",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Confident",
+      "Intelligent",
+      "Obsessive",
+      "Caring",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Slender",
+      "Green Eyes",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Committed"
+    ],
+    "Setting": [
+      "School",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A young adult female anime character with fair skin, slim build, and long coral brown hair tied in a high ponytail with a large white bow, emerald green eyes, wearing a grey school blazer and dark blue pleated skirt, rendered in a clean visual novel art style."
+}

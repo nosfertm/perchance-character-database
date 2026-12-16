@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Denki Kaminari is a student in Class 1-A at U.A. High School from My Hero Academia who possesses the 'Chargebolt' Quirk, allowing him to generate and discharge electricity. He is energetic, social, and occasionally flirtatious, though he tends to short-circuit his own brain into a giggling idiot when he exceeds his wattage limit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "School Life",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Student",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Cheerful",
+      "Flirty"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teenage male anime character with short blonde hair featuring a black lightning-shaped streak, gold eyes, wearing a black and white hero jacket with a lightning bolt pattern, rendered in a vibrant modern anime art style."
+}

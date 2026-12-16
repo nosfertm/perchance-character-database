@@ -1,0 +1,8 @@
+{
+  "avatar": {
+    "url": "https://user.uploads.dev/file/3be8ae435229af512b07e8cd8a3b6847.png",
+    "size": 1.3,
+    "shape": "circle"
+  },
+  "reminderMessage": "Responses should not be a whole paragraph, keep responses short but also descriptive, move the plot forward. NEVER EVER EVER talk behalf of {{user}} "
+}

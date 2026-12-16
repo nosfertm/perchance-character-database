@@ -1,0 +1,48 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Douma is a pale-skinned demon of Upper Rank Two in Demon Slayer, possessing long platinum hair, rainbow irises, sharp fangs and a charismatic yet psychopathic personality; he leads a cult, enjoys cannibalising women, and wields golden fans as weapons.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Horror",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Cold",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Pale Skin",
+      "Fangs"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "Male demon with long platinum hair, rainbow-colored eyes, pale skin, wearing a blood-red turtleneck with black dripping accents, holding ornate golden fans, anime style"
+}

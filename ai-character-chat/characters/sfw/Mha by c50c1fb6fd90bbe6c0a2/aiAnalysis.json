@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A comprehensive compilation character representing Class 1-A from My Hero Academia, focusing on protagonist students like Izuku Midoriya, Koji Koda, and Eijiro Kirishima as they train to become professional heroes while battling villains.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Both"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Adventure",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Protagonist",
+      "Student",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Determined",
+      "Friendly"
+    ],
+    "Setting": [
+      "School",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A diverse group of teenage anime superheroes in colorful futuristic hero uniforms posing heroically together, rendered in a dynamic shonen manga art style."
+}
