@@ -148,7 +148,8 @@
                 "Moth",
                 "Lizardfolk",
                 "Lobsterfolk",
-                "Reptilian"
+                "Reptilian",
+                "Catgirl"
             ]
         },
         "required": false,
@@ -1720,7 +1721,9 @@
                 "Self-sacrificing",
                 "Melodramatic",
                 "Superstitious",
-                "Hypersexual"
+                "Hypersexual",
+                "Displeased",
+                "Sweetheart"
             ]
         },
         "required": false,
@@ -3826,7 +3829,9 @@
                 "Glowing Blue Slime",
                 "Fuzzy Body",
                 "Lobster-like body",
-                "Feathered"
+                "Feathered",
+                "Red Eye",
+                "Broad Shoulders"
             ]
         },
         "required": false,
@@ -4248,7 +4253,8 @@
                 "Dark",
                 "Theater",
                 "Utopian City",
-                "Underwater"
+                "Underwater",
+                "Alien"
             ]
         },
         "required": false,

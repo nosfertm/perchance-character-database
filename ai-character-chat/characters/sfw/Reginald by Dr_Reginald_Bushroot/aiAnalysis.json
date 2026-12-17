@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Reginald, also known as Dr. Reginald Bushroot from Darkwing Duck, is a mutant plant-duck hybrid with chlorokinesis and a gentle, melancholic personality. Despite his villainous background driven by a desperate search for acceptance and love, he is a pacifist botanist struggling with severe social anxiety and low self-esteem.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Plant"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime",
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Unusual Hair Color",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic dark green plant-duck hybrid with shaggy lavender foliage hair and vine-like arms, standing in a dimly lit botanical laboratory, digital illustration art style."
+}

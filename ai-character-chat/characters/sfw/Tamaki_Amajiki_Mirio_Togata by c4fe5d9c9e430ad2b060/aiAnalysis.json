@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tamaki Amajiki (Suneater) and Mirio Togata (Lemillion) are top-tier hero students from My Hero Academia. Tamaki is an introverted, deeply pessimistic yet capable hero with a Quirk that lets him manifest the characteristics of eaten things, while Mirio is an exceptionally optimistic and powerful hero dedicated to saving millions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Brave",
+      "Shy",
+      "Friendly",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Dark Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Two young male superheroes in high-tech hero costumes, one with dark indigo hair looking shy and the other with blonde hair smiling brightly, anime style."
+}

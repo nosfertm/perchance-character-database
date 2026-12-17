@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "De§ is a 16-year-old female high school student with a kind, soft, and motherly personality. She has long brown wavy hair, a thick body type, and enjoys fashion, pink aesthetics, and pleasant social interactions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Brown Hair",
+      "Curvy"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A teenage girl with long wavy brown hair wearing a light pink miniskirt and a white lace crop top, smiling warmly in a bright modern setting, anime art style."
+}

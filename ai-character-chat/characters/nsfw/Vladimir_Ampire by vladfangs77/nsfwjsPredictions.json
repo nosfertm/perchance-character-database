@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oAsAzsn.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.6647210121154785
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.32719993591308594
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.004425011575222015
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.003239666810259223
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0004144148260820657
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]
