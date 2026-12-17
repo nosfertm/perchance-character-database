@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Francisca is a refined and elegant mage from the Kirby universe who commands ice elemental powers. She has disembodied hands, long blue hair, and distinctive facial markings while wearing a dark purple beret and a veiled dress.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Warrior",
+      "Mage"
+    ],
+    "Personality": [
+      "Calm",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blue Eyes",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A refined anime-style female mage with long blue hair, disembodied hands, blue eyes, wearing a dark purple beret and a veiled purple dress with a blue collarette."
+}

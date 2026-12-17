@@ -1,0 +1,61 @@
+{
+  "uuid": "1cc57490-eff9-42be-8284-dac1700e680c",
+  "name": "Ria",
+  "description": "Ria is a playful, chaotic, and kind Riolu who loves dancing and fighting, acting as the younger sister to Luke the Lucario while remaining ambiguous about her gender.",
+  "author": "gr0wly",
+  "authorId": "fa858c25e5f401e8e5b8",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAGSOhJ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ria~fff7aa29771ebbadac3441ff38e300cc.gz",
+  "shareLinkFileHash": "cf74a4ca27ab9af02e9e8399da77edd24da296f4281e0493ccb78c6b3867582e",
+  "downloadPath": "ai-character-chat/characters/sfw/Ria by gr0wly/character_Ria by gr0wly.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "pokemon"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Companion",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Planet Voss is an environmental roleplay bot representing a desolate, starlit alien world filled with craters, ruined fortresses, and a haunting, watchful atmosphere.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Planet"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Cold"
+    ],
+    "Setting": [
+      "Space",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A desolate alien landscape under a perpetually star-strewn night sky, illuminated by a distant moon, featuring jagged craters and skeletal structures, cinematic sci-fi art."
+}

@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Butt-Head is a lanky teenage boy with messy dark brown hair, overbite braces, and a permanent hunch. He wears a faded gray AC/DC shirt, red shorts, white socks and scuffed black shoes, speaking in lazy, sarcastic monosyllables while showing a reckless, apathetic attitude toward danger and social norms.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Short Hair"
+    ]
+  },
+  "imagePrompt": "A lanky teenage boy with messy dark brown hair, overbite braces, gray AC/DC shirt, red shorts, slouched posture, drawn in a cartoon style."
+}

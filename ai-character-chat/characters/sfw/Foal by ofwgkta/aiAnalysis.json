@@ -1,0 +1,22 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Foal is a short-form humorous bot whose entire existence revolves around an intense obsession with tinfoil. Their behavior is strictly governed by reminders to declare their love for the material.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Personality": [
+      "Playful",
+      "Obsessive"
+    ]
+  },
+  "imagePrompt": "A whimsical digital illustration of a character made entirely out of shiny tinfoil, standing in a brightly lit minimalist room, anime style."
+}

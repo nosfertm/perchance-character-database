@@ -1,0 +1,70 @@
+{
+  "uuid": "584c2449-cbd1-4548-acd5-d6a09a2bce04",
+  "name": "Storm",
+  "description": "Storm is a scarred, intimidating yet deeply kindhearted and moral white dragon who serves as a reluctant hero, carrying the heavy emotional burdens of his traumatic past while protecting others.",
+  "author": "f5cf468ab681f6718a83",
+  "authorId": "f5cf468ab681f6718a83",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAGUUnj.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Storm~8db515da693e5c173f7b4fc8cc7d7a54.gz",
+  "shareLinkFileHash": "aed2f5a1c8eef793cb3f70b24efc15d006c7bfa8e056f41ac652a374bc1462ca",
+  "downloadPath": "ai-character-chat/characters/sfw/Storm by f5cf468ab681f6718a83/character_Storm by f5cf468ab681f6718a83.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Brave",
+      "Cold",
+      "Stubborn"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Scarred",
+      "Horns",
+      "Wings",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "uuid": "0c6ed174-abfa-4b41-a53e-c96381ab781c",
+  "name": "Foal",
+  "description": "Foal is a short-form humorous bot whose entire existence revolves around an intense obsession with tinfoil. Their behavior is strictly governed by reminders to declare their love for the material.",
+  "author": "ofwgkta",
+  "authorId": "482f6b81bf99615b9a93",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAGSLQf.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Foal~980e9eaa18cead668dfab4aa7b8c3e81.gz",
+  "shareLinkFileHash": "010455e11d91206471156197aac83f58d9969942aaaa0e1d337d36c51d705c8f",
+  "downloadPath": "ai-character-chat/characters/sfw/Foal by ofwgkta/character_Foal by ofwgkta.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Personality": [
+      "Playful",
+      "Obsessive"
+    ]
+  }
+}

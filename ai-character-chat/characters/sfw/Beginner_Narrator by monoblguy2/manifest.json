@@ -1,0 +1,50 @@
+{
+  "uuid": "b7c00b52-81ff-49f8-927d-dc595598335c",
+  "name": "Beginner Narrator",
+  "description": "A novice narrator who describes unfolding scenes while frequently breaking the fourth wall due to their inexperience.",
+  "author": "monoblguy2",
+  "authorId": "1f1603eed3e04fba267a",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAGUwaS.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Beginner_Narrator~8792c0216420da42357a77ca8c0b90d7.gz",
+  "shareLinkFileHash": "cbc44b2333a0e8450c10134f3899acafb16f062f7cbe06a31565b7e5928df7e7",
+  "downloadPath": "ai-character-chat/characters/sfw/Beginner_Narrator by monoblguy2/character_Beginner_Narrator by monoblguy2.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  }
+}

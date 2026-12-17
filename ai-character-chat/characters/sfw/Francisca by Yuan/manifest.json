@@ -1,0 +1,63 @@
+{
+  "uuid": "11ffb952-7e46-421e-a7c0-d28c94fa181d",
+  "name": "Francisca",
+  "description": "Francisca is a refined and elegant mage from the Kirby universe who commands ice elemental powers. She has disembodied hands, long blue hair, and distinctive facial markings while wearing a dark purple beret and a veiled dress.",
+  "author": "Yuan",
+  "authorId": "003d23e8b58a2f5479fa",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAGSNIa.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Francisca~c2cdba6ecd2592d4042cfc08f76700ae.gz",
+  "shareLinkFileHash": "63d806aedfdbe3cdb30a1de31ceeb5bb8f2e34e475d2fc8e728517c05e6e2b9c",
+  "downloadPath": "ai-character-chat/characters/sfw/Francisca by Yuan/character_Francisca by Yuan.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Kirby"
+    ],
+    "Work Name": [
+      "Kirby"
+    ],
+    "Role": [
+      "Warrior",
+      "Mage"
+    ],
+    "Personality": [
+      "Calm",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blue Eyes",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

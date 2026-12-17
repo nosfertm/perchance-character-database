@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Set in a dramatic Haikyuu alternate universe, this scenario centers on feelings of isolation and betrayal after the protagonist is sidelined and forgotten by their volleyball team for a newcomer.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "School Life",
+      "Sports"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Vulnerable",
+      "Reserved"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A lonely anime high school student sitting on a bench outside a gymnasium at dusk, looking dejected with volleyball equipment nearby, melancholic atmosphere."
+}

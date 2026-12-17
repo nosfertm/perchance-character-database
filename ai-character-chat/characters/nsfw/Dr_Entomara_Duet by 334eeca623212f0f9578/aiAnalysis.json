@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Entomara Duet is an anthropomorphic, four-armed xeno-psychologist with a cheerful, bubbly exterior and a dual-bodied form, driven by an intense and boundary-pushing curiosity about human sexuality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Insect"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Comedy",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist",
+      "Companion"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Caring",
+      "Curious",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Anthropomorphic",
+      "Glasses"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic insect woman with purple and yellow exoskeletal carapace, four arms, emerald eyes, thick-rimmed glasses, and a white lab coat, digital illustration style."
+}

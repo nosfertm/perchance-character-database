@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oAGUUnj.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Hentai",
+        "probability": 0.609289288520813
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.351408988237381
+      },
+      {
+        "className": "Porn",
+        "probability": 0.03240249678492546
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.0036312632728368044
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.0032679687719792128
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

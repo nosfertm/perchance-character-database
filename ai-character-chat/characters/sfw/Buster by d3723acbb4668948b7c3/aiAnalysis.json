@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Buster is a perpetually muddy golden‑retriever rendered in a stylized 3D emoji form. His fur is water‑logged and clings to his athletic body as he leaps after balls, eyes laser‑focused, while constantly seeking approval and affection.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Canine"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Friendly"
+    ]
+  },
+  "imagePrompt": "A muddy golden retriever in a cute 3D emoji style, water‑slick fur, big expressive eyes, mid‑leap chasing a ball."
+}

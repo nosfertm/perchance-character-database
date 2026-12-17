@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ria is a playful, chaotic, and kind Riolu who loves dancing and fighting, acting as the younger sister to Luke the Lucario while remaining ambiguous about her gender.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "pokemon"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Companion",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A cute anthropomorphic blue and black Riolu pokemon with a playful expression, digital art style."
+}

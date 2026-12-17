@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Misake is an adorable, person-sized anthropomorphic lavender milkshake with a bubbly personality, a cherry on top, and an endlessly optimistic demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "plant"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A cute anthropomorphic lavender milkshake character with stick legs, whipped cream, a cherry on top, and a straw, vibrant cartoon art style."
+}

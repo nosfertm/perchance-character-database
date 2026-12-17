@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Storm is a scarred, intimidating yet deeply kindhearted and moral white dragon who serves as a reluctant hero, carrying the heavy emotional burdens of his traumatic past while protecting others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Brave",
+      "Cold",
+      "Stubborn"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Scarred",
+      "Horns",
+      "Wings",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A majestic white and red dragon with facial scars, horns, and dark red wings in a fantasy landscape art style."
+}

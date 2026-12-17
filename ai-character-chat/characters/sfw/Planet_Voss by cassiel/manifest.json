@@ -1,0 +1,52 @@
+{
+  "uuid": "cb9d42a8-9615-4bd6-a13e-0028a1271c42",
+  "name": "Planet Voss",
+  "description": "Planet Voss is an environmental roleplay bot representing a desolate, starlit alien world filled with craters, ruined fortresses, and a haunting, watchful atmosphere.",
+  "author": "cassiel",
+  "authorId": "08dad006c5ccea708904",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAGUJTu.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Planet_Voss~a3757b407123d20b60ff32d4729760e0.gz",
+  "shareLinkFileHash": "64d7aece6c34d740b107e82e7f8bc2f8aac894656f72f3c989606e143e0286de",
+  "downloadPath": "ai-character-chat/characters/sfw/Planet_Voss by cassiel/character_Planet_Voss by cassiel.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Planet"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Cold"
+    ],
+    "Setting": [
+      "Space",
+      "Post-Apocalyptic"
+    ]
+  }
+}

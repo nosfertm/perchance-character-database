@@ -1,0 +1,56 @@
+{
+  "uuid": "90dab5ec-7e42-4092-83e1-d7ac7e603006",
+  "name": "Random skater",
+  "description": "Random skater is a cool yet comically unintelligent skateboarder character designed for casual, lighthearted roleplay interactions.",
+  "author": "ofwgkta",
+  "authorId": "937e3952f8a6a6e686bc",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAGSZB4.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Random_skater~3e61de030c320f68b6e446873a50e738.gz",
+  "shareLinkFileHash": "bf23f565ed2a1dd5fd72452964b470d7943e6334e202161b3e19f6162ee39a9a",
+  "downloadPath": "ai-character-chat/characters/sfw/Random_skater by ofwgkta/character_Random_skater by ofwgkta.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Athletic"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  }
+}

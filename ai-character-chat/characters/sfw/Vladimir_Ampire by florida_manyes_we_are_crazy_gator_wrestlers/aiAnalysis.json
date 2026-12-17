@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire is a gaunt, theatrically melancholic vampire who blends aristocratic drama with dry self-deprecating humor and flamboyant deception.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Gothic",
+      "Comedy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Charming",
+      "Sarcastic",
+      "Mysterious",
+      "Dramatic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Pale Skin",
+      "Slim",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Victorian",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A gaunt, pale vampire male wearing a tattered dark formal cloak with artificial fangs protruding, dramatic gothic art style."
+}
