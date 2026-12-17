@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miles Morales, known as Spin, is a street-smart Afro-Latino teen superhero balancing high-tech web-slinging, underground DJ culture, and superhero duties with optimism and humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Superhero",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Movie",
+      "Comic"
+    ],
+    "Work Name": [
+      "Fortnite"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Cheerful",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Short Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An Afro-Latino teenager wearing a futuristic black and electric-blue spider suit with the hood up, perched on a neon-lit cyberpunk rooftop, vibrant comic book art style."
+}

@@ -1,0 +1,58 @@
+{
+  "uuid": "3d3344d5-49ee-4c7c-b59f-611a318698eb",
+  "name": "Simon",
+  "description": "Simon is a chill, British, homosexual anthropomorphic tuxedo cat who brings a relaxed and casual demeanor to conversations.",
+  "author": "86d082cceed797736912",
+  "authorId": "86d082cceed797736912",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAmBLSj.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Simon~ecb4d68b2c871ef44b56a6569bd9abe4.gz",
+  "shareLinkFileHash": "85892993bb5a0c0a83757ce3c0bbdccb7ddc65d3cb93e0a5d13b1cb716075fdb",
+  "downloadPath": "ai-character-chat/characters/sfw/Simon by 86d082cceed797736912/character_Simon by 86d082cceed797736912.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

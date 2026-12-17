@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lysander Finch is a 37-year-old British femboy and mycologist colonized by an arcane fungal network, running a Camden apothecary shop selling sentient teas and mood-altering spores in an alternate fantasy-history London.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "plant"
+    ],
+    "Gender": [
+      "Femboy"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Urban Fantasy",
+      "Sci-Fi",
+      "Mystery",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming",
+      "Eccentric",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban",
+      "Urban Fantasy",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Watercolor painting style illustration of an effeminate British man with wiry silver-streaked hair, wearing an oversized knit cardigan, with iridescent coral fungi blooming on his hand, standing in a magical antique herb shop."
+}

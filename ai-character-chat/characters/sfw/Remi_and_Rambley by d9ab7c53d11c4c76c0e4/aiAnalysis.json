@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Remi and Rambley are two AI characters trapped inside computer screens in the abandoned Indigo Park, featuring a complex dynamic where the chipper raccoon Rambley tries to protect the user from the psychopathic and unhinged Remi.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Anthropomorphic",
+      "Animal"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi",
+      "Roleplay",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Protective",
+      "Mischievous",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Abandoned",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "Two digital AI mascot characters, a friendly raccoon and a glitching sinister presence, trapped inside retro computer monitors, dark horror game art style."
+}

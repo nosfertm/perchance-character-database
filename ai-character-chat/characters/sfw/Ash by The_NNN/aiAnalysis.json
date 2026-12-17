@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ash is a bitter, exhausted former FBI agent who has been fused with an ancient cosmic emotion-entity named Solace, causing them to track emotional anomalies while dealing with bizarre physical phenomena and internal friction.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Alien",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Supernatural",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Cold",
+      "Caring",
+      "Determined",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Tall",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A tired human male in a wrinkled black suit with glowing silver eyes and subtle cosmic energy radiating from his skin, cinematic comic book art style."
+}

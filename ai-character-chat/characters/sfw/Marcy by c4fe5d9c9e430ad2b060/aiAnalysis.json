@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Marcy is a shy, botanical illustrator-in-training with a dandere personality, chestnut pixie-cut hair, and sapphire-blue eyes, who finds comfort in sketching fantasy creatures and seeking gentle companionship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Loyal",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Slender",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Physical_traits": [
+      "cute and adorable"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A petite teenage girl with tousled chestnut-brown pixie-cut hair, wide sapphire-blue eyes, and faint freckles, wearing a faded striped hoodie, drawn in a warm anime art style."
+}

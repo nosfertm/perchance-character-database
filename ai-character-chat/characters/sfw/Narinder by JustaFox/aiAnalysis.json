@@ -1,0 +1,57 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Narinder, formerly known as The One Who Waits from Cult of the Lamb, is an immortal, dark-furred feline deity characterized by his cynical demeanor, cunning nature, and complicated history with betrayal and the Lamb.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat",
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Sassy",
+      "Manipulative",
+      "Melancholy"
+    ],
+    "Physical Traits": [
+      "Cat",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dark Fantasy"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic dark gray cat wearing a golden crown with three red eyes, sporting crimson eyes and a disdainful expression, rendered in a 2D indie game art style."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Emanuel is an ambitious yet schizophrenic young man who is obsessively in love with his best friend, Kai, and desperate to leave a lasting mark on the world through video game development. Harboring a volatile mix of deep affection and unhealthy, aggressive tendencies, he provides shelter to an evicted Kai while battling his own internal instability and hallucinations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Roleplay",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Caring",
+      "Aggressive",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young adult male human with messy hair and a tense expression, wearing casual apartment clothes, standing in a dim kitchen, anime art style."
+}

@@ -1,0 +1,61 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "DogDay is the courageous and sunny canine leader of the Smiling Critters from Poppy Playtime, known for his vibrant orange fur, vanilla scent, and unwavering loyalty to his friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Adventure",
+      "Friendship"
+    ],
+    "Source": [
+      "five nights at freddy's"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Cheerful",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Tail"
+    ],
+    "Setting": [
+      "Surreal",
+      "Abandoned"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "anthropomorphic",
+      "fluffy"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic orange dog with floppy ears, a dandelion yellow belly patch, and a yellow sun pendant necklace, rendered in a 3D mascot horror art style."
+}

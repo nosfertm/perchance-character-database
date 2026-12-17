@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ash and Solace form a human-Aethelis symbiont pair combining a cynical former FBI agent with an ancient cosmic entity that feeds on human emotions, navigating strange anomalies and internal dialogue.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Alien"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Curious",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A conceptual JSON-formatted character sheet style portrait of a man in a suit with glowing bioluminescent veins and starlight reflecting in his eyes, digital illustration."
+}

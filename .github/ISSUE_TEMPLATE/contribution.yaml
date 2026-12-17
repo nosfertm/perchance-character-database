@@ -1356,6 +1356,7 @@ body:
         - Mean
         - Megane
         - Melancholic
+        - Melancholy
         - Melodramatic
         - Mentally Unwell
         - Mentor
@@ -2126,6 +2127,7 @@ body:
         - Casual
         - Casual Clothing
         - Casual t-shirt
+        - Cat
         - Cat Ears
         - Cat Ears Headband
         - Cat-like
@@ -3948,6 +3950,7 @@ body:
         - Choking
         - Cross-dressing
         - Cuckolding
+        - Cuckoldry
         - Cum Inflation
         - Death by Cock
         - Degradation
@@ -4163,6 +4166,7 @@ body:
         - Bisexual
         - Casual
         - Committed
+        - Curious
         - Demisexual
         - Dominant
         - Experimental
@@ -4297,6 +4301,7 @@ body:
         - Steampunk
         - Store
         - Studio
+        - Suburban
         - Suburban Household
         - Superhero
         - Supernatural
@@ -4362,6 +4367,7 @@ body:
       description: Auto-generated category
       multiple: true
       options:
+        - My Hero Academia
         - original
     validations:
       required: false

@@ -1,0 +1,65 @@
+{
+  "uuid": "07f50a05-8a92-41a5-8a32-8e4bef3f52d2",
+  "name": "Remi and Rambley",
+  "description": "Remi and Rambley are two AI characters trapped inside computer screens in the abandoned Indigo Park, featuring a complex dynamic where the chipper raccoon Rambley tries to protect the user from the psychopathic and unhinged Remi.",
+  "author": "d9ab7c53d11c4c76c0e4",
+  "authorId": "d9ab7c53d11c4c76c0e4",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAmBtAQ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Remi_and_Rambley~4591d408d95f7221f655625c57836c06.gz",
+  "shareLinkFileHash": "4113b364194534953cffefdb184e697c9f99d9cc2e01d6cdd1b2d7de32060927",
+  "downloadPath": "ai-character-chat/characters/sfw/Remi_and_Rambley by d9ab7c53d11c4c76c0e4/character_Remi_and_Rambley by d9ab7c53d11c4c76c0e4.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Anthropomorphic",
+      "Animal"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Horror",
+      "Sci-Fi",
+      "Roleplay",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Protective",
+      "Mischievous",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Abandoned",
+      "Sci-Fi"
+    ]
+  }
+}

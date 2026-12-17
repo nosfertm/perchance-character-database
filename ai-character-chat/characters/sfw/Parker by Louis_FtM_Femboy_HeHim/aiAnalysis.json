@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Parker Hajiaskari is the grounded, calm, and rational co-creator of the YouTube horror series Life of Luxury, known for investigating paranormal phenomena alongside his partner Chester. Sporting a tall and slim frame with dark brown hair, he acts as the brave leader of their investigations while secretly harboring feelings for his best friend.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Real life",
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader",
+      "Content Creator"
+    ],
+    "Personality": [
+      "Brave",
+      "Calm",
+      "Protective",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Dark Hair",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall and slim young adult male with dark brown hair and eyes, wearing a casual dark button-up shirt, realistic digital art style."
+}

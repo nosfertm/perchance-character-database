@@ -1693,7 +1693,8 @@
                 "Absurdist",
                 "Sentimental",
                 "Maniacal",
-                "Restless"
+                "Restless",
+                "Melancholy"
             ],
             "nsfw": [
                 "Dominant",
@@ -3791,7 +3792,8 @@
                 "Grayish-Blue Hair",
                 "Dark Blonde Hair",
                 "Long Limbs",
-                "Fuzzy fur"
+                "Fuzzy fur",
+                "Cat"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3977,7 +3979,8 @@
                 "Age play",
                 "Obsessive",
                 "Bestiality",
-                "Intimate contact"
+                "Intimate contact",
+                "Cuckoldry"
             ]
         },
         "required": false,
@@ -4109,7 +4112,8 @@
                 "Dominant",
                 "Omnisexual",
                 "Flirty",
-                "Passionate"
+                "Passionate",
+                "Curious"
             ]
         },
         "required": false,
@@ -4254,7 +4258,8 @@
                 "Theater",
                 "Utopian City",
                 "Underwater",
-                "Alien"
+                "Alien",
+                "Suburban"
             ]
         },
         "required": false,
@@ -4292,7 +4297,8 @@
         "description": "Auto-generated category",
         "tags": {
             "general": [
-                "original"
+                "original",
+                "My Hero Academia"
             ],
             "nsfw": []
         },

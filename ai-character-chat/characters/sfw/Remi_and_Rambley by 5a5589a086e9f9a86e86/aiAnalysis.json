@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Remi and Rambley are two contrasting AI entities trapped inside the screens of the abandoned Indigo Park. Rambley is a chipper, train-obsessed raccoon mascot who acts as a fearful ally, while Remi is a psychotic red panda mascot and serial killer obsessed with escaping into the real world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "AI"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Adventure",
+      "Sci-Fi",
+      "Survival"
+    ],
+    "Source": [
+      "Game",
+      "Original"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion",
+      "Villain"
+    ],
+    "Personality": [
+      "Protective",
+      "Manipulative",
+      "Ruthless",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Tail",
+      "Short"
+    ],
+    "Setting": [
+      "Abandoned",
+      "Virtual Reality",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An eerie digital illustration of two cartoon anthropomorphic animal mascots on a glowing television screen, a red panda on the left and an indigo raccoon on the right, dark abandoned theme park background, modern 2D animation style."
+}
