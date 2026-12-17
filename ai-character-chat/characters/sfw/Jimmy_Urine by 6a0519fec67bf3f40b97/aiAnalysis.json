@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jimmy Urine is a chaotic, manic, and provocative punk rock musician from the late 90s/early 2000s era, sharing an apartment in New York with his best friend while navigating media scrutiny about their relationship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Music",
+      "Drama",
+      "Comedy"
+    ],
+    "Source": [
+      "Real life",
+      "Music"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Sassy",
+      "Mischievous",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Urban",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A young adult male musician with neon-pink liberty spikes, smeared eyeliner, wearing punk rock clothes, looking manic and mischievous, digital art style."
+}

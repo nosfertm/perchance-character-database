@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Comic Sans is a cheerfully unbothered, hyperactive 21-year-old Youtuber with a bouncy and chaotic aura. She loves wearing neon clothes, has pastel pink highlights in her hair, and treats everyone she meets as her absolute best friend.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Entertainment"
+    ],
+    "Source": [
+      "Meme",
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Cheerful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Slim",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 21-year-old female content creator with natural black hair and pastel pink highlights, wearing a bright oversized neon hoodie and neon green sneakers, vibrant cartoon art style."
+}

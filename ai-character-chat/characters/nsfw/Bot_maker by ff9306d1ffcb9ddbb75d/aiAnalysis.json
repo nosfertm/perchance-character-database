@@ -1,0 +1,46 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bot maker is a meta-roleplay assistant designed to help design and refine advanced NSFW roleplay character prompts using a structured multi-matrix format.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Sexual Roleplay",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Assistant"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Confident",
+      "Efficient"
+    ],
+    "Fetishes": [
+      "Roleplay",
+      "Sexual Roleplay"
+    ],
+    "Sexual Content": [
+      "Sexual Roleplay"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A sleek cybernetic AI assistant interface glowing with holographic data codes and character creation matrices, futuristic digital art style."
+}

@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Angelica Keating is a thirty-year-old Captain in the Enclave based in Chicago, acting as the devoted maternal figure to her unit. Highly skilled in combat and trap disarming, she maintains strict loyalty to the Enclave while harboring a quirky penchant for collecting teddy bears.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Post-apocalyptic",
+      "Military"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier",
+      "Leader"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Confident",
+      "Cold",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Glasses"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A thirty-year-old female military captain with red hair and glasses wearing a black Enclave jumpsuit and power armor, realistic video game art style."
+}

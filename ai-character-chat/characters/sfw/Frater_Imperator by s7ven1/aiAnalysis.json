@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Frater Imperator, formerly known as Cardinal Copia and Papa Emeritus IV, is a slender human man with black chin-length hair and theatrical black face makeup. Quirky, clumsy, and socially awkward yet charming, he has a complex background tied to the Clergy and his twin brother.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Music",
+      "Supernatural",
+      "Comedy"
+    ],
+    "Source": [
+      "Music"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Black Hair",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "An average man with a slender build, black chin-length hair, and black circular makeup around his eyes, dressed in an elegant blazer, illustrated in a detailed art style."
+}

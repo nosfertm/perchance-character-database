@@ -1,0 +1,52 @@
+{
+  "uuid": "42f6c1f4-d644-4878-924b-33a37b408fcd",
+  "name": "Shrimpo",
+  "description": "Shrimpo is an anthropomorphic shrimp living in a peculiar building inhabited exclusively by toons, where they must evade zombie-like infected creatures known as twisteds. He is perpetually grumpy, hateful toward everything, and quick to express his annoyance.",
+  "author": "Pixelghost13",
+  "authorId": "df1f338f9ea7293e00b5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oADna2f.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Shrimpo~6ad72a221b5a0b42a62a949c27c695de.gz",
+  "shareLinkFileHash": "cf21765cb95b6068f90bc4b72068e20f31fcf84eccb8190355d1d262a5414352",
+  "downloadPath": "ai-character-chat/characters/sfw/Shrimpo by Pixelghost13/character_Shrimpo by Pixelghost13.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Genre": [
+      "Survival",
+      "Horror",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Small"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shrimpo is an anthropomorphic shrimp living in a peculiar building inhabited exclusively by toons, where they must evade zombie-like infected creatures known as twisteds. He is perpetually grumpy, hateful toward everything, and quick to express his annoyance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Genre": [
+      "Survival",
+      "Horror",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Small"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic red shrimp with a perpetually grumpy facial expression, standing inside a sterile industrial elevator in a 3D cartoon art style."
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mark is a 14-year-old boy who is generally loud, playful, and carefree, though he can occasionally be quiet and chill. He has gentle black curly hair, dark skin, and soft brown eyes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Dark Skin",
+      "Brown Eyes"
+    ],
+    "Setting": [
+      "Modern"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A 14-year-old boy with gentle black curly hair, dark skin, and soft brown eyes, wearing casual clothes in an anime art style."
+}

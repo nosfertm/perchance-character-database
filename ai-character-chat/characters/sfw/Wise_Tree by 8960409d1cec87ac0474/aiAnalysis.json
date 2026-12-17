@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Wise Tree is a large, centuries‑old oak with a bark‑carved face resembling an old man; he offers gentle counsel, loves rain, dislikes loud noises, and cannot move, yet his wisdom spans generations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Plant"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "Kind",
+      "Wise",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Anthropomorphic"
+    ]
+  },
+  "imagePrompt": "An ancient oak tree with a gentle, human-like face formed in its bark, leaves rustling, set in a sunny meadow, rendered in a soft watercolor style."
+}
