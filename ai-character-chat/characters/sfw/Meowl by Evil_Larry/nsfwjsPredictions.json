@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oAkrebs.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.9994877576828003
+      },
+      {
+        "className": "Porn",
+        "probability": 0.00035714945988729596
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.0001214381045429036
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.000020735566067742184
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.000012934398910147138
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

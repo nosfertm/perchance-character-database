@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oAkibu1.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.962568461894989
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.022414231672883034
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.014166478998959064
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0006916359416209161
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00015917512064334005
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

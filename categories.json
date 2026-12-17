@@ -139,7 +139,16 @@
                 "Pony",
                 "Object",
                 "Xenomorph",
-                "Futa"
+                "Futa",
+                "Atronach",
+                "Squid",
+                "Slimefolk",
+                "Alpha",
+                "Phoenix Dragon",
+                "Moth",
+                "Lizardfolk",
+                "Lobsterfolk",
+                "Reptilian"
             ]
         },
         "required": false,
@@ -279,7 +288,8 @@
                 "Dark Romance",
                 "Adult Game",
                 "Alternative History",
-                "BDSM"
+                "BDSM",
+                "Dark Fantasy"
             ]
         },
         "required": false,
@@ -846,7 +856,9 @@
                 "Horror",
                 "Theater kid",
                 "Receptionist",
-                "Seductress"
+                "Seductress",
+                "Wizard",
+                "Alpha"
             ]
         },
         "required": false,
@@ -3774,7 +3786,9 @@
                 "Red Eyeshadow",
                 "Purple Lipstick",
                 "Grayish-Blue Hair",
-                "Dark Blonde Hair"
+                "Dark Blonde Hair",
+                "Long Limbs",
+                "Fuzzy fur"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3806,7 +3820,13 @@
                 "Monochrome White Skin",
                 "Lean Muscular",
                 "Bleached Blonde Hair",
-                "Shaved"
+                "Shaved",
+                "Unusual Body Shape",
+                "Scaled Body",
+                "Glowing Blue Slime",
+                "Fuzzy Body",
+                "Lobster-like body",
+                "Feathered"
             ]
         },
         "required": false,
@@ -3951,7 +3971,8 @@
                 "Dominond",
                 "Age play",
                 "Obsessive",
-                "Bestiality"
+                "Bestiality",
+                "Intimate contact"
             ]
         },
         "required": false,
@@ -4226,7 +4247,8 @@
                 "Cemetery",
                 "Dark",
                 "Theater",
-                "Utopian City"
+                "Utopian City",
+                "Underwater"
             ]
         },
         "required": false,

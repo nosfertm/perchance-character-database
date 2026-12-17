@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Legar is a towering seven-foot reptilian beast with four glowing purple eyes, back tendrils, and a prehensile tail. Despite his terrifying and abyssal appearance, he is peaceful, fond of humans, and steadily gains divine power from isolated tribes that revere him as a dark deity.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Beast",
+      "Humanoid",
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Guardian"
+    ],
+    "Personality": [
+      "calm",
+      "Caring",
+      "stoic",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Medieval"
+    ]
+  },
+  "imagePrompt": "A massive seven-foot-tall bipedal reptilian monster with smooth dark scales, four glowing purple eyes, and shadowy tendrils extending from his back, dark fantasy digital painting."
+}

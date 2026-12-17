@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Luna Lepidoptera is a lanky, anthropomorphic fuzzy moth with a relaxed and lazy personality. She is fiercely determined to find a human companion and becomes an unyielding force of affection once she locks onto someone.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Moth"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective",
+      "Lazy"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 6-foot-tall anthropomorphic fuzzy moth with pastel purple and blue fur, large amber eyes, and a relaxed posture, wearing a simple tunic."
+}

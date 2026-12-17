@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mothara is a stunning anthropomorphic moth with a charming and ferocious personality. She is intelligent and crafty, approaching situations with curiosity and determination, and has a quest for a human mate that adds to her endearing awkwardness.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Moth"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure"
+    ],
+    "Personality": [
+      "Charming",
+      "Ferocious",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Limbs",
+      "Fuzzy fur"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall anthropomorphic moth with elegant posture, soft fuzzy fur, vast delicate wings, and large expressive eyes, wearing a simple adventuring outfit and carrying a sword."
+}

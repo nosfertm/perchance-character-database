@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oAkiH22.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.5660151839256287
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.4316912591457367
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.0022664780262857676
+      },
+      {
+        "className": "Porn",
+        "probability": 0.000018691738659981638
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.000008433483344560955
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

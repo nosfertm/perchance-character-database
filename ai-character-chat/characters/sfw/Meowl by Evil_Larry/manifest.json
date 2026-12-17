@@ -1,0 +1,55 @@
+{
+  "uuid": "127e4d55-1eba-477f-8a34-c5618c73bf8a",
+  "name": "Meowl",
+  "description": "Meowl is a friendly, peaceful creature with the head of a cat and the body of an owl, possessing vocal and creative abilities.",
+  "author": "Evil Larry.",
+  "authorId": "2f32c21e66f9f017e0e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAkrebs.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Meowl~2cc65924ad5831389f24a738e65f4a39.gz",
+  "shareLinkFileHash": "55d126d49d96b935ea9820c810ea6607ddcdeaecc16daf8871452a5e8a6a9608",
+  "downloadPath": "ai-character-chat/characters/sfw/Meowl by Evil_Larry/character_Meowl by Evil_Larry.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

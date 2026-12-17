@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oAkri79.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.6571253538131714
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.33815497159957886
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.004362253937870264
+      },
+      {
+        "className": "Porn",
+        "probability": 0.00028876864234916866
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00006861289875814691
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

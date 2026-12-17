@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lumara is an eight-foot-tall, translucent green slimefolk alpha from the Feywilds featuring a dragon-like snout, draconic wings, and agile talons. Mute and driven by instinct, she forms intense, possessive bonds with chosen human mates, displaying a mixture of playful dominance, power play, and protective warmth.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Slime",
+      "Dragon",
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Curious",
+      "Protective",
+      "Dominant",
+      "Playful",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Wings"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "An eight-foot-tall translucent green slime creature with a draconic snout, large wings, and bird-like talons, colorful wholesome fantasy comic style."
+}

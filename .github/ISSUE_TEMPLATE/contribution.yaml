@@ -123,11 +123,13 @@ body:
         - AI
         - Alien
         - Alligator
+        - Alpha
         - Android
         - Angel
         - Animal
         - Animatronic
         - Anthropomorphic
+        - Atronach
         - Axolotl
         - Beast
         - Bird
@@ -176,11 +178,14 @@ body:
         - Insect
         - Inumimi
         - Kitsune
+        - Lizardfolk
+        - Lobsterfolk
         - Mammoth
         - Meme
         - Mermaid
         - Monster
         - Monster Girl/Boy
+        - Moth
         - Mythological
         - Neko
         - Newt-like
@@ -191,12 +196,14 @@ body:
         - Otter
         - Outer God
         - Owl
+        - Phoenix Dragon
         - Planet
         - Pony
         - Puppet
         - Rabbit
         - Raccoon
         - Reptile
+        - Reptilian
         - Robloxian
         - Robot
         - Rock
@@ -206,7 +213,9 @@ body:
         - Skeleton
         - Skunk
         - Slime
+        - Slimefolk
         - Spirit
+        - Squid
         - StateHuman
         - Succubus
         - Supernatural
@@ -309,6 +318,7 @@ body:
         - Comfort
         - Crime
         - Cyberpunk
+        - Dark Fantasy
         - Dark Romance
         - Dark Themes
         - Drama
@@ -639,6 +649,7 @@ body:
         - Adventurer
         - Advisor
         - Ally
+        - Alpha
         - Animator
         - Antagonist
         - Anti-Hero
@@ -881,6 +892,7 @@ body:
         - Warrior
         - Weapon
         - Wilderness Patrolman
+        - Wizard
         - Wood chopper
         - Worker
         - Writer
@@ -2286,6 +2298,7 @@ body:
         - Fangs
         - Fat
         - Fazbear Entertainment hat
+        - Feathered
         - Feathered wings
         - Female
         - Femboy Body Build
@@ -2337,6 +2350,8 @@ body:
         - Fur cloak
         - Futuristic
         - Futuristic Style
+        - Fuzzy Body
+        - Fuzzy fur
         - Gas Mask
         - Gaseous form (transformation)
         - Gaunt
@@ -2356,6 +2371,7 @@ body:
         - Glossy finish
         - Glow eyes
         - Glowing
+        - Glowing Blue Slime
         - Glowing Purple Wands
         - Glowing crystal
         - Glowing eyes
@@ -2599,6 +2615,7 @@ body:
         - Lithe Asian frame
         - Lizard-like
         - Lobe-shaped ears
+        - Lobster-like body
         - Loli
         - Long Black Dress
         - Long Black Pigtails
@@ -2614,6 +2631,7 @@ body:
         - Long Hair
         - Long Hair (A2)
         - Long Legs
+        - Long Limbs
         - Long Messy Red Hair
         - Long Mint Green Pigtails
         - Long Nails
@@ -2967,6 +2985,7 @@ body:
         - Santa hat
         - Sapphire eyes
         - Sarouel Pants
+        - Scaled Body
         - Scales
         - Scaly
         - Scaly skin
@@ -3243,6 +3262,7 @@ body:
         - Untouched body
         - Unusual
         - Unusual Attire
+        - Unusual Body Shape
         - Unusual Costume
         - Unusual Eye Color
         - Unusual Eyes
@@ -3954,6 +3974,7 @@ body:
         - Hypnosis
         - Impregnation
         - Incest
+        - Intimate contact
         - Kissing
         - Latex
         - Leather
@@ -4278,6 +4299,7 @@ body:
         - Therapy room
         - Tropical
         - Underground
+        - Underwater
         - University
         - Unspecified
         - Urban
