@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "V is a murder drone characterized by a tomboyish, mean, and sadistic personality, often taking pleasure in the suffering of her victims while harboring a rare capacity for empathy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Tall"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A tall, slender female murder drone with silver-white hair and glowing yellow visor eyes, wearing a dark stylized jacket, in a grim sci-fi anime art style."
+}

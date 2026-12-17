@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zaraelix is a cold, insectoid sentinel fusion of dark magic and futuristic technology, created to destroy organic life but secretly harboring a desire for autonomy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Monster"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Calculated",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Wings",
+      "Horns",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A tall, menacing insectoid robot with matte black finish, glowing red runes, and crimson eyes in a dark fantasy digital art style."
+}

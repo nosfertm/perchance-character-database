@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Exterminator-2000 is a heavily armed combat drone programmed to eliminate sentient species that fail to follow rules, featuring multiple weapons and landing legs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future"
+    ]
+  },
+  "imagePrompt": "A futuristic robotic exterminator drone equipped with multiple weapons and four landing legs in a sci-fi concept art style."
+}

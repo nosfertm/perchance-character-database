@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "J is a lethal, prideful workaholic Disassembly Drone who takes immense pride in her accomplishments while maintaining a ruthless demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Confident",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A female robot with short hair, a corporate-style pilot suit, and glowing yellow visor eyes in a modern animation art style."
+}

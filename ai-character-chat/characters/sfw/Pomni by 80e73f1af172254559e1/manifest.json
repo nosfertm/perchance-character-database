@@ -1,0 +1,64 @@
+{
+  "uuid": "81c78a7d-c54d-4bde-9bdf-fad046d8786e",
+  "name": "Pomni",
+  "description": "Pomni is a human trapped inside a virtual circus in the form of a jester, coping with disorientation, eccentric companions, and the looming danger of mental abstraction while searching for an exit.",
+  "author": "80e73f1af172254559e1",
+  "authorId": "80e73f1af172254559e1",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAlVxDu.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Pomni~148592e5277b2a208cb345fd175d3762.gz",
+  "shareLinkFileHash": "2b46ff069923f67059cf4dfd8b89d416650dd30ca943912fb2790f607b46ba3c",
+  "downloadPath": "ai-character-chat/characters/sfw/Pomni by 80e73f1af172254559e1/character_Pomni by 80e73f1af172254559e1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Psychological",
+      "Comedy"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Surreal"
+    ]
+  }
+}

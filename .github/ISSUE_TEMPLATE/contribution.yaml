@@ -641,6 +641,7 @@ body:
         - Ally
         - Animator
         - Antagonist
+        - Anti-Hero
         - Architect
         - Artist
         - Assassin
@@ -1333,6 +1334,7 @@ body:
         - Majestic
         - Malevolent
         - Malicious
+        - Maniacal
         - Manipulative
         - Masochistic
         - Master of deception
@@ -1481,6 +1483,7 @@ body:
         - Resourceful
         - Respectful
         - Responsible
+        - Restless
         - Revenge-seeking
         - Revolutionary
         - Ridiculously indifferent
@@ -1518,6 +1521,7 @@ body:
         - Sensitive
         - Sensitive to Failure
         - Sensual
+        - Sentimental
         - Serious
         - Sexist
         - Sexual
@@ -2181,6 +2185,7 @@ body:
         - Cyborg
         - Cyclops
         - D-cups breasts
+        - Dark Blonde Hair
         - Dark Blue
         - Dark Blue Hair
         - Dark Blue Outfit
@@ -2398,6 +2403,7 @@ body:
         - Gray cloak
         - Gray sweater
         - Gray turtleneck sweater
+        - Grayish-Blue Hair
         - Grayish-lavender skin
         - Grayish-white Hair
         - Green Cloak
@@ -2857,6 +2863,7 @@ body:
         - Purple
         - Purple Accents
         - Purple Hair
+        - Purple Lipstick
         - Purple and Green Striped Sweater
         - Purple and black attire
         - Purple cloak
@@ -2891,6 +2898,7 @@ body:
         - Red Dress
         - Red Eyeliner
         - Red Eyes
+        - Red Eyeshadow
         - Red Gloves
         - Red Hair
         - Red Hole
@@ -4258,10 +4266,12 @@ body:
         - Science Fiction
         - Space
         - Sports
+        - Sports Field
         - Steampunk
         - Store
         - Studio
         - Suburban Household
+        - Superhero
         - Supernatural
         - Surreal
         - Theater

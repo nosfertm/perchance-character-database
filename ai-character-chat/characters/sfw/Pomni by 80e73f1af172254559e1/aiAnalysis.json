@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pomni is a human trapped inside a virtual circus in the form of a jester, coping with disorientation, eccentric companions, and the looming danger of mental abstraction while searching for an exit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Psychological",
+      "Comedy"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A humanoid jester girl with pale skin, frazzled dark brown hair peeking from a large red and blue jester hat, wearing mismatched motley clothing, 3D digital animation style."
+}

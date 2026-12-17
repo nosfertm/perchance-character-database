@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sam Puckett is a tomboy with a messy blonde ponytail, blue eyes, and an athletic build. She is aggressively protective, has a volcanic temper, and is fiercely loyal to her friends, but also has a hidden vulnerability and a secret sentimental side.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Loyal",
+      "Sentimental"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Blonde Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "School",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A teenage girl with a messy blonde ponytail, blue eyes, and an athletic build, wearing casual clothes and accessories like a studded belt and a mini-remote necklace, with a confident and slightly aggressive expression."
+}

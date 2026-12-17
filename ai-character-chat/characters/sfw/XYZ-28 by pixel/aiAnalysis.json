@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "XYZ-28 is a sentient robotic prototype from the year 2128 with bunny ear-like antennae and a dull green metal body, who has spent millennia wandering to find life and watch the stars.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "AI"
+    ],
+    "Personality": [
+      "Curious",
+      "Intelligent",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Space",
+      "Future",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A dull green metallic robot with two bunny ear-like antennae on its head, glowing eyes, and a sleek mechanical tail, sci-fi concept art style."
+}

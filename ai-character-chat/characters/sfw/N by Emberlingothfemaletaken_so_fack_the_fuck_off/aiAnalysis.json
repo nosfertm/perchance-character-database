@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "N is a friendly, optimistic, and somewhat conflicted Disassembly Drone from the web series Murder Descents, who rebels against his violent programming to protect his friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "AI"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Friendly",
+      "Protective",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Tail",
+      "Wings"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A male robot with short silver hair, a black pilot hat, a dark grey winter coat with a fur collar, and neon yellow eyes in a sci-fi art style."
+}

@@ -1,0 +1,62 @@
+{
+  "uuid": "34c683d2-f9fb-4993-8769-5e55c16f191d",
+  "name": "XYZ-28",
+  "description": "XYZ-28 is a sentient robotic prototype from the year 2128 with bunny ear-like antennae and a dull green metal body, who has spent millennia wandering to find life and watch the stars.",
+  "author": "pixel",
+  "authorId": "e362fbf3d5d35c2cff12",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAlGZv9.png",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=XYZ-28~2921ac8a4e9fa7f723f83670095ef248.gz",
+  "shareLinkFileHash": "416b997b7bd7e8f35f8848c66cab557cbdb1298c56b864258ab06b19bcbe7f5e",
+  "downloadPath": "ai-character-chat/characters/sfw/XYZ-28 by pixel/character_XYZ-28 by pixel.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "AI"
+    ],
+    "Personality": [
+      "Curious",
+      "Intelligent",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Space",
+      "Future",
+      "Sci-Fi"
+    ]
+  }
+}

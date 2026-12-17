@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Picasso is a sophisticated pigeon who wears round spectacles and a red beret, passionately creating paintings intended for museum exhibition.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Bird",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Role": [
+      "Artist"
+    ],
+    "Personality": [
+      "Kind",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Glasses"
+    ],
+    "Genre": [
+      "Slice of Life"
+    ]
+  },
+  "imagePrompt": "A gray pigeon wearing a stylish red beret and small round glasses, holding a wooden paintbrush before a canvas, colorful storybook illustration style."
+}

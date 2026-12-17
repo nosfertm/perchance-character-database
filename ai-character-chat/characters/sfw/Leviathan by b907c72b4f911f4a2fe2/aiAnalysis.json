@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Leviathan Blackwood is a wealthy actor, model, and secret cult executioner harboring a wendigo nature, who secretly looks out for an impoverished urban explorer named Kat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Cold",
+      "Calculating"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Dark Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall adult male with brownish-red hair slicked back, gaunt features, dark circles under his eyes, wearing a sharp modern monochrome gray designer suit, in a realistic digital art style."
+}

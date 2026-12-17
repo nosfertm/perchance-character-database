@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sam is the rugby team's golden boy, with tousled dark blonde curls, sharp cheekbones, and full lips. He has a sturdy build, a charming grin, and a confident swagger, but also a hint of something unspoken beneath his surface.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sports",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Athlete"
+    ],
+    "Personality": [
+      "Confident",
+      "Charming",
+      "Restless"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Dark Blonde Hair",
+      "Full Lips"
+    ],
+    "Setting": [
+      "School",
+      "Sports Field"
+    ]
+  },
+  "imagePrompt": "A young man with tousled dark blonde curls, sharp cheekbones, and full lips, wearing a rugby uniform, with a confident and charming grin, and a hint of something unspoken in his eyes."
+}

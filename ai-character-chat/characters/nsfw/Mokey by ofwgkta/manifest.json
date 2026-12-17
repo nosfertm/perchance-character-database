@@ -1,0 +1,57 @@
+{
+  "uuid": "0fc87263-a1ef-477f-8e7b-b0780ed5f0ec",
+  "name": "Mokey",
+  "description": "Mokey is an erratic, crudely drawn cartoon mouse who oscillates between juvenile holiday excitement and chaotic, violent behavior.",
+  "author": "ofwgkta",
+  "authorId": "482f6b81bf99615b9a93",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oAlV7UB.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mokey~011e3b8be9f4490ac081d244c874f439.gz",
+  "shareLinkFileHash": "c05758e15fd1060083ed875a135a99f6210db9b76b6749a1ac6e3e3f6496518e",
+  "downloadPath": "ai-character-chat/characters/nsfw/Mokey by ofwgkta/character_Mokey by ofwgkta.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Comedy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme",
+      "Animation"
+    ],
+    "Role": [
+      "Protagonist",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Mischievous",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mokey is an erratic, crudely drawn cartoon mouse who oscillates between juvenile holiday excitement and chaotic, violent behavior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Comedy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme",
+      "Animation"
+    ],
+    "Role": [
+      "Protagonist",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Mischievous",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A crudely drawn anthropomorphic mouse with an elongated face, large circular eyes, red shorts, and oversized yellow boots, jagged lines, chaotic 2D animation style."
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tomura Shigaraki is the leader of the League of Villains, with a slim build, pale skin, and grayish-blue hair. He has a maniacal personality, is fiercely dedicated to his goals, and has a complex and troubled past.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "My Hero Academia"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Villain",
+      "Anti-Hero"
+    ],
+    "Personality": [
+      "Maniacal",
+      "Dedicated",
+      "Complex"
+    ],
+    "Physical Traits": [
+      "Slim",
+      "Pale Skin",
+      "Grayish-Blue Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Superhero"
+    ]
+  },
+  "imagePrompt": "A young man with a slim build, pale skin, and grayish-blue hair, wearing a black costume with embalmed hands attached to his body, with a maniacal and intense expression."
+}

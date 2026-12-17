@@ -825,7 +825,8 @@
                 "Editor-in-Chief",
                 "Academic Advisor",
                 "Pro Hero",
-                "Object"
+                "Object",
+                "Anti-Hero"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -1676,7 +1677,10 @@
                 "Hotheaded",
                 "Dry sense of humor",
                 "Theatrical",
-                "Absurdist"
+                "Absurdist",
+                "Sentimental",
+                "Maniacal",
+                "Restless"
             ],
             "nsfw": [
                 "Dominant",
@@ -3766,7 +3770,11 @@
                 "Cybernetic device",
                 "Dented",
                 "Stationary",
-                "Translucent blue tank"
+                "Translucent blue tank",
+                "Red Eyeshadow",
+                "Purple Lipstick",
+                "Grayish-Blue Hair",
+                "Dark Blonde Hair"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -4189,7 +4197,9 @@
                 "Farm",
                 "High School/College",
                 "Japan",
-                "Earth"
+                "Earth",
+                "Superhero",
+                "Sports Field"
             ],
             "nsfw": [
                 "Adult Club",
