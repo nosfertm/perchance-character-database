@@ -32,6 +32,12 @@ GITHUB_BRANCH = "main"
 #   GITHUB_TOKEN         - fine-grained PAT, contents read/write on this repo only: the author panel
 #                          commits uploads to the panel-inbox branch
 
+# SFW images as static assets (scripts/build-assets.mjs, run before every deploy): served without
+# running the Worker, so they do not count towards the daily request limit. Paths with no asset
+# (NSFW, or images added after the last deploy) fall through to the Worker.
+[assets]
+directory = "./public"
+
 # Free AI for POST /panel/suggest-tags (no key to manage)
 [ai]
 binding = "AI"

@@ -9,7 +9,7 @@ export const AppConfig = {
     categoriesUrl: 'https://raw.githubusercontent.com/nosfertm/perchance-character-database/main/categories.json',
 
     cache: {
-        catalogMinutes: 2,         // Ask for changes after this (only what changed is downloaded)
+        catalogMinutes: 10,        // Ask for changes after this (only what changed is downloaded)
         categoriesMinutes: 24 * 60
     }
 };

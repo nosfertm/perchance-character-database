@@ -1,0 +1,62 @@
+# Deploys the Worker (workers/api) with the SFW images as static assets.
+#
+# Static assets are served without running the Worker, so they do not count towards
+# the daily request limit. An image added after the last deploy still works: with no
+# asset for its path, the Worker proxies it from GitHub until the next deploy.
+#
+# push               Worker code or SFW character images changed on main
+# schedule           daily: picks up images committed with the Actions token (the
+#                    panel-publish and scraper pushes do not start other workflows)
+# workflow_dispatch  deploy by hand
+#
+# Repository secrets: CLOUDFLARE_API_TOKEN (Workers Scripts: Edit), CLOUDFLARE_ACCOUNT_ID
+# Script: workers/api/scripts/build-assets.mjs
+
+name: Deploy Worker
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'workers/api/**'
+      - 'ai-character-chat/characters/sfw/**'
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-worker
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            workers/api
+            ai-character-chat/characters/sfw
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Build the static assets
+        working-directory: workers/api
+        run: node scripts/build-assets.mjs
+
+      - name: Deploy
+        working-directory: workers/api
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4.175.0 deploy
