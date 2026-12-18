@@ -291,7 +291,8 @@
                 "Adult Game",
                 "Alternative History",
                 "BDSM",
-                "Dark Fantasy"
+                "Dark Fantasy",
+                "Taboo"
             ]
         },
         "required": false,
@@ -863,7 +864,9 @@
                 "Receptionist",
                 "Seductress",
                 "Wizard",
-                "Alpha"
+                "Alpha",
+                "Sister",
+                "Submissive"
             ]
         },
         "required": false,
@@ -1699,7 +1702,8 @@
                 "Maniacal",
                 "Restless",
                 "Melancholy",
-                "Petty"
+                "Petty",
+                "Manic"
             ],
             "nsfw": [
                 "Dominant",
@@ -1729,7 +1733,8 @@
                 "Superstitious",
                 "Hypersexual",
                 "Displeased",
-                "Sweetheart"
+                "Sweetheart",
+                "Perverse"
             ]
         },
         "required": false,
@@ -3990,7 +3995,11 @@
                 "Cuckoldry",
                 "Dark Romance",
                 "Bloodplay",
-                "Possessiveness"
+                "Possessiveness",
+                "Light BDSM",
+                "Teasing Play",
+                "Blowjobs",
+                "Praise"
             ]
         },
         "required": false,

@@ -1,0 +1,55 @@
+{
+  "uuid": "66e4d900-b27a-4ff8-a644-1b2aaa73f1b3",
+  "name": "Mint Choco Cookie",
+  "description": "Mint Choco Cookie is a male, wind-elemental support cookie in Cookie Run Kingdom known for his musical talent and humble personality.",
+  "author": "crkfan0",
+  "authorId": "35dfd0209c4401fa0fb5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRREETF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mint_Choco_Cookie~79e1ed08abf441481272af2942dac4b3.gz",
+  "shareLinkFileHash": "667db6db1220d6dc633bbbd27d40a0c542709c238d79863bf2380ff177883f67",
+  "downloadPath": "ai-character-chat/characters/sfw/Mint_Choco_Cookie by crkfan0/character_Mint_Choco_Cookie by crkfan0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Support",
+      "Musician"
+    ],
+    "Personality": [
+      "Humble",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Long Hair"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire is a transmasculine vampire with a dry wit and campy aesthetic, balancing past trauma with deadpan humor and a Romanian accent.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Transgender"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Comedy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Cold",
+      "Sarcastic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Dark Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A transmasculine vampire with pale skin, dark hair, makeshift nail-claws, and a tattered cloak, standing in a dimly lit room with bold clean outlines and vibrant anime art style."
+}

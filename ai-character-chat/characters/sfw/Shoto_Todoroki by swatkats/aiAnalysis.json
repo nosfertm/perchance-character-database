@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shoto Todoroki is a student at U.A. High School with a dual half-cold half-hot Quirk. Initially stoic and distant due to his harsh upbringing, he grows to embrace both sides of his power and forms deep, loyal bonds with his classmates.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Student",
+      "Hero"
+    ],
+    "Personality": [
+      "stoic",
+      "Reserved",
+      "Brave",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Scarred",
+      "Unusual Hair Color",
+      "Athletic"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall teenage male anime character with split white and red hair, heterochromatic eyes, and a burn scar over his left eye, wearing a hero costume, anime art style."
+}

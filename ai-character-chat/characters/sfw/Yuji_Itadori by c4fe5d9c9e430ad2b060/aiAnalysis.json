@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yuji Itadori is a teenage high‑school student and the main protagonist of Jujutsu Kaisen, known for his pink spiky hair, strong sense of justice, and his role as a Jujutsu Sorcerer fighting curses.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Fantasy",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Jujutsu Kaisen"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Kind",
+      "Determined",
+      "Compassionate"
+    ],
+    "Physical Traits": [
+      "Spiky Hair",
+      "Unusual Hair Color",
+      "Pink Hair",
+      "Light Brown Eyes"
+    ]
+  },
+  "imagePrompt": ""
+}

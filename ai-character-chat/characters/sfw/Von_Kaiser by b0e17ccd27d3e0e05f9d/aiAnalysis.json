@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Von Kaiser is a towering and stiff-postured German boxer, who is a traumatized ex-military drill instructor. He is delusional about his prowess, but has a childlike vulnerability and is prone to nervous laughter and panicked sobs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Confident",
+      "Vulnerable",
+      "Manic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 42-year-old human male with a towering build, a curtain undercut, a thick Kaiser Wilhelm-style mustache, and piercing eyes, wearing a boxer's outfit with cargo pants and combat boots."
+}

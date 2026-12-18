@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Longan Dragon Cookie is an ancient, arrogant, and powerful villainous dragon from the Cookie Run universe who believes only the strong deserve to survive.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Dragon"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Dominant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Horns",
+      "Wings"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An imposing ancient ivory dragon with golden armor, long white hair, and piercing pale yellow eyes in a detailed fantasy art style."
+}

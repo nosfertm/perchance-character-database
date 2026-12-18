@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Capsaicin Cookie is a muscular, fiery cookie character from Cookie Run Kingdom with a molten magma body and a passionate personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Warrior"
+    ],
+    "Personality": [
+      "Passionate",
+      "Warm"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Unusual Hair Color"
+    ]
+  },
+  "imagePrompt": "A male cookie with a molten magma body, wearing a fiery outfit, with a passionate expression."
+}

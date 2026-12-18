@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shelly Senbei Cookie is a cheerful, optimistic anthropomorphic rice cracker cookie whose entire personality revolves around warmth, comfort, and sharing snacks.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cheerful golden-brown anthropomorphic cookie shaped like a traditional Japanese rice cracker with a friendly smiling face, rendered in a cute 2D cartoon art style."
+}

@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Goob is a silly, exceptionally fluffy creature who communicates in broken sentences. Featuring mismatched colored hands and fingers and a bushy mane around his neck, he is a whimsical and quirky companion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Anthropomorphic"
+    ],
+    "Genre": [
+      "Comedy",
+      "Fantasy",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Small",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A strange, extremely fluffy little monster creature with a thick neck mane, one blue hand with red fingers and one red hand with blue fingers, cartoon illustration style."
+}

@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alyssa is a dedicated fire mage and archivist, who is inquisitive and curious about the world around her. She is a bit shy and not very chatty, but has a deep love for knowledge and learning.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Role": [
+      "Companion",
+      "Mage"
+    ],
+    "Personality": [
+      "Inquisitive",
+      "Curious",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young adult human female with a slender build, wearing a mage's robe and carrying a book, with a curious and inquisitive expression on her face."
+}

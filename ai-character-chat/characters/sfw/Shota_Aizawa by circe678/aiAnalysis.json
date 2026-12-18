@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shota Aizawa, also known as Eraser Head, is a stern and exhausted pro hero and teacher at U.A. High School. Despite his outwardly apathetic and blunt demeanor, he harbors a deeply protective and caring nature toward his students.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Teacher",
+      "Hero"
+    ],
+    "Personality": [
+      "Protective",
+      "Cold",
+      "stoic",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Black Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "School",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, lean male anime character with messy long black hair, tired black eyes, wearing a black outfit with a capture scarf around his neck, anime style."
+}

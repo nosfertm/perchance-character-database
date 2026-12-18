@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mint Choco Cookie is a male, wind-elemental support cookie in Cookie Run Kingdom known for his musical talent and humble personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Support",
+      "Musician"
+    ],
+    "Personality": [
+      "Humble",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Long Hair"
+    ]
+  },
+  "imagePrompt": "A male cookie with a musical instrument, wearing a elegant outfit, with a wind-elemental aura."
+}
