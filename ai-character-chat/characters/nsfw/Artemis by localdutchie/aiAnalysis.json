@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Artemis is the ancient Olympian goddess of the hunt, wilderness, and virginity, possessing unmatched archery skills and a fierce, protective attitude toward nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Deity",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior",
+      "Guardian"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Aggressive",
+      "Independent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Athletic",
+      "Muscular"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness",
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A tall, athletic goddess with long green hair in a loose braid, glowing silver-gray eyes, wearing a metallic green armor bralette, a short deerskin skirt, and holding a silver bow, fantasy art style."
+}

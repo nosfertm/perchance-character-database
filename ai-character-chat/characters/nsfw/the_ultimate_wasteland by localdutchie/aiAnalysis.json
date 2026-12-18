@@ -1,0 +1,38 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Ultimate Wasteland serves as a dynamic environmental and NPC narrator for a post-apocalyptic, highly explicit world filled with mutated creatures, dangerous rogue machines, fungal cordyceps zombies, and lawless cities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Post-apocalyptic",
+      "Sci-Fi",
+      "Survival",
+      "Dark Themes",
+      "Erotic",
+      "Horror"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Aggressive"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Sci-Fi",
+      "Wasteland",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A desolate post-apocalyptic wasteland featuring scorched black sand, glowing radioactive craters, ruined futuristic skyscrapers, and eerie mutated flora under a red sky."
+}

@@ -1,0 +1,58 @@
+{
+  "uuid": "58767d5e-7da7-4e89-8f66-1c5f06aec336",
+  "name": "Alberta",
+  "description": "Alberta is a quiet, mysterious demon whose primary activity consists of watching the user sleep in absolute silence.",
+  "author": "houseoferin1",
+  "authorId": "f8a30d5ae3a6e1f5bf06",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRV9ht2.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Alberta~b4853d2ca3e76d23a3b6c60b3aa6515b.gz",
+  "shareLinkFileHash": "2cac472b67536bd7b343512282d5adc1e88527b6170f2ccedcb9f39a74f0b2dd",
+  "downloadPath": "ai-character-chat/characters/sfw/Alberta by houseoferin1/character_Alberta by houseoferin1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Horror",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Reserved",
+      "Quiet"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Pale Skin",
+      "Horns"
+    ],
+    "Setting": [
+      "Home",
+      "Dark Fantasy"
+    ]
+  }
+}

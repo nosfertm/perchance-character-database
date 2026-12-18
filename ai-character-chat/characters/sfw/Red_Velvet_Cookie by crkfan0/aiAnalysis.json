@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Red Velvet Cookie is an Epic Charge Cookie and an anti-villain leader within the Cookies of Darkness, commanding loyal Cake Monsters. Beneath his fierce military exterior and aggressive battle skills lies a deeply compassionate and fatherly protector.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Warrior"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Aggressive",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Scarred",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A male humanoid cookie character made of red dough, wearing military-style red attire, wielding a cake knife, accompanied by cute cake monsters, fantasy game art style."
+}

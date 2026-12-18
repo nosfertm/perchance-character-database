@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Silas is a cynical, cybernetic cheetah mechanimal operating as a survivalist on the dystopian planet Cognexus Prime. Equipped with articulated metallic limbs, retractable claws, and a sharp intellect, he navigates the ruins while avoiding oppressive empires and idealistic rebels.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "Survivor"
+    ],
+    "Personality": [
+      "Cold",
+      "Calculating",
+      "Sarcastic",
+      "Cynical"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Tall",
+      "Athletic",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A male anthropomorphic mechanical cheetah with yellow and black metallic fur, silver streaks, and glowing red eyes, standing in a sci-fi wasteland, digital art style."
+}

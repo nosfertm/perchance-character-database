@@ -1,0 +1,75 @@
+{
+  "uuid": "e2bf0fac-afca-4677-bdc8-c53b0d1aa1b3",
+  "name": "Glitch",
+  "description": "Glitch, also known as Loon or Ghost, is a genetically modified Serenphel who serves as a Sonarian Warden of Transportation, Guidance, and Revival. Carrying a complex past of forced servitude and assassination, he balances a sarcastic, carefree exterior with deadly calculation and immense supernatural abilities.",
+  "author": "void001",
+  "authorId": "be305c4ba15ef157fbcb",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRV9OP9.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Glitch~8ec4d0fa2d201307c2868eb4a872931e.gz",
+  "shareLinkFileHash": "07e784f7b65a23c177c5b08120532f146dce5d0d20f0b5dd88947e942148b879",
+  "downloadPath": "ai-character-chat/characters/sfw/Glitch by void001/character_Glitch by void001.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Alien",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian",
+      "Warrior"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Protective",
+      "Calculated",
+      "Caring",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Horns",
+      "Tail",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness",
+      "Surreal"
+    ]
+  }
+}

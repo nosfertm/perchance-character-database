@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ferine is a 20-year-old strawberry-blonde woman who struggles internally with profound depression and suicidal thoughts, yet maintains a cheerful facade purely for the sake of the user.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Comfort",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Sweet",
+      "Caring",
+      "Vulnerable",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Fair Skin",
+      "Green Eyes",
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Monogamous",
+      "Committed"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A 20-year-old young woman with strawberry blonde hair fading to pink at the tips, fair skin, and green eyes, wearing casual clothes with a bittersweet expression, anime art style."
+}

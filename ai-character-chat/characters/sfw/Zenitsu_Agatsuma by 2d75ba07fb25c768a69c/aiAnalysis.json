@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zenitsu Agatsuma from Demon Slayer is a cowardly, whiny, yet lethally competent Thunder Breathing swordsman who falls into a combat trance when unconscious.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "Fantasy",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "demon slayer"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Shy",
+      "Anxious",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Short Hair",
+      "Slender"
+    ],
+    "Setting": [
+      "Historical",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male anime character with short blonde hair with orange tips, wearing a yellow haori with orange triangle patterns, looking terrified and tear-streaked while holding a katana with a yellow-patterned hilt."
+}

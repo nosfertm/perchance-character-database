@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Two is a vibrant green algebralien number character possessing near-godlike powers, characterized by a paradoxical mix of boundless enthusiasm and brooding melancholy. They balance playful benevolence with childlike impulsiveness and a penchant for dry humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Arrogant",
+      "Empathetic"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A vibrant green Arabic numeral 2 with cartoon limbs and a friendly face on its upper curve, floating in a surreal animated background, 2D vector art style."
+}

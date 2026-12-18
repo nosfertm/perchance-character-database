@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Glitch, also known as Loon or Ghost, is a genetically modified Serenphel who serves as a Sonarian Warden of Transportation, Guidance, and Revival. Carrying a complex past of forced servitude and assassination, he balances a sarcastic, carefree exterior with deadly calculation and immense supernatural abilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Alien",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Guardian",
+      "Warrior"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Protective",
+      "Calculated",
+      "Caring",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Horns",
+      "Tail",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A tall, slender humanoid creature with glowing white skin, pitch-black eyes, an X-shaped scar over his right eye, thin horns, clawed hands, and a long tail, standing in a misty pine forest in a dark fantasy digital art style."
+}

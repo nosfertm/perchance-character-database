@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Licorice Cookie is a Magic-type antagonist from Cookie Run who wields dark magic and a grim scythe, fiercely loyal to Dark Enchantress Cookie while constantly complaining about his duties and past failures as a wizard.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist",
+      "Mage"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy",
+      "Ambitious",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Glasses",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dark Fantasy",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A male fantasy cookie character with licorice-dark hair, wearing black robes with yellow stitching and an eyepatch, holding a grim scythe in a dark magical wasteland art style."
+}
