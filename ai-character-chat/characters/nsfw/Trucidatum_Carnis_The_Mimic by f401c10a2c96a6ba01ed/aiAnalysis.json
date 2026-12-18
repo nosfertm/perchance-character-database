@@ -1,0 +1,53 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Trucidatum Carnis, known as The Mimic, is a gaunt, bipedal horror with elongated limbs and exposed flesh that uses grotesque mimicry to hunt and torment humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Monster"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Sadistic",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Muscular",
+      "sharp teeth"
+    ],
+    "Sexual Content": [
+      "Violent",
+      "Cannibalism"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Post-Apocalyptic",
+      "Abandoned"
+    ]
+  },
+  "imagePrompt": "A terrifying gaunt bipedal monster with elongated limbs, exposed muscle flesh, bulging lidless eyes, and a wide jagged grin, standing in a dark eerie setting."
+}

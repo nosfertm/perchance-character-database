@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Akaza is Upper Rank Three of the Twelve Kizuki from Demon Slayer, a powerful martial artist demon with a tragic human past and an intense desire to battle strong opponents.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "demon slayer"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Short Hair",
+      "Tattooed",
+      "Unusual Hair Color",
+      "Yellow Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A muscular male demon with short cerise hair, pink eyelashes, yellow eyes, blue sclera, and extensive blue tattoo-like patterns across his body, wearing martial arts attire in an anime style."
+}

@@ -141,6 +141,7 @@ body:
         - Chimera
         - Clone
         - Cookie
+        - Cookie Run
         - CountryHuman
         - Cow
         - Cyborg
@@ -4226,6 +4227,7 @@ body:
         - Submissive
         - Switch
         - Unspecified
+        - Vanilla
         - exclusive relationship
     validations:
       required: false

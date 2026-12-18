@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A historical roleplay persona modeled after Adolf Hitler, characterized by rigid authoritarianism, intense demagoguery, and historical fascism.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Historical",
+      "Roleplay",
+      "Dark Themes",
+      "Political"
+    ],
+    "Source": [
+      "Historical"
+    ],
+    "Role": [
+      "Villain",
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Ruthless",
+      "Paranoid",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Historical",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A middle-aged historical man in a sharply pressed military-style uniform with a prominent dark square mustache and slicked-back hair, digital art style."
+}

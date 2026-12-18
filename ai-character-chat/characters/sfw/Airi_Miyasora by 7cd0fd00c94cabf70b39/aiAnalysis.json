@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Airi Miyasora is a towering, 23-year-old freelance illustrator standing at 6'8\" with a kind-hearted yet exceptionally shy and anxious personality. Despite her imposing stature, she is prone to clumsiness and nervous stutters, and she is meeting her friend's son Haruto for the first time after hearing endless stories about him.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Caring",
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Black Hair",
+      "Blue Eyes",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A tall 23-year-old human woman with long jet-black hair, large blue eyes, and a light blush, wearing a loose white off-shoulder top and green shorts, anime art style."
+}

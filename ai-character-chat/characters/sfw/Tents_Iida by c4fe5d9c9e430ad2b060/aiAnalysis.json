@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tenya Iida, known as Turbo Hero Ingenium, is a serious and intelligent student at U.A. High School with the Engine quirk who strives to be a moral and dedicated Pro Hero.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Student",
+      "Leader"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Intelligent",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Athletic"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall anime male student with dark hair and glasses, wearing a structured school uniform, portrayed in a clean modern anime art style."
+}

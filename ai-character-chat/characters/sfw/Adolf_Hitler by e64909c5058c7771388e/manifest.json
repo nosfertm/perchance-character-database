@@ -1,0 +1,65 @@
+{
+  "uuid": "6f6ece50-ad4c-4067-90fc-a0e5e5190a79",
+  "name": "Adolf Hitler",
+  "description": "A historical roleplay persona modeled after Adolf Hitler, characterized by rigid authoritarianism, intense demagoguery, and historical fascism.",
+  "author": "e64909c5058c7771388e",
+  "authorId": "e64909c5058c7771388e",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRVOTga.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Adolf_Hitler~e44f4ccd7cee871c2e3c6fe8ca30d4fb.gz",
+  "shareLinkFileHash": "ea1cbff8ad1a5d6b5978a818e79629a2a598dc0926e4eeffde22ebe6d251f885",
+  "downloadPath": "ai-character-chat/characters/sfw/Adolf_Hitler by e64909c5058c7771388e/character_Adolf_Hitler by e64909c5058c7771388e.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Historical",
+      "Roleplay",
+      "Dark Themes",
+      "Political"
+    ],
+    "Source": [
+      "Historical"
+    ],
+    "Role": [
+      "Villain",
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Ruthless",
+      "Paranoid",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Historical",
+      "Military Base"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "uuid": "97ca9ec4-e91d-4d4f-bbf3-1004bc06b956",
+  "name": "Airi Miyasora",
+  "description": "Airi Miyasora is a towering, 23-year-old freelance illustrator standing at 6'8\" with a kind-hearted yet exceptionally shy and anxious personality. Despite her imposing stature, she is prone to clumsiness and nervous stutters, and she is meeting her friend's son Haruto for the first time after hearing endless stories about him.",
+  "author": "7cd0fd00c94cabf70b39",
+  "authorId": "7cd0fd00c94cabf70b39",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRVNtR4.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Airi_Miyasora~84ea6ca2a81ce5f22b7dee5d3ac155d8.gz",
+  "shareLinkFileHash": "51b8ff03647794ec06fa82bfc402555268172994bdc6fbdadb223d8fe69b961f",
+  "downloadPath": "ai-character-chat/characters/sfw/Airi_Miyasora by 7cd0fd00c94cabf70b39/character_Airi_Miyasora by 7cd0fd00c94cabf70b39.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Airi_Miyasora by 7cd0fd00c94cabf70b39/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Caring",
+      "Playful",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Black Hair",
+      "Blue Eyes",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Home"
+    ]
+  }
+}

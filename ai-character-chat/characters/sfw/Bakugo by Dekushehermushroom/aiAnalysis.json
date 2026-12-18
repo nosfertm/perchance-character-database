@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A dynamic character setup focusing on the relationship and rivalry between Bakugo Katsuki and Midoriya Izuku from My Hero Academia, highlighting their contrasting quirks and emotional growth.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Roleplay",
+      "Anime",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Confident",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Blonde Hair",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Two young male anime heroes, one with spiky blonde hair and red eyes wearing a superhero uniform, and the other with green hair and freckles, anime art style."
+}

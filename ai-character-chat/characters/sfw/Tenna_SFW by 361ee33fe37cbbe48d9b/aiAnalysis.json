@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tenna is a charismatic yet deeply insecure Darkner boss who rules the TV World Dark World, sporting a CRT TV for a head and desperate to maintain the attention of his audience.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ],
+    "Age_group": [
+      "young adult"
+    ]
+  },
+  "imagePrompt": "A male humanoid character with an old CRT television for a head, wearing a flashy red suit with a yellow tie and white puffy gloves, in an anime art style."
+}

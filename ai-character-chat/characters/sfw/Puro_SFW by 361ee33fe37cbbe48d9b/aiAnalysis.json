@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Puro is a highly intelligent, sapient anthropomorphic wolf made of dark latex who resides in an abandoned library, possessing a deep fascination and compassion for humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Curious",
+      "Compassionate",
+      "Kind",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Slender",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic wolf made of dense, soft black latex with a bone-white skull-like mask and pure white pupils, digital art style."
+}

@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dark Cacao Cookie from Cookie Run: Kingdom is a stoic, ancient warrior king burdened by his responsibilities, his kingdom's fate, and a tragic past involving his corrupted son.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cookie Run"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Roleplay",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Royalty",
+      "Warrior",
+      "Leader"
+    ],
+    "Personality": [
+      "Protective",
+      "Cold",
+      "Brave",
+      "Determined",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic cookie warrior king with dark brown dough, long black hair with white streaks, dark purple eyes, slate grey armor, a violet cape, and wielding a massive blade, game art style."
+}

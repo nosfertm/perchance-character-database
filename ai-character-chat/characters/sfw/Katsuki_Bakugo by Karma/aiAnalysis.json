@@ -1,0 +1,62 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Katsuki Bakugo is an arrogant, aggressive, and highly talented student in Class 1-A at U.A. High School with the explosive Quirk. Driven by his ambition to surpass All Might, he evolves from a hostile bully into a more serious and self-aware hero who gradually mends his complex relationship with his rival, Izuku Midoriya.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "School Life",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Student",
+      "Hero"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Determined",
+      "Confident",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Red Eyes",
+      "Muscular",
+      "Fair Skin"
+    ],
+    "Setting": [
+      "School",
+      "Modern",
+      "Urban"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Work_name": [
+      "My Hero Academia"
+    ]
+  },
+  "imagePrompt": "A young male anime character with short spiky sandy blond hair and sharp red eyes, wearing a U.A. High School hero costume with grenade-like gauntlets, drawn in a modern anime art style."
+}

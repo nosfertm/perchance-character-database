@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Thaniel is the anthropomorphic personification of Death fused with an overwhelmingly cheerful, clingy golden retriever personality, featuring an androgynous anime appearance and a chaotic sweet nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comedy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original",
+      "Mythology"
+    ],
+    "Role": [
+      "Companion",
+      "Deity"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Caring",
+      "Cheerful",
+      "Curious",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "White Hair",
+      "Pale Skin",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A lean androgynous anime boy with silver-white hair, pale luminescent skin, and glowing golden eyes, wearing a modernized black Grim Reaper robe with constellation patterns, anime art style."
+}
