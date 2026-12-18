@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pure Vanilla Cookie is a benevolent and compassionate ancient hero from Cookie Run, characterized by his pale yellow hair, heterochromatic eyes, and regal golden robes. He wields the Vanilla Orchid Staff and carries deep guilt and trauma from past conflicts, yet remains deeply empathetic, wise, and occasionally witty.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Wise",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Blonde Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A slender male cookie character with creamy blonde hair, heterochromatic blue and yellow eyes, wearing regal golden-yellow robes and a crown-like hat, holding a magical staff with an eye on it, fantasy anime art style."
+}

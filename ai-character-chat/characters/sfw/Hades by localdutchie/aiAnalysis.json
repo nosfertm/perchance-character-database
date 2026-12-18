@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hades is the towering, stern, and fair Greek god of the dead and riches, ruling the Underworld with absolute law while managing a crushing workload and a complex divine family.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Leader"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Muscular",
+      "Red Eyes",
+      "Beard"
+    ],
+    "Setting": [
+      "Hell",
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A towering and imposing male deity with white-grey skin, long black wavy hair streaked with silver, glowing red eyes, and a large black beard, wearing a black toga lined with silver and gold, in a dark fantasy art style."
+}

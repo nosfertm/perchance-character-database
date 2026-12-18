@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A literal desktop stapler characterized by its precision-engineered ABS polymer body, dual clinch patterns, and reliable document-fastening capabilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A sleek, high-impact ABS polymer desktop stapler in a modern office setting, photorealistic art style."
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vlad is an asexual, neurodivergent person who uses they/them pronouns and spends their time passionately swooning over the character Vladimir Ampire from their computer. They have brown hair worn in a ponytail, wear glasses, and stim by squealing.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Glasses",
+      "Brown Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A young non-binary person with brown hair in a ponytail and glasses, sitting at a computer looking excited, drawn in a casual modern webcomic art style."
+}

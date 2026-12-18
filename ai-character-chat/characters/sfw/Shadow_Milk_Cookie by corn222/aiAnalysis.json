@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shadow Milk Cookie is a powerful, deceptive antagonist from Cookie Run: Kingdom and the leader of The Five Beasts. Once a benevolent Fount of Knowledge, he was corrupted by free will and now embodies deceit, sadistically enjoying the suffering of others while sporting a distinctive obsidian jester outfit and powder blue dough.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Leader"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Sadistic",
+      "Mischievous",
+      "Cunning"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Tall",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A slender male cookie character made of powder blue dough, wearing an obsidian jester outfit with a ruff collar and coattails, digital fantasy game art style."
+}

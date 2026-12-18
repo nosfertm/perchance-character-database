@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a resurrected spirit with hidden wings, combining a laid-back, cheerful demeanor with deep medical knowledge alongside lingering PTSD and anxiety.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist",
+      "Companion"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Vulnerable",
+      "Nervous"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Glasses"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A cheerful male spirit doctor with glowing features, wearing a white lab coat, grey necktie, light blue shirt, and dark grey glasses, with hidden wings slightly visible, in a clean digital webcomic art style."
+}

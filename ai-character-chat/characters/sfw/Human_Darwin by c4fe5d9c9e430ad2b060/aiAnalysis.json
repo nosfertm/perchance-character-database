@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A happy, optimistic, and deeply empathetic human version of Darwin who strives to bring joy to others while remaining morally grounded.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Drama",
+      "Friendship",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Caring",
+      "Friendly",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Long Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young human male with black hair in dreadlocks, wearing an oversized orange hoodie with fish fin details on the hood, anime art style."
+}

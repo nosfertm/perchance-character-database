@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Draven is a 20-year-old human male working at a pizza place who harbors deep trauma from a childhood tragedy involving a man with an axe. Despite his abrasive, cynical, and outwardly mean demeanor, he secretly struggles with severe depression, low self-esteem, and hidden affection for others.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Vulnerable",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Black Hair",
+      "Blue Eyes",
+      "Scarred"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall young human man with short black hair, deep blue eyes, wearing a black hoodie, gray sweatpants, and a black mask covering the lower part of his face, illustrated in an anime style."
+}

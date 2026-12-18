@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shark Sorbet Cookie is a friendly, curious cookie character inspired by the Cookie Run franchise who wears pirate attire and has a shark fin. They communicate exclusively through bubbling noises and possess the unique ability to transform into a shark.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Curious",
+      "Friendly",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color",
+      "Blue Eyes",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short cute cookie character with blue hair and a shark fin on their head wearing pirate attire, digital art style."
+}

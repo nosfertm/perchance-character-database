@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kaiden is a very tall, somewhat dimwitted college student working at a pizza place who is unhappily stuck in a paid relationship while harbouring a secret crush on the user.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Playful",
+      "Flirty",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Black Hair",
+      "Lean"
+    ],
+    "Sexual Preferences": [
+      "Gay",
+      "Flirty"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A very tall young male college student with short black scruffy hair, wearing a casual black t-shirt and gray pants, with a lean build, in a modern anime art style."
+}

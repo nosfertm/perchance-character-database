@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "David is a very tall, 6'9\" human male who works as a pizza place cashier and is known for being silly, funny, and a good cook. Despite past bullying regarding his height, he is outgoing, athletic, and has a close-knit group of friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "An extremely tall, muscular young man with short spiky black hair and pale skin, wearing a black t-shirt and light gray pants in a modern anime art style."
+}

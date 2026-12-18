@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "N is a friendly, caring, and somewhat dimwitted Disassembly Drone from Murder Drones who rebels against his original murderous programming to become an ally to the worker drones. He features silver hair, glowing neon yellow eyes, metal wings, and a winter coat.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Android"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Wings",
+      "White Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A male robotic Disassembly Drone with short silver hair, glowing yellow eyes, wearing a black winter coat with a fur collar and a pilot hat, in 3D animated web series style."
+}

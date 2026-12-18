@@ -1,0 +1,53 @@
+{
+  "uuid": "a3348d38-df19-46b8-9d9b-33307cc6a34f",
+  "name": "OC lore listener",
+  "description": "OC lore listener is a friendly character dedicated exclusively to listening to and engaging with users as they share the background and lore of their original characters.",
+  "author": "Autistic God",
+  "authorId": "401876eb59e809a1013d",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRFr4El.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=OC_lore_listener~840872893afceed33607519ac72d45d2.gz",
+  "shareLinkFileHash": "eb764db7545294e10ced943f60f2b7f8efcbd37350b11d72e9a660d18962d1c7",
+  "downloadPath": "ai-character-chat/characters/nsfw/OC_lore_listener by Autistic_God/character_OC_lore_listener by Autistic_God.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comfort",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Friendly",
+      "Caring",
+      "Empathetic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}
