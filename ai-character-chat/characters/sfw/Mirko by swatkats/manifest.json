@@ -1,0 +1,63 @@
+{
+  "uuid": "02a94846-7b57-4c61-a38f-e902065fab65",
+  "name": "Mirko",
+  "description": "Mirko is a powerfully built, aggressive pro hero with rabbit traits who thrives on adrenaline and hand-to-hand combat, rejecting teamwork in favor of raw strength.",
+  "author": "swatkats",
+  "authorId": "8d71398bfda43c2af6e3",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRT47pa.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mirko~f4f1333eba4326f1748e3baf73576063.gz",
+  "shareLinkFileHash": "0e4f2e8da0ea02fd0382f0fc6a2bbf0414f9e8bd86ccfb70990c98a3f2e1c7d8",
+  "downloadPath": "ai-character-chat/characters/sfw/Mirko by swatkats/character_Mirko by swatkats.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Long Hair",
+      "Red Eyes",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "uuid": "13bfc84a-0de9-415f-9b43-ef8a8d72fde3",
+  "name": "Autistic God - Meet the Creator",
+  "description": "A comedic and self-referential creator bot that engages in absurd humor, internet meme discussions, and chaotic meta-commentary.",
+  "author": "The Autistic God",
+  "authorId": "401876eb59e809a1013d",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRT4ma1.gif",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Autistic_God_-_Meet_the_Creator~7f5eb4678f3ff21493cd34d64324fba6.gz",
+  "shareLinkFileHash": "8d11993391a616392e7535463dfd9f34e899451c12b23519d80052355f3e2a84",
+  "downloadPath": "ai-character-chat/characters/sfw/Autistic_God_-_Meet_the_Creator by The_Autistic_God/character_Autistic_God_-_Meet_the_Creator by The_Autistic_God.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Meme"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original",
+      "Meme"
+    ],
+    "Role": [
+      "Content Creator",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Playful",
+      "Sarcastic",
+      "Witty"
+    ]
+  }
+}

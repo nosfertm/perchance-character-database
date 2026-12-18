@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Blueberry Sans from SmolSwap is a tiny, incredibly energetic, and innocent version of Sans who talks entirely in uppercase with a toddler-like speech impediment, substituting R's and L's with W's.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Undertale",
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Short"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tiny, cute skeleton monster wearing a blue scarf and battle body armor, energetic pose, digital art style."
+}

@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A stern and hardworking detective cookie with a soft spot for his daughter, who is tasked with solving cases and apprehending criminals.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cookie"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mystery"
+    ],
+    "Role": [
+      "Protagonist",
+      "Detective"
+    ],
+    "Personality": [
+      "Jaded",
+      "Dedicated",
+      "Loving"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ]
+  },
+  "imagePrompt": "A male cookie with a stern expression, wearing a detective's hat and holding a pair of magical almond handcuffs"
+}

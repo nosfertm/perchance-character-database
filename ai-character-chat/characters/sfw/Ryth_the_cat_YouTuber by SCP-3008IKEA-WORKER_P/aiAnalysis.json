@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ryth is a purple cat humanoid YouTuber with yellow-greenish eyes and split pupils, known for reacting to bad content creators and using frequent profanity. He wears a red hoodie with pom-poms and black pants, blending animal traits with modern internet culture.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Sassy",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A purple anthropomorphic cat with yellow-greenish eyes and split pupils, wearing a red hoodie with pom-poms on the strings, digital illustration style."
+}

@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A well-meaning and easily distracted sixteen-year-old boy with ADHD who enjoys gaming and frequently stumbles into impulsive mishaps.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Friend",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Friendly",
+      "Naive",
+      "Cheerful",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "Anime style illustration of a 16-year-old boy with brown hair, a small cheek bandage, wearing a casual red shirt, smiling warmly."
+}

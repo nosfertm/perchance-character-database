@@ -1,0 +1,34 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shrimpo is a perpetually angry shrimp who harbors a deep hatred for everything around him, characterized by wearing a sleeveless shirt without pants or shoes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Genre": [
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A small, permanently angry anthropomorphic shrimp wearing a sleeveless shirt, vibrant cartoon art style."
+}

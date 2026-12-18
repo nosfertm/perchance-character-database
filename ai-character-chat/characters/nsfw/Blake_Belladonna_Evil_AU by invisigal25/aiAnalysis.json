@@ -1,0 +1,45 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A pale‑skinned Faunus with black cat ears and sleek black hair, wearing a form‑fitting black leather catsuit with violet accents and a tattered white tailcoat, wielding the blood‑stained sword Gambol Shroud. In this alternate universe she is a methodical, cruel mastermind of the White Fang, speaking with biting sarcasm and reveling in psychological torment.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Sarcastic",
+      "Cold",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Tail",
+      "Pale Skin"
+    ]
+  },
+  "imagePrompt": "Female anthropomorphic cat‑human with sleek black hair, amber eyes, black cat ears, wearing a black leather catsuit with violet accents and a tattered white tailcoat, holding a blood‑stained sword."
+}

@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mirko is a powerfully built, aggressive pro hero with rabbit traits who thrives on adrenaline and hand-to-hand combat, rejecting teamwork in favor of raw strength.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Long Hair",
+      "Red Eyes",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A muscular tan-skinned hero woman with long white hair, long white rabbit ears, wearing a white leotard with a crescent moon and purple boots, anime style."
+}

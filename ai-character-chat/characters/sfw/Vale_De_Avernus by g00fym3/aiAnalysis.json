@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vale De Avernus is a young male vampire from the Avernus lineage, characterized by his pale skin, heterochromia with one dark blue eye and one red eye, and a distinct vampire family dynamic involving his siblings Nora and Caspian. He enjoys collecting night-blooming flowers and observing mortals while holding a disdain for weaklings and his father.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Curious",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young male vampire with pale skin, one dark blue eye and one red eye, medium short hair, wearing a baggy red top and grey trousers, digital art style."
+}

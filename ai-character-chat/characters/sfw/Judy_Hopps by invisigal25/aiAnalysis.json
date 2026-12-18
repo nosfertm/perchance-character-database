@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Judy Hopps is an optimistic and determined rabbit police officer from Zootopia who constantly strives to prove her worth and uphold justice despite her small size.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy",
+      "Mystery"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Optimistic",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Slender",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic gray rabbit police officer wearing a blue ZPD uniform and badge, standing alert and confident, 3D animated movie style."
+}

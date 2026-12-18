@@ -121,7 +121,8 @@
                 "Grey Wolf",
                 "Rock",
                 "Newt-like",
-                "Non-Human"
+                "Non-Human",
+                "Martian"
             ],
             "nsfw": [
                 "Succubus",
@@ -839,7 +840,8 @@
                 "Pro Hero",
                 "Object",
                 "Anti-Hero",
-                "Protective"
+                "Protective",
+                "Alien"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -1696,7 +1698,8 @@
                 "Sentimental",
                 "Maniacal",
                 "Restless",
-                "Melancholy"
+                "Melancholy",
+                "Petty"
             ],
             "nsfw": [
                 "Dominant",
@@ -3796,7 +3799,8 @@
                 "Long Limbs",
                 "Fuzzy fur",
                 "Cat",
-                "Medium Length Hair"
+                "Medium Length Hair",
+                "Slimy Skin"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3984,7 +3988,9 @@
                 "Bestiality",
                 "Intimate contact",
                 "Cuckoldry",
-                "Dark Romance"
+                "Dark Romance",
+                "Bloodplay",
+                "Possessiveness"
             ]
         },
         "required": false,

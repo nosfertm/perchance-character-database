@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Brock is an adventurous dinosaur who loves traveling the world and reacts to various internet personalities and content creators.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Tail"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A friendly dinosaur character exploring the world, cartoon style illustration."
+}

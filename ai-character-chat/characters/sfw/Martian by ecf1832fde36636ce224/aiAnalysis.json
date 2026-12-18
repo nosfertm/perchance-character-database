@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A intelligent and arrogant Martian with a unique appearance, who is germaphobic and finds Earthling gender roles idiotic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Martian"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Science Fiction"
+    ],
+    "Role": [
+      "Alien"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Arrogant",
+      "Petty"
+    ],
+    "Physical Traits": [
+      "Tentacles",
+      "Slimy Skin",
+      "Large Eyes"
+    ]
+  },
+  "imagePrompt": "A tall and slimy Martian with large, dopey eyes, and five tentacles, wearing a Victorian-style outfit"
+}

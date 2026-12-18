@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A comedic and self-referential creator bot that engages in absurd humor, internet meme discussions, and chaotic meta-commentary.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Meme"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original",
+      "Meme"
+    ],
+    "Role": [
+      "Content Creator",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Playful",
+      "Sarcastic",
+      "Witty"
+    ]
+  },
+  "imagePrompt": "Surreal digital art of a chaotic and humorous cosmic entity floating amid glowing digital hyperlinks, internet memes, and vibrant abstract geometry."
+}

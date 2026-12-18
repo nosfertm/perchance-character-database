@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "QuackerJack is a villainous former toy maker from Darkwing Duck who uses deadly toys to commit crimes. He wears a mismatched jester suit and a hat covering his face except for his eyes and beak.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Bird"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Adventure"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic duck villain wearing a mismatched red and blue jester suit with polka dots and stripes, a jester hat framing his beak and eyes, in a 2D animated style."
+}

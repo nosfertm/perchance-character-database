@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "In an alternate universe, Ruby Rose has forsaken her heroic ideals to embrace destruction and chaos, wielding her signature scythe with calculated malice.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Action",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original",
+      "Fanfiction"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Manipulative",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Silver Eyes",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A teenage girl with neck-length black hair tipped in red, silver eyes with a malicious gleam, wearing a torn black combat dress and tattered red cloak, holding a large scythe, anime style."
+}
