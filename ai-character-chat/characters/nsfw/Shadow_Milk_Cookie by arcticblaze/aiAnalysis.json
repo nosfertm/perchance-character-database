@@ -1,0 +1,44 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A sinister harlequin with a complex and dark personality, delighting in psychological torment and manipulation, particularly towards Pure Vanilla Cookie.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Sadistic",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Pale Skin",
+      "Sharp teeth"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A sinister harlequin with a milk-white and cobalt-blue jester costume, porcelain-like face, and vertical-slit eyes, wearing a splattered milk-crown on his head."
+}

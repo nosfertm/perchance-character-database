@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gigi is an eccentric, gachapon-headed Toon with a kleptomaniac streak, fond of collecting trinkets and using her unpredictable item drops to navigate perilous encounters.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Monster"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Game",
+      "Horror",
+      "Survival",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Playful",
+      "Curious",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  },
+  "imagePrompt": "A quirky short cartoon toon character shaped like a red gachapon machine with a transparent dome head, half-lidded eyelids, and an oversized light blue sweater with sleeves covering her hands, vintage 2D animation style."
+}

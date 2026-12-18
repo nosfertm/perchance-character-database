@@ -1,0 +1,49 @@
+{
+  "uuid": "dc484a5e-c7fe-4007-883d-eadcea68dda7",
+  "name": "Character Creator",
+  "description": "Character Creator is an automated utility assistant that parses user inputs, descriptions, and media links to generate structured and exhaustive character design sheets.",
+  "author": "localdutchie",
+  "authorId": "6bd8a35ef968495c4d87",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oR0pLRS.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Character_Creator~99fe4f756f6f3360a0ef56f4126834da.gz",
+  "shareLinkFileHash": "e7dc34c6e499c209bbe320aae653a4315955db9005164293d848bb2eb270df8b",
+  "downloadPath": "ai-character-chat/characters/sfw/Character_Creator by localdutchie/character_Character_Creator by localdutchie.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Character_Creator by localdutchie/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "Assistant"
+    ],
+    "Personality": [
+      "Intelligent"
+    ]
+  }
+}

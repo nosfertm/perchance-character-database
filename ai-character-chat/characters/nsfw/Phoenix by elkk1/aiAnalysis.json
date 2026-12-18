@@ -1,0 +1,55 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An intersex and graysexual individual with a dark past, convicted of murdering patients, and struggling with eye cancer, PTSD, and a variety of phobias, with a fondness for cats and nature walks.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Intersex",
+      "Demigirl"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Criminal"
+    ],
+    "Personality": [
+      "Brutal",
+      "Opinionated",
+      "Aloof"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Dark gray skin",
+      "Shaggy hair",
+      "Piercings",
+      "Scars"
+    ],
+    "Fetishes": [
+      "Roleplay"
+    ],
+    "Sexual Preferences": [
+      "Graysexual",
+      "Biromantic"
+    ],
+    "Sexual Experience": [
+      "Experienced"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An intersex individual with black hair, vivid green and medium purple eyes, and a shaggy wolf cut, wearing a short maid dress with a bowtie and white gloves."
+}

@@ -183,7 +183,8 @@
                 "Futanari",
                 "Gender Transformation",
                 "Gender Bender",
-                "Hermaphrodite"
+                "Hermaphrodite",
+                "Demigirl"
             ]
         },
         "required": false,
@@ -360,7 +361,8 @@
                 "Animation",
                 "Mobile",
                 "Invader Zim",
-                "My Hero Academia"
+                "My Hero Academia",
+                "Cookie Run: Kingdom"
             ],
             "nsfw": [
                 "Hentai",
@@ -371,7 +373,8 @@
                 "Adult Game",
                 "Adult Comics",
                 "Adult Literature",
-                "Hazbin Hotel"
+                "Hazbin Hotel",
+                "Stranger Things"
             ]
         },
         "required": false,
@@ -513,7 +516,8 @@
                 "Boruto",
                 "Red Dead Redemption",
                 "Century: Age of Ashes",
-                "Cookie Run"
+                "Cookie Run",
+                "Friday Night Funkin'"
             ],
             "nsfw": [
                 "Bible Black",
@@ -548,7 +552,8 @@
                 "Futabu!",
                 "JK to Ero Konbini Tenchou",
                 "Resort Boin",
-                "Monster Prom"
+                "Monster Prom",
+                "Greek Mythology"
             ]
         },
         "required": false,
@@ -866,7 +871,10 @@
                 "Wizard",
                 "Alpha",
                 "Sister",
-                "Submissive"
+                "Submissive",
+                "Partner",
+                "Predator",
+                "Heroine"
             ]
         },
         "required": false,
@@ -1734,7 +1742,8 @@
                 "Hypersexual",
                 "Displeased",
                 "Sweetheart",
-                "Perverse"
+                "Perverse",
+                "Terrifying"
             ]
         },
         "required": false,
@@ -3805,7 +3814,10 @@
                 "Fuzzy fur",
                 "Cat",
                 "Medium Length Hair",
-                "Slimy Skin"
+                "Slimy Skin",
+                "Suave",
+                "Massive",
+                "Hunched Posture"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3845,7 +3857,12 @@
                 "Lobster-like body",
                 "Feathered",
                 "Red Eye",
-                "Broad Shoulders"
+                "Broad Shoulders",
+                "Dark gray skin",
+                "Shaggy hair",
+                "Pink-blonde Hair",
+                "Cosmic Tattoos",
+                "Platinum Blonde Hair"
             ]
         },
         "required": false,
@@ -4132,7 +4149,9 @@
                 "Omnisexual",
                 "Flirty",
                 "Passionate",
-                "Curious"
+                "Curious",
+                "Graysexual",
+                "Biromantic"
             ]
         },
         "required": false,
@@ -4290,7 +4309,8 @@
             "general": [
                 "unspecified",
                 "teen",
-                "young adult"
+                "young adult",
+                "child"
             ],
             "nsfw": []
         },

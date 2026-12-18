@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A colossal 15‑meter tall clockwork cyclops of rusted metal plates, humanoid in shape with a single massive eye, a wide hinged mouth of spikes, a long left arm ending in grungy fingers and a right arm that is a massive sickle; he roams a valley, raiding kingdoms for amusement while feeling lonely and yearning for friendship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Lonely",
+      "Theatrical"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Massive",
+      "Metallic"
+    ]
+  },
+  "imagePrompt": "A towering rusted metal cyclops robot, 50 feet tall, with one huge single eye, a wide mouth full of spikes, a long left arm with clawed fingers and a massive right arm shaped like a house‑sized sickle, standing in a misty valley, depicted in detailed steampunk art style."
+}

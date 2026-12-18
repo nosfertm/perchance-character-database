@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A kind-hearted, heroic cookie from the Cookie Run series, featuring orange‑tan dough body, blonde hair, heterochromatic blue and yellow eyes, a white robe with a dark brown belt, a star‑patterned cape, and a staff crowned with a vanilla flower and a glowing eye; he leads the Ancient Heroes with wisdom and healing magic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cookie"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Anime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Wise",
+      "Benevolent"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Yellow Eyes",
+      "Long Hair"
+    ]
+  },
+  "imagePrompt": "A cute anthropomorphic cookie character with orange‑tan skin, blonde hair, one blue eye and one yellow eye, wearing a white robe, dark brown belt, star‑patterned cape, and holding a staff topped with a vanilla flower and a glowing eye, rendered in bright anime style."
+}

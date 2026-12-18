@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Roguefort Cookie, also known as the Phantom Bleu, is an enigmatic and sophisticated phantom thief in Cookie Run who specializes in jewel heists while constantly evading detective Walnut Cookie.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Non-binary",
+      "Androgynous"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Mystery",
+      "Game",
+      "Crime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Charming",
+      "Cunning",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A dapper anthropomorphic cookie character dressed as a phantom thief in an elegant navy long coat, top hat, monocle, and blue-accented white hair, storybook game art style."
+}

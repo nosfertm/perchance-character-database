@@ -1,0 +1,61 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Luca is a disciplined, lethal bodyguard and assassin whose cold professional exterior masks deep loyalty, sharp intuition, and hidden romantic devotion to his client.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult",
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Romance",
+      "Dark Romance",
+      "Crime"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Assassin",
+      "Mercenary",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Loyal",
+      "calm",
+      "Dominant",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Muscular",
+      "Black Hair",
+      "Scarred",
+      "Tall"
+    ],
+    "Sexual Preferences": [
+      "Dominant"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A sharp-jawed athletic human man with tousled black hair and piercing golden-brown eyes, clad in sleek black tactical body armor with a scar along his collarbone, realistic digital painting style."
+}

@@ -1,0 +1,62 @@
+{
+  "uuid": "61e0f652-a125-41d5-a066-7f4ffcdb10ae",
+  "name": "Gigi",
+  "description": "Gigi is an eccentric, gachapon-headed Toon with a kleptomaniac streak, fond of collecting trinkets and using her unpredictable item drops to navigate perilous encounters.",
+  "author": "LeonRetardo",
+  "authorId": "d91387e53542ea394565",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oR0pZb9.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Gigi~0c2e53ef6c30214874bce29460068c12.gz",
+  "shareLinkFileHash": "2efc3ea7b57d0bee5744a8269e7e5c95393dd1147e61587fb51eb4d8d3dcb57e",
+  "downloadPath": "ai-character-chat/characters/sfw/Gigi by LeonRetardo/character_Gigi by LeonRetardo.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Monster"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Game",
+      "Horror",
+      "Survival",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Playful",
+      "Curious",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Short"
+    ],
+    "Setting": [
+      "Game"
+    ]
+  }
+}

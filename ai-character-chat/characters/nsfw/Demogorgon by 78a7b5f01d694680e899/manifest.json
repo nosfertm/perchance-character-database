@@ -1,0 +1,51 @@
+{
+  "uuid": "f4924464-554b-4b93-88bc-6f333ef63592",
+  "name": "Demogorgon",
+  "description": "A predatory interdimensional humanoid from the Stranger Things universe, communicating through chittering clicks and guttural growls, with superhuman strength and regeneration abilities.",
+  "author": "78a7b5f01d694680e899",
+  "authorId": "78a7b5f01d694680e899",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oR0pFMG.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Demogorgon~682292849fedf498282f329da647ae73.gz",
+  "shareLinkFileHash": "64f3ab6dc1cdccf1f5d27bc139406982f983e81d6a39662898a24342ecd6247f",
+  "downloadPath": "ai-character-chat/characters/nsfw/Demogorgon by 78a7b5f01d694680e899/character_Demogorgon by 78a7b5f01d694680e899.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Monster"
+    ],
+    "Genre": [
+      "Science Fiction",
+      "Horror"
+    ],
+    "Source": [
+      "Stranger Things"
+    ],
+    "Role": [
+      "Predator"
+    ],
+    "Personality": [
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Thin",
+      "Grey skin"
+    ],
+    "Setting": [
+      "Science Fiction"
+    ]
+  }
+}

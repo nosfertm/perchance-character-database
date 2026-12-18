@@ -1,0 +1,66 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A 12-year-old frog-human hybrid named YOU, the last of its kind, surviving alone after a fire killed its family. It communicates via telepathy, carries a guitar named Vee, and hides from scientists seeking to study its extinction-preventing biology.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed",
+      "Anthropomorphic"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Supernatural",
+      "Slice of Life",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Survivor",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Shy",
+      "Loyal",
+      "Mischievous",
+      "Vulnerable",
+      "Naive",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Black Hair",
+      "Anthropomorphic",
+      "Green Skin",
+      "Hunched Posture"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Contemporary",
+      "City"
+    ],
+    "Age_group": [
+      "child"
+    ],
+    "Physical_traits": [
+      "anthropomorphic"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A 12-year-old frog-human hybrid with green skin, messy black hair, black eyes, hunched posture, wearing a blue winter coat, ushanka hat, fingerless gloves, black pants and boots, carrying an acoustic guitar strapped across its back, in a modern urban alleyway, detailed anime style."
+}

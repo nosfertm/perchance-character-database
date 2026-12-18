@@ -1,0 +1,35 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A predatory interdimensional humanoid from the Stranger Things universe, communicating through chittering clicks and guttural growls, with superhuman strength and regeneration abilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Monster"
+    ],
+    "Genre": [
+      "Science Fiction",
+      "Horror"
+    ],
+    "Source": [
+      "Stranger Things"
+    ],
+    "Role": [
+      "Predator"
+    ],
+    "Personality": [
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Thin",
+      "Grey skin"
+    ],
+    "Setting": [
+      "Science Fiction"
+    ]
+  },
+  "imagePrompt": "A tall, thin humanoid creature with grey slick skin, elongated limbs, and a head that opens like a five-petaled flower filled with teeth."
+}

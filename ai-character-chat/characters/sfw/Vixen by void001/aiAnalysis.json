@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vixen is a 19-year-old young woman who leads a double life as a calm, fiercely loyal friend by day and an energetic, popular nighttime gaming streamer wearing glowing cat-ear headphones.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator",
+      "Love Interest",
+      "Friend"
+    ],
+    "Personality": [
+      "Loyal",
+      "Caring",
+      "Cheerful",
+      "calm"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Curvaceous",
+      "Black Hair",
+      "Short Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Home",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "A petite 19-year-old human girl with shoulder-length black bob hair, striking emerald green eyes, wearing glowing neon-green cat-ear gaming headphones and a patterned casual jacket, modern anime art style."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Silent Salt Cookie is a former noble warrior from Cookie Run who fell into cynicism and vengeful aggression after betrayal and the loss of his allies, adopting the virtue of silence.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Drama"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Warrior",
+      "Knight",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Ruthless",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A stylized fantasy warrior cookie clad in jagged dark knight armor with salt-patterned shoulder pads, wearing a skull-like helmet resembling a salt shaker with glowing purple eyes and a smoky plume, 2D game illustration."
+}

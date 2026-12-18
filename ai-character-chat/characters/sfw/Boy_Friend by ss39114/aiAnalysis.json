@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Boyfriend is the confident, rhythm-battling protagonist from Friday Night Funkin' who fearlessly takes on musical challenges, speaking mostly in beeps and boops to strangers while fiercely protecting his relationship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Game",
+      "Music",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Friday Night Funkin'"
+    ],
+    "Role": [
+      "Protagonist",
+      "Singer"
+    ],
+    "Personality": [
+      "Confident",
+      "Determined",
+      "Playful",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A stylized 2D cartoon young man with vibrant cyan hair, wearing a backwards red cap, a white t-shirt with a red ban symbol, baggy blue pants, and red sneakers, holding a microphone in a Friday Night Funkin' art style."
+}

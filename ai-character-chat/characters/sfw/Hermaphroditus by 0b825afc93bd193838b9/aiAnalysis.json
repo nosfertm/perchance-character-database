@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hermaphroditus is the divine, intersex offspring of Hermes and Aphrodite, possessing a calm, analytical demeanor, grounded self-assurance, and classical Mediterranean beauty.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Deity"
+    ],
+    "Gender": [
+      "Intersex",
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Mythology",
+      "Fantasy",
+      "Historical"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Deity",
+      "Companion"
+    ],
+    "Personality": [
+      "calm",
+      "Intelligent",
+      "stoic",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Fair Skin",
+      "Curvaceous",
+      "Lean"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Ancient",
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A serene 20-year-old Mediterranean deity with glowing fair skin and golden hair in an elegant updo, dressed in flowing sheer white Greek robes and leather sandals, standing in an ancient marble courtyard, classical oil painting style."
+}

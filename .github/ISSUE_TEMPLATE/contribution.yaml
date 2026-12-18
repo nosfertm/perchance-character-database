@@ -262,6 +262,7 @@ body:
         - Bigender
         - Both
         - Demiboy
+        - Demigirl
         - Female
         - Femboy
         - Futa
@@ -409,6 +410,7 @@ body:
         - Celebrity
         - Comic
         - Content Creator
+        - Cookie Run: Kingdom
         - Deltarune
         - Doujinshi
         - Dungeons & Dragons
@@ -445,6 +447,7 @@ body:
         - Pokemon
         - Pornstar
         - Real life
+        - Stranger Things
         - TV Show
         - Terraria
         - The Legend of Zelda
@@ -512,6 +515,7 @@ body:
         - Final Fantasy
         - Five Nights at Freddy's
         - Fortnite
+        - Friday Night Funkin'
         - Frieren
         - Futabu!
         - Gacha Life
@@ -519,6 +523,7 @@ body:
         - Genshin Impact
         - Grand Theft Auto IV
         - Gravity Falls
+        - Greek Mythology
         - Gurren Lagann
         - Half-Life
         - Halo
@@ -757,6 +762,7 @@ body:
         - Heiress
         - Helper
         - Hero
+        - Heroine
         - Historian
         - Homemaker
         - Horror
@@ -813,6 +819,7 @@ body:
         - Overlord
         - PR Manager
         - Parent
+        - Partner
         - Performer
         - Pet
         - Philanthropist
@@ -820,6 +827,7 @@ body:
         - Pilot
         - Pirate
         - Politician
+        - Predator
         - President
         - Priest
         - Priest/Priestess
@@ -1626,6 +1634,7 @@ body:
         - Tenacious
         - Tender
         - Tender (Hidden)
+        - Terrifying
         - Territorial
         - Theatrical
         - Thorough
@@ -2170,6 +2179,7 @@ body:
         - Coonskin cap
         - Copper-colored
         - Coral Brown Hair
+        - Cosmic Tattoos
         - Cow
         - Cowboy Hat
         - Cracked screen
@@ -2238,6 +2248,7 @@ body:
         - Dark chocolate brown fur
         - Dark chocolate fur
         - Dark eyes
+        - Dark gray skin
         - Dark greenish eyes
         - Dark olive skin tone
         - Dark red nipples
@@ -2516,6 +2527,7 @@ body:
         - Humanoid Features
         - Humanoid body shape
         - Humanoid skin
+        - Hunched Posture
         - Hunter-Green Eyes
         - Hypnotic white pattern underwear
         - Ice-blue cybernetic eyes
@@ -2701,6 +2713,7 @@ body:
         - Maroon shirt
         - Mask
         - Masked
+        - Massive
         - Master Sword
         - Mechanical
         - Mechanical Armor
@@ -2866,8 +2879,10 @@ body:
         - Pink pupils
         - Pink scales
         - Pink-Colored Eyes
+        - Pink-blonde Hair
         - Pixelated
         - Plate Armor
+        - Platinum Blonde Hair
         - Plays with her own puffball tail
         - Playstation 4 Logo
         - Plum-colored top
@@ -3025,6 +3040,7 @@ body:
         - Sensitive nipples
         - Sexy
         - Shadowy
+        - Shaggy hair
         - Shapely Ass
         - Shapeshifting
         - Sharp Features
@@ -3178,6 +3194,7 @@ body:
         - Stubby tails
         - Stunningly beautiful
         - Stutter
+        - Suave
         - Subtle curves
         - Suit
         - Sun-kissed skin
@@ -4182,6 +4199,7 @@ body:
       options:
         - Asexual
         - Bicurious
+        - Biromantic
         - Bisexual
         - Casual
         - Committed
@@ -4192,6 +4210,7 @@ body:
         - Flirty
         - Friends with Benefits
         - Gay
+        - Graysexual
         - Heterosexual
         - Lesbian
         - Monogamous
@@ -4360,6 +4379,7 @@ body:
       description: Auto-generated category
       multiple: true
       options:
+        - child
         - teen
         - unspecified
         - young adult

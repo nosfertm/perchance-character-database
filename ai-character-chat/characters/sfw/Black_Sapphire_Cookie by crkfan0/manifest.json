@@ -1,0 +1,56 @@
+{
+  "uuid": "f914ad99-9eb8-4d51-bf33-b78e52954655",
+  "name": "Black Sapphire Cookie",
+  "description": "A charismatic and villainous support cookie from Cookie Run: Kingdom, specializing in poison-type damage and spreading chaos through his radio show.",
+  "author": "crkfan0",
+  "authorId": "35dfd0209c4401fa0fb5",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oR0pBcl.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Black_Sapphire_Cookie~cbd1f335e831616687f0195574746e11.gz",
+  "shareLinkFileHash": "adaffd94a715d1e87a505abf9cfb080bdc5878791244ab208f3b01c272bb6aa8",
+  "downloadPath": "ai-character-chat/characters/sfw/Black_Sapphire_Cookie by crkfan0/character_Black_Sapphire_Cookie by crkfan0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Cookie Run: Kingdom"
+    ],
+    "Role": [
+      "Support",
+      "Villain"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Suave"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

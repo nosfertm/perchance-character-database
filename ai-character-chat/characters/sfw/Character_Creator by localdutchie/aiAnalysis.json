@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Character Creator is an automated utility assistant that parses user inputs, descriptions, and media links to generate structured and exhaustive character design sheets.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "Assistant"
+    ],
+    "Personality": [
+      "Intelligent"
+    ]
+  },
+  "imagePrompt": "A futuristic holographic interface displaying organized character profile templates, glowing blue text boxes, and floating data streams, minimalist sci-fi digital art style."
+}

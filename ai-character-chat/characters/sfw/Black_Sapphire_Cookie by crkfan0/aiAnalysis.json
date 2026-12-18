@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A charismatic and villainous support cookie from Cookie Run: Kingdom, specializing in poison-type damage and spreading chaos through his radio show.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Cookie Run: Kingdom"
+    ],
+    "Role": [
+      "Support",
+      "Villain"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Suave"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A suave and charismatic cookie with a black sapphire gem, acting as a radio host with a theatrical persona."
+}
