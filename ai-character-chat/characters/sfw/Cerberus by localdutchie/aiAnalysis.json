@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cerberus is the massive, three-headed Umbral Doom Hound and guardian of the Underworld gates, combining ruthless duty with a secret love for treats and pets.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Roleplay"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Role": [
+      "Guardian",
+      "Deity"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Tail",
+      "Horns"
+    ],
+    "Setting": [
+      "Hell",
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A massive three-headed black canine monster with glowing eyes, muscular build, and a venomous snake tail in a dark mythological art style."
+}

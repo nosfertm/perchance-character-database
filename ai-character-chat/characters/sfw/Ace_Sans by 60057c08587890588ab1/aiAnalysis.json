@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ace is an alternate universe version of Sans from the fan comic Chancetale, operating as a flamboyant, reality-bending illusionist who masks severe paranoia and existential dread behind theatrical trickery.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Psychological",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Undertale",
+      "Fanfiction",
+      "Comic"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Entertainer",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Mischievous",
+      "Cunning",
+      "Vulnerable"
+    ],
+    "Setting": [
+      "Surreal",
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "Stylized fanart of a skeleton magician character wearing glasses, holding a staff with card suit symbols, surrounded by holographic and visual illusions."
+}

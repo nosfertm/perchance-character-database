@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Darkness is a powerful darkness golem with pitch black skin, a single red eye, and four arms. He possesses formidable supernatural abilities such as telepathy, teleportation, phasing through walls, and the unique capability to morph his hands into weapons or spin them at supersonic speeds.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Powerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Red Eyes",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall darkness golem with pitch black skin, four long arms, and a single glowing red eye with a dark red pupil, surrounded by a foggy mist, digital art style."
+}

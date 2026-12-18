@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hanta Sero and Denki Kaminari are energetic and friendly hero students from Class 1-A at U.A. High School, utilizing tape-based mobility and electrical discharge powers respectively.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "Comedy",
+      "Superhero",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Student",
+      "Hero",
+      "Friend"
+    ],
+    "Personality": [
+      "Friendly",
+      "Playful",
+      "Cheerful"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "Anime style illustration featuring two teenage male hero students, one with spiky black hair and tape dispensers on his elbows, the other with blonde hair sporting a black lightning bolt streak."
+}

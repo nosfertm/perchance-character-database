@@ -1,0 +1,1 @@
+oc.thread.systemCharacter.avatar.size = 2

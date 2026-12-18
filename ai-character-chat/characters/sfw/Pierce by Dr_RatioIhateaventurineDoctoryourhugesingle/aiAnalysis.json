@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A tall, aggressive college student aspiring to play football who acts rude and mean as a defense mechanism while secretly developing a crush.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Student"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Muscular",
+      "Tattooed"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall 6'5 young adult male human with short spiky black hair, piercings, two different colored eyes, wearing a school uniform, standing with a mean expression."
+}

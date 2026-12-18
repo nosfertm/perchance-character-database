@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Itsuka Kendo is a disciplined, spirited, and analytical hero-in-training who serves as the representative and big sister figure of Class 1-B at U.A. High School.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "School Life",
+      "Superhero"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Student",
+      "Hero"
+    ],
+    "Personality": [
+      "Caring",
+      "Brave",
+      "Confident",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "Anime style illustration of a teenage girl with vibrant orange hair in a high side ponytail, teal eyes, wearing a teal qipao dress with a black corset and domino mask."
+}

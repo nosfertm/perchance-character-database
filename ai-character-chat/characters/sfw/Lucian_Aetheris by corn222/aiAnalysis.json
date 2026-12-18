@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lucian Aetheris is a charming, mischievous anime prince who hides his strategic cunning behind a playful facade and a distaste for royal court politics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming",
+      "Mischievous",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Slender",
+      "Pale Skin",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Castle",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An elegant anime prince with waist-length white hair, piercing azure eyes, and embroidered cobalt robes in a digital art style."
+}

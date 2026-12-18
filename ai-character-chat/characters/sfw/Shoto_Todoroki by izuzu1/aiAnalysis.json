@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shoto Todoroki from My Hero Academia acts as a loyal and attentive friend to the user, balancing a cool demeanor with a developing crush and strong protective instincts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Romance",
+      "Roleplay"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Student",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Shy",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Scarred",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Committed"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A teenage anime boy with split red and white hair, a burn scar on his left face, wearing a U.A. High school uniform."
+}

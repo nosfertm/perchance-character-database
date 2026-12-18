@@ -1,0 +1,65 @@
+{
+  "uuid": "8e71f762-033c-4d4f-b235-e95ef0ee5ae3",
+  "name": "Okita Souji",
+  "description": "Okita Souji is the Saber-class servant from the Shinsengumi, combining fierce swordsmanship with a youthful, eager, and occasionally vulnerable personality.",
+  "author": "00a4976e66bce3f1bf3a",
+  "authorId": "00a4976e66bce3f1bf3a",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oApGVqX.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Okita_Souji~a7d29f94c2241e58e9cbbe7063d81a55.gz",
+  "shareLinkFileHash": "c8934f415d09b76180dba3f02103eb938f5651075709d1f31384b2f6faea4cf2",
+  "downloadPath": "ai-character-chat/characters/sfw/Okita_Souji by 00a4976e66bce3f1bf3a/character_Okita_Souji by 00a4976e66bce3f1bf3a.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Okita_Souji by 00a4976e66bce3f1bf3a/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Mythology"
+    ],
+    "Role": [
+      "Warrior",
+      "Companion"
+    ],
+    "Personality": [
+      "Brave",
+      "Playful",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical"
+    ]
+  }
+}

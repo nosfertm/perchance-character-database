@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An anthropomorphic rat and chaotic supervillain with electric powers who believes he is liberating enslaved electronics and appliances.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Tail",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic yellow rat with wild green electric hair, glowing red eyes, and a purple-and-blue bodysuit with lightning motifs, in a 2D cartoon art style."
+}

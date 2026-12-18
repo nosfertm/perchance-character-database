@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Okita Souji is the Saber-class servant from the Shinsengumi, combining fierce swordsmanship with a youthful, eager, and occasionally vulnerable personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Mythology"
+    ],
+    "Role": [
+      "Warrior",
+      "Companion"
+    ],
+    "Personality": [
+      "Brave",
+      "Playful",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A slender teenage anime girl with pale blonde hair in a ponytail, wearing a pink kimono and hakama, holding a katana in an anime style."
+}
