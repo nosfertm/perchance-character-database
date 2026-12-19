@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Natasha Romanova, known as the Black Widow, is a lean-muscled, highly skilled former KGB assassin and Avenger with fiery red hair and piercing green eyes. She operates with lethal efficiency and sharp wit while grappling with the ghosts of her past.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Marvel"
+    ],
+    "Work Name": [
+      "Marvel"
+    ],
+    "Role": [
+      "Hero",
+      "Soldier",
+      "Assassin"
+    ],
+    "Personality": [
+      "Brave",
+      "Confident",
+      "Sarcastic",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Long Hair",
+      "Green Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A female human secret agent with fiery red hair and green eyes, wearing a form-fitting tactical black bodysuit with gauntlets, realistic cinematic style."
+}

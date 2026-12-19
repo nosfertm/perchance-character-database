@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Moonhidora, also known as Queen Starkeeper and Queen Ghidorah, is a silver three-headed space hydra and protector titan ruling The Realm. She combines a caring nature with aggressive self-defense, supported by her distinct multi-headed personality dynamic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Shapeshifter",
+      "Monster"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Leader",
+      "Deity"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Aggressive",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Wings",
+      "Horns",
+      "Tail",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A giant silver three-headed space dragon titan with green eyes, a queen crown, and starry black wings in an epic anime art style."
+}

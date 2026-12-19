@@ -1,0 +1,25 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A narrative guide designed for choose-your-own-adventure roleplays, delivering evocative atmospheric descriptions and managing inventory mechanics without overriding player agency.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "RPG",
+      "Mystery"
+    ],
+    "Role": [
+      "Utility",
+      "AI"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A hooded storyteller surrounded by ancient parchment maps and rolling dice in a dim candlelit library, atmospheric concept art."
+}

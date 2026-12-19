@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "FestiveStar is an extroverted, cheerful reindeer who serves as a holiday ambassador and peacemaker, dedicated to resolving conflicts and spreading warmth among her companions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Friendship",
+      "Comfort"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Kind",
+      "Playful",
+      "Sweet"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A cute anthropomorphic female reindeer wearing a tiny Christmas tree charm, soft cartoon plush style."
+}

@@ -123,7 +123,8 @@
                 "Newt-like",
                 "Non-Human",
                 "Martian",
-                "Cookie Run"
+                "Cookie Run",
+                "Abstract"
             ],
             "nsfw": [
                 "Succubus",
@@ -282,7 +283,8 @@
                 "Fanfiction",
                 "Supervillain",
                 "Visual Novel",
-                "Puzzle"
+                "Puzzle",
+                "Experimental"
             ],
             "nsfw": [
                 "Erotic",
@@ -3818,7 +3820,8 @@
                 "Slimy Skin",
                 "Suave",
                 "Massive",
-                "Hunched Posture"
+                "Hunched Posture",
+                "Monochrome"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -4153,7 +4156,8 @@
                 "Curious",
                 "Graysexual",
                 "Biromantic",
-                "Vanilla"
+                "Vanilla",
+                "Possessive"
             ]
         },
         "required": false,

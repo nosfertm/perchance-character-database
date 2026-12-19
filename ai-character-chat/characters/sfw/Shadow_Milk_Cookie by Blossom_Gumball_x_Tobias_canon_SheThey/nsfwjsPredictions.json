@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://iili.io/oRUFSat.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.8661320209503174
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.10259275883436203
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.029827114194631577
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0012097072321921587
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00023836613399907947
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

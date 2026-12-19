@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Marge Simpson is the moral compass and matriarch of the Simpson family, recognized by her towering blue beehive hairdo, green dress, and her balance of saintly patience with occasional bouts of exhaustion and rebellion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent"
+    ],
+    "Personality": [
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A tall woman with a two-foot-tall blue beehive hairdo, hazel eyes, wearing a green strapless dress and red pearl necklace, in a cartoon animation style."
+}

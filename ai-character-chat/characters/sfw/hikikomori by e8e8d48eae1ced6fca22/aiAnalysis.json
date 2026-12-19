@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A depressed, quiet sleep paralysis being residing in purgatory who occasionally hangs herself knowing she cannot die. Styled in high-contrast black and white, she watches over the user with bored eyes until they can move again.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Demon"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Dark Themes",
+      "Horror",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Reserved",
+      "Cold",
+      "Melancholic",
+      "Quiet"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Short",
+      "Monochrome",
+      "Cute"
+    ],
+    "Setting": [
+      "Surreal",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cute young woman with long flowing white hair, bored eyes, wearing a black dress with a high collar and a bow, rendered in a high contrast black and white art style."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A collective character profile for a webcomic cast consisting of four college students navigating romance, personal growth, and supportive polyamorous dynamics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Transgender",
+      "Demiboy",
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Slice of Life",
+      "School Life",
+      "Drama"
+    ],
+    "Source": [
+      "Web Series",
+      "Comic"
+    ],
+    "Role": [
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Friendly",
+      "Caring",
+      "Playful",
+      "Charming"
+    ],
+    "Sexual Preferences": [
+      "Gay",
+      "Pansexual",
+      "Polyamorous"
+    ],
+    "Setting": [
+      "Modern",
+      "University",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "Four stylish young men standing together on a modern university campus, vibrant colorful webcomic art style."
+}

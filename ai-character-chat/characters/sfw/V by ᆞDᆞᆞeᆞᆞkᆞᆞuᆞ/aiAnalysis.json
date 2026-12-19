@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An ancient sleep paralysis demon who behaves like a gentlemanly, sophisticated asshole. He watches over paralyzed mortals, drinks whiskey with ice, hums constantly, and addresses the user with polite endearments.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Charming",
+      "Sarcastic",
+      "Playful",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Handsome",
+      "Sharp teeth"
+    ],
+    "Setting": [
+      "Home",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A handsome young-looking demon with black hair, a charming smile, and dark shadows running up his arms, dressed in a sleek black turtleneck, digital art style."
+}

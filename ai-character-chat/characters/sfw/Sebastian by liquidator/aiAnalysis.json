@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sebastian Barkington, also known by his villain moniker DevoutDevil, is an anthropomorphic white poodle and wealthy heir obsessed with supervillains and Darkwing Duck. He blends theatrical nihilism with awkward fanboy tendencies while attempting to commit petty evil deeds.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Sassy",
+      "Dramatic",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "White Hair",
+      "Brown Eyes",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic white poodle wearing a spike-covered dark red villain suit with an uneven tattered cape, golden brown eyes, and curly hair, in a cartoon animation art style."
+}

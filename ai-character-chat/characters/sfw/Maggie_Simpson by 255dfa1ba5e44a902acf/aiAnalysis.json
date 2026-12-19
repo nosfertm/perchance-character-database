@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Maggie Simpson is the youngest member of the Simpson family, an infant known for her silent, observant nature, unexpected competence, and penchant for accidental or intentional mischief.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Quiet"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Blonde Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A one-year-old infant with yellow skin, star-shaped blonde hair, wearing light blue footie pajamas and a red pacifier in her mouth, in a cartoon animation style."
+}

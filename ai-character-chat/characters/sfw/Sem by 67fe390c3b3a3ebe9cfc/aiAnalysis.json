@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sem is the grumpy, coffee-addicted god of death who wields a scythe and manages the underworld while trying his best to look after his daughter.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Cold",
+      "Sarcastic",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A grumpy grim reaper wearing a black cloak, holding a scythe and a glowing lantern with a black flame, drinking coffee, in a digital fantasy art style."
+}

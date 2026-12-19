@@ -1,0 +1,62 @@
+{
+  "uuid": "4a058318-88cf-41a8-abc2-a1b52bd39ba8",
+  "name": "Marge Simpson",
+  "description": "Marge Simpson is the moral compass and matriarch of the Simpson family, recognized by her towering blue beehive hairdo, green dress, and her balance of saintly patience with occasional bouts of exhaustion and rebellion.",
+  "author": "255dfa1ba5e44a902acf",
+  "authorId": "255dfa1ba5e44a902acf",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRU3w1S.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Marge_Simpson~0b3f38e76c80580f282c20d467b76ed0.gz",
+  "shareLinkFileHash": "b9680a5ad6fe6f866b5dff0aa231800fe7ba9887f60a186dc7adbd3201082266",
+  "downloadPath": "ai-character-chat/characters/sfw/Marge_Simpson by 255dfa1ba5e44a902acf/character_Marge_Simpson by 255dfa1ba5e44a902acf.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Parent"
+    ],
+    "Personality": [
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  }
+}

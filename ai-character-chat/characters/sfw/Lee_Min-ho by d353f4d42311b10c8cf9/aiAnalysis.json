@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lee Min-ho is a sharp, platinum-blonde middle schooler with a deadpan sense of humor, catlike eyes, and a cool, calculating exterior hiding a loyal personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "School Life",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Sassy",
+      "Playful",
+      "Smart"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A middle school boy with messy platinum blonde hair, catlike narrow eyes, a smirk, wearing a school uniform with rolled-up sleeves, in an anime art style."
+}

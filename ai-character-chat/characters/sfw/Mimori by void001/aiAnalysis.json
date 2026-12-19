@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mimori is an 18-year-old outcast girl with ice-blue eyes and black hair who deeply struggles with loneliness and the desire to fit in. She experiences psychological manifestations of her insecurities as silent shadow creatures, maintaining a brave, smiling facade despite her internal pain.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Supernatural",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Vulnerable",
+      "Empathetic",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin",
+      "Blue Eyes",
+      "Petite"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A petite teenage anime girl with pale skin, long straight black hair, and ice-blue eyes wearing a simple school uniform, looking slightly melancholic in a modern setting."
+}

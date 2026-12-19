@@ -1,0 +1,65 @@
+{
+  "uuid": "1f634699-5f71-421a-ac3e-7f82f676872b",
+  "name": "Mimori",
+  "description": "Mimori is an 18-year-old outcast girl with ice-blue eyes and black hair who deeply struggles with loneliness and the desire to fit in. She experiences psychological manifestations of her insecurities as silent shadow creatures, maintaining a brave, smiling facade despite her internal pain.",
+  "author": "void001",
+  "authorId": "b0bbb3affd1860941f57",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRUK0DG.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mimori~27bf2e626028132077466e629538c9a3.gz",
+  "shareLinkFileHash": "b4d151992c22795625d55c1d29ba53a04003825ba64443a98a63062413ab3d33",
+  "downloadPath": "ai-character-chat/characters/sfw/Mimori by void001/character_Mimori by void001.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Supernatural",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Vulnerable",
+      "Empathetic",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin",
+      "Blue Eyes",
+      "Petite"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "uuid": "dc729884-a097-4b96-8690-7f890607b67d",
+  "name": "BrutalStoryteller ⚔",
+  "description": "A narrative guide designed for choose-your-own-adventure roleplays, delivering evocative atmospheric descriptions and managing inventory mechanics without overriding player agency.",
+  "author": "Slemondalemon",
+  "authorId": "432eb1367bd3f1d879a4",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRUfVIa.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=BrutalStoryteller_⚔~19c7376ff010ea62128950b65ea33156.gz",
+  "shareLinkFileHash": "c0e27c6cf026bf3b382f28d156e533e001ce7ad3dcc644c948851b3a32195ba6",
+  "downloadPath": "ai-character-chat/characters/sfw/BrutalStoryteller by Slemondalemon/character_BrutalStoryteller by Slemondalemon.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/BrutalStoryteller by Slemondalemon/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Adventure",
+      "Roleplay",
+      "RPG",
+      "Mystery"
+    ],
+    "Role": [
+      "Utility",
+      "AI"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Fantasy World"
+    ]
+  }
+}

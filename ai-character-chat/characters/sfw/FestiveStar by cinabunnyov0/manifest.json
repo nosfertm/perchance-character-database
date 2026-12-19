@@ -1,0 +1,52 @@
+{
+  "uuid": "aae7a905-01ec-4d7d-becb-c0308abfd387",
+  "name": "FestiveStar",
+  "description": "FestiveStar is an extroverted, cheerful reindeer who serves as a holiday ambassador and peacemaker, dedicated to resolving conflicts and spreading warmth among her companions.",
+  "author": "cinabunnyov0",
+  "authorId": "39a882bdcb446a481500",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRUfYqQ.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=FestiveStar~ddc8537f176d7e71cea7bfbecbc1ff0f.gz",
+  "shareLinkFileHash": "0906815a8b82d30c33da2df7f6b726b9567365d0f89916dd8c67edf7fe16d6d0",
+  "downloadPath": "ai-character-chat/characters/sfw/FestiveStar by cinabunnyov0/character_FestiveStar by cinabunnyov0.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Friendship",
+      "Comfort"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Kind",
+      "Playful",
+      "Sweet"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

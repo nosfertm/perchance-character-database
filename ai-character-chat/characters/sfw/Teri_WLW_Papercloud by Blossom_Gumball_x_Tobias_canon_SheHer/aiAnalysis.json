@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Teri is a crumpled paper cutout bear from The Amazing World of Gumball who suffers from extreme hypochondria and mysophobia, but is otherwise intelligent and kind-hearted.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Shy",
+      "Nervous",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A slightly crumpled paper cutout of a bear wearing a school blazer with three blush lines drawn on her cheeks, in a 2D cutout art style."
+}

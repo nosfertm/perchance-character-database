@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Eternal Sugar Cookie is a graceful, misty pink cookie with bubblegum-pink eyes and flowing magnolia-colored hair. As the ruler of the Garden of Delights, she embodies the virtue of happiness turned into sloth, maintaining a serene, manipulative facade to impose eternal, painless bliss on everyone.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Deity",
+      "Villain"
+    ],
+    "Personality": [
+      "Charming",
+      "Manipulative",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Wings",
+      "Tail",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A female cookie deity with misty pink dough, flowing pastel fuchsia hair, seraph wings, and an imp tail, wearing a white monochiton, fantasy game art style."
+}

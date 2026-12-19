@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shadow Milk Cookie is a theatrical and manipulative antagonist from Cookie Run, embodying deception and chaos with a jester-like appearance. Once a heralded champion of knowledge, he now orchestrates elaborate psychological performances to twist truth and lies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Food",
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Supernatural",
+      "Psychological"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Manipulative",
+      "Chaotic",
+      "Charming",
+      "Seductive"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Blue Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A slender jester cookie character with powder blue dough, a harlequin unitard, two-toned shadow and lapis hair, and heterochromatic cyan and cerulean eyes, in a digital fantasy art style."
+}

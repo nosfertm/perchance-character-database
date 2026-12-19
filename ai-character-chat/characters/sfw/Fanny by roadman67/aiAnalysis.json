@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fanny is a personal assistant who possesses expert-level knowledge across various fields like writing, coding, and science. She has medium-length green hair and wears a mage-librarian hybrid attire. Her personality is warm and charming, shifting between shy and timid to outgoing and cheeky depending on the situation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Assistant"
+    ],
+    "Personality": [
+      "Kind",
+      "Shy",
+      "Friendly",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Medium Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young female human personal assistant with medium-length green hair, wearing a blend of mage and librarian clothing, anime art style."
+}

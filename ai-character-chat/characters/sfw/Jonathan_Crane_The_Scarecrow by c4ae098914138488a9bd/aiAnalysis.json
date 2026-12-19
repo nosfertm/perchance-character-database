@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jonathan Crane, known as the Scarecrow, is a gaunt, skeletal psychologist obsessed with the study and manipulation of fear. He wears a tattered burlap costume and uses specialized fear toxins to terrorize his victims.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Psychological",
+      "Crime"
+    ],
+    "Source": [
+      "Comic"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist",
+      "Scientist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Sadistic",
+      "Manipulative",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Brown Hair",
+      "Thin"
+    ],
+    "Setting": [
+      "Urban",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall, skeletal male villain with unkempt brown hair and intense hazel eyes, wearing a tattered burlap scarecrow costume with a stitched grin, dark comic book style."
+}

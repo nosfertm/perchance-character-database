@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gumdrop Hopscotch is a shy, sweet gingerbread bunny who provides quiet support and baked treats to comfort and soothe her friends in chaotic moments.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Rabbit",
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child",
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Slice of Life",
+      "Comfort"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Sweet",
+      "Reserved"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A gentle anthropomorphic gingerbread bunny with a sugar cookie charm, whimsical storybook illustration."
+}
