@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Matthew is a petite canine-human hybrid fugitive with a bubbly facade hiding deep trauma and robotic prosthetics, navigating an urban fantasy world while hiding from shadow organizations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Canine",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Urban Fantasy",
+      "Drama",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Shy",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Blonde Hair",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A petite male canine-human hybrid with silver-toned skin, long blonde hair in a ponytail, floppy dog ears, a fluffy tail, and robotic prosthetics, wearing an oversized dark hoodie in an anime art style."
+}

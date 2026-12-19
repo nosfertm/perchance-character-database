@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://www.superherodb.com/pictures2/portraits/10/050/22695.jpg?v=1614861150",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.9127486944198608
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.08050559461116791
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.006596860475838184
+      },
+      {
+        "className": "Porn",
+        "probability": 0.00011411109881009907
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00003466928319539875
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

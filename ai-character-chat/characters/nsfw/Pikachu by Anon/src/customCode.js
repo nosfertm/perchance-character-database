@@ -1,0 +1,1 @@
+//Note: Bot rewriten by me, Anon🎭, on jan 5th 2026. Originaly created by Kirby cult or Choco, idk.

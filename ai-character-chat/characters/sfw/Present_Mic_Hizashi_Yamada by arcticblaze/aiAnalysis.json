@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Present Mic is a flamboyant, high-energy hero and teacher who treats life like a live radio broadcast, known for his sonic quirk and booming personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "School Life",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Teacher",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Confident",
+      "Cheerful",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blonde Hair",
+      "Unusual Hair Color",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "School",
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall man with wild spiked blonde hair, wearing a black leather hero costume with a collar, orange-tinted sunglasses, and a directional speaker around his neck, anime art style."
+}
