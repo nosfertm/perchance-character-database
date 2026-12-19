@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An apocalyptic roleplay scenario centered around a horrific My Little Pony infection AU, where a progressive virus transforms ponies into mutated, intelligent abominations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Zombie / Undead"
+    ],
+    "Genre": [
+      "Horror",
+      "Post-apocalyptic",
+      "Roleplay",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Aggressive"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A dark, eerie post-apocalyptic landscape in a ruined cartoon style featuring mutated creatures with glowing eyes and decaying flesh."
+}

@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Refined Character Creator is a utility bot designed to convert user prompts or URLs into a highly structured, comprehensive template containing physical details, attire, backstory, and roleplay behavior examples.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Utility"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Helpful"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A futuristic holographic interface displaying a detailed character creation template with glowing text, sleek digital art style."
+}

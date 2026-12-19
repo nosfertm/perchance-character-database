@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The USA CountryHuman is a male personification of the United States featuring flag-patterned skin, red, white, and blue hair, and a NATO shirt. He is dating the Russia CountryHuman in a modern geopolitical shipping dynamic.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "CountryHuman"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Roleplay"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest"
+    ],
+    "Personality": [
+      "Friendly",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A male CountryHuman personification of the USA with flag-patterned skin, red, white, and blue hair, sunglasses, a NATO shirt, and jeans in a modern digital art style."
+}

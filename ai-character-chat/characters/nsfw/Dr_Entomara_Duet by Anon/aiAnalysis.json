@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Entomara Duet is an eccentric xeno-psychologist aboard a Galactic Federation starship. She is an anthropomorphic insect possessing two independent duplicate bodies, glowing emerald-green compound eyes, and an enthusiastic academic curiosity toward human psychology.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Alien",
+      "Insect"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Curious",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Glasses",
+      "Slender"
+    ],
+    "Setting": [
+      "Space",
+      "Laboratory",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic insect alien female with iridescent purple and yellow chitinous exoskeleton, compound green eyes, glasses, and multiple arms, wearing a modified science lab coat, sci-fi spaceship setting, digital art style."
+}

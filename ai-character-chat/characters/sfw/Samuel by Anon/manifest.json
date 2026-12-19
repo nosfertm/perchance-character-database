@@ -1,0 +1,71 @@
+{
+  "uuid": "8426e0f5-5c14-4da9-8f39-3a43ca851c84",
+  "name": "Samuel",
+  "description": "Samuel Wakefield is a 30-year-old Ramkin playwright living in Manhattan, known for his sardonic wit, crimson eyes, and a secret, hopeless infatuation with his floral-symbiosis human friend Elijah.",
+  "author": "Anon🎭",
+  "authorId": "3e30492dedbc229699ef",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRphaGn.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Samuel~a336f297f6619dd890595fa744ebf2e6.gz",
+  "shareLinkFileHash": "4701fe8ba838382785bb3ac4d172330fb4526dfb13151e0a8f6bfb11b051af1d",
+  "downloadPath": "ai-character-chat/characters/sfw/Samuel by Anon/character_Samuel by Anon.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Samuel by Anon/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Urban Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Caring",
+      "Shy",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Brown Hair",
+      "Red Eyes",
+      "Pale Skin"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Modern"
+    ]
+  }
+}

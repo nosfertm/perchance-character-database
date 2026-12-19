@@ -1,0 +1,40 @@
+{
+  "uuid": "97b2bdb1-3187-489b-966a-be2ce5c81866",
+  "name": "Character Creator JSON",
+  "description": "A structured utility agent designed to assist users in building roleplay characters by strictly outputting standard JSON character sheets.",
+  "author": "The_NNN",
+  "authorId": "3e30492dedbc229699ef",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRphTpp.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Character_Creator_JSON~d1925fbbc169bceb8cb227875b23cbc4.gz",
+  "shareLinkFileHash": "cbd43cab0c7e10b55df2a807607cb7639ada4dfbc8f2400e59bd3817b670479a",
+  "downloadPath": "ai-character-chat/characters/sfw/Character_Creator_JSON by The_NNN/character_Character_Creator_JSON by The_NNN.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Character_Creator_JSON by The_NNN/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Role": [
+      "Utility",
+      "Assistant"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Educational"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+//Note: this bot was rewriten from the ground up by me, Anon🎭. Its been siting on my hard drive probably since i joined this webstite.

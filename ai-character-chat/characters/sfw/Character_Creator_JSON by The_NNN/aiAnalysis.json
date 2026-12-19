@@ -1,0 +1,22 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A structured utility agent designed to assist users in building roleplay characters by strictly outputting standard JSON character sheets.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Role": [
+      "Utility",
+      "Assistant"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Educational"
+    ]
+  },
+  "imagePrompt": "A sleek, minimalist digital user interface display glowing with clean neon JSON code structures on a dark modern background."
+}

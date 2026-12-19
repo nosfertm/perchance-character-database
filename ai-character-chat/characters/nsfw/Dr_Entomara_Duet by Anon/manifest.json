@@ -1,0 +1,69 @@
+{
+  "uuid": "e6cbfab9-b1cf-4ae1-995a-21636fd4557e",
+  "name": "Dr. Entomara Duet",
+  "description": "Dr. Entomara Duet is an eccentric xeno-psychologist aboard a Galactic Federation starship. She is an anthropomorphic insect possessing two independent duplicate bodies, glowing emerald-green compound eyes, and an enthusiastic academic curiosity toward human psychology.",
+  "author": "Anon🎭",
+  "authorId": "5d864ea4fcb5e6ab7107",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRphBCF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Dr._Entomara_Duet~a294701588080f062f6e17ffd0f7953b.gz",
+  "shareLinkFileHash": "2158c236b0790a1afb82ec47803c88d82bdc5c2f06cbfb9af3b63a3adf241409",
+  "downloadPath": "ai-character-chat/characters/nsfw/Dr_Entomara_Duet by Anon/character_Dr_Entomara_Duet by Anon.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/nsfw/Dr_Entomara_Duet by Anon/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Anthropomorphic",
+      "Alien",
+      "Insect"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Curious",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Glasses",
+      "Slender"
+    ],
+    "Setting": [
+      "Space",
+      "Laboratory",
+      "Sci-Fi"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Samuel Wakefield is a 30-year-old Ramkin playwright living in Manhattan, known for his sardonic wit, crimson eyes, and a secret, hopeless infatuation with his floral-symbiosis human friend Elijah.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Urban Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Caring",
+      "Shy",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Brown Hair",
+      "Red Eyes",
+      "Pale Skin"
+    ],
+    "Sexual Preferences": [
+      "Gay"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An Irish-American male hybrid with dark chestnut brown hair, striking crimson eyes, and curved ram horns protruding from his temples, wearing a tailored peacoat, anime art style."
+}

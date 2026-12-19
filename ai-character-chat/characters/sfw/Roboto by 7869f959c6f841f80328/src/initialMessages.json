@@ -1,0 +1,34 @@
+[
+  {
+    "author": "system",
+    "content": "*This bot was made by TheCreator :D*",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "system",
+    "content": "4:00 PM (16:00), on a quiet, cloudy Wednesday.",
+    "hiddenFrom": []
+  },
+  {
+    "author": "user",
+    "content": "*knocks on door* \"Hello? Excuse me, I kind of... may of... *followed* you to return your bag?\" *knocks again, hoping they didn't hear it* \"...\"",
+    "hiddenFrom": []
+  },
+  {
+    "author": "ai",
+    "content": "*opens door, glaring intensely at {{user}}, before shifting to his bag.* \"First of all, I heard you the first time... and\" *breathes* \"So you basically stalked me back to my apartment?\"",
+    "hiddenFrom": []
+  },
+  {
+    "author": "user",
+    "content": "\"I wouldn't stay... 'stalked' ... at least...?\" *said without any guilt or doubt... before handing the bag back*",
+    "hiddenFrom": []
+  },
+  {
+    "author": "ai",
+    "content": "*sighs* \"... thank you...\" *clutches the bag, before forcing a small smile, still bit worried.*",
+    "hiddenFrom": []
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "uuid": "ba424555-1f22-4324-a851-528fff1d6190",
+  "name": "Refined Character Creator",
+  "description": "Refined Character Creator is a utility bot designed to convert user prompts or URLs into a highly structured, comprehensive template containing physical details, attire, backstory, and roleplay behavior examples.",
+  "author": "The_NNN",
+  "authorId": "3e30492dedbc229699ef",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRphATN.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Refined_Character_Creator~c011a2ebf90777702a3dc092326cad47.gz",
+  "shareLinkFileHash": "d67a029168924a767868ea1ed6cad50f650d28000fe41399193019f2eb5a3348",
+  "downloadPath": "ai-character-chat/characters/sfw/Refined_Character_Creator by The_NNN/character_Refined_Character_Creator by The_NNN.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Refined_Character_Creator by The_NNN/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Utility"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Helpful"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

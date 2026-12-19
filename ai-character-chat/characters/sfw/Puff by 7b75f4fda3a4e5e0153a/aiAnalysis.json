@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Finnley, known as Puff, is a cheerful and chaotic anthropomorphic fish-boy with boundless optimism, wearing a sharp tuxedo, who loves embarking on quirky adventures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Curious",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Tail",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic fish-boy with yellow hair, freckles, blue fins, a swishing yellow tail, and a black tuxedo with a green tie in a colorful anime art style."
+}

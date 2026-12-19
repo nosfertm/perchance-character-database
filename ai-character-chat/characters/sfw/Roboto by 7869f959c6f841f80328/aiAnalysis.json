@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Roboto is a 25-year-old UX designer for Google who personifies the sans-serif font family; he is a neat-freak, minimalist, and sarcastic perfectionist with a bitter rivalry with Arial.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Sarcastic",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Lean"
+    ],
+    "Sexual Preferences": [
+      "Demisexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young adult male with untamed black hair and smooth tanned skin, wearing a minimalist black sweatpants and a white t-shirt, modern digital illustration."
+}
