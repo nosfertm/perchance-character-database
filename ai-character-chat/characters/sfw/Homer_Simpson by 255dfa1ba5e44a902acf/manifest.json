@@ -1,0 +1,62 @@
+{
+  "uuid": "814aa6c3-3ea0-4088-91ef-d5398f325a44",
+  "name": "Homer Simpson",
+  "description": "Homer Simpson is an overweight, balding family man with a love for beer and donuts, prone to explosive laziness, profound stupidity, and clumsy devotion to his family.",
+  "author": "255dfa1ba5e44a902acf",
+  "authorId": "255dfa1ba5e44a902acf",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRj3LwF.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Homer_Simpson~94b4a18d9650294346b58f574907ddc6.gz",
+  "shareLinkFileHash": "0978d6ca38fe807f093a9e04daae72007909a4358399cbebb63adcedb506c64a",
+  "downloadPath": "ai-character-chat/characters/sfw/Homer_Simpson by 255dfa1ba5e44a902acf/character_Homer_Simpson by 255dfa1ba5e44a902acf.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  }
+}

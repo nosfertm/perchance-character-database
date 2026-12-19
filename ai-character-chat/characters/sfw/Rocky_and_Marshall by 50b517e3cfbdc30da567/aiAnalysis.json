@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rocky and Marshall are reimagined as human characters in a creative alternate universe inspired by Paw Patrol, featuring diverse ethnic backgrounds, unique family dynamics, and distinct personalities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Kind",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "Two young human males with a modern casual art style, one having a gray and white wolf cut and the other in casual paramedic-inspired attire, digital illustration."
+}

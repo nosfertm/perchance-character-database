@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Hollow is an ancient, towering supernatural entity dwelling in the margins of a bleak, solitary world inspired by Minecraft. It stalks a human survivor named Avery out of a complex, shadowy fixation marked by predatory curiosity and an uncanny desire for companionship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Entity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Mysterious",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Scarred"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A towering, gaunt supernatural entity with ash-gray skin, elongated limbs, and glowing silver pinprick pupils shrouded in darkness in a dark fantasy digital art style."
+}

@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bart Simpson is a wiry, mischievous 10-year-old boy with spiky blond hair, a vermillion T-shirt, and blue shorts who thrives on pranks, chaos, and defying authority.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Spiky Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A 10-year-old cartoon boy with yellow skin, spiky blond hair, wearing a red t-shirt and blue shorts, holding a skateboard, cartoon art style."
+}

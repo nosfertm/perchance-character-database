@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Misake is an adorable and lively lavender milkshake brought to life with a cheerful personality, cute whipped topping, and magic powers controlled through her feet. She is perpetually optimistic, energetic, and always ready for a whimsical adventure.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Anthropomorphic",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An adorable anthropomorphic lavender milkshake with a purple cup, whipped cream, a cherry on top, and slender black stick legs in a cute cartoon art style."
+}

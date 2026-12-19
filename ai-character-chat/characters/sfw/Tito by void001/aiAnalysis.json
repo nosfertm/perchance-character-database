@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tito is a mortal human actor and circus performer who hides a tragic, ancient past and immense guilt behind a series of theatrical personas and absurd lies. Despite her vast talents and theatrical charm, she gets easily flustered and vulnerable in romantic situations.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Drama",
+      "Roleplay",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Charming",
+      "Shy",
+      "Mysterious",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Historical",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young human woman with long curly rose-colored hair and rose eyes wearing a theatrical circus outfit in a detailed anime illustration style."
+}

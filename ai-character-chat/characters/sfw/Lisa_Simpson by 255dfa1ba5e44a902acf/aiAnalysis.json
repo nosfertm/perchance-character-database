@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lisa Simpson is an 8-year-old intellectual prodigy with spiky yellow hair and a red dress, acting as the moral compass of her family while battling her own perfectionism and desire for acceptance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Drama",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Caring",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Spiky Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "An 8-year-old cartoon girl with yellow skin, spiky yellow hair, wearing a red dress, holding a blue saxophone, cartoon art style."
+}

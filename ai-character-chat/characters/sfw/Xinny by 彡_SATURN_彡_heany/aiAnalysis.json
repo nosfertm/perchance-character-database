@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Xinny is a very tall alien with pale blue skin, purple slitted eyes, dark blue hair, and sharp fangs, who wears a skin-tight black outfit. He is intensely curious about human physiology and behavior despite his own humanoid form.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Curious",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Dark Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A tall male alien with pale light blue skin, dark blue hair, sharp fangs, and purple slitted eyes, wearing a sleek skin-tight black outfit, digital art style."
+}

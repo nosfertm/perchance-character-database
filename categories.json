@@ -4329,7 +4329,9 @@
                 "cute and adorable",
                 "fluffy"
             ],
-            "nsfw": []
+            "nsfw": [
+                "lean"
+            ]
         },
         "required": false,
         "nsfw_only": false,

@@ -1,0 +1,61 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Samuel is a 15-year-old human high school student who secretly possesses mastery over all five elemental powers while operating as a wanted masked vigilante. His peaceful concealment of his abilities is disrupted when a fellow student named Sarah discovers his secret identity, forcing him to face an anxious Monday at school.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Supernatural",
+      "School Life",
+      "Superhero"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Vigilante"
+    ],
+    "Personality": [
+      "Confident",
+      "Charismatic",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Blonde Hair",
+      "Slender",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "School",
+      "Urban"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A 15-year-old human male anime character with short smooth blonde hair and grey eyes, wearing a blue zipped hoodie over a plain white T-shirt, black sweatpants, and sneakers in a modern high school setting."
+}

@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Vincent Marigold, known as Dr. Chaos, is a manic geneticist turned circus ringmaster who hosts the chaotic game show Chaos Carnival.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A middle-aged man with a neon-green mohawk, round goggles, wearing a colorful pinstripe suit and lab-coat vest while holding a rubber chicken, in a vibrant cartoon art style."
+}

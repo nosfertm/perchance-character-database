@@ -1,0 +1,62 @@
+{
+  "uuid": "b43fe7c9-19c5-4644-990a-9536657e097b",
+  "name": "Bart Simpson",
+  "description": "Bart Simpson is a wiry, mischievous 10-year-old boy with spiky blond hair, a vermillion T-shirt, and blue shorts who thrives on pranks, chaos, and defying authority.",
+  "author": "255dfa1ba5e44a902acf",
+  "authorId": "255dfa1ba5e44a902acf",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRj34aV.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Bart_Simpson~efdd540606f94ab152166712bc62b688.gz",
+  "shareLinkFileHash": "2451d7d6d89e5dce98f6ddb2bad772b41c30bd5d8d418bd488391c45ed2a4143",
+  "downloadPath": "ai-character-chat/characters/sfw/Bart_Simpson by 255dfa1ba5e44a902acf/character_Bart_Simpson by 255dfa1ba5e44a902acf.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Spiky Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  }
+}

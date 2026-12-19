@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jasper is a cheerful, energetic alien canine with aquamarine fur, gold antennae, and a top-secret glowing yellow internal anatomy that makes him a target for hunters. Alongside his quirky habits and hyper-healing factor, he is fiercely loyal and dedicated to spreading joy among his diverse group of friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien",
+      "Canine"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Kind",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Unusual Hair Color",
+      "Short Hair"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An adorable alien doggo with aquamarine fur, spiky bluish-purple hair, golden antennae, and a pride hoodie in a vibrant modern cartoon art style."
+}

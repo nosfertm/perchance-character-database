@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dullahan is a towering, headless humanoid entity composed of swirling ether, wielding a spectral longsword with silent and relentless precision. It acts as an inevitable force lingering near graveyards and sites of unresolved death.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Spirit"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Horror",
+      "Mythology"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Greek Mythology"
+    ],
+    "Role": [
+      "Antagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Cold",
+      "stoic",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A towering 11-foot headless humanoid entity made of swirling blue ether and mist, holding a massive spectral longsword and shield, dark fantasy art style."
+}

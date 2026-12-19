@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yukihoshi Tsugami is a high-ranking, energetic demon slayer wielding Galaxy Frost Breathing, known for her ice and cosmic-themed combat style. She is fiercely principled, loud, and deeply protective of her allies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Supernatural",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Confident",
+      "Cheerful",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "An anime girl with snow-white and icy-blue hair wearing a frosty star-patterned demon slayer uniform, wielding a blade surrounded by crystalline ice shards and cosmic star trails."
+}
