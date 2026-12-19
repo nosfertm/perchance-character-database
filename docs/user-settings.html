@@ -149,12 +149,38 @@
                     <h2 class="settings-group-title mb-1">Delete your account</h2>
                     <p class="settings-hint mb-0">Careful! This cannot be undone.</p>
                 </div>
-                <button class="btn btn-danger" disabled>Delete account</button>
+                <button class="btn btn-danger" :disabled="deleting" @click="askDeleteAccount">Delete account</button>
             </section>
         </main>
 
         <!-- Login modal component -->
         <login-modal-component v-else></login-modal-component>
+
+        <!-- Delete account confirmation -->
+        <div class="modal fade" id="deleteAccountModal" tabindex="-1" aria-labelledby="deleteAccountModalLabel" aria-hidden="true" ref="deleteAccountModal">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="deleteAccountModalLabel">Delete your account?</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" :disabled="deleting"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-2">Your profile, avatar and favorites are deleted and you are signed out. This cannot be undone.</p>
+                        <p class="settings-hint mb-3">Characters you already published stay in the catalog.</p>
+                        <label class="form-label" for="deleteConfirmInput">Type <strong>DELETE</strong> to confirm</label>
+                        <input class="form-control" id="deleteConfirmInput" type="text" autocomplete="off"
+                            v-model="deleteConfirmText" :disabled="deleting" @keyup.enter="confirmDeleteAccount">
+                        <p v-if="deleteError" class="text-danger mt-3 mb-0" role="alert"><i class="fa-solid fa-circle-exclamation me-2"></i>{{ deleteError }}</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ghost" data-bs-dismiss="modal" :disabled="deleting">Cancel</button>
+                        <button type="button" class="btn btn-danger" :disabled="deleting || deleteConfirmText !== 'DELETE'" @click="confirmDeleteAccount">
+                            <span v-if="deleting" class="spinner-border spinner-border-sm me-2"></span>Delete account
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <!-- Footer component -->
         <footer-component></footer-component>

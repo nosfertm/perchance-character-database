@@ -26,7 +26,9 @@ document.addEventListener('DOMContentLoaded', async () => {
                 avatarFile: null,
                 saveSuccess: false,
                 saveError: null,
-                deleteModalVisible: false
+                deleting: false,
+                deleteConfirmText: '',
+                deleteError: ''
             };
         },
         methods: {
@@ -194,21 +196,23 @@ document.addEventListener('DOMContentLoaded', async () => {
             },
 
             // Show delete account confirmation
-            showDeleteConfirmation() {
-                if (confirm('Are you sure you want to delete your account? This action cannot be undone.')) {
-                    this.deleteAccount();
-                }
+            askDeleteAccount() {
+                this.deleteConfirmText = '';
+                this.deleteError = '';
+                bootstrap.Modal.getOrCreateInstance(this.$refs.deleteAccountModal).show();
             },
 
-            // Delete account
-            async deleteAccount() {
-                this.loading = true;
+            // Delete account (favorites, profile, avatar and auth user: see DatabaseService.deleteAccount)
+            async confirmDeleteAccount() {
+                if (this.deleting || this.deleteConfirmText !== 'DELETE') return;
+                this.deleting = true;
+                this.deleteError = '';
 
                 try {
                     const { error } = await DatabaseService.deleteAccount();
 
                     if (error) {
-                        alert('Failed to delete account: ' + (error.message || error));
+                        this.deleteError = 'Failed to delete account: ' + (error.message || error);
                         return;
                     }
 
@@ -216,13 +220,12 @@ document.addEventListener('DOMContentLoaded', async () => {
                     this.stUser.clearUser();
 
                     // Redirect to homepage after successful deletion
-                    alert('Your account has been deleted.');
                     window.location.href = '/';
                 } catch (error) {
                     console.error('Error deleting account:', error);
-                    alert('An unexpected error occurred while deleting your account.');
+                    this.deleteError = 'An unexpected error occurred while deleting your account.';
                 } finally {
-                    this.loading = false;
+                    this.deleting = false;
                 }
             }
         }
