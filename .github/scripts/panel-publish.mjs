@@ -3,19 +3,26 @@
  *
  *   node panel-publish.mjs build  --inbox=<dir> --root=<repo checkout> [--results=panel-results.json]
  *   node panel-publish.mjs finish [--results=panel-results.json] [--sync-failed]
+ *   node panel-publish.mjs summary [--results=panel-results.json]
  *
  * build   builds every inbox entry with panel-build.mjs, oldest first, applying each entry's
  *         removes and writes to <root> before building the next one (so two creates with the
  *         same name get distinct folders). A failed entry is recorded with its error and
  *         leaves <root> alone. A deleted character is hidden (characters.is_approved = false).
- *         Writes the results file: [{ submissionId, characterId, action, error, entry }]
- *         (entry is the inbox directory name, for the cleanup).
+ *         Writes the results file: [{ submissionId, characterId, action, error, entry, folder,
+ *         name, author, private }] (entry is the inbox directory name, for the cleanup; name,
+ *         author and private come from the folder's manifest, for the summary).
  * finish  moves each submission row to published or failed. A create or update is published
  *         only when the sync really wrote its characters row. With --sync-failed (the sync step
  *         failed) a create or update whose row is missing is left queued: it is "pending", not
  *         failed, and the next run finishes it. The results file is rewritten with
  *         status and concluded (published/failed: true, pending or not updated: false) per entry;
  *         the cleanup step removes only the concluded entries from the inbox.
+ * summary appends a table of the results to the job summary ($GITHUB_STEP_SUMMARY, else stdout).
+ *         The repository is public, and so is its job summary: it names only what main already
+ *         shows (folder, character name, the card's author). A private character, an entry
+ *         without a readable manifest and a failed entry are listed without name or author;
+ *         the account (userId) never appears.
  *
  * Environment: SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY (hide, finish), FREEIMAGE_TOKEN
  * (re-hosting embedded images), SCRAPER_DIR (the scraper checkout, see panel-build.mjs).
@@ -59,21 +66,41 @@ export function applyBuild(root, result) {
     }
 }
 
+// The manifest of a folder under root, null when it is missing or unreadable
+function manifestOf(root, folder) {
+    try {
+        return JSON.parse(fs.readFileSync(path.join(root, folder, 'manifest.json'), 'utf8'));
+    } catch {
+        return null;
+    }
+}
+
 /**
  * Builds every entry of the inbox in order, applying each successful one to opts.root.
  * opts: { root, now, upload, categories, hide(characterId) } (hide runs after a delete was applied).
- * Returns the results: [{ submissionId, characterId, action, error, entry }].
+ * Returns the results: [{ submissionId, characterId, action, error, entry, folder, name, author, private }].
  */
 export async function buildAll(inboxDir, { hide, ...opts }) {
     const results = [];
     for (const { name, dir } of listInboxEntries(inboxDir)) {
         const built = await buildEntry(dir, opts);
+        const folder = built.error ? null : built.folder;
+        // A delete's manifest is read before its folder goes, the others' after their writes
+        let manifest = folder && built.action === 'delete' ? manifestOf(opts.root, folder) : null;
         if (!built.error) {
             applyBuild(opts.root, built);
             if (built.hide && hide) await hide(built.hide);
         }
+        if (folder && built.action !== 'delete') manifest = manifestOf(opts.root, folder);
         console.log(`${name}: ${built.action ?? 'invalid'} ${built.error ? `FAILED (${built.error})` : 'built'}`);
-        results.push({ submissionId: built.submissionId, characterId: built.characterId, action: built.action, error: built.error, entry: name });
+        results.push({
+            submissionId: built.submissionId, characterId: built.characterId, action: built.action, error: built.error, entry: name,
+            folder,
+            name: manifest?.name ?? null,
+            author: manifest?.author ?? null,
+            // Unknown counts as private: nothing is named without a manifest saying it is public
+            private: manifest?.visibility !== 'public'
+        });
     }
     return results;
 }
@@ -122,6 +149,43 @@ export async function finishResults(db, results, now = () => new Date(), { syncF
         }
     }
     return { failures, outcomes };
+}
+
+// A table cell: no line breaks, pipes or HTML; markdown punctuation is shown as text
+const cell = text => String(text).replace(/\s+/g, ' ').trim().replace(/[\\`*_{}[\]()<>#+!|~]/g, ch => `\\${ch}`);
+
+/**
+ * The job summary of a results file (from build, or rewritten by finish) as markdown.
+ * treeUrl: the URL of main's tree (a folder link is treeUrl/<folder>), null for no links.
+ */
+export function formatSummary(results, treeUrl = null) {
+    const statusOf = result => result.status ?? (result.error ? 'failed' : 'built (not marked)');
+    const counts = new Map();
+    for (const result of results) counts.set(statusOf(result), (counts.get(statusOf(result)) ?? 0) + 1);
+    const lines = ['# Author panel submissions', ''];
+    if (!results.length) return [...lines, 'No entry was processed.'].join('\n');
+    lines.push(`${results.length} entr${results.length === 1 ? 'y' : 'ies'}: ${[...counts].map(([status, n]) => `${n} ${status}`).join(', ')}.`, '');
+    lines.push('| Action | Character | Author | Status | Submission |', '| --- | --- | --- | --- | --- |');
+    for (const result of results) {
+        let character = '—';
+        let author = '—';
+        if (result.folder && !result.error) {
+            if (result.private) {
+                character = '🔒 private character';
+            } else {
+                const label = cell(result.name || path.posix.basename(result.folder));
+                // A deleted folder is no longer on main: no link
+                character = treeUrl && result.action !== 'delete'
+                    ? `[${label}](${treeUrl}/${result.folder.split('/').map(encodeURIComponent).join('/')})`
+                    : label;
+                author = cell(result.author || 'Anonymous');
+            }
+        }
+        const status = statusOf(result) + (result.error ? ` (\`${result.error.replace(/`/g, "'")}\`)` : '');
+        const id = String(result.submissionId ?? result.entry ?? '').slice(0, 8);
+        lines.push(`| ${cell(result.action ?? 'invalid')} | ${character} | ${author} | ${status} | \`${id.replace(/`/g, '')}\` |`);
+    }
+    return lines.join('\n');
 }
 
 /* --------------------------------- Main -------------------------------- */
@@ -181,12 +245,22 @@ async function runFinish(args) {
     if (failures.length) throw new Error(`Could not update ${failures.length} submission(s):\n${failures.join('\n')}`);
 }
 
+function runSummary(args) {
+    const file = args.results || 'panel-results.json';
+    const results = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
+    const { GITHUB_SERVER_URL: server, GITHUB_REPOSITORY: repo } = process.env;
+    const summary = `${formatSummary(results, server && repo ? `${server}/${repo}/tree/main` : null)}\n`;
+    if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary);
+    else process.stdout.write(summary);
+}
+
 async function main() {
     const [command, ...rest] = process.argv.slice(2);
     const args = parseArgs(rest);
     if (command === 'build') await runBuild(args);
     else if (command === 'finish') await runFinish(args);
-    else throw new Error('Usage: panel-publish.mjs build --inbox=<dir> --root=<repo> | finish [--results=<file>] [--sync-failed]');
+    else if (command === 'summary') runSummary(args);
+    else throw new Error('Usage: panel-publish.mjs build --inbox=<dir> --root=<repo> | finish [--results=<file>] [--sync-failed] | summary [--results=<file>]');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {

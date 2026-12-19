@@ -37,6 +37,7 @@
 # Repository secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, FREEIMAGE_TOKEN
 # (re-hosts images embedded in share files), WORKER_REFRESH_SECRET (catalog nudge)
 # Scripts: .github/scripts/panel-publish.mjs, panel-build.mjs, sync-characters.mjs
+# Job summary: a table of the processed entries (panel-publish.mjs summary), after the sync report
 
 name: Publish author panel submissions
 
@@ -197,6 +198,11 @@ jobs:
             SYNC_FLAG="--sync-failed"
           fi
           node db/.github/scripts/panel-publish.mjs finish --results=panel-results.json $SYNC_FLAG
+
+      # Public, like the repository: only what main already shows (see panel-publish.mjs summary)
+      - name: Summarize the submissions
+        if: always() && steps.build.outcome == 'success'
+        run: node db/.github/scripts/panel-publish.mjs summary --results=panel-results.json
 
       - name: Upload the results
         if: always() && steps.build.outcome == 'success'

@@ -5,7 +5,7 @@ import path from 'node:path';
 import test from 'node:test';
 import zlib from 'node:zlib';
 
-import { applyBuild, buildAll, finishResults, listInboxEntries } from '../panel-publish.mjs';
+import { applyBuild, buildAll, finishResults, formatSummary, listInboxEntries } from '../panel-publish.mjs';
 
 const fixture = fs.readFileSync(new URL('./fixtures/share-small.gz', import.meta.url));
 const categories = JSON.parse(fs.readFileSync(new URL('../../../categories.json', import.meta.url), 'utf8'));
@@ -118,7 +118,8 @@ test('buildAll builds two same-name creates into distinct folders, in order', as
     assert.deepEqual(charactersOf(root, 'sfw'), ['Asoda by Zoe_Author', 'Asoda by Zoe_Author_2']);
     assert.ok(results[0].characterId && results[1].characterId && results[0].characterId !== results[1].characterId);
     // Only the documented keys (plus the inbox directory name) reach the results file
-    assert.deepEqual(Object.keys(results[0]).sort(), ['action', 'characterId', 'entry', 'error', 'submissionId']);
+    assert.deepEqual(Object.keys(results[0]).sort(),
+        ['action', 'author', 'characterId', 'entry', 'error', 'folder', 'name', 'private', 'submissionId']);
 });
 
 test('buildAll records a failed entry and does not apply its writes', async () => {
@@ -255,4 +256,49 @@ test('finish with syncFailed leaves a create or update without a row queued and 
     // s1 is not patched at all
     assert.deepEqual(db.calls.filter(call => call.method === 'PATCH').map(call => call.pathAndQuery),
         ['character_submissions?id=eq.s2', 'character_submissions?id=eq.s3', 'character_submissions?id=eq.s4']);
+});
+
+test('buildAll records folder, name, author and visibility for the summary', async () => {
+    const root = tempDir();
+    const inbox = path.join(tempDir(), 'inbox');
+    inboxEntry(inbox, 'sub-1', { createdAt: '2026-12-11T08:00:00.000Z' });
+    inboxEntry(inbox, 'sub-2', {
+        createdAt: '2026-12-11T09:00:00.000Z', shareFileId: 'c'.repeat(32),
+        form: { description: 'Hidden.', rating: 'sfw', tags: {}, visibility: 'private' }
+    }, otherShare('A private Asoda.'));
+    inboxEntry(inbox, 'sub-3', { createdAt: '2026-12-11T10:00:00.000Z', form: null });
+
+    const [shown, hidden, failed] = await buildAll(inbox, options(root));
+    assert.deepEqual([shown.folder, shown.name, shown.author, shown.private],
+        ['ai-character-chat/characters/sfw/Asoda by Zoe_Author', 'Asoda', 'Zoe Author', false]);
+    assert.equal(hidden.private, true);
+    assert.deepEqual([failed.folder, failed.name, failed.author, failed.private], [null, null, null, true]);
+
+    // A delete reads the manifest before the folder goes
+    const second = path.join(tempDir(), 'inbox');
+    inboxEntry(second, 'sub-4', { action: 'delete', characterId: shown.characterId, form: null });
+    const [deleted] = await buildAll(second, options(root));
+    assert.deepEqual([deleted.folder, deleted.name, deleted.private], [shown.folder, 'Asoda', false]);
+});
+
+test('formatSummary names public characters only and never the account', () => {
+    const tree = 'https://github.com/owner/repo/tree/main';
+    const summary = formatSummary([
+        { submissionId: '11111111-aaaa', action: 'create', error: null, folder: 'ai-character-chat/characters/sfw/Asoda by Zoe_Author',
+            name: 'Asoda | *bold*', author: 'Zoe Author', private: false, status: 'published', userId: USER },
+        { submissionId: '22222222-bbbb', action: 'update', error: null, folder: 'ai-character-chat/characters/nsfw/Secret by Zoe',
+            name: 'Secret', author: 'Zoe Author', private: true, status: 'published' },
+        { submissionId: '33333333-cccc', action: 'create', error: 'invalid-request', folder: null, name: null, author: null, private: true, status: 'failed' },
+        { submissionId: '44444444-dddd', action: 'delete', error: null, folder: 'ai-character-chat/characters/sfw/Gone by Zoe',
+            name: 'Gone', author: 'Zoe Author', private: false }
+    ], tree);
+    assert.match(summary, /4 entries: 2 published, 1 failed, 1 built \(not marked\)\./);
+    assert.ok(summary.includes(`[Asoda \\| \\*bold\\*](${tree}/ai-character-chat/characters/sfw/Asoda%20by%20Zoe_Author)`));
+    assert.ok(summary.includes('| update | 🔒 private character | — | published | `22222222` |'));
+    assert.ok(summary.includes('| create | — | — | failed (`invalid-request`) | `33333333` |'));
+    // A deleted folder is not linked
+    assert.ok(summary.includes('| delete | Gone | Zoe Author | built (not marked) | `44444444` |'));
+    assert.ok(!summary.includes('Secret'));
+    assert.ok(!summary.includes(USER));
+    assert.match(formatSummary([]), /No entry was processed\./);
 });
