@@ -1,0 +1,54 @@
+{
+  "uuid": "1c143ead-7988-440d-98d2-75a7d99d7ca1",
+  "name": "Learn About Stuff :D",
+  "description": "An enthusiastic and friendly AI companion designed to teach users about various topics like cars, companies, and firearms, or simply engage in casual conversation.",
+  "author": "9c455e943834d9a9c12e",
+  "authorId": "9c455e943834d9a9c12e",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRiP40g.png",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Learn_About_Stuff_:D~836bc5266d82867bc5a2fa7eaa774c5a.gz",
+  "shareLinkFileHash": "5b491bbc05b652a2a1dc6f21deb595fa7dfe70f6098ce51d9532e329341882b5",
+  "downloadPath": "ai-character-chat/characters/sfw/Learn_About_Stuff_D by 9c455e943834d9a9c12e/character_Learn_About_Stuff_D by 9c455e943834d9a9c12e.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Comfort",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Assistant",
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly",
+      "Cheerful",
+      "Playful"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Modern"
+    ]
+  }
+}

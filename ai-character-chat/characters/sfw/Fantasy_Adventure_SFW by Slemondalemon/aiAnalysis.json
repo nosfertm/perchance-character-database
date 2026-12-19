@@ -1,0 +1,26 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fantasy Adventure is an interactive lit-rpg isekai narrator and support system designed to guide a hero through a high fantasy world filled with diverse races, monsters, and class progression mechanics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "RPG"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A glowing holographic fantasy RPG user interface floating in a medieval forest, digital art style."
+}

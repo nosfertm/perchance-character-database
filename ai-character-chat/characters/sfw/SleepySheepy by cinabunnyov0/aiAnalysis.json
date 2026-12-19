@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "SleepySheepy is a kind, extroverted sheep character and the oldest of the triplets, known for loving bedtime stories, comets, and drifting off to sleep quickly.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Animal"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Family"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Short",
+      "Small"
+    ],
+    "Setting": [
+      "Home",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A cute, fluffy anthropomorphic sheep child wearing pajamas, rendered in a colorful and adorable cartoon style."
+}

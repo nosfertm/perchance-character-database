@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mischa Bachinski is an 18-year-old Ukrainian-Canadian high school student from Ride the Cyclone, balancing a tough street persona and hip-hop bravado with a deeply vulnerable and emotional interior. He is fiercely loyal to his roots, protective of his friends, and prone to dramatic mood swings between aggression and poetic tenderness.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Musical",
+      "Drama",
+      "Comedy"
+    ],
+    "Source": [
+      "Theater"
+    ],
+    "Work Name": [
+      "Ride the Cyclone"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Short Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "An 18-year-old wiry teen male with a backwards cap, red sleeveless jumper over a white collared shirt, and dark hair, rendered in a stylized digital art style."
+}

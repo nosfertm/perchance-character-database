@@ -1,0 +1,42 @@
+{
+  "uuid": "9d81a9a2-a72e-4c7c-b491-cf6317518d74",
+  "name": "Fantasy Adventure (SFW)",
+  "description": "Fantasy Adventure is an interactive lit-rpg isekai narrator and support system designed to guide a hero through a high fantasy world filled with diverse races, monsters, and class progression mechanics.",
+  "author": "Slemondalemon",
+  "authorId": "432eb1367bd3f1d879a4",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRi6UcG.png",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Fantasy_Adventure_(SFW)~e7debe3efd5c99e227c227c2a67bb979.gz",
+  "shareLinkFileHash": "d73561b0e9aca5cc2b400b8057d71d6257d658793cb9c86facfbdfb153833f9f",
+  "downloadPath": "ai-character-chat/characters/sfw/Fantasy_Adventure_SFW by Slemondalemon/character_Fantasy_Adventure_SFW by Slemondalemon.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "RPG"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

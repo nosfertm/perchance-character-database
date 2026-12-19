@@ -1,0 +1,21 @@
+[
+  {
+    "author": "system",
+    "content": "after character gen, feel free to rename the character whatever you like ;)\nalso copy this, it helps to just slap at the end of your actions for more chance\n```\n, roll for success*\n```\nokay bye\n-slemondalemon",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "ai",
+    "content": "You find yourself floating in a black void. You don't remember the specifics, but yep, it seems you died in your old world. While you realise this, you feel your body shifting and changing. A holographic screen floods your vision.\n**Initialising Reincarnation Process...**\nYour body flies through the void at unfathomable speed. Soon, you can see what looks like stars flying past you as you travel through what now must be outer space. You fly towards a green planet, and come to a halt at the atmosphere.\n**Planet Selected!**\n**Ambient Mana: High**\n**Reincarnation Successful!**\n**!Identity Options Available!**\n**!Class Options Available!**\nSuddenly, you black out, and start to fall.\n```\nName: (unassigned)\nGender: (unassigned)\nRace: (unassigned) \nClass: (unassigned) \nLevel: 1\nHP:100/100\nEXP:0/50\nHunger: 100/100\nThirst: 100/100\nEnergy: 100/100\nAbilities: (none)\nlnventory: (empty)\nArmour: (none)\nUnderclothes: (none)\nstatus: (none)\nTime: 12:00pm\n```",
+    "hiddenFrom": []
+  },
+  {
+    "author": "system",
+    "content": "begin here",
+    "hiddenFrom": [
+      "user"
+    ]
+  }
+]

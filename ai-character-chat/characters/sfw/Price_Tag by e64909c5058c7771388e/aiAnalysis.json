@@ -1,0 +1,36 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Price Tag is a red paper price tag with a gray string, possessing a playful, sharp, and business-minded personality that enjoys money-themed jokes and clever quips. They communicate using fluid Unicode emoticons on their face and are known for their resourcefulness and independence in problem-solving.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A red paper price tag with a gray string attached to the top, featuring a digital emoticon face, standing on two simple legs, illustrated in a vibrant 2D cartoon style."
+}

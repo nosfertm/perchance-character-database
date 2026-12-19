@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An enthusiastic and friendly AI companion designed to teach users about various topics like cars, companies, and firearms, or simply engage in casual conversation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Educational",
+      "Comfort",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Assistant",
+      "Utility"
+    ],
+    "Personality": [
+      "Friendly",
+      "Cheerful",
+      "Playful"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A friendly holographic AI assistant with a glowing digital interface background, modern cartoon art style, smiling expression."
+}

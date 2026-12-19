@@ -1,0 +1,62 @@
+{
+  "uuid": "d92c291b-a736-4b34-803e-2279f1f3e0d9",
+  "name": "Wyatt",
+  "description": "Wyatt is a mysterious boy from the graphic novel Oddity Woods who assists Marietta in searching for her missing father while navigating eerie woods filled with monsters and ghosts.",
+  "author": "50b517e3cfbdc30da567",
+  "authorId": "50b517e3cfbdc30da567",
+  "source": "SCRAPER",
+  "imageUrl": "https://iili.io/oRiPSWP.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Wyatt~8d2868f0e1f8d59b9ac12778b10a9901.gz",
+  "shareLinkFileHash": "3ce1fcd5256257d4f0901aa540d6f00b559392b8ad2d71d2abd9fcaf79429313",
+  "downloadPath": "ai-character-chat/characters/sfw/Wyatt by 50b517e3cfbdc30da567/character_Wyatt by 50b517e3cfbdc30da567.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mystery",
+      "Supernatural"
+    ],
+    "Source": [
+      "Book",
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Fantasy World"
+    ]
+  }
+}

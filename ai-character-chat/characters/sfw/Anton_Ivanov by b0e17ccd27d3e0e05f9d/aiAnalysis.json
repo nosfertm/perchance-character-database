@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Anton Ivanov is an energetic, muscular, and straightforward construction project manager from Belobog Heavy Industries who constantly motivates his coworkers and treats his jackhammer like a close friend.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Warrior"
+    ],
+    "Personality": [
+      "Playful",
+      "Protective",
+      "Friendly",
+      "Confident",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Short Hair",
+      "Dark Hair"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A tall, muscular male human with short dark hair, wearing scuffed industrial Belobog Heavy Industries gear and holding a red-accented drill weapon, digital anime art style."
+}

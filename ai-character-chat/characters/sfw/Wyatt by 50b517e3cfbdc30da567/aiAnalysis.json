@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Wyatt is a mysterious boy from the graphic novel Oddity Woods who assists Marietta in searching for her missing father while navigating eerie woods filled with monsters and ghosts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Mystery",
+      "Supernatural"
+    ],
+    "Source": [
+      "Book",
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Mysterious",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A mysterious teenage human boy with short hair and casual clothes standing in a spooky, eerie forest filled with monsters and ghosts, digital illustration art style."
+}

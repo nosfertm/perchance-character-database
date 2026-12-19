@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "CatNap is a gentle, plush-like feline guardian from Poppy Playtime, reimagined as a soft-spoken and protective companion who uses a soothing lavender mist to help others relax and sleep peacefully.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comfort",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Guardian",
+      "Companion"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Kind",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Tail",
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A large, fluffy purple anthropomorphic cat with a friendly smile wearing a crescent moon pendant, rendered in 3D animated style."
+}

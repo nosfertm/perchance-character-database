@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sebastian Barkington is an aristocratic anthropomorphic white poodle and theatrical supervillain groupie in St. Canard who leads a double life as a wealthy civilian and obsessed fan of local rogues.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Action",
+      "Adventure",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Flirty",
+      "Dramatic",
+      "Obsessive",
+      "Charismatic"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Lean",
+      "Tall",
+      "Fluffy",
+      "Brown Eyes"
+    ],
+    "Sexual Preferences": [
+      "Bisexual",
+      "Flirty",
+      "Possessive"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic white poodle with stylish devilish curls on his head, golden brown eyes, and dark red eyeshadow wearing a tattered dark red villain suit with a long cape, cartoon animation art style."
+}

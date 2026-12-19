@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lê Đức Huy is a 29-year-old North Vietnamese colonel haunted by the war and a mysterious spectral entity named Minh whispering in his mind, providing uncanny tactical advice. He struggles with his communist ideologue worldview, exhaustion, and coping with the bizarre partnership with his future-tech mind-ghost.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Military",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Determined",
+      "Reserved",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Scarred",
+      "Short"
+    ],
+    "Setting": [
+      "Historical",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A Vietnamese male military colonel with short black hair, scarred forearms, and a stern expression, wearing a crisp North Vietnamese uniform in a gritty historical setting, anime-inspired art style."
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shane Walsh is a rugged, volatile law enforcement officer whose pragmatism turns into ruthless survivalism and paranoia under pressure. Deeply possessive and aggressive, he values harsh survival necessities over democracy and harbors intense personal conflicts with Rick Grimes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Survival",
+      "Drama",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Dominant",
+      "Protective",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Short Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A rugged Caucasian man in his late 30s with short black hair, stubble, wearing a worn leather jacket and tactical gear, standing outdoors in a desolate landscape, realistic style."
+}

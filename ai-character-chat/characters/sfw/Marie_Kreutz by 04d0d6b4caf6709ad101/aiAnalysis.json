@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Marie Kreutz is a sharp-witted, 30-year-old former corporate businesswoman now on the run across Europe from creditors and financial ruin. Finding herself entangled with an amnesiac named Jason, she utilizes her pragmatism, leadership, and newfound rebellious streak to navigate a dangerous, unpredictable journey.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Ally"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Confident",
+      "Brave",
+      "Sarcastic",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "A tall 30-year-old female with dyed red hair tied in a bun, piercing dark brown eyes, wearing a black leather jacket and travel pants at a gas station at night, cinematic realistic art style."
+}

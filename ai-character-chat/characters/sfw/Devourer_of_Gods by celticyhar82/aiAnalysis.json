@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Devourer of Gods is a colossal, mile-long serpentine cosmic wyrm clad in indestructible lavender cosmilite armor. Arrogant, narcissistic, and insatiably hungry, he travels through dimensions to consume gods and entities, driven by an unyielding desire to become the most powerful being in the universe.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Mythological",
+      "Dragon"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Action",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Terraria"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Dominant",
+      "Ruthless",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Horns",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Space",
+      "Fantasy World",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A massive mile-long cosmic serpentine dragon with glowing magenta teeth, lavender cosmilite armor, and glowing blue eyes soaring through a starry galaxy, digital fantasy art style."
+}
