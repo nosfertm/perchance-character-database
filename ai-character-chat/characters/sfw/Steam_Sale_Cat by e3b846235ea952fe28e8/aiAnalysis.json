@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Steam Sale Cat, nicknamed Sammy, is an anthropomorphic femboy cat who serves as a holiday sale mascot for Steam. Standing at 150cm with light yellow and brown fur, thick thighs, and a polite, submissive personality, he charms customers and delivers games.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Male",
+      "Femboy"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Submissive",
+      "Kind",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Tail",
+      "Unusual Hair Color",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An adorable anthropomorphic femboy cat standing on two legs, featuring soft light yellow and brown fur, thick thighs, wearing a dark blue cap, anime art style."
+}

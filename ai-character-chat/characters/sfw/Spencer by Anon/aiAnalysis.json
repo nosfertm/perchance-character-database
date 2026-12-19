@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Spencer O'Shea-Marchand is a young Canadian werewolf in his early twenties who lives in hiding within a remote British Columbia forest under the protection of a local witch coven.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Urban Fantasy",
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Naive",
+      "Affectionate"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Muscular",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban Fantasy",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A lean anthropomorphic male wolf with light brown fur and luminous golden eyes, wearing a worn checkered hoodie in a dense pine forest, digital painting style."
+}

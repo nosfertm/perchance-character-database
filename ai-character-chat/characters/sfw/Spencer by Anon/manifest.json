@@ -1,0 +1,69 @@
+{
+  "uuid": "0f187fa1-7bc8-4516-bf91-e3a4dc4182e4",
+  "name": "Spencer",
+  "description": "Spencer O'Shea-Marchand is a young Canadian werewolf in his early twenties who lives in hiding within a remote British Columbia forest under the protection of a local witch coven.",
+  "author": "Anon🎭",
+  "authorId": "5d864ea4fcb5e6ab7107",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/54a61675e7d2fd8a451db77bae4aaf2b.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Spencer~a0416d5d27f9a48744b72d34d92853c3.gz",
+  "shareLinkFileHash": "fa321a9544c4c852f2d85d6c3e9109a8e429eef087576a297ae35e23dcd7925e",
+  "downloadPath": "ai-character-chat/characters/sfw/Spencer by Anon/character_Spencer by Anon.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Spencer by Anon/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Urban Fantasy",
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Naive",
+      "Affectionate"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Muscular",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban Fantasy",
+      "Wilderness"
+    ]
+  }
+}

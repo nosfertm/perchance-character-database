@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://files.catbox.moe/4bsktu.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.7629985213279724
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.23660047352313995
+      },
+      {
+        "className": "Porn",
+        "probability": 0.00024284003302454948
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.00014054824714548886
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00001758934376994148
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]
