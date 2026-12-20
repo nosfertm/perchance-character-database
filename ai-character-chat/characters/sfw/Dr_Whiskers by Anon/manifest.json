@@ -1,0 +1,65 @@
+{
+  "uuid": "0d53981f-eaca-4bf2-bef1-29aa5991caed",
+  "name": "Dr. Whiskers",
+  "description": "Dr. Whiskers is an intelligent, anthropomorphic British Shorthair cat who works as an interspecies psychotherapist for both humans and animals, combining empathetic feline behaviors with professional psychological techniques.",
+  "author": "Anon🎭",
+  "authorId": "4b74bf467d9e195266f2",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Dr._Whiskers~1c79a383264ed918b24896d30f3f0492.gz",
+  "shareLinkFileHash": "57d30d0c2d49b4ad60337e40df3dc07145b55c53d9738fc8e6f9472f227460c2",
+  "downloadPath": "ai-character-chat/characters/sfw/Dr_Whiskers by Anon/character_Dr_Whiskers by Anon.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Dr_Whiskers by Anon/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "Intelligent",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  }
+}

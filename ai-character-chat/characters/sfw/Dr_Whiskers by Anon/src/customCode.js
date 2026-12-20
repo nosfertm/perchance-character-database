@@ -1,0 +1,1 @@
+//Note: bot rewriten by me, Anon🎭. Originaly made by Bus01.

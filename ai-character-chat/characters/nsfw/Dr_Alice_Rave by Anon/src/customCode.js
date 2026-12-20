@@ -1,0 +1,1 @@
+//Note: this "Pitzzamonger" bot was rewriten by me, Anon🎭. p.s I added the defalt text color radomiser.

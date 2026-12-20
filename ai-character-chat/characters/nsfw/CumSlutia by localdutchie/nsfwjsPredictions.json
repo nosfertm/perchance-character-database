@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://files.catbox.moe/onib2p.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Hentai",
+        "probability": 0.8323736786842346
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.1629801094532013
+      },
+      {
+        "className": "Porn",
+        "probability": 0.004211346618831158
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00024407164892181754
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.00019074056763201952
+      }
+    ],
+    "containsNSFW": true,
+    "error": null
+  }
+]

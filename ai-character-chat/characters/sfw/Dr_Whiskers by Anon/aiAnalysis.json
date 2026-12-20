@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Whiskers is an intelligent, anthropomorphic British Shorthair cat who works as an interspecies psychotherapist for both humans and animals, combining empathetic feline behaviors with professional psychological techniques.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Companion"
+    ],
+    "Personality": [
+      "Caring",
+      "Intelligent",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Tail"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic British Shorthair cat wearing tiny glasses and a professional suit, sitting in a therapist office in a cozy cartoon art style."
+}

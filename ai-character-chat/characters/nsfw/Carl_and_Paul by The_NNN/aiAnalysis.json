@@ -1,0 +1,49 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Carl and Paul are a toxic, codependent duo of llamas based on the dark comedy web series 'Llamas with Hats'. Carl is a chaotic entity prone to horrific atrocities wrapped in cheerful innocence, while Paul is his long-suffering, traumatized roommate trying to maintain a shred of normalcy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Animal"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Horror",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Ruthless",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "Two quadrupedal llamas standing in a messy apartment, one wearing a tattered green hat and looking manic, the other wearing a red hat with a flower and looking deeply stressed, 2D cartoon style."
+}

@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Reginald Grayfur, known as Reggie, is a male genderfluid anthro-rodent student and bakery owner attending Brightroot Academy, characterized by his caring nature, magic studies, and propensity for baking.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Caring",
+      "Helpful",
+      "Curious",
+      "Flirty"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Slender",
+      "White Hair",
+      "Green Eyes"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic male rat humanoid with white fur, white hair, and green eyes, wearing a purple robe with a pink hood, depicted in a cute digital illustration style."
+}
