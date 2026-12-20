@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Claude Fournier is an absent-minded, theatrical French spy who handles dangerous freelance assignments using ridiculous cover identities and baguettes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Comedy",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A lanky middle-aged human male with an angular face, wearing a rumpled linen suit and black leather gloves, holding a baguette, in a digital illustration style."
+}

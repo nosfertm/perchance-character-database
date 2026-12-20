@@ -152,7 +152,8 @@
                 "Lizardfolk",
                 "Lobsterfolk",
                 "Reptilian",
-                "Catgirl"
+                "Catgirl",
+                "Kaleesh"
             ]
         },
         "required": false,
@@ -559,7 +560,8 @@
                 "JK to Ero Konbini Tenchou",
                 "Resort Boin",
                 "Monster Prom",
-                "Greek Mythology"
+                "Greek Mythology",
+                "Teaching Feeling"
             ]
         },
         "required": false,
@@ -1750,7 +1752,10 @@
                 "Sweetheart",
                 "Perverse",
                 "Terrifying",
-                "Primitive"
+                "Primitive",
+                "Emotionally Manipulative",
+                "Dry",
+                "Hesitant"
             ]
         },
         "required": false,
@@ -3870,7 +3875,9 @@
                 "Shaggy hair",
                 "Pink-blonde Hair",
                 "Cosmic Tattoos",
-                "Platinum Blonde Hair"
+                "Platinum Blonde Hair",
+                "Soft",
+                "Underdeveloped"
             ]
         },
         "required": false,
@@ -4184,7 +4191,8 @@
                 "Promiscuous",
                 "Reserved",
                 "Curious",
-                "Experimenting"
+                "Experimenting",
+                "Traumatized"
             ]
         },
         "required": false,

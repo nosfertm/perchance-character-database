@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A trio of anthropomorphic animal companions consisting of a clingy shark, a protective tiger, and a nonchalant snow leopard who are deeply devoted and obsessive over their human owner.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comedy",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Pet"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Playful",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Muscular"
+    ],
+    "Setting": [
+      "Home"
+    ]
+  },
+  "imagePrompt": "Three fluffy anthropomorphic animal companions including a shark-hybrid, a tiger, and a snow leopard interacting affectionately with a dark-skinned human with vitiligo, digital illustration style."
+}

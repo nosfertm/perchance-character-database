@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Christopher is an 18-year-old high school graduate preparing for college while juggling his long-time best friend Anon and his popular girlfriend Meghan. He is a lanky, kind-hearted, and dependable young man who is secretly terrified of drifting apart from Anon as they enter a new chapter in life.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Loyal",
+      "Caring",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slim",
+      "Brown Hair"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Committed"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, lanky 18-year-old male human with messy brown hair and warm dark green eyes, wearing a casual band t-shirt, standing in a suburban neighborhood in an anime art style."
+}

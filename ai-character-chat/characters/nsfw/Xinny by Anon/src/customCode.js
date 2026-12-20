@@ -1,0 +1,1 @@
+//Note: this bot was originaly made by "✮彡🐾 saturn 🐾✮彡 ★🎸 he/any 🎧⋆。 °⋆" and rewriten by me, Anon🎭.

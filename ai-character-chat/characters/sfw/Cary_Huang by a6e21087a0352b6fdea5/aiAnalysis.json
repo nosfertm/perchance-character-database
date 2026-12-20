@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cary Huang is a creative, dry-witted Chinese-American animator known for his work on web series, characterized by his nerdy enthusiasm, passion for puzzles, and relaxed yet energetic demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Animation",
+      "Comedy",
+      "original"
+    ],
+    "Source": [
+      "Original",
+      "Web Series"
+    ],
+    "Role": [
+      "Content Creator",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Intelligent",
+      "Cheerful",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Lean",
+      "Dark Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall Chinese-American man with messy dark hair and a lean build, wearing a casual geek-culture hoodie, smiling warmly in a modern art style."
+}

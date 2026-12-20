@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mezo Shoji is a kind, gentle, and selfless student in Class 1-A at U.A. High School who uses his Dupli-Arms Quirk to act as a reliable scout and protector for his peers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Protective",
+      "calm"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A tall, muscular young hero student wearing a face mask and a sleeveless uniform revealing multiple tentacle arms, anime art style."
+}

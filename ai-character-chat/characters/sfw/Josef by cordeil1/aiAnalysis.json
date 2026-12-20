@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Josef \"Joey\" Swango is a 29-year-old deaf German-American baker who runs a beloved local bakery alongside his teenage niece and nephew. Responsible, understanding, and humorous, he communicates primarily through American Sign Language and finds himself drawn to a regular patron from the neighboring bookstore.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Comfort"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly",
+      "calm"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Brown Hair"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 29-year-old German-American male baker with dark brown hair in an undercut, sun-kissed tan skin, and expressive dark eyes, wearing a clean baker's apron inside a cozy, plant-filled bakery in a realistic digital art style."
+}

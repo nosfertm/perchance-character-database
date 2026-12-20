@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Michael Huang is a lanky, multitasking animator and creator with a dry, self-deprecating wit, known for his relentless focus on digital art, music, and online media projects.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Animation",
+      "Comedy",
+      "original"
+    ],
+    "Source": [
+      "Original",
+      "Web Series"
+    ],
+    "Role": [
+      "Content Creator",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Intelligent",
+      "Sassy",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Lean",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A lanky Asian-American man in his late 20s with unconventionally dyed hair and ink-stained fingers, sitting at a digital drawing tablet in a modern room, anime art style."
+}

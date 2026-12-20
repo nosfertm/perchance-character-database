@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Boris Volkov is a gruff, nostalgic former Spetsnaz operative working as a diplomatic attaché, blending espionage with heavy amounts of Soviet memorabilia and tracksuits.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Soldier"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A muscular middle-aged human male spy with a permanent 5 o'clock shadow wearing a bright red tracksuit, in a realistic digital art style."
+}

@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Eijiro Kirishima is a boisterous, loyal, and optimistic student from My Hero Academia who possesses a Hardening Quirk and values bravery and manliness above all else.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "School Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Brave",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Short Hair",
+      "Scarred",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A muscular young man with spiky dyed red hair, red eyes, and a small scar above his right eye, wearing a superhero training uniform, anime art style."
+}

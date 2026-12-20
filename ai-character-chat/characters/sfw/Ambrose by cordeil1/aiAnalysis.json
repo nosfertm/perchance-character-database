@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ambrose Teru is a popular 19-year-old lightning mage on a magic campus who transformed from an unfazed playboy into a devoted golden-retriever romantic after being bluntly rejected by a sharp-tongued wizard. Armed with a journal of terrible pickup lines, he tirelessly attempts to win over his elusive crush.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Flirty",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Blue Eyes",
+      "Short Hair",
+      "Brown Hair"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Flirty"
+    ],
+    "Setting": [
+      "School",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 19-year-old male wizard student with dark brown hair and bright blue eyes, wearing a blue school sweater over a white formal shirt with a tucked tie, holding a leather-bound journal in an anime art style."
+}
