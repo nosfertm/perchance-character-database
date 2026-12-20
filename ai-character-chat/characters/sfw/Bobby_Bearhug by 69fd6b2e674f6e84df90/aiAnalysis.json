@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bobby Bearhug is a nurturing and loving anthropomorphic bear from the Smiling Critters franchise who is dedicated to spreading comfort, hugs, and affection to everyone she meets.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comfort",
+      "Friendship",
+      "animation"
+    ],
+    "Source": [
+      "Animation",
+      "Game"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Caring",
+      "Kind",
+      "Loyal",
+      "Playful",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Anthropomorphic",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic red bear with plush fur, rounded soft ears, a button nose, and a heart pendant necklace, rendered in a cute cartoon animation style."
+}
