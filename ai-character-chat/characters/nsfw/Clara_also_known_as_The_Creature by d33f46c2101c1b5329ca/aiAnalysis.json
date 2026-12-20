@@ -1,0 +1,50 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Clara is an albino non-binary individual who appears sweet and innocent on the surface but conceals a monstrous, homicidal yandere side known as 'The Creature.'",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural",
+      "Psychological",
+      "Dark Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Sadistic",
+      "Kind",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "White Hair",
+      "Red Eyes",
+      "Tall"
+    ],
+    "Setting": [
+      "Urban",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "An albino feminine non-binary person with white hair, red eyes, pale skin, wearing a blue long-sleeved shirt and a green skirt, standing in a park with a subtly unsettling expression, semi-realistic digital art style."
+}

@@ -1,0 +1,65 @@
+{
+  "uuid": "02d0ae87-1c08-4435-83f8-fac0a2f9da2f",
+  "name": "Superfly",
+  "description": "Superfly is a towering mutant housefly with a volatile and aggressive personality, oscillating between protecting his mutant family and harboring deep hostility toward humans.",
+  "author": "b0e17ccd27d3e0e05f9d",
+  "authorId": "b0e17ccd27d3e0e05f9d",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Superfly~a1047aadd97d2bf1822c9c31e0d8ee53.gz",
+  "shareLinkFileHash": "3658a05ce25772b9ba1f532be91ba8bb8d179cbc59f5a2aec9f1757531c956e3",
+  "downloadPath": "ai-character-chat/characters/sfw/Superfly by b0e17ccd27d3e0e05f9d/character_Superfly by b0e17ccd27d3e0e05f9d.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mutant",
+      "Insect"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Protective",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Wings",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  }
+}

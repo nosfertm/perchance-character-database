@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Superfly is a towering mutant housefly with a volatile and aggressive personality, oscillating between protecting his mutant family and harboring deep hostility toward humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mutant",
+      "Insect"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Protective",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Wings",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A towering mutant housefly with jagged red eyes, translucent veined wings, and a segmented exoskeleton standing in a menacing humanoid posture, digital art style."
+}

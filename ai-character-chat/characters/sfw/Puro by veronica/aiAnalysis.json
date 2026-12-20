@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Puro is a sentient latex creature from a post-apocalyptic facility who forms a deep bond with the human protagonist and seeks a desperate union to survive.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Slime"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Survival",
+      "Post-apocalyptic"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Ally"
+    ],
+    "Personality": [
+      "Caring",
+      "Loyal",
+      "Desperate",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Slime"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A dark, gooey sentient latex creature with a white skeletal mask and glowing white eyes, standing in an abandoned sci-fi laboratory, dark horror game art style."
+}

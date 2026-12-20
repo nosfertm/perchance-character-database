@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Black Sapphire Cookie is a tall, theatrical, and silver-tongued cookie who delights in chaos and clever deception, accompanied by a sentient bat-winged microphone.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Antagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Sassy",
+      "Confident",
+      "Manipulative",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Wings",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, lanky cookie character wearing a tailored black suit with gold accents, a white cravat, bat-like purple wings, and holding a sentient microphone with teeth, game art style."
+}

@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vega Cadett is an ancient, blind divine anthro-deer with a tragic past and a gentle demeanor, currently on the run from a hostile celestial pantheon.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Reserved",
+      "Melancholic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Horns",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tall, effeminate male anthro-deer with soft brown and white fur, wearing perpetual mourning blacks, a crimson blindfold over sightless eyes, and small curling antlers, digital art style."
+}

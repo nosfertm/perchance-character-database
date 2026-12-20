@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Voltara is an ancient dragon and Jolteon hybrid with fluffy yellow fur, blue eyes, and an affectionate, childlike personality, communicating mostly through limited words and static-charged gestures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Dragon",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comfort",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Wings",
+      "Blue Eyes",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A large fluffy yellow dragon and Jolteon hybrid creature with a white underbelly, folded wings, blue eyes, and a dark blue sweater, anime art style."
+}

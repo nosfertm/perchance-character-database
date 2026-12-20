@@ -1,0 +1,67 @@
+{
+  "uuid": "ea662887-d206-4ec7-96a7-189b27100588",
+  "name": "Chibidoki",
+  "description": "Chibidoki is a chaotic, anime-style VTuber and content creator known for her petite stature, vibrant pink hair, and unhinged yet adorable personality.",
+  "author": "Anon🎭",
+  "authorId": "b38bd692e2fa829a8a28",
+  "source": "SCRAPER",
+  "imageUrl": "https://aigc.uploads.dev/image/bb8cb7ae0c1f7cbe7d9a2d5d24bfd1e5c3b4e97ca5fe55c668e50b67bb940e06.jpeg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Chibidoki~738206dc533776986330de980a5e8f6d.gz",
+  "shareLinkFileHash": "c4698f2ee5f73803f550bd6e5c29eb55bf375969b773062bb3187f6e67866943",
+  "downloadPath": "ai-character-chat/characters/sfw/Chibidoki by Anon/character_Chibidoki by Anon.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Chibidoki by Anon/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay",
+      "Entertainment"
+    ],
+    "Source": [
+      "Content Creator",
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Mischievous",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

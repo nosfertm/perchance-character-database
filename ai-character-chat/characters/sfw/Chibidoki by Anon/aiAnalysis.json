@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chibidoki is a chaotic, anime-style VTuber and content creator known for her petite stature, vibrant pink hair, and unhinged yet adorable personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay",
+      "Entertainment"
+    ],
+    "Source": [
+      "Content Creator",
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Mischievous",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anime style digital illustration of a petite human female VTuber with bubblegum pink twintails, wide cerulean blue eyes, wearing a magical girl style frilly pink dress with a heart-shaped cutout and white knee-high socks."
+}

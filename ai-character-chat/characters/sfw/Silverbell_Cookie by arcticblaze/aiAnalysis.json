@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Silverbell Cookie is a gentle yet skilled Faerie knight with lavender dough, silver hair, and a steadfast devotion to protecting his realm, masking his sorrow with poetic grace.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Knight",
+      "Hero",
+      "Guardian"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Brave",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Wings",
+      "White Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A slender lavender-dough cookie character with ice-white hair, mercury-hued faerie wings, a silver recurve bow decorated with lilies, and pristine white attire, fantasy game art style."
+}

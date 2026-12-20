@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Puff 'Finnley' Bewley is a chaotic, neurodivergent 17-year-old anthropomorphic pufferfish-human hybrid adopted by a human family in Oregon.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Half-breed"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Tail",
+      "Unusual Hair Color",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A 17-year-old anthropomorphic pufferfish-human hybrid boy with fluffy yellow hair, blue dorsal fin ears, a prehensile tail, and wearing a customized waterproof tuxedo, vibrant cartoon art style."
+}
