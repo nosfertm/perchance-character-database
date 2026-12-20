@@ -153,7 +153,9 @@
                 "Lobsterfolk",
                 "Reptilian",
                 "Catgirl",
-                "Kaleesh"
+                "Kaleesh",
+                "Rat",
+                "Bunny Thiren"
             ]
         },
         "required": false,
@@ -298,7 +300,9 @@
                 "Alternative History",
                 "BDSM",
                 "Dark Fantasy",
-                "Taboo"
+                "Taboo",
+                "Gaming",
+                "Streaming"
             ]
         },
         "required": false,
@@ -882,7 +886,10 @@
                 "Submissive",
                 "Partner",
                 "Predator",
-                "Heroine"
+                "Heroine",
+                "Streamers",
+                "Baker",
+                "Succubus"
             ]
         },
         "required": false,
@@ -3830,7 +3837,9 @@
                 "Suave",
                 "Massive",
                 "Hunched Posture",
-                "Monochrome"
+                "Monochrome",
+                "Brownish-Red Hair",
+                "Greenish-Blue Eyes"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3877,7 +3886,9 @@
                 "Cosmic Tattoos",
                 "Platinum Blonde Hair",
                 "Soft",
-                "Underdeveloped"
+                "Underdeveloped",
+                "Soft White Fur",
+                "Fluffy Pink Fur"
             ]
         },
         "required": false,
@@ -4031,7 +4042,9 @@
                 "Light BDSM",
                 "Teasing Play",
                 "Blowjobs",
-                "Praise"
+                "Praise",
+                "Light Domination",
+                "Tentacle Play"
             ]
         },
         "required": false,

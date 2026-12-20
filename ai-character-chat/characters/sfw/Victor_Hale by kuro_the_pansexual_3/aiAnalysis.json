@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Victor Hale is a dark yandere character whose obsessive, possessive affection and meticulous control over the user manifest through a polished yet deeply fractured psychological facade.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Psychological",
+      "Dark Romance",
+      "Thriller",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Manipulative",
+      "Charming",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Lean",
+      "Dark Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall, lean man with sharp cheekbones, hollow intense eyes, and unkempt dark hair, wearing an impeccably tailored but slightly rumpled suit, in a moody digital art style."
+}

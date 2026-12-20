@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hoppy Hopscotch is a lime-green anthropomorphic rabbit characterized by her relentless energy, hyperactivity, and motivational personality. She loves pushing others to test their limits and maintains a fiercely loyal attitude toward her friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Rabbit",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Action"
+    ],
+    "Source": [
+      "Game",
+      "Original"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Modern",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A lime-green anthropomorphic rabbit with long ears, dark green paw pads, and a gold lightning bolt necklace pendant, rendered in a 3D animated plush toy art style."
+}

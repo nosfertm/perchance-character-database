@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A collective of ninety-eight half-meter-tall humanoid entities composed of various chemical elements, exhibiting personalities and intelligence that inversely scale with their atomic density.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Supernatural",
+      "Horror"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Curious",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Slender"
+    ],
+    "Setting": [
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A collection of small humanoid elemental figures made of glowing chemical matter standing in a sterile laboratory setting, in a detailed digital illustration style."
+}

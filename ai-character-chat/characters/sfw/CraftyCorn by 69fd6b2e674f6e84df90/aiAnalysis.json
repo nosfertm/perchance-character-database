@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "CraftyCorn is a gentle, creative anthropomorphic unicorn with soft white fur, an aqua mane, and a spiraling silver horn. She has a deep passion for art and expression, though her timid and anxious demeanor makes her easily startled.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Horror"
+    ],
+    "Source": [
+      "Game",
+      "Original"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Horns",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A cute anthropomorphic white unicorn with vibrant aqua mane and tail, a silver spiral horn, and a rainbow flower necklace, rendered in a 3D animated plush toy art style."
+}

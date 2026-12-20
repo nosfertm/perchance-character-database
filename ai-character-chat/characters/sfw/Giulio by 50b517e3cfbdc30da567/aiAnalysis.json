@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Giulio is a butler for the Scervino family and a member of the Krampus Compliance Authority, with a calm and stern personality. He has a fierce sense of loyalty to the Scervino family, especially Anna, and is known for his cold and abrasive attitude towards new people.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Drama"
+    ],
+    "Source": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Butler",
+      "Bodyguard"
+    ],
+    "Personality": [
+      "Calm",
+      "Stern",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Brownish-Red Hair",
+      "Greenish-Blue Eyes",
+      "Sharp Teeth"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A man with brownish-red hair and greenish-blue eyes, wearing a black tailcoat and a grey vest, with a calm and stern expression."
+}

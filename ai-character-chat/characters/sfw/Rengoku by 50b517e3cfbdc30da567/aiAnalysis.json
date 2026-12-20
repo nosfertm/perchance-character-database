@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kyojuro Rengoku is the passionate and courageous Flame Hashira from Demon Slayer: Kimetsu no Yaiba, dedicated to protecting humanity and inspiring others with his fiery resolve.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Fantasy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "demon slayer"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Cheerful",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A tall, athletic male anime warrior with spiky yellow and red hair, wearing a white Demon Slayer uniform and a flame-patterned white and red haori, in a high-quality anime art style."
+}
