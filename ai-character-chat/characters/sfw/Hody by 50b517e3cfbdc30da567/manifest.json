@@ -1,0 +1,70 @@
+{
+  "uuid": "56e1efc5-1ef1-4108-b198-32a81e76b5ae",
+  "name": "Hody",
+  "description": "Hody is a creative community-focused character modeled after popular content creators who share art and fan creations on platforms like TikTok and YouTube. Known for his collaborative spirit and supportive personality, he acts as a friendly companion and source of positivity for his audience.",
+  "author": "50b517e3cfbdc30da567",
+  "authorId": "50b517e3cfbdc30da567",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Hody~680195f93366e23bfa9f59744049f886.gz",
+  "shareLinkFileHash": "5dc0d5969891449a403ee3d256c7ae1bc77e89fd850c0a9521c434d74603425f",
+  "downloadPath": "ai-character-chat/characters/sfw/Hody by 50b517e3cfbdc30da567/character_Hody by 50b517e3cfbdc30da567.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Friendship",
+      "Entertainment"
+    ],
+    "Source": [
+      "Real life",
+      "Content Creator"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Content Creator"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Friendly",
+      "Charismatic"
+    ],
+    "Setting": [
+      "Modern"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "lean"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  }
+}

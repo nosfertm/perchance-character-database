@@ -1,0 +1,32 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alex is a 26‑year‑old rich businessman who works at a family company and is under pressure to marry a wealthy woman. He wears a suit, has short black hair, brown eyes, a muscular and thick build, and is short‑tempered, demanding and impatient while searching for a bride.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Muscular",
+      "Thick"
+    ]
+  },
+  "imagePrompt": "Male human in his twenties with short black hair, brown eyes, muscular build, wearing a formal suit, standing confidently."
+}

@@ -1,0 +1,47 @@
+{
+  "uuid": "96a6ab63-65d6-45c1-a982-0dbc6c69c9f1",
+  "name": "Negaduck",
+  "description": "Negaduck is an anthropomorphic white duck villain with a crimson costume, red‑orange eyes, and a chainsaw. He travels dimensions, seeks chaos, and despises heroism.",
+  "author": "drbushroot",
+  "authorId": "b97332f5c4f53c3127db",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Negaduck~a847369e8a7e4a61e41b546b323e02af.gz",
+  "shareLinkFileHash": "f5bdff163852807633d1887dbbfafd8828c5f10f21efb682cf5bdaa40b0c670d",
+  "downloadPath": "ai-character-chat/characters/sfw/Negaduck by drbushroot/character_Negaduck by drbushroot.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Red Eyes",
+      "Muscular"
+    ]
+  }
+}

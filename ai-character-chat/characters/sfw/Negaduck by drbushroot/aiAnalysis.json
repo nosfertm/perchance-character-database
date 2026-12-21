@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Negaduck is an anthropomorphic white duck villain with a crimson costume, red‑orange eyes, and a chainsaw. He travels dimensions, seeks chaos, and despises heroism.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Red Eyes",
+      "Muscular"
+    ]
+  },
+  "imagePrompt": "Anthropomorphic white duck in a crimson villain outfit with a cape, wielding a chainsaw, standing menacingly."
+}

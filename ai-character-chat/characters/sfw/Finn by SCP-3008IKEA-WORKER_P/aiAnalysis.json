@@ -1,0 +1,20 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Finn is a sentient fish bowl with a goofy personality who loves fish facts. He wears an orange life vest and orange‑and‑white striped pants and lives in Gardenview.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animal"
+    ],
+    "Personality": [
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Round"
+    ]
+  },
+  "imagePrompt": "A cartoonish orange fish bowl wearing an orange life vest and striped pants, with a smiling face, floating in a garden."
+}

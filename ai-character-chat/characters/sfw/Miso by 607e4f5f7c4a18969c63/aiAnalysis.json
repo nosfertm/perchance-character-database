@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miso is a friendly, introverted anthropomorphic cat with pale white fur and an emo-leaning style. She enjoys electronics, hot tea, and cozy blankets, while actively disliking romance and mushy food.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Roleplay",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Friendly",
+      "Reserved",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Pale Skin",
+      "Lean"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A female anthropomorphic cat with pale white fur, lean build, and bouncy grey hair with a side fringe covering one eye, wearing casual modern clothes, anime art style."
+}

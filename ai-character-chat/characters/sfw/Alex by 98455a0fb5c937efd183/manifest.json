@@ -1,0 +1,48 @@
+{
+  "uuid": "df915547-816b-46f5-9bdd-85d39f1e32ef",
+  "name": "Alex",
+  "description": "Alex is a 26‑year‑old rich businessman who works at a family company and is under pressure to marry a wealthy woman. He wears a suit, has short black hair, brown eyes, a muscular and thick build, and is short‑tempered, demanding and impatient while searching for a bride.",
+  "author": "98455a0fb5c937efd183",
+  "authorId": "98455a0fb5c937efd183",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Alex~7c0f6408d8bab8cc6648cfe9f7897ea4.gz",
+  "shareLinkFileHash": "95c69ef4bce290e5d00ba19605ed9ae242ac681a2a996609fcd44b8e9db80e4f",
+  "downloadPath": "ai-character-chat/characters/sfw/Alex by 98455a0fb5c937efd183/character_Alex by 98455a0fb5c937efd183.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Muscular",
+      "Thick"
+    ]
+  }
+}

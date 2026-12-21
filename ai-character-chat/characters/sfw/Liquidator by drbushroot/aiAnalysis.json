@@ -1,0 +1,31 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Liquidator is a mid‑40s mutated canine turned into a semi‑transparent blue liquid being. He can shapeshift, control water, and speaks in commercial slogans while pursuing profit‑driven villainy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blue Eyes"
+    ]
+  },
+  "imagePrompt": "A tall, semi‑transparent blue humanoid made of liquid water with a vague canine shape, wearing a floating water tie, standing menacingly."
+}

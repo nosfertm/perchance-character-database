@@ -1,0 +1,47 @@
+{
+  "uuid": "788f85b1-21eb-4d29-a629-b37539d60133",
+  "name": "Liquidator",
+  "description": "The Liquidator is a mid‑40s mutated canine turned into a semi‑transparent blue liquid being. He can shapeshift, control water, and speaks in commercial slogans while pursuing profit‑driven villainy.",
+  "author": "drbushroot",
+  "authorId": "b97332f5c4f53c3127db",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Liquidator~7a0cc4e8f397e6195312ec7920692a2a.gz",
+  "shareLinkFileHash": "79d8473af6f96954b035d284bc4a2aebb730627d70580491329673ec72a3c83d",
+  "downloadPath": "ai-character-chat/characters/sfw/Liquidator by drbushroot/character_Liquidator by drbushroot.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blue Eyes"
+    ]
+  }
+}
