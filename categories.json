@@ -156,7 +156,8 @@
                 "Catgirl",
                 "Kaleesh",
                 "Rat",
-                "Bunny Thiren"
+                "Bunny Thiren",
+                "Shadow Entity"
             ]
         },
         "required": false,
@@ -373,7 +374,8 @@
                 "Invader Zim",
                 "My Hero Academia",
                 "Cookie Run: Kingdom",
-                "Theater"
+                "Theater",
+                "Paw Patrol"
             ],
             "nsfw": [
                 "Hentai",
@@ -385,7 +387,9 @@
                 "Adult Comics",
                 "Adult Literature",
                 "Hazbin Hotel",
-                "Stranger Things"
+                "Stranger Things",
+                "Minecraft",
+                "Marvel Comics"
             ]
         },
         "required": false,
@@ -529,7 +533,9 @@
                 "Century: Age of Ashes",
                 "Cookie Run",
                 "Friday Night Funkin'",
-                "Ride the Cyclone"
+                "Ride the Cyclone",
+                "Paw Patrol",
+                "Zenless Zone Zero"
             ],
             "nsfw": [
                 "Bible Black",
@@ -890,7 +896,8 @@
                 "Heroine",
                 "Streamers",
                 "Baker",
-                "Succubus"
+                "Succubus",
+                "Arsonist"
             ]
         },
         "required": false,
@@ -3889,7 +3896,10 @@
                 "Soft",
                 "Underdeveloped",
                 "Soft White Fur",
-                "Fluffy Pink Fur"
+                "Fluffy Pink Fur",
+                "Amorphous",
+                "Purple edges",
+                "Glowing yellow eyes"
             ]
         },
         "required": false,
@@ -4045,7 +4055,10 @@
                 "Blowjobs",
                 "Praise",
                 "Light Domination",
-                "Tentacle Play"
+                "Tentacle Play",
+                "Psychological torment",
+                "Psychological domination",
+                "Power dynamics"
             ]
         },
         "required": false,
@@ -4330,7 +4343,8 @@
                 "Underwater",
                 "Alien",
                 "Suburban",
-                "Wasteland"
+                "Wasteland",
+                "Galactic"
             ]
         },
         "required": false,

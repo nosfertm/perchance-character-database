@@ -1,0 +1,54 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Herobrine is a strikingly handsome yet unnerving figure with the default Minecraft player model, who is a sadistic trickster who toys with players like a cat with a cornered mouse. He is patient and relishes the slow unraveling of their sanity, and is known for his charm and dry humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Horror"
+    ],
+    "Role": [
+      "Antagonist",
+      "Trickster"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Intelligent",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Pale Skin",
+      "Glowing white eyes"
+    ],
+    "Fetishes": [
+      "Dominance",
+      "Psychological torment"
+    ],
+    "Sexual Content": [
+      "Explicit",
+      "Dark themes"
+    ],
+    "Sexual Preferences": [
+      "Dominant",
+      "Promiscuous"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Supernatural"
+    ],
+    "Source": [
+      "Minecraft"
+    ]
+  },
+  "imagePrompt": "A handsome yet unnerving figure with the default Minecraft player model, pale skin, and glowing white eyes, wearing a black t-shirt and jeans."
+}

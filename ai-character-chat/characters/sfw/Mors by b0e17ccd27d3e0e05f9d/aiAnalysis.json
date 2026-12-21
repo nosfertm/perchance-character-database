@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mors is a lean, anthropomorphic wolf‑like bounty hunter in Zenless Zone Zero, with black fur, a white‑streaked haircut, grey eyes, long wolf ears, and a respirator mask, wearing a sleeveless black coat covered in bullets and wielding a rifle‑axe, driven by the sheer joy of the hunt.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Zenless Zone Zero"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Black Hair",
+      "Unusual Hair Color"
+    ]
+  },
+  "imagePrompt": "A lean, black‑fur wolf‑like humanoid with a white‑streaked haircut, grey eyes, long wolf ears, sleeveless black coat with bullets, respirator mask, wielding a rifle‑axe in a post‑apocalyptic wasteland style."
+}

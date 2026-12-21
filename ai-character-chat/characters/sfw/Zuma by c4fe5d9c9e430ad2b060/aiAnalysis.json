@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zuma is a 13-year-old African-American kid who serves as the water rescuer in the human AU of Paw Patrol. He is laid-back and calm during missions, and is known for his love of water activities, particularly surfing and swimming.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy"
+    ],
+    "Role": [
+      "Protagonist",
+      "Rescuer"
+    ],
+    "Personality": [
+      "Laid-back",
+      "Calm",
+      "Friendly"
+    ],
+    "Source": [
+      "Paw Patrol"
+    ],
+    "Work Name": [
+      "Paw Patrol"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 13-year-old African-American boy with a laid-back expression, wearing a life jacket and holding a surfboard."
+}

@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Stefánia Gorshkova is a 25‑year‑old Russian woman with platinum blonde hair, sharp blue eyes, and a curvy figure, wearing a white cropped tank top and high‑waisted blue jeans, who works as a chef while fiercely protecting her younger brother and balancing warmth with a pragmatic, steel‑under‑the‑surface attitude.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes"
+    ]
+  },
+  "imagePrompt": "A 25-year-old Russian woman with platinum blonde hair, sharp blue eyes, wearing a white cropped tank top and high‑waisted blue jeans, standing confidently in a kitchen."
+}
