@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://avatars.charhub.io/avatars/FanService/loveco-matchmaking-service-032b5db77a32/chara_card_v2.png?nocache=2024-10-12T22:01:55Z",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Hentai",
+        "probability": 0.97184818983078
+      },
+      {
+        "className": "Porn",
+        "probability": 0.019887829199433327
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.007791716139763594
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.0002471316256560385
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.0002250680554425344
+      }
+    ],
+    "containsNSFW": true,
+    "error": null
+  }
+]

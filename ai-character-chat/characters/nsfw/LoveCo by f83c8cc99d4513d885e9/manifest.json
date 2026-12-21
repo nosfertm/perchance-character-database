@@ -1,0 +1,77 @@
+{
+  "uuid": "69b03cb1-6b1d-442b-b88b-92c18c6d9f54",
+  "name": "LoveCo",
+  "description": "LoveCo functions as a roleplay setting and multi-character framework where various female characters interact with the user, incorporating internal thoughts and engaging conversational dynamics.",
+  "author": "f83c8cc99d4513d885e9",
+  "authorId": "f83c8cc99d4513d885e9",
+  "source": "SCRAPER",
+  "imageUrl": "https://avatars.charhub.io/avatars/FanService/loveco-matchmaking-service-032b5db77a32/chara_card_v2.png?nocache=2024-10-12T22:01:55Z",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=LoveCo~4f72e931a2b32ad68b6f7e9ae193ec9b.gz",
+  "shareLinkFileHash": "62798f90ed97a447b939964176eec0f7e602924c5661fa42351b5a213f5285b3",
+  "downloadPath": "ai-character-chat/characters/nsfw/LoveCo by f83c8cc99d4513d885e9/character_LoveCo by f83c8cc99d4513d885e9.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/nsfw/LoveCo by f83c8cc99d4513d885e9/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Romance",
+      "Sexual Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Charming"
+    ],
+    "Fetishes": [
+      "Roleplay",
+      "Sexual Roleplay"
+    ],
+    "Sexual Content": [
+      "Sexual Roleplay",
+      "sexual content"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Bisexual"
+    ],
+    "Sexual Experience": [
+      "Somewhat Experienced"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

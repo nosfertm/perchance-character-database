@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://wallpapers.com/images/high/confident-anime-man-green-shirt-ix0sal20ld6qafga.png",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.9953081011772156
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.0046042706817388535
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.00008526223246008158
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0000021289317828632193
+      },
+      {
+        "className": "Sexy",
+        "probability": 2.467557180807489e-7
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

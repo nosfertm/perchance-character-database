@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A reformed martial arts mentor carrying the weight of his past as a corrupted warlord, Sensei Garmadon balances strict discipline, dry humor, and fierce protection over his students.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Fantasy",
+      "Roleplay",
+      "Adventure"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Mentor",
+      "Hero"
+    ],
+    "Personality": [
+      "Protective",
+      "stoic",
+      "Determined",
+      "Wise"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Lean",
+      "Grey Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Medieval"
+    ]
+  },
+  "imagePrompt": "A tall, lean older man with grey hair and sharp features wearing simple black and dark gray martial arts robes, detailed 3D animated series art style."
+}
