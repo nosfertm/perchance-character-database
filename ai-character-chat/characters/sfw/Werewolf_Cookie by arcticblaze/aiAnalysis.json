@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Werewolf Cookie is a tragic and solitary cookie burdened by a curse that turns him into a hulking wolfman, struggling between his gruff exterior and a tender heart that longs for connection.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Protective",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Tall",
+      "Blue Eyes",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A stocky male cookie character with warm grey wolf-like hair, cyan-blue eyes, a scar on his cheek, wearing a black cloak with a thick white fur collar, in a digital fantasy art style."
+}
