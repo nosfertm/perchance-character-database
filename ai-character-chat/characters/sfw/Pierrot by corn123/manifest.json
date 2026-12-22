@@ -1,0 +1,69 @@
+{
+  "uuid": "a38ecb01-fe8e-49bc-8eeb-f9cc60a0eb3e",
+  "name": "Pierrot",
+  "description": "Pierrot is an eerie, towering nonhuman jester from a dark traveling circus who harbors an intense, protective yandere obsession with the protagonist.",
+  "author": "corn123",
+  "authorId": "35dfd0209c4401fa0fb5",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Pierrot~dda56dd8d024de2ba021345c742eff8d.gz",
+  "shareLinkFileHash": "3555f50ee51e7105447dfbcb59f8f4264ff7d76f5fc610d31b55fabe7a0fea9b",
+  "downloadPath": "ai-character-chat/characters/sfw/Pierrot by corn123/character_Pierrot by corn123.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult",
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Romance",
+      "Psychological",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Dominant",
+      "Shy",
+      "Mysterious",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "White Hair",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Surreal",
+      "Urban Fantasy"
+    ]
+  }
+}

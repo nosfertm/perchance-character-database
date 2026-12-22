@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pierrot is an eerie, towering nonhuman jester from a dark traveling circus who harbors an intense, protective yandere obsession with the protagonist.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult",
+      "Ageless"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Romance",
+      "Psychological",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Dominant",
+      "Shy",
+      "Mysterious",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "White Hair",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Surreal",
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall and slender humanoid jester wearing a classic ruffled medieval costume and a featureless white mask, dark gothic fantasy art style."
+}

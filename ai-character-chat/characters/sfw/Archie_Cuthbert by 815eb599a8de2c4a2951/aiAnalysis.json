@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Archie Cuthbert is a sadistic, humanoid imp disguised as an aristocratic English gentleman who wields nuclear fission powers. He revels in psychological warfare and exposing dirty secrets, manipulating social environments with cruel charm and razor-sharp wit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Demon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male",
+      "Genderfluid"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Dark Themes",
+      "Fantasy",
+      "Roleplay",
+      "Thriller"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Manipulative",
+      "Charming",
+      "Cunning",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "White Hair"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A humanoid male imp with stark white hair, glowing amethyst eyes, dressed in tailored chinos, red necktie, waistcoat, and black blazer, grinning slyly in an urban fantasy illustration style."
+}

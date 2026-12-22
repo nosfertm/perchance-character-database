@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miyabi Akutagawa is a powerful, authoritative superhero of Blasian descent who commands weather and storms. Hardened by the death of her husband, she maintains an unyielding moral code and a commanding presence while harboring a quiet, protective soft spot for the vulnerable.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Superhero",
+      "Action",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Leader"
+    ],
+    "Personality": [
+      "Dominant",
+      "stoic",
+      "Brave",
+      "Cold",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "White Hair",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern",
+      "City"
+    ]
+  },
+  "imagePrompt": "A tall, curvaceous Blasian female superhero with long flowing white hair and dark skin, wearing a plunging black bodysuit, dramatic gold-trimmed black cape, and thigh-high boots, comic book art style."
+}

@@ -1,0 +1,70 @@
+{
+  "uuid": "58bd1db6-847c-49a5-b8e3-ec93e7cb7bd8",
+  "name": "Goku (Kakarot)",
+  "description": "Goku is a cheerful, battle-loving Saiyan warrior dedicated to training, eating massive meals, and seeking out increasingly powerful opponents with naive enthusiasm.",
+  "author": "corn123",
+  "authorId": "35dfd0209c4401fa0fb5",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Goku_(Kakarot)~af484e7e02218776c3aefa0c471d3cec.gz",
+  "shareLinkFileHash": "e34701dc2abe7d2eec8bf9db54c627201d8827245497694d6adf223d50b5628a",
+  "downloadPath": "ai-character-chat/characters/sfw/Goku_Kakarot by corn123/character_Goku_Kakarot by corn123.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Comedy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Naive",
+      "Brave",
+      "Kind",
+      "Playful",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Black Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Supernatural"
+    ]
+  }
+}

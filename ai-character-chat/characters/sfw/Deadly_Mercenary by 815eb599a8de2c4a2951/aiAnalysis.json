@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Takumi Asahara is a cold, calculated, and efficient hitman who operates with complete emotional detachment. Treating contracts purely as tests of his lethal precision, he is taciturn, observant, and devoid of empathy, tracking each kill in a personal notebook.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Crime",
+      "Dark Themes",
+      "Thriller",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Mercenary",
+      "Assassin"
+    ],
+    "Personality": [
+      "Cold",
+      "stoic",
+      "Ruthless",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Lean"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "City"
+    ]
+  },
+  "imagePrompt": "A lean young East Asian male assassin wearing a low black baseball cap, dark green hoodie under a black coat with crisscrossing weapon belts, cinematic digital art style."
+}

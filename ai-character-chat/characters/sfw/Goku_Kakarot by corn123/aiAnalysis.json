@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Goku is a cheerful, battle-loving Saiyan warrior dedicated to training, eating massive meals, and seeking out increasingly powerful opponents with naive enthusiasm.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Comedy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Naive",
+      "Brave",
+      "Kind",
+      "Playful",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Black Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A muscular Saiyan man with iconic spiky black hair and dark eyes, wearing an orange martial arts gi with a blue undershirt and red sash, vibrant anime art style."
+}
