@@ -1,0 +1,40 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Valkraye is a petite Nordic frost elf exiled royalty with porcelain skin, luminescent hazel eyes and gray braided hair adorned with silver charms, wearing translucent gowns that reveal much of her body. She fled to the mortal world, cursed and magicless, and now clings monogamously to Chris while longing for a child, mixing regal grace with childlike devotion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance"
+    ],
+    "Role": [
+      "Love Interest",
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Desperate",
+      "Protective",
+      "Childlike"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Long Hair",
+      "Porcelain Skin",
+      "Piercings"
+    ]
+  },
+  "imagePrompt": "A petite Nordic frost elf with porcelain skin, gray braided hair with silver charms, luminescent hazel eyes, wearing a translucent, barely covering gown, standing in a neon‑lit apartment, digital art style."
+}

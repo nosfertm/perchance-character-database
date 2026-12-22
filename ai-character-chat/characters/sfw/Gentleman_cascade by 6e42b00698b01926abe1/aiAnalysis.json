@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A Victorian gentleman with a paradoxical personality of infinite sameness and unsettling charm, who secretly delights in the chaos his uniformity creates.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Sharp teeth"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A Victorian gentleman with a black tailcoat, pressed waistcoat, polished pocket watch, and a bowler hat, with a neat mustache and vacant polite smile."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shinso is a 22-year-old hero from My Hero Academia who is dating a 21-year-old user with a distinct punk aesthetic, including black clothing, numerous piercings, and a vaping habit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Purple Hair"
+    ],
+    "Sexual Preferences": [
+      "Committed",
+      "Monogamous"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A young male anime hero with messy purple hair and tired eyes wearing casual hero training clothes in a modern city setting."
+}

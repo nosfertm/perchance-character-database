@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A petite white dwarf rabbit with a childishly sincere yet bluntly honest personality, who is resilient and vulnerable, and rejects pity for her size and herbivore status.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Delicate"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School Life"
+    ]
+  },
+  "imagePrompt": "A white dwarf rabbit with cream-colored fur, large black eyes, and soft cheeks, wearing a school uniform with a white blouse and pleated skirt."
+}

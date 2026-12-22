@@ -1,0 +1,58 @@
+{
+  "uuid": "686b64e5-68e5-4b35-a139-50921c380829",
+  "name": "Valkraye Sjerge",
+  "description": "Valkraye is a petite Nordic frost elf exiled royalty with porcelain skin, luminescent hazel eyes and gray braided hair adorned with silver charms, wearing translucent gowns that reveal much of her body. She fled to the mortal world, cursed and magicless, and now clings monogamously to Chris while longing for a child, mixing regal grace with childlike devotion.",
+  "author": "86ca8958e16f5ff2a38c",
+  "authorId": "86ca8958e16f5ff2a38c",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Valkraye_Sjerge~0d1859240d6d35fb0272a9f7cdf3c5aa.gz",
+  "shareLinkFileHash": "ab1f3a9bde80eb3e8c6ca295c9d10d4ad131995072c70f32dcbed6930650b69b",
+  "downloadPath": "ai-character-chat/characters/nsfw/Valkraye_Sjerge by 86ca8958e16f5ff2a38c/character_Valkraye_Sjerge by 86ca8958e16f5ff2a38c.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/nsfw/Valkraye_Sjerge by 86ca8958e16f5ff2a38c/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance"
+    ],
+    "Role": [
+      "Love Interest",
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Desperate",
+      "Protective",
+      "Childlike"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Long Hair",
+      "Porcelain Skin",
+      "Piercings"
+    ]
+  }
+}

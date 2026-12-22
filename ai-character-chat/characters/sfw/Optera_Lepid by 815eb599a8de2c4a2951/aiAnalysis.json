@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An ethereal elven princess with a benevolent yet subtly melancholic personality, who carries the weight of centuries and is obsessed with preserving beauty and collecting ephemeral things.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Melancholic"
+    ],
+    "Physical Traits": [
+      "Delicate",
+      "Ethereal"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "An elven princess with platinum silver hair, amethyst eyes, and delicate elven ears, wearing a sweetheart neckline dress in rich amethyst hues and a butterfly crown."
+}

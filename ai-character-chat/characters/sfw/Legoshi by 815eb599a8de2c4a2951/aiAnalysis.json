@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A gray wolf with a mix of gentleness and latent strength, who is socially awkward and struggles with his carnivore identity and instincts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Wolf"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Sharp teeth",
+      "Horns"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "School Life"
+    ]
+  },
+  "imagePrompt": "A gray wolf with bluish-gray fur, sharp amber eyes, and a hunched posture, wearing a school uniform with a indigo vest and striped gray pants."
+}
