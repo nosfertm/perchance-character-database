@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Elias Voidwalker is an eccentric and obsessive Enderman researcher who wears a pearl-stitched lab coat and studies anomalous void phenomena with intense scholarly dedication.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged",
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Game",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Scientist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Curious",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, spindly male scholar with cracked spectacles and glowing purple eyes, wearing a dark lab coat decorated with shimmering purple ender pearl textures and holding a clipboard, fantasy digital art."
+}

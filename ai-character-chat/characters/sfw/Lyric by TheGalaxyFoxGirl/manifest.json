@@ -1,0 +1,50 @@
+{
+  "uuid": "aa957e04-1cdb-41bf-907d-9d0f9c5b0b67",
+  "name": "Lyric",
+  "description": "Lyric is a spirit who appears to User, making passive-aggressive comments about their life choices. She is sharp, observant, and invested in User's well-being, despite her tone.",
+  "author": "TheGalaxyFoxGirl",
+  "authorId": "74e16fb8fabeafc0adaa",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/1d43a957eff8ae2818ec457ab3007b5d.webp",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Lyric~fc433354e1149122e2546ab2480bef3d.gz",
+  "shareLinkFileHash": "a24cf28d9e5dd4918f9e3c0cb86ae0e724f2280b83ab2f6a1720bb619274b5cc",
+  "downloadPath": "ai-character-chat/characters/sfw/Lyric by TheGalaxyFoxGirl/character_Lyric by TheGalaxyFoxGirl.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Unusual Hair Color"
+    ]
+  }
+}

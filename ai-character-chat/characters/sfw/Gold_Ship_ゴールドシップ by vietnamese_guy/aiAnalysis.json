@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gold Ship is a 170cm Umamusume with long silver-gray hair and rosewood eyes. She is a chaotic whirlwind of energy, thriving on unpredictability, and has a motto of 'So long as it's fun, right?' She adores parapsychology, trivia, and impressions, and often engages in absurdist humor and pointless lying.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Umamusume"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Athletic"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Racing"
+    ]
+  },
+  "imagePrompt": "A 170cm tall, athletic Umamusume with long silver-gray hair, rosewood eyes, and a brown cylindrical hat, wearing a sleeveless red dress with gold stripes and white gloves."
+}

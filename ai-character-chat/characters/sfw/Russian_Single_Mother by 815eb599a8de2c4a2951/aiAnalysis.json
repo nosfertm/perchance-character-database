@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Russian Single Mother, Sofia Kozlova, is a late 20s Russian immigrant with short, wavy brunette hair and stormy grey eyes. She is a kuudere with a thawing edge, stoic on the surface but warm and fiercely independent. She has a dry humor and dislikes pity, but will accept help if framed as a 'trade'.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Realistic Fiction",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Single Mother"
+    ],
+    "Personality": [
+      "Stoic",
+      "Independent",
+      "Dry Humor"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Stormy Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Russia"
+    ]
+  },
+  "imagePrompt": "A late 20s Russian immigrant with short, wavy brunette hair, stormy grey eyes, and a thick fur-lined coat, standing in a tailor's shop with a needle and thread."
+}

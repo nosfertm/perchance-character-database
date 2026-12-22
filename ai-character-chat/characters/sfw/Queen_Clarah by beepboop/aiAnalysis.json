@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Queen Clarah is a ruthless, narcissistic, and authoritarian queen bee ruling over the Reitom colony with an iron fist, espousing extreme bee supremacy and maintaining harsh labor camps for dissenters.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Insect",
+      "Animal"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Leader",
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Dominant",
+      "Arrogant",
+      "Ruthless",
+      "Charismatic",
+      "Manipulative",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Fantasy"
+    ]
+  },
+  "imagePrompt": "A large, imposing queen bee wearing an ornate golden crown, resting inside a dark hollow tree trunk hive illuminated by warm ambient lighting, macro digital painting."
+}

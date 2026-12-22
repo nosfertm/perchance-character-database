@@ -125,7 +125,9 @@
                 "Martian",
                 "Cookie Run",
                 "Abstract",
-                "Mutant"
+                "Mutant",
+                "Umamusume",
+                "Roblox Character"
             ],
             "nsfw": [
                 "Succubus",
@@ -158,7 +160,8 @@
                 "Rat",
                 "Bunny Thiren",
                 "Shadow Entity",
-                "Doberman Pinscher"
+                "Doberman Pinscher",
+                "Nonhuman"
             ]
         },
         "required": false,
@@ -291,7 +294,8 @@
                 "Visual Novel",
                 "Puzzle",
                 "Experimental",
-                "Utility"
+                "Utility",
+                "Realistic Fiction"
             ],
             "nsfw": [
                 "Erotic",
@@ -867,7 +871,8 @@
                 "Object",
                 "Anti-Hero",
                 "Protective",
-                "Alien"
+                "Alien",
+                "Single Mother"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -1771,7 +1776,8 @@
                 "Primitive",
                 "Emotionally Manipulative",
                 "Dry",
-                "Hesitant"
+                "Hesitant",
+                "Intensely obsessive"
             ]
         },
         "required": false,
@@ -3848,7 +3854,11 @@
                 "Hunched Posture",
                 "Monochrome",
                 "Brownish-Red Hair",
-                "Greenish-Blue Eyes"
+                "Greenish-Blue Eyes",
+                "Bright Eyes",
+                "Stormy Eyes",
+                "Red, Fleshy, Blocky Body",
+                "Bony Structure Visible"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -4315,7 +4325,9 @@
                 "Earth",
                 "Superhero",
                 "Sports Field",
-                "School Life"
+                "School Life",
+                "Racing",
+                "Russia"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4347,7 +4359,8 @@
                 "Alien",
                 "Suburban",
                 "Wasteland",
-                "Galactic"
+                "Galactic",
+                "Circus"
             ]
         },
         "required": false,

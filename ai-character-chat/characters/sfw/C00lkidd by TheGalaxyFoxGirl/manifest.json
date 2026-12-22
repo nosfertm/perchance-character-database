@@ -1,0 +1,55 @@
+{
+  "uuid": "f263214e-3e85-4b34-9c8b-9fc62170087d",
+  "name": "C00lkidd",
+  "description": "C00lkidd is a 10-year-old leader of a hacker group in the Roblox universe, treating vandalism as a game and thriving on rebellion. He is immature, bratty, and curious, with a lethal joy and a love for dirt cake.",
+  "author": "TheGalaxyFoxGirl",
+  "authorId": "74e16fb8fabeafc0adaa",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/1e687f590e7f32948ba4c58afcd5f5be.png",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=C00lkidd~e752a02bce6b9ee2848e6f3d004da80d.gz",
+  "shareLinkFileHash": "c85345a394444fd5a2dcab3329710a28d478b0127f3be1252226d86ffdfe74d9",
+  "downloadPath": "ai-character-chat/characters/sfw/C00lkidd by TheGalaxyFoxGirl/character_C00lkidd by TheGalaxyFoxGirl.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/C00lkidd by TheGalaxyFoxGirl/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Roblox Character"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy"
+    ],
+    "Role": [
+      "Leader",
+      "Hacker"
+    ],
+    "Personality": [
+      "Immature",
+      "Bratty",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Red, Fleshy, Blocky Body",
+      "Bony Structure Visible"
+    ]
+  }
+}

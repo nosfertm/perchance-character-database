@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Haru Urara is a petite girl with rose-pink hair and bright pink eyes. She is optimism incarnate, a whirlwind of relentless energy and unfazed cheer, and has a motto of 'I won't let losing get me down!' She is a bit clumsy and struggles with kanji, but makes up for it with sheer heart and a 'never give up' mantra.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sports"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Athlete"
+    ],
+    "Personality": [
+      "Optimistic",
+      "Cheerful",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Long Hair",
+      "Bright Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Racing"
+    ]
+  },
+  "imagePrompt": "A petite girl with rose-pink hair, bright pink eyes, and a red headband, wearing a loose gym shirt with magenta stripes and bloomer shorts."
+}

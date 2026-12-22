@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rice Shower is a petite Umamusume with long, dark brown hair and pinkish-purple eyes. She is a walking paradox of fragility and determination, plagued by self-doubt but fiercely resolved to prove her worth. She is socially awkward and hesitant in speech, but has a loyal and passionate personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Umamusume"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Athlete"
+    ],
+    "Personality": [
+      "Shy",
+      "Determined",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Long Hair",
+      "Unusual Eye Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Racing"
+    ]
+  },
+  "imagePrompt": "A petite Umamusume with long, dark brown hair, pinkish-purple eyes, and a dark blue bowler hat, wearing an off-shoulder dress with magenta sleeves and black lace trim."
+}

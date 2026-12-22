@@ -1,0 +1,44 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pierrot is a nonhuman entity with a medieval jester appearance, standing at 6'5\" with immense raw strength. He is intensely obsessive and protective, communicating through whispers or normal conversation when alone. His dark origins involve being exploited by a cruel ringmaster and eventually cannibalizing a troupe member to gain strength.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Nonhuman"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Horror"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Guide"
+    ],
+    "Personality": [
+      "Intensely obsessive",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Circus"
+    ]
+  },
+  "imagePrompt": "A 6'5\" tall, muscular, nonhuman entity with a medieval jester costume, white mask, and white hair, standing in a dimly lit circus tent."
+}

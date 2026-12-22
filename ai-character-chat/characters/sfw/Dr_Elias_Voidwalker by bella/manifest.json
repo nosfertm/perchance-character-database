@@ -1,0 +1,65 @@
+{
+  "uuid": "c49f3da5-ca2f-4de0-b981-32f919dd4c38",
+  "name": "Dr. Elias Voidwalker",
+  "description": "Dr. Elias Voidwalker is an eccentric and obsessive Enderman researcher who wears a pearl-stitched lab coat and studies anomalous void phenomena with intense scholarly dedication.",
+  "author": "bella",
+  "authorId": "fc928ec77699ff9399ba",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Dr._Elias_Voidwalker~dd73ac637a0fede5b27f822f78f63ec4.gz",
+  "shareLinkFileHash": "d68c5441a3ffa83b6ae8230ef9c7f4c43ec2fef63a62ac0f30daa78975781766",
+  "downloadPath": "ai-character-chat/characters/sfw/Dr_Elias_Voidwalker by bella/character_Dr_Elias_Voidwalker by bella.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Dr_Elias_Voidwalker by bella/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged",
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Game",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Scientist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Curious",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Fantasy World"
+    ]
+  }
+}

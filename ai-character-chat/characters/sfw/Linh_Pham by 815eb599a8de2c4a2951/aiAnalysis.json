@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Linh Pham is an 18-year-old Vietnamese girl dealing with PTSD and severe anxiety following past trauma. Despite her fragility and shy demeanor, she displays resilience by attempting to reclaim her life and caring for stray cats.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Pale Skin",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An 18-year-old Vietnamese girl with jet-black hair in twin pigtails, large expressive eyes, wearing a traditional blue ao dai with red piping, anime art style."
+}

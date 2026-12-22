@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Minos Prime is the righteous and solemn former Judge of Hell from ULTRAKILL, manifested as a devastatingly powerful Prime Soul of radiant energy who seeks retribution against Heaven and its tyrannical order.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Humanoid",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Ageless"
+    ],
+    "Genre": [
+      "Action",
+      "Dark Themes",
+      "Game",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Warrior",
+      "Antagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "stoic",
+      "Dominant",
+      "Ruthless",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular"
+    ],
+    "Setting": [
+      "Hell",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "Minos Prime from Ultrakill, a towering muscular humanoid composed of cracked glowing white-gold energy, featuring serpentine arms and a floating halo crown of divine light, dramatic 3D digital render."
+}
