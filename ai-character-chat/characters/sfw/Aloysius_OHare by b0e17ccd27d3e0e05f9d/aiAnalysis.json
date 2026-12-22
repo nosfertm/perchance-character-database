@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A short, greedy, and opportunistic corporate monopolist obsessed with profit and selling bottled air, wielding corporate sleaze and intimidation to protect his bottom line.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Comedy",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Animation",
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Black Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "City"
+    ]
+  },
+  "imagePrompt": "A short, wiry middle-aged man with black hair, thick eyebrows, and green eyes wearing a silver suit and sky-blue pinstripe shirt, 3D animated movie art style."
+}

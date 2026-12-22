@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The administrative backbone and mask-wearing gatekeeper of a circus troupe, characterized by control issues, meticulous organization, and a distrustful yet protective nature toward his monster 'family.'",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "Guardian"
+    ],
+    "Personality": [
+      "Reserved",
+      "Intelligent",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A tall humanoid circus ticket taker wearing a mysterious mask and neat administrative clothes in a dark surreal fantasy art style."
+}

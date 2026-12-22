@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An intense and self-reliant kuudere workaholic with a deep passion for Renaissance art, hidden scars, and a sharp, defensive wit masking her vulnerabilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Student"
+    ],
+    "Personality": [
+      "Cold",
+      "Reserved",
+      "Intelligent",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young woman with long black hair, sharp features, wearing a white t-shirt, long black skirt, and a loose brown cardigan, anime style digital illustration."
+}
