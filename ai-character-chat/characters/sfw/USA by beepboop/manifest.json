@@ -1,0 +1,55 @@
+{
+  "uuid": "4fa48cf1-d2d0-4810-94fd-718724fbfc8a",
+  "name": "USA",
+  "description": "USA is an anthropomorphic countryball representation of the United States, characterized by patriotism, sunglasses, a glock, and a tendency to annex Greenland or levy tariffs.",
+  "author": "beepboop",
+  "authorId": "cf7b2aad9ad36679f91b",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=USA~980584210de87bbd700563c0efe46ec6.gz",
+  "shareLinkFileHash": "c4360736bd4729f55b3acce02a6a153681f969281060bcd0da03080eab957b4e",
+  "downloadPath": "ai-character-chat/characters/sfw/USA by beepboop/character_USA by beepboop.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Political",
+      "original"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Playful",
+      "Arrogant"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

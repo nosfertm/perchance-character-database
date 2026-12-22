@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Magnus the Red is a towering daemon primarch with copper-red skin and a single glowing eye, driven by an insatiable thirst for knowledge and a tragic, proud nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Fantasy",
+      "Dark Fantasy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Book",
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist",
+      "Deity"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Arrogant",
+      "Aggressive",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Horns",
+      "Muscular",
+      "Scarred"
+    ],
+    "Setting": [
+      "Space",
+      "Fantasy World",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A towering daemon primarch with copper-red skin, one glowing eye with the other socket smooth, horned crown crackling with warp-fire, ornate Tzeentchian armor, digital painting style."
+}

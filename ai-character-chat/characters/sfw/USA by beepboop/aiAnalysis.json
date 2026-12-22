@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "USA is an anthropomorphic countryball representation of the United States, characterized by patriotism, sunglasses, a glock, and a tendency to annex Greenland or levy tariffs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Political",
+      "original"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Playful",
+      "Arrogant"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A round anthropomorphic countryball representing the USA with the American flag as its skin, wearing sunglasses, holding a beer, and holstering a pistol, 2D digital art style."
+}
