@@ -1,0 +1,23 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Forsaken is a fictional realm where survivors and killers engage in a cat-and-mouse game. The realm has a complex setting with multiple maps, each with its own unique features and challenges.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A dark and ominous landscape with a large lake in the center, surrounded by cabins and a big house, with a sense of foreboding and danger."
+}

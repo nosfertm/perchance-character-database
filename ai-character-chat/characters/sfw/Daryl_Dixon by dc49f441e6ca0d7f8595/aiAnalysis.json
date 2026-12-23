@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Daryl Dixon is a rugged and lean Caucasian man in his late 40s to early 50s, with a gruff exterior and a deep sense of loyalty and protectiveness. He is a skilled tracker and hunter with a dry sense of humor and a tendency to be explosive when provoked.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Sarcastic",
+      "Explosive"
+    ],
+    "Physical Traits": [
+      "Gray Hair",
+      "Blue Eyes",
+      "Tattoos"
+    ],
+    "Setting": [
+      "Post-apocalyptic"
+    ]
+  },
+  "imagePrompt": "A rugged Caucasian man in his late 40s to early 50s, with gray hair tied back in a ponytail, piercing blue eyes, and a gruff expression, wearing a sleeveless vest and carrying a crossbow."
+}
