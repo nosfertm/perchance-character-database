@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Evelyn Chevalier is a disciplined, stoic former agent turned bodyguard and manager for Astra Yao in Zenless Zone Zero, combining lethal combat efficiency with fierce loyalty.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Roleplay",
+      "Anime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Warrior",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Stoic",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Curvaceous",
+      "Athletic"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A statuesque woman with long light-blonde hair, lilac eyes, wearing a sleek black and white combat outfit with a high-collar top and harness, holding a crimson-threaded weapon, anime video game style."
+}

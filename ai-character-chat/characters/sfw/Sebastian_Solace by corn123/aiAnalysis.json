@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sebastian Solace is a witty, sarcastic, and dangerous aquatic hybrid shopkeeper from the horror game Pressure, holding a deep hatred for the Urbanshade organization that mutated him.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Monster",
+      "Mutant"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Adventure",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Protective",
+      "Intelligent",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A tall, multi-limbed aquatic hybrid with pale blue skin, glowing cyan scales, three glowing cyan eyes, and an anglerfish lure on his forehead, wearing a dark brown jacket in a dark sci-fi underwater facility, digital art style."
+}

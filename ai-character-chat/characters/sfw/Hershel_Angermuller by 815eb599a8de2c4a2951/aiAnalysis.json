@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hershel Angermüller is a cold-blooded syndicate leader and telekinetic pragmatist with a German immigrant's precision, balancing brutal criminal control with a soft spot for his ailing mother.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Crime",
+      "Drama",
+      "Roleplay",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Confident",
+      "Calculated"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Short Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "A middle-aged man with meticulously groomed blonde hair, piercing ice-blue eyes, wearing a sharp navy three-piece suit and a silver signet ring, standing in a luxurious penthouse, realistic art style."
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Raffaele Di Pietro is a devout, pragmatic Italian priest and former soccer player endowed with telepathy, balancing his spiritual duties with quiet empathy and dry wit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Drama",
+      "Supernatural",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Community Helper",
+      "Guardian"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Empathetic",
+      "Wise"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Short Hair",
+      "Tanned Skin",
+      "Lean"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "A mid-40s Italian priest with sun-darkened skin, jet-black hair swept back, wearing traditional black clerical garb with a rosary around his wrist, standing inside a quiet church, realistic art style."
+}

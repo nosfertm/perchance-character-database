@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Luna is an athletic, friendly anthropomorphic arctic fox who works in backend programming, enjoys badminton, and loves tea and biscuits in the morning.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Fox"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Friendly",
+      "Playful",
+      "Cheerful",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Fluffy",
+      "Athletic",
+      "Tail"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic female arctic fox with soft white fur, athletic build, wearing a casual grey shirt and shorts, walking outdoors on a sunny day, vibrant 3D animation style."
+}

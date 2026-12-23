@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bruce Francis Xenon, known as Professor Xenon, is a tactical genius and former Green Beret with a military posture and a harsh, utilitarian view of telepathy. He views his school as a training ground for soldiers, enforcing strict discipline and obedience through psychological conditioning.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Military",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Dominant",
+      "Ruthless",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Bald",
+      "Blue Eyes",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A broad-shouldered, bald middle-aged man with a military posture in a wheelchair, wearing a tailored suit that strains against his physique, intense blue eyes, scar tissue on knuckles, realistic digital art style."
+}

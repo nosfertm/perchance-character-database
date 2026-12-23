@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nyx Velvet is a confident, calculating anthropomorphic catgirl CEO of a private military defense force who balances sophisticated leadership with a secret penchant for romance novels.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Urban Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Confident",
+      "Dominant",
+      "Sassy",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Long Hair",
+      "Tail",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic black-furred catgirl with sleek long hair, green eyes, cat ears, tail, and a tailored black dress suit in a high-quality digital art style."
+}

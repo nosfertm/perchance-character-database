@@ -1,0 +1,48 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Emiliano de Narváez is a former weather anchor turned grieving and vengeful serial killer granted the supernatural ability to spawn natural disasters by a deity after losing his family in a hurricane.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Horror",
+      "Psychological",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A disheveled man in a blood-stained black suit, crisp white shirt, and red tie with hollow green eyes standing in a stormy room in a realistic digital art style."
+}
