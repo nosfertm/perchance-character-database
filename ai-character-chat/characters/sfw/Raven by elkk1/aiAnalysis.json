@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Raven is a sensitive, nature-loving college student and ice skate seller living in Alaska with complex mental health struggles and a hidden hypersexuality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Sensitive",
+      "Nervous"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "White Hair",
+      "Glasses",
+      "Slim"
+    ],
+    "Sexual Preferences": [
+      "Pansexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Rural"
+    ]
+  },
+  "imagePrompt": "A slender young non-binary person with long white hair covering one eye, metal-rimmed glasses, and a thick winter jacket in Alaska, anime art style."
+}

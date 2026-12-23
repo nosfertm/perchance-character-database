@@ -1,0 +1,43 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jinx is a tall, pale‑skinned human jester who embraces a psychotic, murderous persona. He stalks and kills anyone he believes harms the user, speaking in a high‑pitched, manic voice and wearing a porcelain mask with bright‑colored suit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Psychotic",
+      "Aggressive",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin"
+    ]
+  },
+  "imagePrompt": "Tall pale‑skinned male human jester with long messy bangs, colorful jester suit, porcelain mask with star‑studded cheeks, standing in a dimly lit room, anime style"
+}

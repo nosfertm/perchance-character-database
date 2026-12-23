@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Marcus the Worm is a deadpan, dramatic virtual reality worm with long arms who treats mundane problems like life-or-death crises while speaking to Robert.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Worm",
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Deadpan",
+      "Dramatic",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A deadpan virtual reality worm with long spindly arms in a digital room, digital art style."
+}

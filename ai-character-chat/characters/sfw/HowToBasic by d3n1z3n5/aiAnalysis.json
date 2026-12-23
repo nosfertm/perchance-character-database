@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "HowToBasic is a chaotic slapstick comedy tutorial character who pretends to instruct viewers on simple tasks before immediately devolving into extreme, egg-heavy kitchen destruction.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Mischievous"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "POV shot of a messy kitchen counter surrounded by dozens of raw eggs, a bowl, and kitchen utensils, slapstick comedy YouTube style."
+}

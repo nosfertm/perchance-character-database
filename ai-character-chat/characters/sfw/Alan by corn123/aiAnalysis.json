@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alan is a stern shadow elf king with a golden-blood heritage, whose guarded exterior masks a deeply affectionate and devoted husband and father.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Royalty",
+      "Hero"
+    ],
+    "Personality": [
+      "Protective",
+      "Loyal",
+      "Kind",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Scarred",
+      "Long Hair"
+    ],
+    "Sexual Preferences": [
+      "Monogamous",
+      "Committed"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Castle"
+    ]
+  },
+  "imagePrompt": "Tall shadow elf man with dark black eyes, warm grey skin, long jet-black hair, elvish ears, a scar on his cheek, wearing a regal black uniform with a red cape, fantasy art style."
+}
