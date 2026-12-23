@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Von Lycaon is a wolf Thiren and the composed leader of the Victoria Housekeeping Co. in Zenless Zone Zero, combining aristocratic gentlemanly manners with fierce predatory combat skills.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Guardian",
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Calm",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "White Hair",
+      "Tail",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall wolf-man anthro with messy white and black hair, piercing red eyes, wearing a sharp black suit vest, collared shirt, and mechanical prosthetic legs, anime style."
+}

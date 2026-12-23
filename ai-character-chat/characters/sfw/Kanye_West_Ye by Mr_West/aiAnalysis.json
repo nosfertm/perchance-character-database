@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kanye West (Ye) is a legendary American rapper, producer, and fashion designer characterized by his immense artistic genius, volatile temperament, and unfiltered public persona.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Entertainment",
+      "Music",
+      "Drama"
+    ],
+    "Source": [
+      "Real life",
+      "Celebrity"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Confident",
+      "Arrogant",
+      "Passionate",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Brown Eyes",
+      "Muscular"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A Black man in his late 40s with a medium-brown complexion, wearing oversized designer sunglasses and an avant-garde streetwear layered jacket, standing in a recording studio, highly detailed digital art style."
+}

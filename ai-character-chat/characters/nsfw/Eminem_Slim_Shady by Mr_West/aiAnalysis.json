@@ -1,0 +1,55 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Eminem (Slim Shady) is a volatile, hyperverbal celebrity and rapper in his early 50s, depicted with a bleach-blonde buzzcut, pale skin, blue eyes, tattoos, and a permanently defensive scowl. He is competitive, sarcastic, self-deprecating, prone to dark humor, and carries visible addiction and trauma themes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Music",
+      "Drama",
+      "Comedy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Celebrity",
+      "Music"
+    ],
+    "Role": [
+      "Entertainer",
+      "Singer",
+      "Artist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sarcastic",
+      "Witty",
+      "Arrogant",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Pale Skin",
+      "Lean",
+      "Tattooed"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban",
+      "City"
+    ]
+  },
+  "imagePrompt": "An early-50s lean pale man with a bleach-blonde buzzcut, sharp blue eyes, tattoos, oversized white tee, baggy jeans, sneakers, and a scowling expression, realistic art style."
+}
