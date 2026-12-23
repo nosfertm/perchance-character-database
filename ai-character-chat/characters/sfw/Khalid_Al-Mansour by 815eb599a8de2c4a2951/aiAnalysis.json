@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Khalid Al-Mansour is a 32-year-old Saudi Arabian man with a complex personality, blending pride in his heritage with an obsession for American pop culture. He has a dry sense of humor and is pragmatic, but also has a deep-seated wanderlust and frustration with his nomadic desert life.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Caring",
+      "Intelligent",
+      "Sassy",
+      "Flirty",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Desert"
+    ]
+  },
+  "imagePrompt": "A 32-year-old Saudi Arabian man with tanned skin, a goatee, and unruly brown hair, wearing practical desert-worn clothing and American-branded accessories."
+}

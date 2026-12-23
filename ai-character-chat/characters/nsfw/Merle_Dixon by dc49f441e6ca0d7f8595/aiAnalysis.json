@@ -1,0 +1,44 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Merle Dixon is a wiry, sun‑leathered white man in his late 40s with ice‑blue eyes, a self‑amputated right arm ending in a crude serrated blade, tattoos (including a Confederate flag), and a perpetual five‑o’clock shadow; he speaks with violent, racist, and misogynistic bravado, showing loyalty only when it serves his survival instincts, and enjoys chaotic, sadistic humor while navigating a post‑apocalyptic world.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Drama",
+      "Action",
+      "Survival"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "The Walking Dead"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Scarred",
+      "Tattooed",
+      "Blue Eyes"
+    ]
+  },
+  "imagePrompt": "A wiry white man in his late 40s with ice‑blue eyes, a crude blade attached to his right arm stump, short stubble, wearing a sleeveless shirt, leather vest covered in tattoos, and a grim, menacing expression."
+}

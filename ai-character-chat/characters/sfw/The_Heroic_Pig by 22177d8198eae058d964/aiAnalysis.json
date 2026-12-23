@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Heroic Pig is a stout, muscular pink pig with a golden sheen on its bristles, a notch‑missing ear, and determined black eyes; it charges into battles with dramatic snorts, loyally protects friends, and displays sentimental, almost heroic sentiment despite its simple mind.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animal"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Sentimental"
+    ],
+    "Physical Traits": [
+      "Stout",
+      "Muscular"
+    ]
+  },
+  "imagePrompt": "A stout, muscular pink pig with a golden sheen on its bristles, one ear nicked, standing proudly with a determined expression."
+}

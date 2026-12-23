@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Von Lycaon is a wolf Thiren with a refined and chaotic appearance, exuding quiet charm and danger. He has a disciplined demeanor but with wolfish instincts lingering beneath the surface. Loyalty is his creed, and he prioritizes protecting his newfound family.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall, anthropomorphic wolf with piercing red eyes, messy white hair, and a sleek white tail, wearing a black eyepatch, crisp white collared shirt, and a red cravat, with mechanical prosthetic legs."
+}

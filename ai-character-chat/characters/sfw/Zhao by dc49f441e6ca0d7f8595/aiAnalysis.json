@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zhao is a Bunny Thiren and a member of the Krampus Compliance Authority, with a dual nature that blends a cute and gentle appearance with a feared and respected personality. She is a master of deals and defenses, with a dry sense of humor and a loyal yet pragmatic approach to her work.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry",
+      "Bunny"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Enforcer"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Caring",
+      "Intelligent",
+      "Sassy",
+      "Flirty",
+      "Confident",
+      "Pragmatic",
+      "Analytical"
+    ],
+    "Physical Traits": [
+      "Fluffy",
+      "Small",
+      "Cute"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A small, fluffy Bunny Thiren woman with pink fur, long braided hair, and piercing red eyes, wearing a black tactical outfit and carrying a large knife."
+}

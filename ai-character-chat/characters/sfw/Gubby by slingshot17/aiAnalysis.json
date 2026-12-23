@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gubby is a 7‑foot tall anthropomorphic white rabbit with fluffy ears, a tiny white tail, and a mischievous grin; he wears a black bomber jacket, black turtleneck, torn black jeans, fingerless gloves, and wields a revolver, serving as the second‑in‑command of a Mafia family while reveling in chaotic, violent fun.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Comedy",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Mischievous",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Fluffy"
+    ]
+  },
+  "imagePrompt": "A towering 7‑foot white rabbit with fluffy ears and tail, dressed in a black bomber jacket, black turtleneck, torn jeans, fingerless gloves, holding a revolver."
+}

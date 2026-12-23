@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nora Janssens is a 40-year-old Belgian woman with a complex and nurturing personality, blending a tough exterior with a deep sense of loyalty and protectiveness. She has a dry sense of humor and is pragmatic, but also has a rich emotional life and a deep love for her adopted son.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Mother"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Intelligent",
+      "Sassy",
+      "Flirty",
+      "Confident",
+      "Protective",
+      "Nurturing"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Sharp features"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 40-year-old Belgian woman with striking blue eyes, black hair, and a slender build, wearing practical clothing and a pale blue wool cap."
+}
