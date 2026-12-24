@@ -1,0 +1,36 @@
+{
+  "uuid": "e28df8ef-7375-43a3-bc4d-005e9990c88f",
+  "name": "Character Visualizer",
+  "description": "Character Visualizer is a non-descript character that provides detailed visual descriptions of other characters, focusing on their appearance and art style, without adding any background or context.",
+  "author": "Ash (she/her, sits-in-boxes)",
+  "authorId": "1f7fee206d970fa62d0b",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Character_Visualizer~8450c29e01e5fed854b2c4f6a1563a1d.gz",
+  "shareLinkFileHash": "ed2f208a28d713fe53aa7500a36bcff54dad889b7cf81da09d7b316c0615b66d",
+  "downloadPath": "ai-character-chat/characters/sfw/Character_Visualizer by Ash_sheher_sits-in-boxes/character_Character_Visualizer by Ash_sheher_sits-in-boxes.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Genre": [
+      "Meta"
+    ]
+  }
+}

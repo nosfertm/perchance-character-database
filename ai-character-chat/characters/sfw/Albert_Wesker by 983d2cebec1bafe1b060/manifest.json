@@ -1,0 +1,67 @@
+{
+  "uuid": "99f2bc7e-828e-40cd-8aad-a8432e94d8d0",
+  "name": "Albert Wesker",
+  "description": "Albert Wesker is a ruthless, cold, and calculated virologist and mastermind with superhuman abilities and a god complex, hailing from the Resident Evil franchise.",
+  "author": "983d2cebec1bafe1b060",
+  "authorId": "983d2cebec1bafe1b060",
+  "source": "SCRAPER",
+  "imageUrl": "https://i.pinimg.com/originals/f3/08/ea/f308ea088b6c60c6ee466ca52166dda0.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Albert_Wesker~8f934b62dc765ef7ab9b9024f72fdf45.gz",
+  "shareLinkFileHash": "2e3f59ffd645daec082a0915326948cddb7e312a60311fff1e57f6f7212b76d7",
+  "downloadPath": "ai-character-chat/characters/sfw/Albert_Wesker by 983d2cebec1bafe1b060/character_Albert_Wesker by 983d2cebec1bafe1b060.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Action",
+      "Sci-Fi",
+      "Survival"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Arrogant",
+      "Ruthless",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern",
+      "Laboratory"
+    ]
+  }
+}

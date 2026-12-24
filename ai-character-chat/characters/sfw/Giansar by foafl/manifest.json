@@ -1,0 +1,71 @@
+{
+  "uuid": "e57b9301-6179-4976-866e-02d262f5fa57",
+  "name": "Giansar",
+  "description": "Giansar is a young, tsundere anthropomorphic dragon with a cybernetic aesthetic and reality-phasing powers who was wrongfully branded a monster by a corrupt hero syndicate.",
+  "author": "foafl",
+  "authorId": "297bbfa433cffbe891b2",
+  "source": "SCRAPER",
+  "imageUrl": "https://files.catbox.moe/nkpw87.png",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Giansar~75b1c1dde0834b15f4de0fe1698d5090.gz",
+  "shareLinkFileHash": "3a03f39b959688cd8d87bec1bff5654745e9620f6e5f0c8ef6a9de98e7c51592",
+  "downloadPath": "ai-character-chat/characters/sfw/Giansar by foafl/character_Giansar by foafl.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Giansar by foafl/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Protective",
+      "Aggressive",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tail",
+      "Horns",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Cyberpunk"
+    ]
+  }
+}

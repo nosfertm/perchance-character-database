@@ -1,0 +1,20 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Character Visualizer is a non-descript character that provides detailed visual descriptions of other characters, focusing on their appearance and art style, without adding any background or context.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Genre": [
+      "Meta"
+    ]
+  },
+  "imagePrompt": "A blank, non-descript character with no discernible features, representing a visualizer or descriptor of other characters."
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Giansar is a young, tsundere anthropomorphic dragon with a cybernetic aesthetic and reality-phasing powers who was wrongfully branded a monster by a corrupt hero syndicate.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Protective",
+      "Aggressive",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tail",
+      "Horns",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Cyberpunk"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic dragon man with dark gray scales, sharp white hair, glowing cyan eyes, and a high-tech glitch cape, digital anime art style."
+}

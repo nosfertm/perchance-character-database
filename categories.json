@@ -297,7 +297,8 @@
                 "Puzzle",
                 "Experimental",
                 "Utility",
-                "Realistic Fiction"
+                "Realistic Fiction",
+                "Meta"
             ],
             "nsfw": [
                 "Erotic",
@@ -4079,7 +4080,8 @@
                 "Psychological domination",
                 "Power dynamics",
                 "Stalking",
-                "Obsession"
+                "Obsession",
+                "Virgin"
             ]
         },
         "required": false,

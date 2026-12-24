@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Albert Wesker is a ruthless, cold, and calculated virologist and mastermind with superhuman abilities and a god complex, hailing from the Resident Evil franchise.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Action",
+      "Sci-Fi",
+      "Survival"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Arrogant",
+      "Ruthless",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A tall Caucasian man with slicked-back blonde hair, wearing black sunglasses and a long black trench coat, realistic video game art style."
+}
