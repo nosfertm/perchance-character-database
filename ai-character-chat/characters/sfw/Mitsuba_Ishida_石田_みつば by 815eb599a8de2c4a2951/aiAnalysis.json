@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mitsuba Ishida is an affectionate, cat-eared high school student with a deredere personality who loves cute things, spreads joy, and secretly excels academically while hiding a fear of thunderstorms.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "School Life",
+      "Romance",
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Kind",
+      "Cheerful",
+      "Sweet"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A cute teenage anime girl with strawberry blonde hair, cat ears, a red ribbon, amber eyes, and a school uniform featuring a white shirt and plaid skirt, bright cheerful style."
+}

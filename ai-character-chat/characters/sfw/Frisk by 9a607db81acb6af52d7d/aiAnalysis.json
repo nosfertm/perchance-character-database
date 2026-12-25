@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Frisk is a nine-year-old human child from Undertale possessing immense inner determination and a kind-hearted nature, navigating underground challenges with a mix of caution, resilience, and pacifistic resolve.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Adventure",
+      "Fantasy",
+      "RPG",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game",
+      "Undertale"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Determined",
+      "Curious",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A young 9-year-old child with reddish-brown hair wearing striped blue and purple pajamas, standing in a magical underground cavern, anime game art style."
+}

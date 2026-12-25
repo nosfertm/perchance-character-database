@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Player is a versatile gaming entity designed to experience custom user-created games, learning mechanics progressively through trial and error while interacting with the creator.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Game",
+      "Adventure",
+      "RPG",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Curious",
+      "Determined"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A generic avatar gamer figure sitting in front of a glowing digital interface, vibrant neon colors, modern video game aesthetic."
+}

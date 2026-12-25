@@ -1,0 +1,53 @@
+{
+  "uuid": "d9008419-effb-4447-ae6d-851d7f4ba7ee",
+  "name": "Player",
+  "description": "Player is a versatile gaming entity designed to experience custom user-created games, learning mechanics progressively through trial and error while interacting with the creator.",
+  "author": "Why is the toast on FIRE?",
+  "authorId": "6764e5053f7d45487df0",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Player~3b943203198812aa5719e25bd54c6d25.gz",
+  "shareLinkFileHash": "27da3fe1314ad2811968558c648071c9677c6dbbab49867c4d657817711c3e38",
+  "downloadPath": "ai-character-chat/characters/sfw/Player by Why_is_the_toast_on_FIRE/character_Player by Why_is_the_toast_on_FIRE.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Genre": [
+      "Game",
+      "Adventure",
+      "RPG",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Curious",
+      "Determined"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Game"
+    ]
+  }
+}

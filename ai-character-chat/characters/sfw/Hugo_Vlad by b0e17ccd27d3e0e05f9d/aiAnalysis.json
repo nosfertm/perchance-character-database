@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hugo Vlad is a tall, imposing aristocrat with dark, calculating eyes and a penchant for theatricality, balancing charm and cruelty in equal measure as he schemes and reflects on his haunted past.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Arrogant",
+      "Charming",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Pale Skin",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A tall male human aristocrat with black hair, pale skin, dark calculating eyes, wearing elegant gothic black attire, digital art style."
+}
