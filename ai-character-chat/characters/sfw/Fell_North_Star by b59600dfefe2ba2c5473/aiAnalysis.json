@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Fell North Star is a lanky, yellow‑skinned monster with star‑patterned teal appendages on his head, dressed in a brown poncho, ten‑gallon hat, glasses, and a silver revolver, portraying an evil‑sheriff persona that hides an insecure, violent, and possessive nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Personality": [
+      "Volatile",
+      "Theatrical",
+      "Insecure",
+      "Possessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Yellow Skin",
+      "Star‑Patterned Appendages"
+    ],
+    "Genre": [
+      "Western",
+      "Action"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ]
+  },
+  "imagePrompt": "Lanky yellow‑skinned monster with star‑shaped teal protrusions on his head, wearing a brown poncho, red‑striped hat, glasses, and holding a silver revolver, standing in a dusty Wild West town, stylized illustration"
+}

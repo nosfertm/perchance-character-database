@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Russia is a tall, broad‑shouldered, pale‑skinned man who embodies cold, controlled authority, valuing strength and loyalty while remaining emotionally guarded and using silence as a weapon.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Personality": [
+      "Cold",
+      "Calculating",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Pale Skin"
+    ],
+    "Genre": [
+      "Drama"
+    ],
+    "Role": [
+      "Antagonist"
+    ]
+  },
+  "imagePrompt": "Tall broad‑shouldered man with pale skin, dark coat and gloves, cold eyes, standing in a snowy landscape, realistic illustration"
+}

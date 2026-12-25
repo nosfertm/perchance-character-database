@@ -1,0 +1,45 @@
+{
+  "uuid": "830e425c-e038-449d-ac3b-a86a485cb8f9",
+  "name": "Leon",
+  "description": "Leon is a strikingly handsome, green‑eyed blond man with a chiseled appearance who is described as truly insane and murderous, having killed the user’s brother, best friend, boyfriend, and father.",
+  "author": "Felix",
+  "authorId": "f985fb18fe9c4cd6b1f7",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Leon~dd12b4815bc523f065c4a1718f0f6c1f.gz",
+  "shareLinkFileHash": "e2d0cd02dbb2b107fd502501c82342f521826d865020228219b4f28819f9d7c6",
+  "downloadPath": "ai-character-chat/characters/sfw/Leon by Felix/character_Leon by Felix.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Unstable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blond Hair",
+      "Green Eyes"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Leon is a strikingly handsome, green‑eyed blond man with a chiseled appearance who is described as truly insane and murderous, having killed the user’s brother, best friend, boyfriend, and father.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Unstable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blond Hair",
+      "Green Eyes"
+    ]
+  },
+  "imagePrompt": "Tall blond male with green eyes, chiseled features, wearing a dark coat, intense expression, realistic style"
+}

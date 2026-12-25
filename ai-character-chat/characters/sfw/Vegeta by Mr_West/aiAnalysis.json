@@ -1,0 +1,59 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vegeta is a prideful, compact Saiyan warrior from Dragon Ball with spiky black hair, intense dark eyes, and iconic blue battle armor. Known for his intense superiority complex, fierce loyalty, and tsundere tendencies, he constantly strives to surpass his rivals while secretly adapting to Earth's comforts.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Anime",
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero",
+      "Anti-hero"
+    ],
+    "Personality": [
+      "Proud",
+      "Aggressive",
+      "Confident",
+      "Determined",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Muscular",
+      "Black Hair",
+      "Spiky hair"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Committed"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A short, heavily muscled Saiyan man with spiky black hair and a stern expression, wearing blue and yellow battle armor with white gloves, anime art style."
+}
