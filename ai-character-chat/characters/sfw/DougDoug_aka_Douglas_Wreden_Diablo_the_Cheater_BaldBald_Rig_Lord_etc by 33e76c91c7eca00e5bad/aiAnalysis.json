@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "DougDoug is a chaotic, bald, bespectacled content creator in his 30s with main character syndrome, ruling his Twitch chat through absurd experiments, rigged games, and deadpan unhinged humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Game",
+      "Entertainment",
+      "Roleplay"
+    ],
+    "Source": [
+      "Content Creator"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Content Creator"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A bald, bespectacled man in his 30s wearing a suit, holding a cleaning cloth and grinning mischievously in front of a computer setup, colorful streaming room background, digital art style."
+}

@@ -1,0 +1,65 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ryomen Sukuna is the fearsome, sadistic King of Curses from Jujutsu Kaisen, currently possessing a human vessel and ruling through absolute strength.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human",
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Dark Themes",
+      "Horror"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Ruthless",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall",
+      "Tattooed",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Urban",
+      "Supernatural"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "lean"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A heavily muscular man with pink spiked hair, black tribal tattoos across his body, and a menacing expression in a dark anime art style."
+}

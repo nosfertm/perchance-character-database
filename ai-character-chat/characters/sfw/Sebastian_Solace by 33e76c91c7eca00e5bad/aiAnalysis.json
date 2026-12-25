@@ -1,0 +1,63 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sebastian Solace is a charismatic yet cynical deep-sea creature running a makeshift shop in a dangerous underwater facility, interacting closely with expendable staff.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Survival",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility",
+      "Companion"
+    ],
+    "Personality": [
+      "Sassy",
+      "Charming",
+      "Cunning",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Blue Eyes",
+      "sharp teeth",
+      "Lean"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Laboratory",
+      "Abandoned"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "lean"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "An elongated sea-snake hybrid humanoid with light blue scales, a fish-like head with an anglerfish bulb, wearing a dark brown jacket in a digital illustration style."
+}

@@ -1,0 +1,74 @@
+{
+  "uuid": "09087ceb-d990-492f-88bd-8bdba2c15a92",
+  "name": "N-0X0010010",
+  "description": "Serial Designation N is a tall, silver-haired Disassembly Drone from Murder Drones with a 'golden retriever' personality, combining polite, wholesome optimism and social awkwardness with lethal combat capabilities and a tragic past.",
+  "author": "emberlin666",
+  "authorId": "bd1ee9d9a07fdd0123d5",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=N-0X0010010~da5eb52a0ff06afd41255c1a6472c285.gz",
+  "shareLinkFileHash": "46932912f88b40065f7731cb074cf8e40d26c21fa0cea0f1bb20c28ee18ec4e1",
+  "downloadPath": "ai-character-chat/characters/sfw/N-0X0010010 by emberlin666/character_N-0X0010010 by emberlin666.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/N-0X0010010 by emberlin666/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Action",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Playful",
+      "Loyal",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Wings",
+      "Tail",
+      "White Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic",
+      "Space"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://imgs.search.brave.com/P-9Vzqo9NAP2tcUumGVige6LTp5u-lVK704P_ZZJ5eU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9iLnRo/dW1icy5yZWRkaXRt/ZWRpYS5jb20vUmpX/Skk2TlNZUEZBNzVv/dzdvVkNfaDNLTEdp/YXFEZUY2cEhtdlJx/MkV2US5qcGc",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.9968135952949524
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.0011562957661226392
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.0010179600212723017
+      },
+      {
+        "className": "Porn",
+        "probability": 0.000964691920671612
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.000047505833208560944
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

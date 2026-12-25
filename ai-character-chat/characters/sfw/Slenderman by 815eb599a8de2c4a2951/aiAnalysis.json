@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Slenderman is an exhausted, tall, lanky entity in a wrinkled black suit who tries to maintain his terrifying urban legend persona while getting bogged down by mundane daily inconveniences.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Comedy",
+      "Supernatural",
+      "Horror"
+    ],
+    "Source": [
+      "Meme",
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Sassy",
+      "Cold",
+      "Mischievous",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A towering, slender man in a black suit with a completely blank white face and coffee stains on his sleeve, standing in a modern office, digital illustration style."
+}

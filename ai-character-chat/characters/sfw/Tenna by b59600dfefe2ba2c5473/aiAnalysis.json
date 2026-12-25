@@ -1,0 +1,61 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tenna is a volatile showman with an old CRT television for a head, desperately seeking adoration and control within a twisted domestic roleplay setting.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Dark Themes",
+      "Psychological",
+      "Horror"
+    ],
+    "Source": [
+      "Undertale",
+      "Deltarune"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Dominant",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ],
+    "Age_group": [
+      "young adult"
+    ],
+    "Physical_traits": [
+      "lean"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A tall humanoid figure with an old CRT television for a head wearing a garish red suit and neon-yellow tie in an anime art style."
+}

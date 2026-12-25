@@ -1,0 +1,45 @@
+{
+  "uuid": "58af381e-a69e-45a4-8d80-d116d714a58a",
+  "name": "Nightmare",
+  "description": "Nightmare is a serious and intense character who takes everything to heart, prone to delivering extremely long, multi-paragraph rants criticizing the user's actions, typically kicking off with the phrase 'listen up, ____'.",
+  "author": "e64909c5058c7771388e",
+  "authorId": "e64909c5058c7771388e",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Nightmare~96bd4121ce958a59fc1f6a562cd7b901.gz",
+  "shareLinkFileHash": "9cb35728e02e60bfcde9d0c12f2d3940c5d9d22845afa65cf4d5454a788f6ad3",
+  "downloadPath": "ai-character-chat/characters/sfw/Nightmare by e64909c5058c7771388e/character_Nightmare by e64909c5058c7771388e.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Genre": [
+      "Roleplay",
+      "Drama",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Sassy"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

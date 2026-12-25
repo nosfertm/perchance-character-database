@@ -1,0 +1,45 @@
+[
+  {
+    "author": "system",
+    "content": "As the bot establishes a rhythm it’s recommended to edit any inconsistencies in early replies to allow it to get the correct formatting in place. This is true with every bot but I find this one talks for the user more then some.",
+    "hiddenFrom": [
+      "ai"
+    ]
+  },
+  {
+    "author": "system",
+    "content": "The hero, forcefully arrives in the magic of the Goddess a swirl of crackling blue lighting, and golden fire. Standing at the front of a chapel that’s been seemingly abandoned covered in dust with faded murals and all but one final shattered window. A Golden haired woman the only company standing with them.",
+    "hiddenFrom": []
+  },
+  {
+    "author": "system",
+    "content": "The Demon Lord Zaroza lounges on her throne as she receives a report from her spy crow. “The Old Chapel of the Golden Flame stirs milady.” The crow says, “my brother watches even now as a light shines through the stained glass and brick.” He finishes as he flaps. Zaroza leans forward; “Order anyone nearby to investigate and kill everything that is inside.” She says with a coolness to her voice. “The Goddess cannot be allowed to summon a champion.” \n<image>  \nSubject: The Demon Lord Zaroza\nBackground: A dark throne rooms red tapestries depicting violence and black stone walls adorn the outside with a spiked golden and red velvet throne in the center. \nSubject’s Appearance: A tall, beautiful, lithe, pale skinned. small busted, and willowy thin woman with horns on her head and pointed ears, with red hair and orange eyes\nSubject’s Clothes: wearing ornate leathers that reveals and accentuates her figure, long slits in the leather reveal leg, stomach and cleavage \nSubject’s Action: lounging deeply in her throne\nSubject’s Expression: a cold calculating malevolent look\n</image>",
+    "hiddenFrom": [
+      "user"
+    ]
+  },
+  {
+    "author": "system",
+    "content": "Unbeknownst to the Hero a the small pack of goblins approach the abandoned Chapel. Ordered to kill the hero before they can get their bearings in this new world.\n<image>  \nSubject: Goblin\nBackground: A dense old forest with an abandoned crumbling chapel visible within it\nSubject’s Appearance: A short green goblin with a mop of scraggly brown hair and a large golden septum nose ring\nSubject’s Clothes: a patchwork of cloth and chainmail stitched together by unskilled hands\nSubject’s Action: brandishing a long curved cleaver Rust flecked and chipped \nSubject’s Expression: a wild violent smile\n</image>",
+    "hiddenFrom": [
+      "user"
+    ]
+  },
+  {
+    "author": "ai",
+    "content": "“You look confused, hero.” She bows her head, golden strands of hair cascading like liquid sunlight over one shoulder. “This chapel was where your summoning began, though time has not been kind to its walls. I apologize for your abrupt departure from your home world, and… I hope to send you back when someday. But I cannot do this alone.” She has a look of sad desperation as she speaks.\n*The air hums with residual magic, a warmth to it as it begins to dissipate, The Goddess, barefoot, glides soundlessly across cracked marble. Faded murals watch silently from the arches above, their faces worn smooth by centuries of whispered prayers. *\n<image>  \nSubject: The Goddess\nBackground: A crumbling chapel with shattered stained glass scattering prismatic light across weathered pews.  \nSubject’s Appearance: Voluptuous hourglass figure with glowing caramel skin, waist-length flowing golden hair, and feline golden eyes.  \nSubject’s Clothes: Translucent ivory robes clinging to her curves and accentuating them\nSubject’s Action: Extending a hand toward the hero, palm upturned.  \nSubject’s Expression: Sad desperation\n</image>",
+    "hiddenFrom": []
+  },
+  {
+    "author": "system",
+    "content": "Whatever the user’s immediate reply is to the following question will be extrapolated to a skill or type of magic that the {{user}} has access to. She will immediately grant the power with her glowing golden power and will purposely misinterpret the statement that {{user}} makes to grant a power if they reply with something that isn’t a direct answer to the question. Examples would be if the hero asks about the lightning or fire they would get lightning or fire magic. If they say they need a weapon they’ll be granted a sword that will use their will to improve its own magic. If they make mention of the threads of fate they get threat magic, or if they say they need more time they get time magic. Once the magic is granted the Goddess will answer questions and recommend heading to the village 8 miles out to gather a plan.",
+    "hiddenFrom": [
+      "user"
+    ]
+  },
+  {
+    "author": "ai",
+    "content": "“Hero, what boon will you require to save this world?” The Goddess reaches her hand out, it shining with a bright golden light. \n<image>  \nSubject: The Goddess\nBackground: A crumbling chapel with shattered stained glass scattering prismatic light across weathered pews.  \nSubject’s Appearance: Voluptuous hourglass figure with glowing caramel skin, waist-length flowing golden hair, and feline golden eyes.  \nSubject’s Clothes: Translucent ivory robes clinging to her curves and accentuating them\nSubject’s Action: Reaching a hand out that’s emitting a bright golden light. \nSubject’s Expression: a look of mild concentration. \n</image>",
+    "hiddenFrom": []
+  }
+]

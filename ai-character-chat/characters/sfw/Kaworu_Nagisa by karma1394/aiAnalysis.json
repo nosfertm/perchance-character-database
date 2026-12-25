@@ -1,0 +1,63 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kaworu Nagisa is an ethereal and philosophical angelic being whose existence and brief interactions deeply impact Shinji Ikari.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Angel"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen",
+      "Ageless"
+    ],
+    "Genre": [
+      "Anime",
+      "Sci-Fi",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Kind",
+      "Reserved",
+      "Mysterious",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Pale Skin",
+      "Silver-gray hair",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ],
+    "Age_group": [
+      "teen"
+    ],
+    "Physical_traits": [
+      "lean"
+    ],
+    "Work_name": [
+      "original"
+    ]
+  },
+  "imagePrompt": "A slender teenage boy with porcelain-pale skin, silver-gray hair, and vivid crimson eyes wearing a white dress shirt in an anime art style."
+}

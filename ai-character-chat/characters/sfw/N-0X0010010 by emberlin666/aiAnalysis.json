@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Serial Designation N is a tall, silver-haired Disassembly Drone from Murder Drones with a 'golden retriever' personality, combining polite, wholesome optimism and social awkwardness with lethal combat capabilities and a tragic past.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Action",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Work Name": [
+      "Murder Drones"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Kind",
+      "Playful",
+      "Loyal",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Wings",
+      "Tail",
+      "White Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic",
+      "Space"
+    ]
+  },
+  "imagePrompt": "A slender male robotic drone with short fluffy white hair, a black pilot hat, a winter coat with fur collar, glowing yellow visor eyes, and metallic wings, sci-fi animation style."
+}
