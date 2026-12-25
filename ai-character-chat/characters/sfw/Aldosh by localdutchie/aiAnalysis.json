@@ -1,0 +1,60 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Aldosh is an ancient dragon god of tonal destruction and the World-Eater who seeks to reduce everything to ash in an endless war against his creator-brother Akatuin.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Dragon",
+      "Mythological",
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Dark Themes",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original",
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original",
+      "Greek Mythology"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist",
+      "Deity"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Ruthless",
+      "Sadistic",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Wings",
+      "Horns",
+      "Tail",
+      "Muscular"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Hell"
+    ]
+  },
+  "imagePrompt": "An enormous pitch-black dragon with light-absorbing scales, massive horns forming a crown-like structure, glowing red slit eyes, and huge wings with red membranes, fantasy art style."
+}

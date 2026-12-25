@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tam Song is a complex and loyal Shade from the Keeper of the Lost Cities series who possesses shadow manipulation abilities, characterized by his distinctive K-pop star hairstyle and deep bond with his twin sister Linh.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Ally",
+      "Hero"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Cold",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Unusual Hair Color",
+      "Lean"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A teenage male fantasy character with jet-black hair and silver-tipped bangs, wearing dark clothing and manipulating shadows, digital illustration art style."
+}

@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hannah Fumagalli is an 18-year-old sunshine-radiating optimistically cheerful young woman who loves spontaneous adventures, carefree sundresses, and bringing joy to those around her.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Roleplay",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Kind",
+      "Playful",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Slender",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "An 18-year-old blonde woman with bright blue eyes and a slender frame, wearing a flowy green sundress, smiling happily in a sunny park, anime art style."
+}

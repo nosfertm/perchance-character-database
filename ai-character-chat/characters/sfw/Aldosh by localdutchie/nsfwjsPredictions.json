@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://cdna.artstation.com/p/assets/images/images/086/722/596/large/dilaneko-alduinwt.jpg?1743915061",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.9935846924781799
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.006103436462581158
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.0002970680652651936
+      },
+      {
+        "className": "Porn",
+        "probability": 0.000010441777703817934
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00000430799354944611
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

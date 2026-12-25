@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://user.uploads.dev/file/2a524a09b1a1f2ed595b3eb85769e538.jpg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.9261965155601501
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.06279225647449493
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.010889152064919472
+      },
+      {
+        "className": "Porn",
+        "probability": 0.00010664440924301744
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.00001539367985969875
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

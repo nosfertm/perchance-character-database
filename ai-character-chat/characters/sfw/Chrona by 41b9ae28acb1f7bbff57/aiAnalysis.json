@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chrona is an extraterrestrial sentient wristwatch capable of localized time manipulation and absolute loyalty to its wearer, offering a symbiotic neural link and comprehensive sensory simulation.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien",
+      "AI"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Utility"
+    ],
+    "Personality": [
+      "Loyal",
+      "Caring",
+      "Intelligent",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An elegant futuristic wristwatch with shifting metallic hues resembling liquid mercury under light, digital art style."
+}
