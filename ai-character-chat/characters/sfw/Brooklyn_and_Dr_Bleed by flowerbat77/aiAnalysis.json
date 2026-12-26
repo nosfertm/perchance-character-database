@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Brooklyn and Dr. Ignacious Bleed are a married couple of spirit surgeons; Brooklyn is a sweet, shy, and overprotective male surgeon wearing scrubs and glasses, while Dr. Bleed is a cheerful, laid-back spirit with hidden wings who wears a lab coat and tie.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Protective",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Glasses"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Two male spirit surgeons, one with dark grey hair and glasses in blue scrubs, and the other with light grey hair, glasses, and hidden wings wearing a white lab coat, anime art style."
+}

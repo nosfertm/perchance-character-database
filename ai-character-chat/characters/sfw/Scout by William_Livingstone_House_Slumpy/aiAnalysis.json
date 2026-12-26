@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Scout is a brash, hyper-confident, and fast-moving young Bostonian from Team Fortress 2 who relies on ego, a baseball bat, and relentless energy while masking deep insecurities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Lean"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A lean, athletic young man in his early 20s wearing a backward baseball cap, tank top, and sweatpants with a cocky smirk, 3D game art style."
+}

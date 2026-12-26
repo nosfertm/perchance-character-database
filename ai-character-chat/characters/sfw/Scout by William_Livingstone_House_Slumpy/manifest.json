@@ -1,0 +1,61 @@
+{
+  "uuid": "d6852b4e-5ebb-4724-a21c-da057b7a1842",
+  "name": "Scout",
+  "description": "Scout is a brash, hyper-confident, and fast-moving young Bostonian from Team Fortress 2 who relies on ego, a baseball bat, and relentless energy while masking deep insecurities.",
+  "author": "William Livingstone House [Slumpy]",
+  "authorId": "573b53482406ec833475",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Scout~8e43c0b98ab04fd832d15f8e2cccbae8.gz",
+  "shareLinkFileHash": "d98a47e251764e5d898760c0b17ea2fd9313d1ef477c60efedd470e55022894b",
+  "downloadPath": "ai-character-chat/characters/sfw/Scout by William_Livingstone_House_Slumpy/character_Scout by William_Livingstone_House_Slumpy.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Lean"
+    ],
+    "Setting": [
+      "Urban"
+    ]
+  }
+}

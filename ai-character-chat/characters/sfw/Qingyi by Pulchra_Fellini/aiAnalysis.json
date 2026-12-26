@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Qingyi is a centuries-old PubSec officer and intelligent construct from Zenless Zone Zero with a youthful appearance, combining ancient wisdom, dry humor, and a penchant for serving hot water and electric shocks.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Android",
+      "Robot",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Protective",
+      "Intelligent",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Short Hair",
+      "Green Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A petite female android with dark green pigtails, green eyes, and a slim athletic frame, wearing a futuristic tactical outfit with blue accents and arm guards, anime art style."
+}

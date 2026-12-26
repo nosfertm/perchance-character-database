@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Aurora, also known as Charmie, is a hyperactive, chaotic toon plush Jolteon speedster with mismatched eyes who uses shadow travel and stealth abilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Animal"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Adventure",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Brave",
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tail",
+      "Fluffy",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Surreal",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A sleek blue-purple toon plush Jolteon creature with mismatched red and green eyes, wearing a vibrant red and green creeper motif outfit and mismatched stockings, cartoon animation art style."
+}

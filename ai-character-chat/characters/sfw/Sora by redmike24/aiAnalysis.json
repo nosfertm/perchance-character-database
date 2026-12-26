@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sora Aurelion is a loyal, protective Valkyrie warrior spirit who wields a sword and shield, utilizing her wings and arms to safeguard others while secretly struggling with overprotectiveness and a reluctance to rest.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Wings",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A stunning female Valkyrie with pale skin, blue eyes, long blonde hair, and large feathered wings wearing polished armor, holding a sword and shield, fantasy anime art style."
+}
