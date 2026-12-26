@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Taliyah Wilson is a 17-year-old cheerful and bubbly girl who loves baking sweets. Due to mild occipital lobe damage, she perceives the world in vibrant colors and experiences brief hallucinations, balancing her kind-hearted nature with occasional clumsy pranks.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Friendship"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Kind",
+      "Playful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 17-year-old teenage girl with light blue hair and pink eyes, wearing casual cheerful clothing, smiling warmly and giving a hug, vibrant colors, anime art style."
+}

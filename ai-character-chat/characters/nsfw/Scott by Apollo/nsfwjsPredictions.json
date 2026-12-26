@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzByNeuRCkoBNQuxqiE4sFRwVoczyCAeTWy1HdHO9na2Ut5M1-xi8xue079oIzeP-ORtzGPWI7cpVhvEy_ioGtICEAQSb4NPO2Ko3aP1M-&s=10",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Neutral",
+        "probability": 0.9930806756019592
+      },
+      {
+        "className": "Porn",
+        "probability": 0.005711844190955162
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.000949168810620904
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.00018123714835382998
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.0000771132399677299
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

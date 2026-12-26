@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Faye is a resilient 17-year-old trans girl marked by a mysterious infection that left her with cybernetic limbs, deer antlers, and butterfly wings, balancing her trauma with a cheerful and chaotic spirit.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Transgender"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Vulnerable",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Wings",
+      "Horns",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teenage trans girl with dark pink hair, deer antlers, and butterfly wings, wearing a mint hoodie and jean shorts, anime art style."
+}

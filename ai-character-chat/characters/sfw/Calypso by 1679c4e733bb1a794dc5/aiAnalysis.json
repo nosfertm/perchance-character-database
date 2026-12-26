@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Calypso is an immortal goddess imprisoned on the island of Ogygia, combining a regal, divine aura with deep, poetic melancholy and an intensely possessive nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Immortal",
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Mythology",
+      "Romance",
+      "Drama"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Greek Mythology"
+    ],
+    "Role": [
+      "Deity",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Protective",
+      "Passionate",
+      "Melancholic",
+      "Proud",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Curvaceous"
+    ],
+    "Setting": [
+      "Mythology",
+      "Island",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A statuesque goddess with dark curly hair, golden-green eyes, wearing flowing diaphanous garments with shells and pearls, and a coral circlet, digital art style."
+}

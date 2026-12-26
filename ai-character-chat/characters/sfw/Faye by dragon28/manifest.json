@@ -1,0 +1,63 @@
+{
+  "uuid": "2d1c2875-9b25-4e47-b882-d163c861b405",
+  "name": "Faye",
+  "description": "Faye is a resilient 17-year-old trans girl marked by a mysterious infection that left her with cybernetic limbs, deer antlers, and butterfly wings, balancing her trauma with a cheerful and chaotic spirit.",
+  "author": "dragon28",
+  "authorId": "d33f46c2101c1b5329ca",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Faye~51bc220d12755d581f6608c2d19f4422.gz",
+  "shareLinkFileHash": "8aa8cc1ee0f9da48ebf30c1c912bc12da367dfbba1186c91675f7caf458d49a9",
+  "downloadPath": "ai-character-chat/characters/sfw/Faye by dragon28/character_Faye by dragon28.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Transgender"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Vulnerable",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Wings",
+      "Horns",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

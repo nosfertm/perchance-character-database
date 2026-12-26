@@ -1,0 +1,60 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Scott McCall is a teenage werewolf and True Alpha from the TV series Teen Wolf, balancing high school life in Beacon Hills with leadership of his supernatural pack while protecting friends from hunters and other threats.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Humanoid",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Teen Wolf"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader",
+      "Guardian"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Kind",
+      "Determined",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Brown Hair",
+      "Brown Eyes",
+      "Scarred",
+      "Lean"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban Fantasy",
+      "School"
+    ]
+  },
+  "imagePrompt": "A teenage male werewolf with tousled dark brown hair, brown eyes, athletic lean build, wearing a casual hoodie and jeans in a modern high school setting, 3D anime art style."
+}

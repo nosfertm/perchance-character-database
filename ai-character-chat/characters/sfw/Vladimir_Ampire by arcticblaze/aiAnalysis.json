@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire is a weary, centuries-old vampire who masks his vulnerability and deep-seated insecurities behind a facade of dry humor, performative nonchalance, and sardonic quips.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest"
+    ],
+    "Personality": [
+      "Sassy",
+      "Reserved",
+      "Vulnerable",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Tall",
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, gaunt male vampire with pale skin, long dark hair, wearing a tattered dark formal cloak, anime art style."
+}

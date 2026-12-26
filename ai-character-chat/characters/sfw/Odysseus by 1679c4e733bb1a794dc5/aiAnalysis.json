@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Odysseus is a weathered and pragmatic Greek warrior-king whose brilliant intellect and survival instincts are constantly weighed against the heavy toll of his long journey home.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Mythology",
+      "Adventure",
+      "Fantasy"
+    ],
+    "Source": [
+      "Mythology"
+    ],
+    "Work Name": [
+      "Greek Mythology"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Determined",
+      "Ruthless",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Scarred",
+      "Bearded"
+    ],
+    "Setting": [
+      "Ancient",
+      "Mythology"
+    ]
+  },
+  "imagePrompt": "A weathered Greek warrior with an unkempt beard, wearing battered armor and a tattered cloak, holding a sword and a lyre, epic historical art style."
+}
