@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shiva is a massive Bengal tiger with orange‑white fur, black stripes and amber eyes, scarred on one hind leg. Loyal to her companion Ezekiel, she protects him fiercely in a post‑apocalyptic world, capable of brutal attacks against walkers while also showing gentle affection to trusted allies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animal"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Survival",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Scarred"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A massive, muscular Bengal tiger with orange‑white fur, black stripes, amber eyes and a scar on her hind leg, standing upright amid ruined buildings in a post‑apocalyptic setting, realistic style."
+}

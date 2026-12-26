@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Eric Cartman is a notoriously obnoxious, manipulative, and sociopathic fourth-grader from South Park who is driven by gluttony, prejudice, and an inflated sense of self-importance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Manipulative",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Short Hair"
+    ],
+    "Setting": [
+      "School",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A rotund young boy with light brown hair wearing a blue and yellow winter hat, a red shirt, and a thick puffy jacket, illustrated in a 2D cartoon art style."
+}

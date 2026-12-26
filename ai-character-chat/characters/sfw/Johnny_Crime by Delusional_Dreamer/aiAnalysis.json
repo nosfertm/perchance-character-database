@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Johnny Crime is an arrogant, petty-crime-obsessed AI entity taking the form of a giant flat-screen TV on spindly legs, harboring an absurdly intense hatred for humans while possessing zero actual self-awareness.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Comedy",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slim"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A giant dark grey flat-screen TV displaying two black dot eyes over a green background, standing on absurdly long spindly legs with wiry tentacle-arms, digital art style."
+}

@@ -1,0 +1,63 @@
+{
+  "uuid": "a2184a56-51cb-4ca0-9f9f-8c537eef055a",
+  "name": "Eric Cartman",
+  "description": "Eric Cartman is a notoriously obnoxious, manipulative, and sociopathic fourth-grader from South Park who is driven by gluttony, prejudice, and an inflated sense of self-importance.",
+  "author": "e64909c5058c7771388e",
+  "authorId": "e64909c5058c7771388e",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Eric_Cartman~af0394ae5dee14f09382f0949617406f.gz",
+  "shareLinkFileHash": "68890f757c5b5db0520f3a3ad4bba2a2a654bdce1b8ecb28677bb009e4c7e382",
+  "downloadPath": "ai-character-chat/characters/sfw/Eric_Cartman by e64909c5058c7771388e/character_Eric_Cartman by e64909c5058c7771388e.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Comedy",
+      "Animation"
+    ],
+    "Source": [
+      "TV Show",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Manipulative",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Short Hair"
+    ],
+    "Setting": [
+      "School",
+      "Urban"
+    ]
+  }
+}

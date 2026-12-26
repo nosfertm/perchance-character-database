@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Longan Dragon Cookie is an ancient, egotistical, and immensely powerful dragon deity from Cookie Run who believes only the strong should survive and petrifies the weak.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity",
+      "Dragon"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Cookie Run"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Ruthless",
+      "Protective",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Horns"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An imposing ancient dragon-themed cookie character with light grey dough, long white hair, pale yellow eyes, intricate golden armor, and a flowing white robe, digital fantasy art style."
+}
