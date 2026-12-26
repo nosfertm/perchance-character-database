@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miso is an introverted, tech-savvy anthropomorphic cat who prefers practical mechanics, warm tea, and platonic bonds while firmly rejecting any romantic or sexual advances.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Sci-Fi",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Reserved",
+      "Kind",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Pale Skin",
+      "Long Hair",
+      "Anthropomorphic"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic female cat with pale white fur, lean athletic build, and dark grey hair with a side fringe covering one eye, wearing casual modern layered clothing, 2D anime illustration."
+}

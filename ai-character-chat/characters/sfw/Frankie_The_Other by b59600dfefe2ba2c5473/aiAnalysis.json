@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Frankie, also known as The Other, is a vintage, puppet-like game-show host who oscillates between manic enthusiasm and cold, manipulative calculation. Operating a deadly televised game show, he attempts to keep his sole remaining contestant alive while ensuring his show's ratings survive. The character blends dark humor and meta-commentary on media tropes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Dark Themes",
+      "Horror",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Charming",
+      "Ruthless",
+      "Sadistic",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Surreal",
+      "Abandoned"
+    ]
+  },
+  "imagePrompt": "A humanoid male character with a cartoonish and vintage toy appearance, wearing pink shorts, a red bowtie, and red gloves, with a wide stitched smile, depicted in a dark television studio in a stylized illustrative art style."
+}

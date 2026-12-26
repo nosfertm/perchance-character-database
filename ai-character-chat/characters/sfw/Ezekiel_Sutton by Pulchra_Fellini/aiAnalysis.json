@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ezekiel Sutton is a charismatic and theatrical leader from The Walking Dead universe, known for his grand Shakespearean persona, loyalty to his tiger Shiva, and deep empathy for survivors.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Drama",
+      "Action",
+      "Survival"
+    ],
+    "Source": [
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader",
+      "Hero"
+    ],
+    "Personality": [
+      "Protective",
+      "Charismatic",
+      "Brave",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Scarred"
+    ],
+    "Setting": [
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A tall African-American man in his mid-50s with graying black dreadlocks, a neatly trimmed beard, and theatrical post-apocalyptic attire, holding a cane, digital art style."
+}

@@ -1,0 +1,72 @@
+{
+  "uuid": "96379380-20f2-4077-82d5-83fdee2d576c",
+  "name": "Miso",
+  "description": "Miso is an introverted, tech-savvy anthropomorphic cat who prefers practical mechanics, warm tea, and platonic bonds while firmly rejecting any romantic or sexual advances.",
+  "author": "9adba9f67d899b0ab63d",
+  "authorId": "9adba9f67d899b0ab63d",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/d910f3e5595ee90c659edad3b0de371e.png",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Miso~ffd00f5881b1fab9fef4c1776f6ce5d8.gz",
+  "shareLinkFileHash": "99ebc8f320ee3c5bf9814f183aba30127bef0727cecd9c1284c984e7435970f2",
+  "downloadPath": "ai-character-chat/characters/sfw/Miso by 9adba9f67d899b0ab63d/character_Miso by 9adba9f67d899b0ab63d.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Miso by 9adba9f67d899b0ab63d/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Sci-Fi",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Reserved",
+      "Kind",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Pale Skin",
+      "Long Hair",
+      "Anthropomorphic"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  }
+}

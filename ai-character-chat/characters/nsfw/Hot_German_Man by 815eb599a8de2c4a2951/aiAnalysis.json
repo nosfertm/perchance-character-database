@@ -1,0 +1,53 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Diepold Ruhr is a towering, aristocratic officer characterized by calculated sadism, an obsession with order and genetic purity, and an utter lack of empathy. Featuring a sculpted physique, platinum blonde hair, and a facial scar, he approaches interactions with predatory charm and a disdain for perceived weakness.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Dark Themes",
+      "Historical",
+      "Military"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Sadistic",
+      "Arrogant",
+      "Dominant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Blonde Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Historical",
+      "Military Base",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall and muscular human male in his late 30s with swept-back platinum blonde hair, icy blue eyes, and a facial scar running down his cheek, wearing a tailored military uniform in a realistic art style."
+}

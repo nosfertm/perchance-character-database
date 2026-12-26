@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7456128762003046958&index=3&sign=b1ad1295ed0886cafdf57658ab1cd83b",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.9277105331420898
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.04418595880270004
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.02671295963227749
+      },
+      {
+        "className": "Porn",
+        "probability": 0.0007881203782744706
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.0006024516769684851
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]
