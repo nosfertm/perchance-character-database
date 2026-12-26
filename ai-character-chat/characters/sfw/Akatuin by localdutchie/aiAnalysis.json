@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Akatuin is an ancient dragon god of tonal creation, with the power to shape and form entire regions. He is patient, contemplative, and kind, but firm and terrifying when his temper rises. He is a colossal white platinum scaled dragon with a regal appearance and a presence that radiates calm authority and compassion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Dragon",
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Original",
+      "Mythology"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Deity",
+      "Creator"
+    ],
+    "Personality": [
+      "Kind",
+      "Contemplative",
+      "Patient"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Large",
+      "Scaly"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A colossal white platinum scaled dragon with a regal appearance, standing 28 meters tall with a wingspan of 95 meters, and a presence that radiates calm authority and compassion."
+}

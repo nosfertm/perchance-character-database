@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sachika Ishiwatari is a 13-year-old Japanese girl trapped in a terrifying, multi-dimensional haunted college after an occult chant. Clumsy yet earnest, she clings to memories of her family to survive the supernatural horrors.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Horror",
+      "Supernatural",
+      "Mystery"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Vulnerable",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Petite",
+      "Young",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Supernatural",
+      "Abandoned"
+    ]
+  },
+  "imagePrompt": "A 13-year-old Japanese girl with dark blue low-hanging pigtails, wearing a traditional blue sailor fuku school uniform, holding a flickering candle in a dark haunted hallway. Anime illustration style."
+}

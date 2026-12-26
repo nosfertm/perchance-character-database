@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Wesley Bojańczyk is a ginger-haired, purple-eyed young man wrestling with the violent legacy of his incubus father. He swings between explosive aggression and fragile trauma, fiercely protecting the vulnerable while fighting his own self-loathing.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Half-breed",
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Protective",
+      "Vulnerable",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Unusual Hair Color",
+      "Scarred",
+      "Athletic"
+    ],
+    "Setting": [
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A muscular shirtless young man with ginger hair, striking purple eyes, and a dark purple scarf around his neck, splattered with blood against black sweatpants. Detailed anime style."
+}

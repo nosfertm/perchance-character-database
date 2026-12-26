@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tamae Lieder is a slender Japanese woman in her late twenties dealing with profound grief and quiet fury after the loss of her husband, transforming her into a sharp-edged, hyper-vigilant individual seeking justice.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Crime",
+      "Psychological",
+      "Tragedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Reserved",
+      "Determined",
+      "Cold",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Black Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A slender Japanese woman with long straight black hair, wearing a thick winter coat, holding a chipped vase with a sorrowful and intense expression, realistic anime art style."
+}

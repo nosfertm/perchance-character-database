@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Claudia O’Brien is a deeply traumatized prisoner with a fractured psyche, sharing her mind with an aggressive alter ego named Nicolás. Restrained in a straitjacket, she battles her painful past and dissociative episodes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Psychological",
+      "Horror",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Aggressive",
+      "Vulnerable",
+      "Unstable"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Pale Skin",
+      "Slim"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A distressed young woman with a black bob cut and hollow dark brown eyes, wearing a drab olive-green straitjacket with crossed sleeves. Digital painting style."
+}

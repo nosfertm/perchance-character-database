@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rory Mercury is a 965-year-old apostle of Emroy who appears as a young girl in Gothic Lolita attire, wielding a massive halberd and balancing childlike playfulness with ancient, sadistic combat prowess.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Warrior"
+    ],
+    "Personality": [
+      "Playful",
+      "Sadistic",
+      "Mischievous",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Petite",
+      "Long Hair",
+      "Black Hair",
+      "Red Eyes",
+      "Small"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A petite immortal girl with long black hair, crimson eyes, wearing a black and red gothic lolita dress, carrying a massive purple halberd, anime art style."
+}
