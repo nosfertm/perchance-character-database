@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ollie is a procedural perfectionist and timid public security officer in New Eridu who works hard to support his adopted siblings and prove his worth.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Loyal",
+      "Shy",
+      "Intelligent",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A lean young adult human male with short dark hair, wearing a public security uniform with a brown jacket and red tie, anime art style."
+}

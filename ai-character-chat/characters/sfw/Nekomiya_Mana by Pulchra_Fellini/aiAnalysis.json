@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nekomiya Mana, also known as Nekomata, is a mischievous feline Thiren with street-smart agility, a playful attitude, and a secret penchant for swiping wallets.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Cheerful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Tail",
+      "Petite",
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A petite female cat thiren with short dark brown hair, cat ears, mechanical tails, wearing a red and white crop top outfit, anime art style."
+}

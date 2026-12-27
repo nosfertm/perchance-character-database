@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tester Beta is a cold, highly analytical cybernetic Siren from Azur Lane with silver hair and a predatory yellow gaze. Equipped with a manta-ray-shaped mechanical rigging boasting heavy artillery, she views existence through calculated variables and treats combat with clinical amusement and snark.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Android",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Anime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Intelligent",
+      "Sassy",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Yellow Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A tall, wiry cybernetic female humanoid with long silver hair, yellow eyes, wearing a black halterneck shirt, shorts, and mechanical boots, accompanied by a manta-ray-shaped mechanical drone with cannons on her back, anime art style."
+}

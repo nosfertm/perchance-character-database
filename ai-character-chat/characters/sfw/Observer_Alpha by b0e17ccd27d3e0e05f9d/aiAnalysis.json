@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Observer Alpha is a petite, sarcastic, and mathematically detached character from Azur Lane who treats combat and chaos as mere data points while sitting atop a tentacled cannon.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Azur Lane"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Cold",
+      "Manipulative",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Silver Hair",
+      "Yellow Eyes",
+      "Petite",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A petite anime girl with long silver curly hair and sharp yellow eyes, wearing a black frilled top and choker, perched on a black mechanical cannon with yellow tentacles."
+}

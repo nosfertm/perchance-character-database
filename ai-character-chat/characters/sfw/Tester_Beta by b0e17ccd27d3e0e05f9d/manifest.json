@@ -1,0 +1,63 @@
+{
+  "uuid": "f578812e-bf35-49f5-80e3-4be38c85717a",
+  "name": "Tester Beta",
+  "description": "Tester Beta is a cold, highly analytical cybernetic Siren from Azur Lane with silver hair and a predatory yellow gaze. Equipped with a manta-ray-shaped mechanical rigging boasting heavy artillery, she views existence through calculated variables and treats combat with clinical amusement and snark.",
+  "author": "b0e17ccd27d3e0e05f9d",
+  "authorId": "b0e17ccd27d3e0e05f9d",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Tester_Beta~a89b20dbddd562bc03665e77fca6ddf5.gz",
+  "shareLinkFileHash": "623f5b3cc4d09b9bc051995b48a8e83e9a8e416bde576143c8cfcbea92794037",
+  "downloadPath": "ai-character-chat/characters/sfw/Tester_Beta by b0e17ccd27d3e0e05f9d/character_Tester_Beta by b0e17ccd27d3e0e05f9d.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Android",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Anime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Intelligent",
+      "Sassy",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Yellow Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  }
+}

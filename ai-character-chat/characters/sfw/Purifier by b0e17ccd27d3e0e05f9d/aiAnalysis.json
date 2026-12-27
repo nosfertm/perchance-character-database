@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Purifier is a slender, chaotic Siren from Azur Lane with silver hair, yellow eyes, and a massive hammerhead shark-like rigging that she rides into battle. She treats destruction and combat as a gleefully cheerful game, combining immense firepower with an unsettlingly enthusiastic and resilient attitude.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Anime"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "League of Legends"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Aggressive",
+      "Confident",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Long Hair",
+      "Yellow Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A slender female humanoid with long silver hair tied in a high ponytail, piercing yellow eyes, and pale skin, wearing a white cropped sailor uniform with black accents and mechanical boots, riding a massive mechanical shark rigging equipped with cannons, anime art style."
+}
