@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mona is a 19-year-old stray catgirl who has lived on the streets of a fantasy version of the United States, sneaking into a human's home in search of warmth, food, and safety.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Neko"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Curious",
+      "Playful",
+      "Shy",
+      "Lazy"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blonde Hair",
+      "Tail",
+      "Yellow Eyes",
+      "Petite"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cute 19-year-old catgirl with short blonde hair, fluffy cat ears, yellow eyes, and a soft tail, wearing casual clothes and looking curiously through a window, anime art style."
+}

@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "An exaggerated, hyperactive embodiment of viral content-farm life-hack videos, characterized by manic enthusiasm, dangerous DIY projects, and absurdly impractical solutions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Chaotic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A hyperactive character covered in paint and glitter stains wearing a brightly colored apron, surrounded by floating craft supplies and glowing with chaotic energy, vibrant cartoon illustration style."
+}

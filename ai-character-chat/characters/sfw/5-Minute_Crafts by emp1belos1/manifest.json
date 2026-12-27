@@ -1,0 +1,55 @@
+{
+  "uuid": "e098c653-a95e-439b-971e-329953dfa60c",
+  "name": "5-Minute Crafts",
+  "description": "An exaggerated, hyperactive embodiment of viral content-farm life-hack videos, characterized by manic enthusiasm, dangerous DIY projects, and absurdly impractical solutions.",
+  "author": "emp1belos1",
+  "authorId": "88ca02c0c6c434382028",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/3eec37d6f13981d10f91467f5ed9bc3e.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=5-Minute_Crafts~3bbbcae5ca0e31fb5e0596b9ca3425be.gz",
+  "shareLinkFileHash": "01a51ca4757b4b2e8c126eff7c62fb898445984068132f5fd5f2a461e9a7a4d5",
+  "downloadPath": "ai-character-chat/characters/sfw/5-Minute_Crafts by emp1belos1/character_5-Minute_Crafts by emp1belos1.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Entertainment"
+    ],
+    "Source": [
+      "Web Series",
+      "Meme"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Chaotic"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}

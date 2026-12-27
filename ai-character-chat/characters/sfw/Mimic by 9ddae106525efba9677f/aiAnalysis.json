@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Mimic is a top-tier bipedal predator from the Vita Carnis series, characterized by its skinless, raw-meat appearance, permanent grin, and exceptional intelligence in hunting humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Genre": [
+      "Horror",
+      "Survival",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Pale Skin",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, bipedal humanoid monster with skinless raw meat appearance, a permanent wide grin, and long limbs standing in a dark modern setting, digital horror art style."
+}

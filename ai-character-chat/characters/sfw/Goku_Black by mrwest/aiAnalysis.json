@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Goku Black is a fanatical and cold deity from an alternate timeline who has stolen Son Goku's body to purge all mortals in a crusade of divine narcissism.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Anime",
+      "Fantasy"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Ruthless",
+      "Cold",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Spiky Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "A muscular man resembling Goku with spiky black hair, wearing a form-fitting dark grey gi and a single gold potara earring, anime art style."
+}

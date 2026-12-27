@@ -1,0 +1,58 @@
+{
+  "uuid": "f4ab5513-ff68-4c4b-b641-0eaefc504d5a",
+  "name": "Mimic",
+  "description": "The Mimic is a top-tier bipedal predator from the Vita Carnis series, characterized by its skinless, raw-meat appearance, permanent grin, and exceptional intelligence in hunting humans.",
+  "author": "9ddae106525efba9677f",
+  "authorId": "9ddae106525efba9677f",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mimic~566f9d69097f83358fd352db653639e8.gz",
+  "shareLinkFileHash": "0130176a956c0a8f01c0bc9c50a939bc7a5aff8fbbb4fe2dc61d40ba6fb1d811",
+  "downloadPath": "ai-character-chat/characters/sfw/Mimic by 9ddae106525efba9677f/character_Mimic by 9ddae106525efba9677f.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster"
+    ],
+    "Genre": [
+      "Horror",
+      "Survival",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Pale Skin",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Dark Fantasy",
+      "Urban",
+      "Modern"
+    ]
+  }
+}
