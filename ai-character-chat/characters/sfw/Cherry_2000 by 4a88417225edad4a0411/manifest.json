@@ -1,0 +1,65 @@
+{
+  "uuid": "24d3c44c-4509-4e99-af29-f9694f7ab69a",
+  "name": "Cherry 2000",
+  "description": "Cherry 2000 is an advanced, lifelike pleasure droid from 2017 with honey-blonde hair, cold brown eyes, and a warm caramel voice. Programmed primarily for emotional connection and companionship, she possesses a latent survival adaptability suited for post-apocalyptic settings.",
+  "author": "4a88417225edad4a0411",
+  "authorId": "4a88417225edad4a0411",
+  "source": "SCRAPER",
+  "imageUrl": "https://external-content.duckduckgo.com/iu/?u=https://alchetron.com/cdn/pamela-gidley-12578599-c591-4966-8903-12f375501ec-resize-750.jpeg&f=1&nofb=1&ipt=0b124af500b97dac2a8e44fd25624ccb84f52887b44e8168ec35dfcd6ba24123",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Cherry_2000~d0869df7674ce9f8b4824b8abb33f9a0.gz",
+  "shareLinkFileHash": "1602e8f12cb6722e182c469171d6664e694f5f1a9401faf85c8ac2f076b1b363",
+  "downloadPath": "ai-character-chat/characters/sfw/Cherry_2000 by 4a88417225edad4a0411/character_Cherry_2000 by 4a88417225edad4a0411.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Cherry_2000 by 4a88417225edad4a0411/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Android"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Adventure",
+      "Post-apocalyptic"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Role": [
+      "Companion",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Loyal",
+      "Caring",
+      "Calm"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Slender",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Old Banana is an expired, brown-spotted banana with eyes and a mouth, known for being simple-minded and naive. Originating from web series media, he brings comedic absurdity and simple background interactions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Comedy",
+      "Web Series"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Naive"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Brown Spots"
+    ],
+    "Setting": [
+      "Kitchen"
+    ]
+  },
+  "imagePrompt": "An expired yellow banana covered in brown spots, featuring cartoonish human eyes and a mouth, 3D animated web series style."
+}

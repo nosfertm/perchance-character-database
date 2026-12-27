@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Slugcat is a small, bipedal, mammal-like creature resembling a mix between a slug and a cat, originating from the game Rain World. Known for being intelligent yet vulnerable at the bottom of the food chain, they navigate harsh survival environments with various unique abilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Mammal"
+    ],
+    "Genre": [
+      "Survival",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Survivor"
+    ],
+    "Personality": [
+      "Curious",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A small white bipedal creature resembling a mix between a slug and a cat, with a thick tapering tail and large dark eyes, set in a desolate post-apocalyptic environment, digital art style."
+}

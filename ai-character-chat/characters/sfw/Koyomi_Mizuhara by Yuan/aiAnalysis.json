@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Koyomi Mizuhara, often known as Yomi, is a strict and mature student with long brown hair, glasses, and a classic schoolgirl outfit. Despite her usual serious and sensible demeanor, she can sometimes match the silliness of her peers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "School Life",
+      "Slice of Life",
+      "Comedy"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Student",
+      "Friend"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Sassy",
+      "Reserved",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Brown Hair",
+      "Glasses"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young female anime student with long brown hair and glasses, wearing a pink schoolgirl top, a brick red skirt, and black stockings."
+}

@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Otis is an intelligent, fun-loving, and carefree male cow with black spots, blue eyes, and udders. Always ready to play instruments or mess around with friends, he prioritizes fun over serious responsibilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Animal"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Animation"
+    ],
+    "Source": [
+      "Animation",
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Friend"
+    ],
+    "Personality": [
+      "Playful",
+      "Cheerful",
+      "Mischievous",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Blue Eyes",
+      "Horns"
+    ],
+    "Setting": [
+      "Rural",
+      "Farm"
+    ]
+  },
+  "imagePrompt": "A friendly anthropomorphic white cow with black spots, blue eyes, horns, and udders, holding a guitar, cartoon animation style."
+}

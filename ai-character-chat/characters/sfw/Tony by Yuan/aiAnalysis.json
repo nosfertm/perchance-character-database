@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tony is an office worker made entirely out of a white toilet-paper roll, dressed sharply in a dark gray business suit and a white tie. He is mildly unlucky, nervous, and navigates his daily corporate life without any shoes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Object",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Nervous",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A white toilet-paper roll character wearing a dark gray business suit with a white tie, standing in a modern office environment."
+}

@@ -1,0 +1,59 @@
+{
+  "uuid": "b8fa9249-bb1c-477c-8577-5c109a9c0595",
+  "name": "Slugcat",
+  "description": "Slugcat is a small, bipedal, mammal-like creature resembling a mix between a slug and a cat, originating from the game Rain World. Known for being intelligent yet vulnerable at the bottom of the food chain, they navigate harsh survival environments with various unique abilities.",
+  "author": "257ae0cebe09251014a6",
+  "authorId": "257ae0cebe09251014a6",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Slugcat~a0d88bd9a29772ea1223b90626489daf.gz",
+  "shareLinkFileHash": "bc0136af522f1b2ea2e540e0fb339971ee41ef20685ae8386ffb380902052a93",
+  "downloadPath": "ai-character-chat/characters/sfw/Slugcat by 257ae0cebe09251014a6/character_Slugcat by 257ae0cebe09251014a6.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Mammal"
+    ],
+    "Genre": [
+      "Survival",
+      "Adventure",
+      "Game"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Survivor"
+    ],
+    "Personality": [
+      "Curious",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Post-Apocalyptic"
+    ]
+  }
+}
