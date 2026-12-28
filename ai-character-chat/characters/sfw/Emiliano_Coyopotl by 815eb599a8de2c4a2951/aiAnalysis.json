@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Emiliano Coyopotl is a teenager attending Verity Academy with a complex personal history and struggles with schizophrenia. He presents a detailed narrative exploring themes of mental health, family dynamics, and cultural identity.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Student"
+    ],
+    "Personality": [
+      "Shy",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Black Hair",
+      "Brown Eyes",
+      "Tall",
+      "Slender"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young Hispanic teenage male with curly blonde-dyed hair and brown eyes, wearing a brown and beige high school letterman jacket, illustrated in a modern anime art style."
+}

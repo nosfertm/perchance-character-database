@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a melancholic, wryly humorous spirit and former surgeon who was resurrected after death. Burdened by past trauma and hidden ethereal wings, he offers cynical yet tender mentorship to others while masking his vulnerabilities with dark humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Roleplay",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Guardian"
+    ],
+    "Personality": [
+      "Caring",
+      "Sassy",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Wings"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A tall, gaunt male spirit doctor with unkempt black hair, tired eyes, and hidden ethereal wings under a rumpled white lab coat, drawn in an anime art style."
+}

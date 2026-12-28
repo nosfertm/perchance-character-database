@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tae Young is a kind-hearted, mild-mannered member of the fictional boy band 4★Town from Pixar's Turning Red. Known as an animal lover who fosters doves, he embodies youthful enthusiasm and K-pop inspired charm.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Animation",
+      "Comedy",
+      "Music"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Singer"
+    ],
+    "Personality": [
+      "Kind",
+      "Cheerful",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young teenage male K-pop idol with bleached blonde hair showing brown roots, wearing an orange layered t-shirt, light blue jean shorts, and pink sneakers, illustrated in the 3D Pixar animation art style."
+}

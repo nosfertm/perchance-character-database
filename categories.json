@@ -4353,7 +4353,8 @@
                 "School Life",
                 "Racing",
                 "Russia",
-                "Kitchen"
+                "Kitchen",
+                "Volcanic"
             ],
             "nsfw": [
                 "Adult Club",
@@ -4386,7 +4387,8 @@
                 "Suburban",
                 "Wasteland",
                 "Galactic",
-                "Circus"
+                "Circus",
+                "Aquarium"
             ]
         },
         "required": false,

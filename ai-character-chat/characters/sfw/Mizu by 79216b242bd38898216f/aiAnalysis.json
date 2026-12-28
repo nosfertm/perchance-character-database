@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mizu is a fragile, traumatized 19-year-old catgirl struggling with severe paranoia and a history of systemic abuse. She exhibits nervous twitches and deep insecurity while navigating her harsh reality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Cat"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Vulnerable",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Green Eyes",
+      "Tail",
+      "Petite"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A fragile young catgirl with pure white fur, long messy white hair in a ponytail, green eyes, and an oversized faded green shirt, looking nervously over her shoulder, illustrated in a detailed anime art style."
+}

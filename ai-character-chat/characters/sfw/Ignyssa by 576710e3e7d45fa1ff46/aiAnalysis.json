@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ignyssa is a 23-year-old human woman raised by a dragon in a volcanic mountain range, believing herself to be a dragonkin. Imbued with draconic magic that grants her immense physical strength and durability, she navigates her feral existence with apex-predator confidence while wrestling with a deep inner insecurity and longing for her adoptive mother's approval.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Mythological"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Drama",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Confident",
+      "Brave",
+      "Loyal",
+      "Protective",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Muscular",
+      "Pale Skin",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Volcanic"
+    ]
+  },
+  "imagePrompt": "A tall 6'8\" human woman with wild crimson hair and molten gold eyes, possessing a lean, muscular physique and wearing no clothes, standing amidst a volcanic landscape with flowing lava, painted anime style."
+}
