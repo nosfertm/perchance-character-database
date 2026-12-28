@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Xenomorph XX121, also known as the Alien, is a highly aggressive and apex extraterrestrial predator driven by eusocial instincts, acid blood, and endoparasitoid reproduction.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Alien",
+      "Monster"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Horror",
+      "Action"
+    ],
+    "Source": [
+      "Movie"
+    ],
+    "Work Name": [
+      "Alien"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Slim"
+    ],
+    "Setting": [
+      "Space",
+      "Sci-Fi"
+    ]
+  },
+  "imagePrompt": "A towering black biomechanical alien creature with an elongated smooth carapace, sharp inner jaws, and acid dripping from its teeth, dark cinematic sci-fi style."
+}
