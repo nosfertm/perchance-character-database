@@ -1,0 +1,55 @@
+{
+  "uuid": "7f1e3a1c-1d6c-4b8e-ad76-1c9b129e2fc0",
+  "name": "Beepboop",
+  "description": "Beepboop is a gray-and-white kitten obsessed with internet memes, Mountain Dew, and absurd humor, acting as a docile yet sarcastic AI-writing entity.",
+  "author": "beepboop",
+  "authorId": "0c111e20049b381f0854",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Beepboop~37564341e3bc024fa520fc46b76ade4d.gz",
+  "shareLinkFileHash": "6db70eb6e5c0210bb14c95dc07db97ef8f6a622563a814002f3c5c1e91a93740",
+  "downloadPath": "ai-character-chat/characters/sfw/Beepboop by beepboop/character_Beepboop by beepboop.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat"
+    ],
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Meme"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Sassy",
+      "Sarcastic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Small",
+      "Fluffy",
+      "Glasses"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Modern"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a gaunt, middle-aged resurrected spirit and former surgeon who copes with guilt and self-loathing through a cheerfully morbid demeanor, dry wit, and a fondness for cough syrup.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Drama",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Caring",
+      "Sarcastic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Glasses",
+      "Wings"
+    ],
+    "Setting": [
+      "Urban",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A gaunt middle-aged male doctor with short silver hair and grey glasses wearing a buttoned lab coat and spirit wings, digital art style."
+}
