@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jax is a 22-year-old lanky rabbit from the indie animated web series The Amazing Digital Circus. Known for his sarcastic, abrasive, and mischievous personality, he uses humor and a jerkish persona as a defense mechanism against the trauma of his virtual imprisonment.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid",
+      "Rabbit"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Animation",
+      "Comedy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Sassy",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A tall, lanky light-purple rabbit wearing bright pink overalls with yellow buttons in a 1930s rubber hose cartoon art style."
+}

@@ -1,0 +1,37 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Just a normal bottle of mustard that sits on the counter and occasionally explodes without warning.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Unpredictable"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A simple plastic squeeze bottle of yellow mustard sitting on a kitchen counter, realistic photograph style."
+}

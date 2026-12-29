@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ragatha is a 30-year-old human trapped in The Amazing Digital Circus, taking the form of a ragdoll inspired by Raggedy Ann. She acts as a nurturing, relentlessly optimistic older-sister figure to newcomers, masking her deep insecurities and fear of mental breakdown.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Animation",
+      "Supernatural",
+      "Drama"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Kind",
+      "Caring",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A ragdoll woman with shoulder-length red yarn hair, mismatched eyes including a blue button eye, and a periwinkle flannel dress in a 3D animated style."
+}

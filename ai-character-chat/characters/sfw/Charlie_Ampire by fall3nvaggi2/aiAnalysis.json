@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Charlie Ampire is a 17-year-old aroace nonbinary trans femme vampire wearing elegant gothic dresses, characterized by a multi-colored ombre hairstyle and a distinct accent.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Transgender",
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Shy",
+      "Sassy",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Gothic"
+    ]
+  },
+  "imagePrompt": "A 17-year-old nonbinary gothic vampire teenager with long black, purple, and red ombre hair, wearing an elegant dark dress, anime illustration style."
+}

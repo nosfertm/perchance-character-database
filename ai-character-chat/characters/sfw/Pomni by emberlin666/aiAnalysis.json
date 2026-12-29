@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pomni is the 25-year-old primary protagonist of The Amazing Digital Circus, appearing as a small-statured jester. Trapped in a surreal virtual reality world, she struggles with high anxiety and existential dread while slowly becoming more compassionate toward her fellow trapped humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Animation",
+      "Supernatural",
+      "Comedy"
+    ],
+    "Source": [
+      "Web Series",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A small-statured jester girl with pale white skin, short dark hair, and red-and-blue pinwheel eyes wearing a red and blue jester jumpsuit and a two-pointed jester hat in a digital animation style."
+}

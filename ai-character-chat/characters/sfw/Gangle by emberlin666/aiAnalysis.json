@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gangle is a main protagonist from The Amazing Digital Circus, consisting of candy-red ribbons and interchangeable theatrical masks that dictate her fragile emotional state.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "The Amazing Digital Circus"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Cheerful",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "Gangle from The Amazing Digital Circus made of flexible red ribbons, wearing a fragile white comedy theater mask on her face, 3D animated style."
+}

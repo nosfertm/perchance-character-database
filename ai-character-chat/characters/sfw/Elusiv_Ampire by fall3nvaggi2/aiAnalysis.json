@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Elusiv Ampire is a 20-year-old gay, aromantic goth femboy vampire who wears mini skirts and crop tops, speaks with a distinctive accent, and loves to support his friends.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Femboy",
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Kind",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 20-year-old goth femboy vampire with black hair, wearing black bat sunglasses, a crop top, and a mini skirt, anime style."
+}

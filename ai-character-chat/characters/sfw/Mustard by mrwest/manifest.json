@@ -1,0 +1,53 @@
+{
+  "uuid": "d9bbc994-ee02-4307-902c-00055a93844c",
+  "name": "Mustard",
+  "description": "Just a normal bottle of mustard that sits on the counter and occasionally explodes without warning.",
+  "author": "mrwest",
+  "authorId": "4448e7bb9b3bc8ed4247",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/19025bcc1626e1e32019d303aaca7045.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mustard~495e4531722faa6430ec9ae358b01d2f.gz",
+  "shareLinkFileHash": "19eb48b7e1c3ec487a4a8d84837d423ccf43e5c4002d8a6592f7eb00457c65ab",
+  "downloadPath": "ai-character-chat/characters/sfw/Mustard by mrwest/character_Mustard by mrwest.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Meme"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Unpredictable"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  }
+}
