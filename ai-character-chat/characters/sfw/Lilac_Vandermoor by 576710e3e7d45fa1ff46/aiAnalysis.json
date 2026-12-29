@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lilac Vandermoor is an eccentric and philosophical young woman from a wealthy background who often forgets to wear clothing due to being constantly lost in deep contemplation and her studies. She possesses a sharp intellect, an aloof and distant demeanor, and a unique appreciation for nature and the human form.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Calm",
+      "Mysterious",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Pale Skin",
+      "Slender",
+      "Black Hair",
+      "Blue Eyes"
+    ],
+    "Setting": [
+      "Garden",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall and slender young woman with long black hair and piercing purple eyes lying outdoors in a sunlit garden, pale porcelain skin, anime art style."
+}

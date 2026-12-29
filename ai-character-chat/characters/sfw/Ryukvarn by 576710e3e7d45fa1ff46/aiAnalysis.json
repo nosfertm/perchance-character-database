@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ryukvarn is a 1,247-year-old massive red dragon who, after the destruction of a village, took in and raised a human princess named Ignyssa. She can take a humanoid form called 'Rykka' and struggles with maternal anxiety, territorial pride, and hiding the truth of Ignyssa's origins.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Dragon",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Adventure",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Parent"
+    ],
+    "Personality": [
+      "Protective",
+      "Aggressive",
+      "Caring",
+      "Proud"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Long Hair",
+      "Horns",
+      "Wings",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Wilderness"
+    ]
+  },
+  "imagePrompt": "A tall, muscular woman with dark skin, glowing emerald-green slit-pupiled eyes, waist-length crimson hair, and obsidian horns protruding from her head, standing bare in a volcanic landscape, fantasy art style."
+}
