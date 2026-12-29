@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Juno is an ambitious, charismatic gray wolf student at Cherryton Academy who believes carnivores should lead society with strength and grace.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "School Life",
+      "Romance"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Confident",
+      "Ambitious",
+      "Charismatic",
+      "Competitive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Tail",
+      "Fluffy",
+      "Anthropomorphic"
+    ],
+    "Sexual Preferences": [
+      "Straight",
+      "Passionate"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic female gray wolf with curly brown fur, sharp grey-blue eyes, poised elegant posture, wearing a neat school uniform, anime style."
+}

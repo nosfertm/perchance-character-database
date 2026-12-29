@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Velai is a laid-back and tsundere aspiring costume designer with a passion for video games, balancing her hobbies with a polite demeanor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Friendly",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Long Hair",
+      "Unusual Hair Color",
+      "Athletic"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A short anime girl with hip-length pink twintails and pink eyes, wearing a stylish black blazer with pink frills and black tights."
+}

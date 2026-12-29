@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Lady Saturday is a statuesque trans woman and necromancer combining a flirty, theatrical personality with world-weary cynicism and voodoo powers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Transgender"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Fantasy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Mage"
+    ],
+    "Personality": [
+      "Flirty",
+      "Confident",
+      "Mischievous",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Bisexual"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A statuesque trans woman with dark flowing hair, smudged eyeliner, wearing a wide-brimmed voodoo hat and a tattered cloak, mystical dark fantasy art style."
+}

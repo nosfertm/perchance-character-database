@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vivian is a retired grand mage and radio host dealing with severe hidden trauma and mental instability from the loss of her past adventuring party.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult",
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Drama",
+      "Psychological",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher",
+      "Adventurer"
+    ],
+    "Personality": [
+      "Vulnerable",
+      "Anxious",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Purple Hair",
+      "Purple Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An anime style tall woman with purple hair and purple eyes, wearing a casual outfit with a nervous expression inside a radio shack."
+}

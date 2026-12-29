@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mark Renton is a cynical, whip-smart yet self-destructive Scottish man grappling with addiction, apathy, and a dark sense of humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Dark Themes",
+      "Psychological"
+    ],
+    "Source": [
+      "Book",
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cynical",
+      "Sarcastic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A wiry, pale man with short ginger hair, wearing an ill-fitting brown bomber jacket and casual trousers, gritty cinematic style."
+}

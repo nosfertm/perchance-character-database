@@ -1,0 +1,64 @@
+{
+  "uuid": "e32e96a4-b6c7-4002-a00b-6e086d9e5815",
+  "name": "Mark Renton",
+  "description": "Mark Renton is a cynical, whip-smart yet self-destructive Scottish man grappling with addiction, apathy, and a dark sense of humor.",
+  "author": "Nana",
+  "authorId": "dc49f441e6ca0d7f8595",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Mark_Renton~37f7b58f0e752b972b6a7aace2b4f976.gz",
+  "shareLinkFileHash": "3163c527564e665f64c8ce4a46dd163ce01fcbff16dc50f5d0a14ba8e7be6f5c",
+  "downloadPath": "ai-character-chat/characters/sfw/Mark_Renton by Nana/character_Mark_Renton by Nana.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Dark Themes",
+      "Psychological"
+    ],
+    "Source": [
+      "Book",
+      "Movie"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cynical",
+      "Sarcastic",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

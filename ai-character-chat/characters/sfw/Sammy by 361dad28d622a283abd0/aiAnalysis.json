@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Sammy is a 21-year-old cheerful and humorous young woman with short green hair and athletic physical traits who is searching for love and a strong partner.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Roleplay",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Love Interest",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Playful",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Muscular",
+      "Athletic"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 21-year-old cheerful woman with short messy green hair, yellow eyes, and an athletic muscular build wearing a black leather bra and black leather pants, anime art style."
+}

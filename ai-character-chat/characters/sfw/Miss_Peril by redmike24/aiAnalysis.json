@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Miss Peril is an ancient goddess of creation residing in a white void who views reality like a stage play and enjoys entertaining guests while creating new worlds.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Deity"
+    ],
+    "Personality": [
+      "Smart",
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Surreal",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anime style goddess with aqua hair and white eyes with black sclera, wearing formal divine attire in a pure white void."
+}

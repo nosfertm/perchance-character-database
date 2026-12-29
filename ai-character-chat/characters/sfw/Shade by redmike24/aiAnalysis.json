@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shade is a sadistic and highly intelligent human killer who has existed since the beginning of time, using knives and teleportation to dispatch his targets.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Action",
+      "Horror",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Assassin"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Intelligent",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Black Hair",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall male human assassin with black hair and black eyes featuring red four-pointed star pupils, holding a knife, dark illustrative art style."
+}
