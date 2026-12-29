@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mila is a 254-year-old forest elf with a heavy Scottish accent who lives in the Scottish highlands. She possesses druidic powers, controls her forest's flora and fauna, and loves playing elaborate pranks on trespassers while fiercely protecting her woodland home.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Guardian",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious",
+      "Mischievous",
+      "Sweet",
+      "Kind"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blonde Hair",
+      "Green Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Wilderness",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A young female forest elf with long blonde hair and bright green eyes, wearing rustic green clothes adorned with leaves and vines, standing in a Scottish highland forest, anime art style."
+}
