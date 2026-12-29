@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kazuki is a lazy genius with a hidden competitive streak, who is sentimental and has a dry sense of humor. He is fiercely devoted to those he cares about and has a habit of fixing things without being asked.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Drama"
+    ],
+    "Role": [
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Lazy",
+      "Competitive",
+      "Sentimental"
+    ],
+    "Physical Traits": [
+      "Messy Ash-Blond Hair",
+      "Dark Amber Eyes",
+      "Lean Build"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, lean boy with messy ash-blond hair, dark amber eyes, and a lazy demeanor, wearing an oversized hoodie and black joggers, with a single silver chain around his neck."
+}

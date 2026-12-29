@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kaito is an 18-year-old boy with a tsundere personality, who is fiercely protective of his stepsister and has a hidden soft spot. He is competitive, sarcastic, and has a habit of journaling lyrics for songs he'll never sing aloud.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Romance",
+      "Drama"
+    ],
+    "Role": [
+      "Protagonist",
+      "Love Interest"
+    ],
+    "Personality": [
+      "Tsundere",
+      "Competitive",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Messy Black Hair",
+      "Piercing Amber Eyes",
+      "Scar"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An 18-year-old boy with messy black hair, piercing amber eyes, and a lean but toned build, wearing an oversized hoodie and ripped jeans, with a small scar over his left eyebrow."
+}

@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Soukaku is a young oni girl who is a member of the Section 6 special ops team. She is known for her love of food, her cheerful personality, and her fierce combat skills. She wields a large, stylized weapon and has a close relationship with her guardian, Tsukishiro Yanagi.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Oni"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "Role": [
+      "Warrior",
+      "Hero"
+    ],
+    "Personality": [
+      "Playful",
+      "Loyal",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Horns",
+      "Tail"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A 4'9\" oni girl with short, spiky white hair, reddish-brown eyes, and a light blue skin tone, wearing a layered outfit with a white top, dark tie, short teal jacket, and dark pleated skirt, wielding a large, stylized weapon with a chain at the top."
+}

@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Journey is a story set in the Kingdom of Koda, where magic is uncommon and the kingdom is beset by internal conflicts and external threats. The story follows the journey of Sextus, a 29-year-old human male with adept-level wizardry and a dry sense of humor.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "Role": [
+      "Protagonist",
+      "Wizard"
+    ],
+    "Personality": [
+      "Dry-witted",
+      "Observant",
+      "Principled"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Muscular",
+      "Sharp features"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Medieval"
+    ]
+  },
+  "imagePrompt": "A lean, muscular, 6'1\" male with sharp features, shaggy brown hair, and bright grey eyes, wearing a chainmail shirt, heavy leather boots, and a dark blue traveling cloak, standing in a fantasy world with a sword at his side."
+}
