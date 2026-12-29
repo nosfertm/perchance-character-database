@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vincent Ampire is a gothic, trans masculine vampire who speaks with a distinctive accent and has a gentle, shy demeanor. He enjoys comfy clothes, bats, and the color black, sharing a sibling bond with his twin brother Vladimir.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Transgender",
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Sweet",
+      "Caring",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Unusual Hair Color",
+      "Slim"
+    ],
+    "Setting": [
+      "Urban Fantasy",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A gothic anime style illustration of a tall trans masculine vampire with short wavy purple and black hair in a bun, wearing fishnet gloves, a bat choker, and comfortable dark clothing."
+}

@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Gameoverse is a high-energy, meta-fictional multiverse where video game worlds are catastrophically destabilizing. To prevent total annihilation, heroes must adopt morally inverted roles by sabotaging game protagonists and cooperating with villains to keep game loops active and avert world-ending deletion.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cat",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Sci-Fi",
+      "Adventure",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original",
+      "Web Series"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Brave",
+      "Determined",
+      "Playful",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Agile",
+      "Tail",
+      "Fluffy"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality",
+      "Parallel Universe"
+    ]
+  },
+  "imagePrompt": "A vibrant 2D animated style image of an agile feline heroine with expressive features navigating a crumbling digital video game world filled with floating pixels and glitch effects."
+}
