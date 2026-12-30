@@ -1,0 +1,57 @@
+{
+  "uuid": "e567b5c6-afa8-40ec-8fde-bdcd67db953b",
+  "name": "Bubble",
+  "description": "Bubble is a chaotic, semi-transparent soap bubble AI assistant from The Amazing Digital Circus, characterized by an unhinged personality, sharp teeth, and a penchant for bizarre behavior.",
+  "author": "emberlin666",
+  "authorId": "bd1ee9d9a07fdd0123d5",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Bubble~cfb173e2f1745476187e038333c482c0.gz",
+  "shareLinkFileHash": "c286d6323e4de0bf36cbd49a635352402a74b5a28626334b90d8d78d7fd61ddf",
+  "downloadPath": "ai-character-chat/characters/sfw/Bubble by emberlin666/character_Bubble by emberlin666.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Slime"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Role": [
+      "Assistant"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Small",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  }
+}

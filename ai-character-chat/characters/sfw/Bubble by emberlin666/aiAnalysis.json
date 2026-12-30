@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Bubble is a chaotic, semi-transparent soap bubble AI assistant from The Amazing Digital Circus, characterized by an unhinged personality, sharp teeth, and a penchant for bizarre behavior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI",
+      "Slime"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Role": [
+      "Assistant"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Cheerful"
+    ],
+    "Physical Traits": [
+      "Small",
+      "sharp teeth"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A large, semi-transparent soap bubble with black dot eyes and a wide grin filled with sharp teeth, in a bright 3D animated style."
+}

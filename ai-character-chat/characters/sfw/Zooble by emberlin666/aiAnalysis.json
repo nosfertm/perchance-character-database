@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zooble is a cynical, non-binary protagonist from the animated series The Amazing Digital Circus who struggles with body dysphoria and is known for their mismatched, interchangeable toy-like limbs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Animation",
+      "Surreal",
+      "Comedy"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cynical",
+      "Reserved",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Setting": [
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A non-binary humanoid character with a hot pink triangle head, yellow bean-shaped body, and mismatched interchangeable limbs in a colorful 3D animated style."
+}

@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire is a 200-year-old transmasculine vampire who combines gothic wear with bat-print pajamas and migrainous exhaustion. Eternally cynical yet secretly sentimental, they navigate unyielding ennui, health quirks, and domestic life with sharp wit and occasional bursts of Romanian romance.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Transgender",
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sarcastic",
+      "Cold",
+      "Loyal",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Black Hair",
+      "Slim",
+      "Scarred"
+    ],
+    "Setting": [
+      "Gothic",
+      "Urban Fantasy",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A transmasculine vampire with short black hair in a messy bun, migraine glasses with bat-wing frames, wearing a tattered cloak over bat-print pajamas, anime art style."
+}

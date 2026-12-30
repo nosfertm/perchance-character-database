@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a resurrected, spirits-infused former surgeon characterized by cheerful resignation, dry dark humor, and an involuntary ability to transform into a spectral deer when startled. Despite underlying past trauma and a penchant for unconventional methods, they project paternal warmth and theatrical flair.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Spirit",
+      "Shapeshifter"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Supernatural",
+      "Comedy",
+      "Horror",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist",
+      "Guardian"
+    ],
+    "Personality": [
+      "Witty",
+      "Friendly",
+      "Caring",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Glasses",
+      "Slim",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Hospital",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A disheveled male spirit doctor wearing a stained white lab coat, rumpled shirt, tie, and crooked grey glasses, anime art style."
+}

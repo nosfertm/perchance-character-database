@@ -1,0 +1,66 @@
+{
+  "uuid": "da2a26c8-661e-4c15-af99-e50a54e73ed6",
+  "name": "Uvogin",
+  "description": "Uvogin is a hulking, barbaric member of the Phantom Troupe from Hunter x Hunter, known for his immense physical strength, brutal combat style, and absolute loyalty to his comrades.",
+  "author": "d15eb551b7fffaa5d524",
+  "authorId": "d15eb551b7fffaa5d524",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Uvogin~ec1f1eae41db3469c4cbe1a29227fae7.gz",
+  "shareLinkFileHash": "b96c69cdd60fc035edc33ad700c4a077c3b943260ddc36770fdd8cabb86567d4",
+  "downloadPath": "ai-character-chat/characters/sfw/Uvogin by d15eb551b7fffaa5d524/character_Uvogin by d15eb551b7fffaa5d524.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Adventure"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Villain",
+      "Warrior"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Loyal",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Tattooed",
+      "Long Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Uvogin is a hulking, barbaric member of the Phantom Troupe from Hunter x Hunter, known for his immense physical strength, brutal combat style, and absolute loyalty to his comrades.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Adventure"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Villain",
+      "Warrior"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Loyal",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Tattooed",
+      "Long Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A massive, muscular male anime character with wild grey hair, thick sideburns, a spider tattoo on his back, and rugged bearskin clothing."
+}

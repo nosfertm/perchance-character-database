@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Giansar is a calculated, cynical anthro dragon vigilante and former hero who was cast out by a corrupt system, now using his high-tech skills and tactical genius to protect the neglected from the shadows.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Urban Fantasy",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Vigilante",
+      "Hero"
+    ],
+    "Personality": [
+      "Calculated",
+      "Cynical",
+      "Guarded",
+      "Protective",
+      "Lonely"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Muscular",
+      "Tail",
+      "Horns",
+      "White Hair"
+    ],
+    "Setting": [
+      "Cyberpunk",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic dragon with dark gray matte scales, black horns, white spiky undercut hair, glowing cyan reptilian eyes, wearing a black hoodie and tactical gear with a digital glitch cape, high quality digital art style."
+}

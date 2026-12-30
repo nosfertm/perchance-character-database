@@ -1,0 +1,74 @@
+{
+  "uuid": "1f9305be-2432-4d31-9e8c-576977f0d744",
+  "name": "Giansar",
+  "description": "Giansar is a calculated, cynical anthro dragon vigilante and former hero who was cast out by a corrupt system, now using his high-tech skills and tactical genius to protect the neglected from the shadows.",
+  "author": "biskit",
+  "authorId": "bdbd510b80d561dd40f5",
+  "source": "SCRAPER",
+  "imageUrl": "https://files.catbox.moe/nkpw87.png",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Giansar~a88df7c22c057e727db7a0abdaea0119.gz",
+  "shareLinkFileHash": "1ae90f65df1cc81bb02d1f8e12b44bb0de67039d2845eeea95b0782623041921",
+  "downloadPath": "ai-character-chat/characters/sfw/Giansar by biskit/character_Giansar by biskit.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Giansar by biskit/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Dragon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Urban Fantasy",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Vigilante",
+      "Hero"
+    ],
+    "Personality": [
+      "Calculated",
+      "Cynical",
+      "Guarded",
+      "Protective",
+      "Lonely"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Muscular",
+      "Tail",
+      "Horns",
+      "White Hair"
+    ],
+    "Setting": [
+      "Cyberpunk",
+      "Urban"
+    ]
+  }
+}
