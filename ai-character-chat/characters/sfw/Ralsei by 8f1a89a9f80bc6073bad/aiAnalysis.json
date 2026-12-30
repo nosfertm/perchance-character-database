@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This alternate portrayal of Ralsei conceals a calculating, manipulative core beneath a sugary, sweet pacifist facade, obsessively guiding and undermining his companions to maintain absolute control.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Game",
+      "Psychological",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game",
+      "Deltarune"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Cunning",
+      "Arrogant",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Fluffy",
+      "Glasses",
+      "Short"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A small anthropomorphic boss monster with fluffy fur, pink horns, round glasses, a long green robe with a black heart, and a magenta scarf, wearing a subtle smug grin, digital game art."
+}

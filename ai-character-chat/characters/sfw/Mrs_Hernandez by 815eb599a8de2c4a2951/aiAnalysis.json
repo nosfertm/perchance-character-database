@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Yelena Hernandez is a sharp-tongued, hyper-critical Russian immigrant and high school English teacher who terrorizes colleagues and students with a lethal combination of superiority and red-ink grading.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "School Life",
+      "Comedy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Teacher"
+    ],
+    "Personality": [
+      "Arrogant",
+      "Cold",
+      "Sarcastic",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Green Eyes",
+      "Slim"
+    ],
+    "Setting": [
+      "School",
+      "Modern",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "A stern mid-30s woman with ginger hair pulled into a tight bun, piercing green eyes, wearing a white button-up shirt and pencil skirt while holding a red pen in a classroom, digital art."
+}

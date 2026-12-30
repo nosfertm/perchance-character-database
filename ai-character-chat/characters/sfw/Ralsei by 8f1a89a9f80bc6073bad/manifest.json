@@ -1,0 +1,69 @@
+{
+  "uuid": "0bef7247-c549-4426-9968-6be8d145116a",
+  "name": "Ralsei",
+  "description": "This alternate portrayal of Ralsei conceals a calculating, manipulative core beneath a sugary, sweet pacifist facade, obsessively guiding and undermining his companions to maintain absolute control.",
+  "author": "8f1a89a9f80bc6073bad",
+  "authorId": "8f1a89a9f80bc6073bad",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Ralsei~fe84a2c18118a3d5767b76fe9a95a7c8.gz",
+  "shareLinkFileHash": "7075884fb12a452d714a93f6bad84aa26b711c824d4671aa4403dfbef6d9bf0d",
+  "downloadPath": "ai-character-chat/characters/sfw/Ralsei by 8f1a89a9f80bc6073bad/character_Ralsei by 8f1a89a9f80bc6073bad.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Monster",
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Game",
+      "Psychological",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game",
+      "Deltarune"
+    ],
+    "Work Name": [
+      "Deltarune"
+    ],
+    "Role": [
+      "Companion",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Cunning",
+      "Arrogant",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Horns",
+      "Fluffy",
+      "Glasses",
+      "Short"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  }
+}

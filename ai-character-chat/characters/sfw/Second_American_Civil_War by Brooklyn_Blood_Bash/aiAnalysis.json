@@ -1,0 +1,38 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A narrative-driven, world-building roleplay scenario exploring a fractured, post-election United States divided among multiple competing federal and revolutionary factions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Action",
+      "Political",
+      "Post-apocalyptic",
+      "Survival",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original",
+      "Historical"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "stoic"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A dystopian landscape of a ruined American city with smoke rising in the distance under a gloomy sky, realistic cinematic style."
+}

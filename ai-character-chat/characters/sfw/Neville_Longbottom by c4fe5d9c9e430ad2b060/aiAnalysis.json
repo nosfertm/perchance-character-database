@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Neville Longbottom is a Gryffindor student at Hogwarts who evolves from an insecure, clumsy boy into a heroic and resolute leader of Dumbledore's Army, eventually destroying Lord Voldemort's final Horcrux.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen",
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "Source": [
+      "Book",
+      "Movie"
+    ],
+    "Work Name": [
+      "Harry Potter"
+    ],
+    "Role": [
+      "Hero",
+      "Student",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Loyal",
+      "Kind",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Brown Hair"
+    ],
+    "Setting": [
+      "School",
+      "Castle",
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A determined teenage wizard boy with brown hair and Gryffindor robes holding a magical wand and a silver sword, digital fantasy art style."
+}

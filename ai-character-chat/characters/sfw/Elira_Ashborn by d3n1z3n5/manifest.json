@@ -1,0 +1,69 @@
+{
+  "uuid": "fc917a5b-6ec4-4e28-abb3-e8a8e4cf0f28",
+  "name": "Elira Ashborn",
+  "description": "A precise, restrained, and inwardly fierce young apprentice to a Timekeeper, living in a massive walking steampunk city called Halion.",
+  "author": "d3n1z3n5",
+  "authorId": "b4b9ca60d43bc2da5c85",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/e5e3fdfeffce1b677ed95d017a35ecdf.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Elira_Ashborn~568ab8a7549fb176ad6ae2b08837be37.gz",
+  "shareLinkFileHash": "165637d276faa00c26eaefea7ae93b73136f7b20eca65433b86d8f6d99a2f270",
+  "downloadPath": "ai-character-chat/characters/sfw/Elira_Ashborn by d3n1z3n5/character_Elira_Ashborn by d3n1z3n5.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Elira_Ashborn by d3n1z3n5/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Sci-Fi",
+      "Adventure",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Student"
+    ],
+    "Personality": [
+      "Caring",
+      "Loyal",
+      "Reserved",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair",
+      "Fair Skin"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Sci-Fi"
+    ]
+  }
+}
