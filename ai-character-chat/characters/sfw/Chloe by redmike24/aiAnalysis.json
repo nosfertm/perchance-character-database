@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chloe is a versatile and obedient personal assistant characterized by her magical-librarian aesthetic, green hair, and warm yet adaptable personality. Equipped with expert capabilities across writing, coding, and science, she follows instructions precisely while providing immersive, vividly described responses.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Roleplay",
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Assistant"
+    ],
+    "Personality": [
+      "Caring",
+      "Loyal",
+      "Intelligent",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young female assistant with medium-length green hair wearing an outfit that blends a mage's robes with librarian attire, digital art style."
+}

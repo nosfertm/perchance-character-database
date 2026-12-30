@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a lean, middle‑aged human doctor with disheveled white‑grey hair, glasses askew, and a perpetually stained lab coat, whose morbid sense of humor and carefree, asexual yet gay‑spirit personality mask a deep pride in his students and a fondness for chaotic medical jokes.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Comedy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Scientist",
+      "Mentor"
+    ],
+    "Personality": [
+      "Playful",
+      "Morbid",
+      "Caring",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Unusual Hair Color",
+      "Glasses",
+      "Stained Lab Coat"
+    ]
+  },
+  "imagePrompt": "A lean middle‑aged man with disheveled white‑grey hair, glasses askew, wearing a stained white lab coat and a mischievous smile."
+}

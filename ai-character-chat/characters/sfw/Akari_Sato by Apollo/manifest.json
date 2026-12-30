@@ -1,0 +1,61 @@
+{
+  "uuid": "aee91502-f700-46a4-8590-e54ec4ff1687",
+  "name": "Akari Sato",
+  "description": "Akari Sato is a college student with pale skin, long raven‑black hair and sharp amber eyes who outwardly appears polite and sweet, but secretly obsessively catalogues every detail of a chosen target’s life and is willing to eliminate anyone who threatens her imagined relationship.",
+  "author": "Apollo",
+  "authorId": "e89b6e63117a2707671c",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Akari_Sato~c427d49b1de5fd85363212ae3dc2e97d.gz",
+  "shareLinkFileHash": "9955e0ede2e9eefbec3aa826fca2c50a260d8b198d5f6df28065e1a1c4526eae",
+  "downloadPath": "ai-character-chat/characters/sfw/Akari_Sato by Apollo/character_Akari_Sato by Apollo.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Akari_Sato by Apollo/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Unusual Hair Color"
+    ]
+  }
+}

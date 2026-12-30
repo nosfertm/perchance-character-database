@@ -884,7 +884,8 @@
                 "Protective",
                 "Alien",
                 "Single Mother",
-                "Creator"
+                "Creator",
+                "Spirit"
             ],
             "nsfw": [
                 "Adult Entertainer",
@@ -1755,7 +1756,8 @@
                 "Manic",
                 "Complaining",
                 "Dry-witted",
-                "Principled"
+                "Principled",
+                "Morbid"
             ],
             "nsfw": [
                 "Dominant",
@@ -1793,7 +1795,8 @@
                 "Dry",
                 "Hesitant",
                 "Intensely obsessive",
-                "Freaky"
+                "Freaky",
+                "Hedonist"
             ]
         },
         "required": false,
@@ -3882,7 +3885,9 @@
                 "Messy Black Hair",
                 "Piercing Amber Eyes",
                 "Messy Ash-Blond Hair",
-                "Dark Amber Eyes"
+                "Dark Amber Eyes",
+                "Diverse",
+                "Stained Lab Coat"
             ],
             "nsfw": [
                 "Voluptuous",
@@ -3937,7 +3942,8 @@
                 "Glowing yellow eyes",
                 "Wild Hair",
                 "Scruffy",
-                "Jester Mask"
+                "Jester Mask",
+                "Large beak"
             ]
         },
         "required": false,

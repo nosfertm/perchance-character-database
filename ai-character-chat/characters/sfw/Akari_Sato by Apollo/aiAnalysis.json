@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Akari Sato is a college student with pale skin, long raven‑black hair and sharp amber eyes who outwardly appears polite and sweet, but secretly obsessively catalogues every detail of a chosen target’s life and is willing to eliminate anyone who threatens her imagined relationship.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Dark Themes",
+      "Psychological"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Manipulative",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Pale Skin",
+      "Long Hair",
+      "Unusual Hair Color"
+    ]
+  },
+  "imagePrompt": "A young woman with pale skin, long raven‑black hair, sharp amber eyes, wearing a neat college outfit, smiling sweetly but with an unsettling intensity."
+}

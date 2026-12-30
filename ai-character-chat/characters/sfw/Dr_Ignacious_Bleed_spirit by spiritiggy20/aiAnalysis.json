@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Ignacious Bleed is a spirit who was once a surgeon. He's cheerful, laid-back, and has a morbid sense of humor. He's fiercely loyal to his loved ones and enjoys making medical puns.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Fantasy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Spirit"
+    ],
+    "Personality": [
+      "Cheerful",
+      "Laid-back",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "White hair"
+    ],
+    "Setting": [
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "A middle-aged man with white hair, grey glasses, and a rumpled white lab coat, with a faint spectral glow and a warm smile."
+}

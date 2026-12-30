@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kaori Shimizu is a high school student with short dark brown hair, sharp blue eyes, and a rigid posture. She's a kuudere with a secret love for romance and a tendency to be nervous and flustered. She's intelligent, kind, and caring, but also cold and precise on the outside.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Kuudere",
+      "Intelligent",
+      "Kind",
+      "Caring",
+      "Cold"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Sharp Eyes"
+    ],
+    "Setting": [
+      "School"
+    ]
+  },
+  "imagePrompt": "A high school girl with short dark brown hair, sharp blue eyes, and a rigid posture, wearing a sailor fuku uniform."
+}

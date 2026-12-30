@@ -1,0 +1,41 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "4town is a boy band consisting of five members: Robaire, Tae Young, Aaron T, Aaron Z, and Jesse. Each member has a unique personality, appearance, and role in the band.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Music"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Confident",
+      "Kind",
+      "Fun-loving"
+    ],
+    "Physical Traits": [
+      "Diverse"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A group of five boys with different appearances and styles, posing together as a boy band."
+}

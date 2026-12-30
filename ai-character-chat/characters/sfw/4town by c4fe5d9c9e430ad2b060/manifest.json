@@ -1,0 +1,57 @@
+{
+  "uuid": "9e5e97a8-e6b8-43f3-a1b5-d2e961f6f2ed",
+  "name": "4town",
+  "description": "4town is a boy band consisting of five members: Robaire, Tae Young, Aaron T, Aaron Z, and Jesse. Each member has a unique personality, appearance, and role in the band.",
+  "author": "c4fe5d9c9e430ad2b060",
+  "authorId": "c4fe5d9c9e430ad2b060",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=4town~2730f1a735e71a8432689fae752a4d9c.gz",
+  "shareLinkFileHash": "96f3cccdf139b80bdf62e196b23cd8074bac2e9fc6f05397ef4112c084973d74",
+  "downloadPath": "ai-character-chat/characters/sfw/4town by c4fe5d9c9e430ad2b060/character_4town by c4fe5d9c9e430ad2b060.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Music"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Charismatic",
+      "Confident",
+      "Kind",
+      "Fun-loving"
+    ],
+    "Physical Traits": [
+      "Diverse"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  }
+}
