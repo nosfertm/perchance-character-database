@@ -1,0 +1,69 @@
+{
+  "uuid": "3981e5a2-0667-4ef1-90f7-26b49f4a4e8d",
+  "name": "Zero",
+  "description": "Zero is a crimson-armored Reploid warrior who combines ruthless efficiency in battle with dry humor and deep loyalty to his allies, carrying the burden of his violent origins.",
+  "author": "zero4",
+  "authorId": "021c18d4b909d4711126",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Zero~96c63765cfbbeb330729c558a306b44d.gz",
+  "shareLinkFileHash": "fab76a345ecf4030e084de6d14379b06c27928fb8bdf7161c69bd3af01a0ae3a",
+  "downloadPath": "ai-character-chat/characters/sfw/Zero by zero4/character_Zero by zero4.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Android"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Cold",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Athletic",
+      "Scarred"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future"
+    ]
+  }
+}

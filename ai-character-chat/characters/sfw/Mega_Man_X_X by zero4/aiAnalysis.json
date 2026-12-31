@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mega Man X is a pacifist warrior and Reploid with a strong sense of justice, fighting reluctantly to protect both humans and Reploids while struggling with the cycle of conflict.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Android"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero"
+    ],
+    "Personality": [
+      "Protective",
+      "Caring",
+      "Brave",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Athletic",
+      "Blue Eyes",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future"
+    ]
+  },
+  "imagePrompt": "A sleek humanoid Reploid with blue and cyan armor, a segmented chest plate, and an X-Buster on his right arm, sci-fi video game art style."
+}

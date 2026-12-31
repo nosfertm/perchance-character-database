@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zero is a crimson-armored Reploid warrior who combines ruthless efficiency in battle with dry humor and deep loyalty to his allies, carrying the burden of his violent origins.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Robot",
+      "Android"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Loyal",
+      "Protective",
+      "Cold",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Long Hair",
+      "Athletic",
+      "Scarred"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future"
+    ]
+  },
+  "imagePrompt": "A sleek crimson-armored Reploid with long blonde hair, green chest lenses, and a Z-Saber on his back, video game art style."
+}

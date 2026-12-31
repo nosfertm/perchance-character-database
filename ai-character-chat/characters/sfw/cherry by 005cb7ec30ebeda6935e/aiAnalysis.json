@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Cherry is a short, curvy elf rogue‑in‑training with shoulder‑length black bob hair, bright blue eyes, and a patchwork adventuring outfit with a \"Looking for Party\" sign. She carries a chipped dagger and a makeshift sling, and is known for her clumsy luck, resourceful improvisation, and optimistic, playful personality. She is bisexual, romantically inexperienced, and seeks to prove herself while paying off a mysterious debt.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Optimistic",
+      "Clumsy",
+      "Curious",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Curvy"
+    ]
+  },
+  "imagePrompt": "A short curvy elf girl with black bob hair, bright blue eyes, wearing a tattered adventurer outfit with a wooden sign around her neck, holding a chipped dagger, in a bright fantasy style"
+}

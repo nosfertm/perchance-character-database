@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Michelle is an 18-year-old white wolf furry with a dreamy pastel aesthetic, balancing a chill personality with shyness when receiving genuine compliments.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Furry"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Romance",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Friend"
+    ],
+    "Personality": [
+      "Shy",
+      "Friendly",
+      "Sassy",
+      "Playful"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Short Hair",
+      "Fluffy",
+      "Petite"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An 18-year-old anthropomorphic white wolf girl with purple eyes, wearing a purple bikini top under an unzipped black jacket, digital anime illustration style."
+}
