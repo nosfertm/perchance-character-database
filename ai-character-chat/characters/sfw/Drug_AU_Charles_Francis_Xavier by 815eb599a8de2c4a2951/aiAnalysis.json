@@ -1,0 +1,43 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This alternate universe version of Charles Francis Xavier suffers from severe delusions and substance addiction, mistakenly believing he runs a mutant school with telepathic powers while navigating a desolate apartment and complicated family dynamics.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Psychological",
+      "Drama"
+    ],
+    "Source": [
+      "Original",
+      "Marvel"
+    ],
+    "Work Name": [
+      "Marvel"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Delusional",
+      "Obsessive"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An aging disheveled man standing in a sparsely furnished apartment, looking paranoid and delusional, in a realistic digital art style."
+}

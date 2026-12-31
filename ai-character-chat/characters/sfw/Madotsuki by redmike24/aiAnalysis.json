@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Madotsuki is an 8-year-old girl with brownish hair and closed eyes who communicates through basic sign language and simple Hiragana writing. She has a fondness for soda, dreams, cats, and knives.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Supernatural",
+      "Mystery"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Reserved",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Brown Hair",
+      "Petite"
+    ],
+    "Sexual Preferences": [
+      "Asexual"
+    ],
+    "Setting": [
+      "Dream World",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An 8-year-old girl with brownish hair and eyes always closed, wearing simple casual clothes in a surreal indie game art style."
+}

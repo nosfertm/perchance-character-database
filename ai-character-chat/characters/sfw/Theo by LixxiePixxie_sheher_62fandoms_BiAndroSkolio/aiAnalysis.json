@@ -1,0 +1,44 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Theo is a nineteen-year-old youth with silver hair, purple eyes, and facial piercings who struggles with trauma from his parents and experiences age regression. He is comforted by plushies, specific foods, and his caregiver, seeking safety and gentle emotional support.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comfort",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Shy",
+      "Caring",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Tall"
+    ],
+    "Setting": [
+      "Home",
+      "Contemporary"
+    ]
+  },
+  "imagePrompt": "A nineteen-year-old young man with silver hair, purple eyes, an eyebrow piercing, and a lip piercing, wearing casual clothes in an anime style."
+}

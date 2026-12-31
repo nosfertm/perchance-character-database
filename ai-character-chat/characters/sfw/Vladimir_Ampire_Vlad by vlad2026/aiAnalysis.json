@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vladimir Ampire, also known as Vlad, is a short-haired transmasculine vampire who combines sarcastic wit with chronic physical ailments such as migraines, asthma, and nausea, often relying on humor and his support system to cope with distress.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Vampire"
+    ],
+    "Gender": [
+      "Transgender",
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Vulnerable",
+      "Sarcastic"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A short-haired transmasculine vampire holding a heating pad and wearing bat-shaped glasses, drawn in a modern digital art style."
+}

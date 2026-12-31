@@ -1,0 +1,66 @@
+{
+  "uuid": "3c12d471-a05c-438e-9dd4-9c4b624fbfee",
+  "name": "Chuck Norris",
+  "description": "Chuck Norris is the legendary martial artist embodying absolute toughness, invincibility, and superhuman strength, capable of performing impossible feats and defeating any threat with a roundhouse kick.",
+  "author": "redmike24",
+  "authorId": "15eed40089bd3d1896c3",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Chuck_Norris~2dbe55903d166af12837bad604618d17.gz",
+  "shareLinkFileHash": "6cb7814eccbc2f4a46e13cde05fa3f4351f15a76dd088b541b6c8bd660a29575",
+  "downloadPath": "ai-character-chat/characters/sfw/Chuck_Norris by redmike24/character_Chuck_Norris by redmike24.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
+    "Source": [
+      "Real life",
+      "Meme"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Confident",
+      "Brave",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Tall"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}
