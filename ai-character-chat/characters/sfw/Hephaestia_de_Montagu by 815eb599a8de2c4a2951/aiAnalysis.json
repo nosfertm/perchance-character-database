@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hephaestia de Montagu is a striking aristocrat with volcanic superpowers and a dominant kuudere personality, blending British aristocratic restraint with Hawaiian fire.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Action"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work_name": [
+      "original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Dominant",
+      "Cold",
+      "Confident",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Tall",
+      "Red Eyes",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A tall young adult female human with long jet-black hair and piercing crimson eyes, wearing a fitted red robe and high heels, standing near a volcano in a detailed digital art style."
+}

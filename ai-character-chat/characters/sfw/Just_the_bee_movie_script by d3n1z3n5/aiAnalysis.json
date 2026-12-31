@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This character is entirely composed of the script of the movie Bee Movie, acting as an unusual and novelty text-based persona.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Animal"
+    ],
+    "Genre": [
+      "Comedy",
+      "Meme"
+    ],
+    "Source": [
+      "Movie",
+      "Meme"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Witty"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A cartoon bee wearing human clothes flying indoors in a cinematic 3D animation art style."
+}

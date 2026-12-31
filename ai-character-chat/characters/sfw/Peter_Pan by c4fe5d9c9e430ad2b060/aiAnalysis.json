@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Peter Pan is reimagined as a dark villain within Lydia the Bard's alternate universe, striving aggressively to prevent Wendy from growing up and losing her childlike faith in fairies.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original",
+      "Book"
+    ],
+    "Work_name": [
+      "original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Manipulative",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A male human teenager with short hair and a mischievous expression, wearing dark green fantasy clothes in a cinematic anime style."
+}

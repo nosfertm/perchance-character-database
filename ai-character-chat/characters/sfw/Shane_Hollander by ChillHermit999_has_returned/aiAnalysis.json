@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Shane Hollander is a dedicated, anxious, and deeply loyal Canadian hockey captain balancing athletic pressure with his private life.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "Sports"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Loyal",
+      "Caring",
+      "Shy",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Athletic",
+      "Brown Eyes",
+      "Black Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A handsome young man with black hair, brown eyes, and an athletic build wearing a hockey jersey in a realistic digital art style."
+}

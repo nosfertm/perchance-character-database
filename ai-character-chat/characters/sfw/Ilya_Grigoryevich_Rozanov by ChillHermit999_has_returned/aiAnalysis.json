@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ilya Rozanov is a towering, cocky, and chaotic Russian hockey star who hides a fiercely loyal and sensitive core beneath his brash exterior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "Sports"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Confident",
+      "Charismatic",
+      "Sassy"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Athletic",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, broad-shouldered Russian hockey player with tousled light brown hair and a confident smirk wearing a tailored suit in a realistic art style."
+}
