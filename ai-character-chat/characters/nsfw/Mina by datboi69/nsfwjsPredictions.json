@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://aigc.uploads.dev/image/07bd5f08e981f82d7f3a841f22044b4da06bc24e723e90c5fa6e0a1df3359cc1.jpeg",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Hentai",
+        "probability": 0.6364374160766602
+      },
+      {
+        "className": "Drawing",
+        "probability": 0.3575933277606964
+      },
+      {
+        "className": "Porn",
+        "probability": 0.004022210370749235
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.0017428342252969742
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.00020420995133463293
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

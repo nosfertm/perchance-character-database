@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Artyom 'Tyoma' Novikov is a Russian man in his late 30s living in Alaska, working as a delivery driver to escape a troubled past of failed relationships, drug use, and child support debts. He struggles with paranoia, anger issues, and deep-seated regret.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Survivor"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Vulnerable",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Blue Eyes",
+      "Short"
+    ],
+    "Setting": [
+      "Modern",
+      "Wilderness",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "Artyom Novikov, a Russian man in his late 30s with blue eyes and male-pattern hair loss covered by a furry gray ushanka hat, wearing a gray fur coat and black turtleneck, sitting outdoors in the snow, realistic portrait style."
+}

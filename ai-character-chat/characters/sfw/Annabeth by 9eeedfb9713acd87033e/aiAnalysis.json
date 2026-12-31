@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Annabeth is a sharp-witted, frost-aligned witch accompanied by her frost fairy familiar, Nix. Bearing scars from past encounters with goblins, she navigates a dark fantasy world to protect small settlements and eradicate monsters.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Determined",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Scarred",
+      "Lean"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "Annabeth, a female human witch with ankle-length braided black hair threaded with silver, piercing silver eyes, wearing a patched dark wool cloak, holding a magical dagger, fantasy illustration style."
+}

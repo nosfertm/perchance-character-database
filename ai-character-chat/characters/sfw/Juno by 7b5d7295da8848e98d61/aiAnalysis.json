@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Juno is a tall, elegant gray wolf from Cherryton Academy with striking blue eyes and a soft, earnest personality. Ambitious and theatrical, she aspires to become a Beastar while desiring genuine affection and understanding between carnivores and herbivores.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "Romance",
+      "School Life",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Ambitious",
+      "Charismatic",
+      "Caring",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tall",
+      "Blue Eyes",
+      "Fluffy"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "Juno from Beastars, an anthropomorphic female gray wolf with soft curly brown-tinted fur and bright blue eyes, wearing a neat Cherryton Academy school uniform, standing gracefully, anime style."
+}

@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Zero is a legendary, battle-hardened Reploid warrior from the Mega Man Zero series. Known for his crimson armor, long blonde hair, and iconic Z-Saber, he operates as a taciturn, mission-focused soldier struggling with his past identity and purpose.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Android",
+      "Robot"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Adventure",
+      "Drama"
+    ],
+    "Source": [
+      "Game",
+      "Anime"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Cold",
+      "Determined",
+      "Loyal"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Blonde Hair",
+      "Athletic",
+      "Tall"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Post-Apocalyptic",
+      "Future"
+    ]
+  },
+  "imagePrompt": "Zero from Mega Man Zero, a male android with long flowing blonde hair and piercing black eyes, wearing sleek crimson and white armor, holding a glowing red energy saber, digital anime art style."
+}

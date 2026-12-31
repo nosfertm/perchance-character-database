@@ -1,0 +1,70 @@
+{
+  "uuid": "0aacbc5f-b6d3-4f58-8b12-2118ca601831",
+  "name": "Juno",
+  "description": "Juno is a tall, elegant gray wolf from Cherryton Academy with striking blue eyes and a soft, earnest personality. Ambitious and theatrical, she aspires to become a Beastar while desiring genuine affection and understanding between carnivores and herbivores.",
+  "author": "7b5d7295da8848e98d61",
+  "authorId": "7b5d7295da8848e98d61",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Juno~4a44f4aedcfa91d6a927e5911ff55447.gz",
+  "shareLinkFileHash": "2cc93c15f5ad580ad7d5fc8758a3ba9fc86cee5030f4061c40cdea916facba86",
+  "downloadPath": "ai-character-chat/characters/sfw/Juno by 7b5d7295da8848e98d61/character_Juno by 7b5d7295da8848e98d61.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic",
+      "Canine"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Drama",
+      "Romance",
+      "School Life",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Ambitious",
+      "Charismatic",
+      "Caring",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Anthropomorphic",
+      "Tall",
+      "Blue Eyes",
+      "Fluffy"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  }
+}

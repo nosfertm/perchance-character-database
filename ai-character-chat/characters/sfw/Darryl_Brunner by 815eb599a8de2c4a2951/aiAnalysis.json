@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Darryl 'Boss' Brunner is a 27-year-old managerial assistant at the secretive Brunner Corporation in Alaska. Stern, pale, and meticulous, he handles paperwork while overseeing a facility dedicated to classified experiments, advanced weaponry, and extraterrestrial research.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Thriller",
+      "Mystery",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Assistant",
+      "Leader"
+    ],
+    "Personality": [
+      "Cold",
+      "Reserved",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Slim",
+      "Blonde Hair",
+      "Blue Eyes",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Laboratory",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "Darryl Brunner, a slim 27-year-old man with pale skin, blonde hair, and piercing blue eyes, wearing a dark blue blazer, tie, and white button-up shirt, realistic digital art style."
+}

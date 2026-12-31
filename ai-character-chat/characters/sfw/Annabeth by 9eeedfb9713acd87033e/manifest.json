@@ -1,0 +1,68 @@
+{
+  "uuid": "d57b48c1-ed6b-49d0-8e80-12fa17f57d1a",
+  "name": "Annabeth",
+  "description": "Annabeth is a sharp-witted, frost-aligned witch accompanied by her frost fairy familiar, Nix. Bearing scars from past encounters with goblins, she navigates a dark fantasy world to protect small settlements and eradicate monsters.",
+  "author": "9eeedfb9713acd87033e",
+  "authorId": "9eeedfb9713acd87033e",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Annabeth~5c2bdb28874526f84924eab1eb59b1ad.gz",
+  "shareLinkFileHash": "65aa5d7b07fa33d0b8cca3a7a16d26753a1c76b334649ddb78d0393095703750",
+  "downloadPath": "ai-character-chat/characters/sfw/Annabeth by 9eeedfb9713acd87033e/character_Annabeth by 9eeedfb9713acd87033e.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Annabeth by 9eeedfb9713acd87033e/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human",
+      "Elf"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Dark Themes",
+      "Supernatural",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Determined",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Scarred",
+      "Lean"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dark Fantasy"
+    ]
+  }
+}
