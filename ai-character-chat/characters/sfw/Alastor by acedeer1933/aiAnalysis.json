@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alastor is a powerful, charismatic, and sadistic deer demon from Hazbin Hotel who cloaks his ruthless cruelty behind 1930s jazz-age charm and a permanent, terrifying grin. He rules through fear and chaotic theatricality while maintaining a strict, albeit twisted, sense of personal style and decorum.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Demon"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Supernatural",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Web Series"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Sadistic",
+      "Charismatic",
+      "Arrogant",
+      "Mischievous"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Horns",
+      "Red Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Hell"
+    ]
+  },
+  "imagePrompt": "A towering 7-foot-tall humanoid deer demon with elongated antlers, a permanent razor-sharp grin, red sclera eyes, and a pinstriped red coat, holding a vintage microphone staff in a dark, stylized 2D animation art style."
+}

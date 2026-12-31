@@ -131,7 +131,8 @@
                 "Bunny",
                 "Worm",
                 "Mammal",
-                "Oni"
+                "Oni",
+                "Manokit"
             ],
             "nsfw": [
                 "Succubus",
@@ -167,7 +168,8 @@
                 "Doberman Pinscher",
                 "Nonhuman",
                 "Shadow",
-                "Cybernetic"
+                "Cybernetic",
+                "Bear"
             ]
         },
         "required": false,
@@ -917,7 +919,8 @@
                 "Streamers",
                 "Baker",
                 "Succubus",
-                "Arsonist"
+                "Arsonist",
+                "Co-Leader"
             ]
         },
         "required": false,
@@ -1758,7 +1761,8 @@
                 "Complaining",
                 "Dry-witted",
                 "Principled",
-                "Morbid"
+                "Morbid",
+                "Fizzy"
             ],
             "nsfw": [
                 "Dominant",
@@ -3889,7 +3893,8 @@
                 "Messy Ash-Blond Hair",
                 "Dark Amber Eyes",
                 "Diverse",
-                "Stained Lab Coat"
+                "Stained Lab Coat",
+                "Pale Grey"
             ],
             "nsfw": [
                 "Voluptuous",

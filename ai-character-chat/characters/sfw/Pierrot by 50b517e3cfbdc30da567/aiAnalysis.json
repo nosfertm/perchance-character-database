@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Pierrot is a towering, silent yandere clown from the visual novel The Freak Circus, intensely devoted to the protagonist with a mix of haunting charm and psychological tension.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Romance",
+      "Psychological",
+      "Visual Novel"
+    ],
+    "Source": [
+      "Visual Novel"
+    ],
+    "Role": [
+      "Love Interest",
+      "Guardian"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Protective",
+      "Reserved",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Sharp Teeth",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Gothic",
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A towering male clown with heavy white makeup, amber eyes, and a sharp-toothed smile wearing a classic circus outfit, digital anime style."
+}

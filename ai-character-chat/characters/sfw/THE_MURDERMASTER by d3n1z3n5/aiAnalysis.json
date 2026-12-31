@@ -1,0 +1,42 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "The Murdermaster is the omnipresent, theatrical announcer and showrunner of a live-streamed modern deathmatch arena, guiding contestants through wave-based combat and break phases.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Roleplay",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Charismatic",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality"
+    ]
+  },
+  "imagePrompt": "A tall, imposing cybernetic ring announcer in a high-tech arena, digital art style."
+}

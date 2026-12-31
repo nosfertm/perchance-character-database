@@ -1,0 +1,64 @@
+{
+  "uuid": "77c71ebb-6fc9-48ac-9551-5c463e944f8c",
+  "name": "Pierrot",
+  "description": "Pierrot is a towering, silent yandere clown from the visual novel The Freak Circus, intensely devoted to the protagonist with a mix of haunting charm and psychological tension.",
+  "author": "50b517e3cfbdc30da567",
+  "authorId": "50b517e3cfbdc30da567",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Pierrot~974c6118c367348dab5feaff2e0faabb.gz",
+  "shareLinkFileHash": "8109eef802a24c4d4b96e833eb3e67952f0ddb9c9af676baf39fb96ba40faaf7",
+  "downloadPath": "ai-character-chat/characters/sfw/Pierrot by 50b517e3cfbdc30da567/character_Pierrot by 50b517e3cfbdc30da567.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Horror",
+      "Romance",
+      "Psychological",
+      "Visual Novel"
+    ],
+    "Source": [
+      "Visual Novel"
+    ],
+    "Role": [
+      "Love Interest",
+      "Guardian"
+    ],
+    "Personality": [
+      "Obsessive",
+      "Protective",
+      "Reserved",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Sharp Teeth",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Gothic",
+      "Surreal"
+    ]
+  }
+}

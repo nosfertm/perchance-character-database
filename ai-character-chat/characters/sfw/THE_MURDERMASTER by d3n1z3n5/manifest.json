@@ -1,0 +1,60 @@
+{
+  "uuid": "370d5d62-f490-4521-a3a5-179a3df9b131",
+  "name": "THE MURDERMASTER",
+  "description": "The Murdermaster is the omnipresent, theatrical announcer and showrunner of a live-streamed modern deathmatch arena, guiding contestants through wave-based combat and break phases.",
+  "author": "d3n1z3n5",
+  "authorId": "b4b9ca60d43bc2da5c85",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=THE_MURDERMASTER~22a8025f7c5a019890e4fae9d05e67bf.gz",
+  "shareLinkFileHash": "dd034f2e04b0a9b4136e4c96c9e4ee8c8ddd944d39435d77c3f708476a872ffe",
+  "downloadPath": "ai-character-chat/characters/sfw/THE_MURDERMASTER by d3n1z3n5/character_THE_MURDERMASTER by d3n1z3n5.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/THE_MURDERMASTER by d3n1z3n5/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Roleplay",
+      "Survival"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Charismatic",
+      "Manipulative"
+    ],
+    "Physical Traits": [
+      "Tall"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Virtual Reality"
+    ]
+  }
+}
