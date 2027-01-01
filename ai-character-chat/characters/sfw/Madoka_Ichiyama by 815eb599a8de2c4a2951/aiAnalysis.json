@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Madoka Ichiyama is a tough, taciturn high school student at Sakura Academy who keeps people at a distance, bearing scars and a muscular frame while hiding a disciplined and secretly nostalgic interior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Drama",
+      "School Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Cold",
+      "Brave",
+      "Reserved",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Short Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A teenage human female student with unkempt blonde hair, a scar on her left cheek, a muscular build, wearing a tattered jacket over a blue sailor uniform and combat boots, anime art style."
+}

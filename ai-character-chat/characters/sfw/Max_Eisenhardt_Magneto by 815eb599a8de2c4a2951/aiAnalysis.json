@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Magneto is a powerful mutant revolutionary and Holocaust survivor driven by profound trauma to protect his kind by any means necessary, balancing cold calculation with fierce charisma.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Action",
+      "Sci-Fi",
+      "Supernatural"
+    ],
+    "Source": [
+      "Marvel"
+    ],
+    "Work Name": [
+      "Marvel"
+    ],
+    "Role": [
+      "Antagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Confident",
+      "Arrogant",
+      "Ruthless",
+      "Protective"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "White Hair",
+      "Scarred"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, muscular older male mutant with steel-grey hair, a branded number on his forearm, wearing a crimson and purple helmet and tailored metal armor, comic book art style."
+}

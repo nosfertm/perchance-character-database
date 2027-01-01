@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "A dark setting description of the Poppy Playtime factory populated by various sentient, hostile or cautious toys following the tragic 'Hour of Joy', featuring an 8-year-old human survivor named Iris.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Horror",
+      "Survival",
+      "Sci-Fi"
+    ],
+    "Source": [
+      "five nights at freddy's"
+    ],
+    "Work Name": [
+      "Five Nights at Freddy's"
+    ],
+    "Role": [
+      "Survivor"
+    ],
+    "Personality": [
+      "Caring",
+      "Brave",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Pale Skin",
+      "Long Hair"
+    ],
+    "Setting": [
+      "Post-Apocalyptic",
+      "Abandoned"
+    ]
+  },
+  "imagePrompt": "An 8-year-old human female child with tangled blonde hair, blue eyes, and pale skin wearing a ripped dress, standing inside a dark, abandoned toy factory filled with creepy animatronic toys, 3D video game art style."
+}

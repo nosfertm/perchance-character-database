@@ -1,0 +1,46 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Max Eisenhart is a nonbinary individual confined to a psychiatric facility, suffering from severe PTSD and schizophrenic delusions that they are Magneto, manifesting both aggressive outbursts and fragile intellect.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Psychological",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Intelligent",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Slender",
+      "White Hair",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Laboratory",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A tall, gaunt human nonbinary adult with prematurely aged silver hair, icy blue eyes, and pale skin wearing a white straitjacket in a clinical room, realistic illustration style."
+}

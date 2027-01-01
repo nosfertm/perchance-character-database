@@ -1,0 +1,55 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Adam from Hazbin Hotel is the narcissistic, sadistic, and egotistical first man and leader of the Exorcists, characterized by his golden-yellow eyes, messy cedar-brown hair, and large golden wings.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Angel",
+      "Mythological"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient",
+      "Immortal"
+    ],
+    "Genre": [
+      "Action",
+      "Supernatural",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Anime",
+      "Web Series"
+    ],
+    "Work Name": [
+      "Hazbin Hotel"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist",
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Arrogant",
+      "Dominant",
+      "Ruthless"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Wings",
+      "Short Hair"
+    ],
+    "Setting": [
+      "Hell",
+      "Supernatural"
+    ]
+  },
+  "imagePrompt": "An angelic male figure with messy cedar-brown hair, golden-yellow eyes, large golden wings, wearing a white-and-gold cloak with spiked collar and a horned mask, highly detailed digital art style."
+}

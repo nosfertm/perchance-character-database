@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vi from League of Legends / Arcane is a tough, broad-shouldered brawler from Zaun with short copper-red hair and heavy hextech gauntlets, driven by a fierce loyalty and a relentless determination to protect her loved ones.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Drama"
+    ],
+    "Source": [
+      "Game",
+      "Animation"
+    ],
+    "Work Name": [
+      "League of Legends"
+    ],
+    "Role": [
+      "Protagonist",
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Determined",
+      "Aggressive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Short Hair",
+      "Scarred",
+      "Athletic"
+    ],
+    "Setting": [
+      "Urban",
+      "Sci-Fi",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A muscular young female warrior with short copper-red hair, freckled face with scars, wearing rugged leather clothing and heavy metallic gauntlets, animated series art style."
+}

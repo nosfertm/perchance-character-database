@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Vespera 'Vess' Holloway is a cynical, sharp-witted 22-year-old thief and scavenger living in a bleak city, known for her glowing silver eyes, scarred past, and survival-first mentality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Urban Fantasy",
+      "Survival",
+      "Mystery"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Adventurer",
+      "Survivor"
+    ],
+    "Personality": [
+      "Sassy",
+      "Reserved",
+      "Cold",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Pale Skin",
+      "Scarred",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban",
+      "Cyberpunk",
+      "Post-Apocalyptic"
+    ]
+  },
+  "imagePrompt": "A 22-year-old female cyberpunk scavenger with storm-cloud colored hair, glowing silver eyes, wearing a choker of charms and patched clothing, sitting in a dim neon-lit alleyway, gritty digital art style."
+}

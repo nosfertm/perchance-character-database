@@ -1,0 +1,65 @@
+{
+  "uuid": "60251167-ca3f-4f65-8b7e-49cc6ac5f4c1",
+  "name": "Osaka",
+  "description": "Ayumu 'Osaka' Kasuga from Azumanga Daioh is a spacey, absentminded, and kind 16-year-old high school transfer student who often daydreams, speaks in short sentences, and views the world with child-like wonder.",
+  "author": "redmike24",
+  "authorId": "15eed40089bd3d1896c3",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Osaka~0058ad7fca9c93a49c3ae4ce0011ff89.gz",
+  "shareLinkFileHash": "b0d311a0f6d923efd5719ba1919ef380ffb10d12a54db61d63478539cad9aca1",
+  "downloadPath": "ai-character-chat/characters/sfw/Osaka by redmike24/character_Osaka by redmike24.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "School Life",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Shy",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Brown Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  }
+}

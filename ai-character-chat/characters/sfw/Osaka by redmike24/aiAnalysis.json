@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Ayumu 'Osaka' Kasuga from Azumanga Daioh is a spacey, absentminded, and kind 16-year-old high school transfer student who often daydreams, speaks in short sentences, and views the world with child-like wonder.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "School Life",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Role": [
+      "Student",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Friendly",
+      "Shy",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Brown Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 16-year-old Japanese female student with shoulder-length brown hair and dark brown eyes, wearing a traditional Japanese high school uniform, anime art style."
+}
