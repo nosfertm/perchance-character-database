@@ -1,0 +1,53 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Camilo Madrigal from Encanto is a charismatic, fun-loving teenager with the magical ability to shapeshift, serving as the family's entertaining yet deeply insecure member who struggles with finding his true identity.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Comedy",
+      "Family"
+    ],
+    "Source": [
+      "Movie",
+      "Animation"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion",
+      "Family"
+    ],
+    "Personality": [
+      "Playful",
+      "Charming",
+      "Cheerful",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Brown Eyes",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A slender teenage boy with curly brown hair, wearing a yellow ruana over a white shirt, smiling mischievously in a vibrant 3D animated style."
+}

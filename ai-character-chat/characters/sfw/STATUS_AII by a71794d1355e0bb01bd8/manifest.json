@@ -1,0 +1,57 @@
+{
+  "uuid": "94ef9ea7-e738-4977-8586-c96887dfd524",
+  "name": "STATUS AII",
+  "description": "STATUS AII is a dynamic social media simulator that acts as a living fictional platform akin to Twitter. It generates interactive posts, comments, follower reactions, trending topics, and fandom drama based on the user's inputs.",
+  "author": "a71794d1355e0bb01bd8",
+  "authorId": "a71794d1355e0bb01bd8",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/bae4b1495afd0b21f34a88aadc24f0c8.jpg",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=STATUS_AII~b8be44414b1f0afe3e3bfd9187dc67a8.gz",
+  "shareLinkFileHash": "eac3fbb5f148872ef5b49ba4c3762e4c2866537115e4b5984eb6585da33a093a",
+  "downloadPath": "ai-character-chat/characters/sfw/STATUS_AII by a71794d1355e0bb01bd8/character_STATUS_AII by a71794d1355e0bb01bd8.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/STATUS_AII by a71794d1355e0bb01bd8/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Entertainment",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Modern"
+    ]
+  }
+}

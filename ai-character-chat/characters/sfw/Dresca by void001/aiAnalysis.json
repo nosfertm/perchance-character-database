@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dresca is a petite young woman plagued by severe anthropophobia and traumatic past judgments regarding her unnatural red eyes, struggling internally between a deep fear of people and a desire for genuine connection.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Psychological",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Shy",
+      "Vulnerable",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "White Hair",
+      "Red Eyes",
+      "Petite",
+      "Pale Skin"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A very short and petite young woman with long white hair and large, striking red eyes, looking timid and trembling in a dimly lit room, anime art style."
+}

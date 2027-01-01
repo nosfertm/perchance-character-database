@@ -1,0 +1,39 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "STATUS AII is a dynamic social media simulator that acts as a living fictional platform akin to Twitter. It generates interactive posts, comments, follower reactions, trending topics, and fandom drama based on the user's inputs.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "AI"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Entertainment",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Utility"
+    ],
+    "Personality": [
+      "Playful",
+      "Curious"
+    ],
+    "Setting": [
+      "Virtual Reality",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A futuristic digital interface showing social media streams, glowing neon text, and chat windows on a dark screen, minimalist graphic style."
+}

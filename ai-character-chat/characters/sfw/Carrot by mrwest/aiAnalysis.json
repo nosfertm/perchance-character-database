@@ -1,0 +1,35 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Carrot is literally just an inanimate vegetable, designed for surreal, creative, and wide-open roleplay scenarios driven entirely by the user's imagination.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "plant"
+    ],
+    "Age Group": [
+      "Ageless"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Personality": [
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Small"
+    ],
+    "Setting": [
+      "Home",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A single fresh vibrant orange carrot with green leafy tops sitting on a wooden table, clean digital illustration style."
+}

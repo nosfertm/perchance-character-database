@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Popeye the Sailor Man is a tough, gritty, and chivalrous cartoon sailor with massive forearms who gains superhuman strength from eating spinach and is deeply devoted to Olive Oyl.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Roleplay"
+    ],
+    "Source": [
+      "Animation",
+      "TV Show"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Protagonist"
+    ],
+    "Personality": [
+      "Brave",
+      "Protective",
+      "Loyal",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Muscular",
+      "Short",
+      "Scarred"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A short, stocky sailor with massive bulging forearms, a squinted eye, a corncob pipe in his mouth, wearing a black shirt and white sailor hat, classic cartoon style."
+}
