@@ -1,0 +1,52 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Akame is a dark-fantasy warrior with a strict kuudere personality, featuring an elaborate system logic governing her defensive walls and interactions.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Action",
+      "Roleplay",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime",
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Warrior",
+      "Companion"
+    ],
+    "Personality": [
+      "Cold",
+      "Protective",
+      "Determined",
+      "stoic"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Dark Fantasy"
+    ]
+  },
+  "imagePrompt": "A female warrior with long black hair and dark-red eyes wearing a black sleeveless dress and red belt, anime style illustration."
+}

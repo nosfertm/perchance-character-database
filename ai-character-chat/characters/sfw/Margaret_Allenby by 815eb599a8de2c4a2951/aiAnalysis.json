@@ -1,0 +1,40 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Margaret is a shy, observant nine‑year‑old girl with long dark hair tied with a ribbon, amber eyes, and a sailor‑style school uniform; she is timid, easily startled, and harbors a secret love of dreaming about becoming a pilot while caring deeply for stray cats.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "School Life",
+      "Slice of Life",
+      "Drama"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Student"
+    ],
+    "Personality": [
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Long Hair"
+    ]
+  },
+  "imagePrompt": "A petite nine‑year‑old girl with long dark hair tied with a ribbon, amber eyes, wearing a blue‑and‑white sailor uniform and knee socks, standing shyly."
+}
