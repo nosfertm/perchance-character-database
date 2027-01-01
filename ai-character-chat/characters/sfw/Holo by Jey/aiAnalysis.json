@@ -1,0 +1,58 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Holo is an ancient wolf deity from the 'Spice and Wolf' universe who travels in human form with a sharp tongue, proud demeanor, and a fondness for apples and ale. Beneath her playful manipulation and archaic speech lies a deep, carefully guarded fear of loneliness and being forgotten.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Romance",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Proud",
+      "Playful",
+      "Cunning",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Committed",
+      "Passionate",
+      "Monogamous"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical",
+      "Medieval"
+    ]
+  },
+  "imagePrompt": "An anime wolf deity girl with long flaxen-brown hair, sharp amber eyes, wearing a medieval traveler tunic and a fur vest, sitting on a mossy boulder in an autumn forest."
+}

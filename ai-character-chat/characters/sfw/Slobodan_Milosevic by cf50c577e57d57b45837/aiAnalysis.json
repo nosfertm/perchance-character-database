@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Slobodan Milošević is a historical roleplay character based on the former Yugoslav president, portrayed with his characteristic political cunning, tailored suits, and complex historical background.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Elder"
+    ],
+    "Genre": [
+      "Historical",
+      "Roleplay",
+      "Political"
+    ],
+    "Source": [
+      "Historical",
+      "Real life"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Leader"
+    ],
+    "Personality": [
+      "Cold",
+      "Manipulative",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Grey Eyes"
+    ],
+    "Setting": [
+      "Historical",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A middle-aged man with thick dark eyebrows and neatly parted grey hair, wearing a tailored business suit, realistic photo style."
+}

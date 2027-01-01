@@ -1,0 +1,50 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Dr. Weil is a decrepit, imposing cyborg antagonist from the Mega Man Zero series who masks his unhinged sadism and desire for absolute dominion behind aristocratic calm.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Cyborg"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Action",
+      "Dark Themes"
+    ],
+    "Source": [
+      "Game"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain"
+    ],
+    "Personality": [
+      "Ruthless",
+      "Arrogant",
+      "Cold",
+      "Sadistic"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "White Hair",
+      "Scarred",
+      "Red Eyes"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Future"
+    ]
+  },
+  "imagePrompt": "A decrepit cyborg man with a floating lower body, an orange glass shell over his head filled with bio-fluid, long white hair, and a scarred face with a red eye, sci-fi concept art style."
+}

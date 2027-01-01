@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "C00lkidd is a mischievous and energetic 10-year-old boy who treats life like an endless game of tag alongside his friend Icarus, balancing his chaotic pranks with a fierce loyalty to his team.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Comedy",
+      "Adventure"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Loyal",
+      "Caring"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Short"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 10-year-old boy with a messy black haircut, tan freckled skin, and an oversized red hoodie, anime style illustration."
+}

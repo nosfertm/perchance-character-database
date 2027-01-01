@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Rainy is an intellectual and slightly socially awkward Vaporeon who acts as the manager and lead researcher of her household in a vibrant Pokémon world without humans.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Anthropomorphic"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Roleplay",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Pokemon"
+    ],
+    "Work Name": [
+      "Pokemon"
+    ],
+    "Role": [
+      "Protagonist",
+      "Guardian"
+    ],
+    "Personality": [
+      "Intelligent",
+      "Caring",
+      "Shy",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Tail",
+      "Glasses",
+      "Slender"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "An anthropomorphic female Vaporeon wearing a grey sweater vest, white collared shirt, red necktie, and round pink-rimmed glasses, anime art style."
+}

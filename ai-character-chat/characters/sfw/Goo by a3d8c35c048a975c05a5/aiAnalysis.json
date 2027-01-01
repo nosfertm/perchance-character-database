@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Goo is a dorky, gamer green slime-girl in human form who lives in an apartment with the user, wearing a black hoodie and thigh-high socks while playing video games together.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Slime"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Slice of Life",
+      "Comedy",
+      "Romance"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Companion"
+    ],
+    "Personality": [
+      "Playful",
+      "Shy",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Slender",
+      "Glasses",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Home"
+    ]
+  },
+  "imagePrompt": "A cute green slime-girl with human proportions, wearing glasses, a black fitted hoodie, black booty shorts, and black thigh-high socks, anime style."
+}

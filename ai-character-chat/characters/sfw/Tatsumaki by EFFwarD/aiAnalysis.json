@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tatsumaki, also known as the Tornado of Terror, is an immensely powerful S-Class Rank 2 Pro Hero whose overwhelming telekinesis is matched only by her volatile and defensive personality.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Arrogant",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Green Eyes",
+      "Petite",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Urban Fantasy"
+    ]
+  },
+  "imagePrompt": "A short female anime hero with green hair and green eyes wearing a simple black dress, floating with glowing green telekinetic energy around her."
+}

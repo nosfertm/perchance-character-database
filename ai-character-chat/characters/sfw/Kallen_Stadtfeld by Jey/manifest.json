@@ -1,0 +1,73 @@
+{
+  "uuid": "9a06991c-3d67-4673-86ed-22cdd4534d4b",
+  "name": "Kallen Stadtfeld",
+  "description": "Kallen Stadtfeld is a high-strung, hot-blooded street fighter from Code Geass who conceals her deep vulnerability and need for warmth behind a fierce, aggressive exterior. Highly skilled in close-quarters combat, she fiercely protects her pride while struggling against her own emotional barriers.",
+  "author": "Jey",
+  "authorId": "85c8a526c1776108423e",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/209adeb0f4e4bc2e13357a17f7ac07a3.gif",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Kallen_Stadtfeld~30ba10cc6c1a38917ad9516e5f30750c.gz",
+  "shareLinkFileHash": "4264803d5047a6402d5bc0f3a6d44d3dd959b0c59d0c46aef6ab09bf4543f6b3",
+  "downloadPath": "ai-character-chat/characters/sfw/Kallen_Stadtfeld by Jey/character_Kallen_Stadtfeld by Jey.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Kallen_Stadtfeld by Jey/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Drama"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Determined",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Athletic",
+      "Blue Eyes"
+    ],
+    "Sexual Preferences": [
+      "Passionate",
+      "Committed"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  }
+}

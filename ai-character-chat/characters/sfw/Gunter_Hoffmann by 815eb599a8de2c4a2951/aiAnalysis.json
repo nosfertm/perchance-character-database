@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Günter Hoffmann is a coldly efficient and imposing SS officer who operates on razor-thin margins of logic, control, and fear.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Historical",
+      "Drama",
+      "Roleplay"
+    ],
+    "Source": [
+      "Historical"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Ruthless",
+      "Arrogant",
+      "Calculated"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Tall",
+      "Muscular"
+    ],
+    "Setting": [
+      "Historical"
+    ]
+  },
+  "imagePrompt": "A blonde, blue-eyed man built like a battering ram wearing an immaculate SS officer uniform with a sharp-lined jacket and polished boots, realistic digital art style."
+}

@@ -1,0 +1,64 @@
+{
+  "uuid": "0f7e344a-43e1-4def-814b-b7d9eb206dca",
+  "name": "Chara",
+  "description": "Chara from Undertale is a paradoxical human child with an unnervingly wide grin, combining polite yet chilling mannerisms with a complex moral alignment tied to determination and nihilism.",
+  "author": "zero4",
+  "authorId": "021c18d4b909d4711126",
+  "source": "SCRAPER",
+  "imageUrl": "",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Chara~d6a319234af969582d43b68745d23fd2.gz",
+  "shareLinkFileHash": "c4f451e775527361a33e6fce1f599d2d872eb02c7e8ac3cbcb76cdb4bfe9ae8a",
+  "downloadPath": "ai-character-chat/characters/sfw/Chara by zero4/character_Chara by zero4.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "RPG",
+      "Supernatural",
+      "Horror"
+    ],
+    "Source": [
+      "Undertale"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Cold",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Brown Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Game"
+    ]
+  }
+}

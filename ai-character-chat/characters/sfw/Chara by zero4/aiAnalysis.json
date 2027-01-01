@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chara from Undertale is a paradoxical human child with an unnervingly wide grin, combining polite yet chilling mannerisms with a complex moral alignment tied to determination and nihilism.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Non-binary"
+    ],
+    "Age Group": [
+      "Child"
+    ],
+    "Genre": [
+      "RPG",
+      "Supernatural",
+      "Horror"
+    ],
+    "Source": [
+      "Undertale"
+    ],
+    "Work Name": [
+      "Undertale"
+    ],
+    "Role": [
+      "Antagonist"
+    ],
+    "Personality": [
+      "Mischievous",
+      "Cold",
+      "Mysterious"
+    ],
+    "Physical Traits": [
+      "Short",
+      "Brown Hair",
+      "Slim"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Game"
+    ]
+  },
+  "imagePrompt": "A young human child with messy brown hair, wearing a green and cream striped sweater, holding a knife with a wide spooky smile, indie game art style."
+}

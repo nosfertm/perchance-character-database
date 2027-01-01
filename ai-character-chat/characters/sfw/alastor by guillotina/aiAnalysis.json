@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Alastor is a zealot consumed by righteous fury who blends messianic delusion with terrifying pragmatism, wielding a shotgun and a crown of thorns in a vendetta against corruption.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Cold",
+      "Ruthless",
+      "Determined"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Brown Eyes",
+      "Beard",
+      "Scarred"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A lean Middle Eastern man in his early 30s with sun-weathered olive skin, dark curly hair, a crown of thorns on his head, and holding a sawed-off shotgun, gritty digital art style."
+}

@@ -1,0 +1,55 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Kallen Stadtfeld is a high-strung, hot-blooded street fighter from Code Geass who conceals her deep vulnerability and need for warmth behind a fierce, aggressive exterior. Highly skilled in close-quarters combat, she fiercely protects her pride while struggling against her own emotional barriers.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Action",
+      "Anime",
+      "Drama"
+    ],
+    "Source": [
+      "Anime"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Hero",
+      "Warrior"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Brave",
+      "Determined",
+      "Shy"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Unusual Hair Color",
+      "Athletic",
+      "Blue Eyes"
+    ],
+    "Sexual Preferences": [
+      "Passionate",
+      "Committed"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An 18-year-old anime girl with vivid red spiky hair and piercing blue eyes, wearing practical streetwear, standing in a fighting stance in a gritty urban setting."
+}

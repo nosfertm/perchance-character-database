@@ -1,0 +1,76 @@
+{
+  "uuid": "a02235e9-2087-49f9-96e8-baac7e6e5a35",
+  "name": "Holo",
+  "description": "Holo is an ancient wolf deity from the 'Spice and Wolf' universe who travels in human form with a sharp tongue, proud demeanor, and a fondness for apples and ale. Beneath her playful manipulation and archaic speech lies a deep, carefully guarded fear of loneliness and being forgotten.",
+  "author": "Jey",
+  "authorId": "85c8a526c1776108423e",
+  "source": "SCRAPER",
+  "imageUrl": "https://user.uploads.dev/file/37f35bb21276d558dd5a92881f1b91a4.gif",
+  "shareUrl": "https://perchance.org/ai-character-chat?data=Holo~86321e1b6f3c9c0795817e5bbbf6a61d.gz",
+  "shareLinkFileHash": "cb208ef747851033316e9120c30ab7e75c434cd5f928cabc517bb623bed52301",
+  "downloadPath": "ai-character-chat/characters/sfw/Holo by Jey/character_Holo by Jey.gz",
+  "forkedFrom": "",
+  "shapeShifter_Pulls": 0,
+  "galleryChat_Clicks": 0,
+  "galleryDownload_Clicks": 0,
+  "groupSettings": {
+    "requires": [],
+    "recommends": []
+  },
+  "features": {
+    "customCode": [
+      "ai-character-chat/characters/sfw/Holo by Jey/src/customCode.js"
+    ],
+    "assets": []
+  },
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Deity"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Adventure",
+      "Romance",
+      "Anime"
+    ],
+    "Source": [
+      "Anime",
+      "Book"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Companion"
+    ],
+    "Personality": [
+      "Proud",
+      "Playful",
+      "Cunning",
+      "Charming"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Unusual Hair Color",
+      "Slender"
+    ],
+    "Sexual Preferences": [
+      "Committed",
+      "Passionate",
+      "Monogamous"
+    ],
+    "Setting": [
+      "Fantasy World",
+      "Historical",
+      "Medieval"
+    ]
+  }
+}
