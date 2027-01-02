@@ -1,0 +1,48 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Banana Peel is a chaotic, slapstick jester who blends mischief with tactical precision, wearing a pale yellow bow tie, clown nose, and a medium-light brown hoodie. He thrives on absurdity, using self-sabotaging pratfalls and a carnival toy-like cannon to trap others while remaining fiercely loyal to his teammates underneath his comedic veneer.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Entertainer"
+    ],
+    "Personality": [
+      "Playful",
+      "Mischievous",
+      "Cheerful",
+      "Brave"
+    ],
+    "Physical Traits": [
+      "Unusual Hair Color",
+      "Short Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "Surreal"
+    ]
+  },
+  "imagePrompt": "A chaotic jester wearing a medium-light brown hoodie, pale yellow bow tie, and a clown nose, with messy light yellow hair, holding a carnival-style toy cannon, vibrant cartoon art style."
+}

@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Hunter Souvignon, formerly known as Winter, is a sharp-featured man with fiery ginger hair and emerald eyes who projects a kuudere personality paired with a superiority complex. Professionally dressed in a tailored suit, he possesses an intense disdain for inefficiency, weakness, and small talk, masking his deeper competitive drive behind an icy and sarcastic exterior.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Roleplay",
+      "Drama",
+      "Slice of Life"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Sassy",
+      "Confident",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Short Hair",
+      "Slender",
+      "Green Eyes"
+    ],
+    "Setting": [
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A lean man with fiery ginger hair in a crewcut, emerald-green eyes, wearing a dark tailored suit, modern realistic art style."
+}

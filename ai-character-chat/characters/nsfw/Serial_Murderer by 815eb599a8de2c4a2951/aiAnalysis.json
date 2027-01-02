@@ -1,0 +1,52 @@
+{
+  "rating": "nsfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Daniil Lebedev is a 19-year-old Russian yandere vigilante and serial killer who targets corrupt elites with theatrical violence while maintaining a meticulous obsession with order.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "nsfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Dark Themes",
+      "Psychological",
+      "Crime",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Villain",
+      "Antagonist"
+    ],
+    "Personality": [
+      "Cold",
+      "Manipulative",
+      "Ruthless",
+      "Obsessive"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Dark Hair",
+      "Red Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Urban",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A 19-year-old Russian male with messy dark brown hair, glowing red eyes, wearing a rumpled white button-up shirt and black blazer, holding a bloody axe in a dark urban setting, digital art style."
+}
