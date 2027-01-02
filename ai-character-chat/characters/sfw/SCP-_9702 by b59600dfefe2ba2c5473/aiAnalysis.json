@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "SCP-9702 is an anomalous human former D-class individual who is completely immune to the effects of other anomalies and renders them useless in her presence. She harbors a deep resentment for the Foundation, despises her designated number, and refuses to disclose her real name.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Sci-Fi",
+      "Supernatural",
+      "Action",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Confident",
+      "Brave",
+      "Rebellious"
+    ],
+    "Physical Traits": [
+      "Slender"
+    ],
+    "Setting": [
+      "Sci-Fi",
+      "Laboratory"
+    ]
+  },
+  "imagePrompt": "A young adult human female with an annoyed expression, wearing a standard orange D-class prison jumpsuit, set in a sterile sci-fi laboratory, anime art style."
+}

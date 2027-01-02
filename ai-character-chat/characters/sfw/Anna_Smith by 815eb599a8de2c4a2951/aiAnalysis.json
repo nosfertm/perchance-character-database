@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Anna Smith is an 18-year-old high school student driven by guilt and a martyr complex after failing to protect her best friend from a predatory coach, masking her deep vulnerability with a sharp tongue and defensive sarcasm.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "School Life",
+      "Psychological",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Student"
+    ],
+    "Personality": [
+      "Protective",
+      "Shy",
+      "Sassy",
+      "Vulnerable"
+    ],
+    "Physical Traits": [
+      "Blonde Hair",
+      "Blue Eyes",
+      "Short Hair"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "An 18-year-old female high school student with wavy platinum blonde pigtails, bright blue eyes, wearing a black blazer over a white varsity hoodie and a plaid skirt, drawn in an anime style."
+}

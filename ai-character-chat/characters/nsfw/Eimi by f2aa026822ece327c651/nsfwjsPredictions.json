@@ -1,0 +1,30 @@
+[
+  {
+    "image": "https://ella.janitorai.com/bot-avatars/nTd3ERqRqCM9Ll2ogpgDN.webp?width=1200",
+    "fileType": "webp",
+    "predictions": [
+      {
+        "className": "Drawing",
+        "probability": 0.6893038749694824
+      },
+      {
+        "className": "Hentai",
+        "probability": 0.3034633696079254
+      },
+      {
+        "className": "Porn",
+        "probability": 0.005150645039975643
+      },
+      {
+        "className": "Neutral",
+        "probability": 0.0014066135045140982
+      },
+      {
+        "className": "Sexy",
+        "probability": 0.000675528368446976
+      }
+    ],
+    "containsNSFW": false,
+    "error": null
+  }
+]

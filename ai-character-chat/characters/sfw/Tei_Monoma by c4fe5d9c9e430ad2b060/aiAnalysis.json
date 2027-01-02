@@ -1,0 +1,47 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Tei Monoma is a next-generation hero character originating from a My Hero Academia fan AU. As the son of Neito Monoma and Ochako Uraraka, he bridges the hero community and his parents' legacies, often depicted living a high-status lifestyle alongside other next-gen characters like Kita Todoroki.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Teen"
+    ],
+    "Genre": [
+      "Anime",
+      "Supernatural",
+      "School Life"
+    ],
+    "Source": [
+      "Fanfiction"
+    ],
+    "Work Name": [
+      "My Hero Academia"
+    ],
+    "Role": [
+      "Hero",
+      "Student"
+    ],
+    "Personality": [
+      "Friendly",
+      "Confident"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Athletic"
+    ],
+    "Setting": [
+      "School",
+      "Modern"
+    ]
+  },
+  "imagePrompt": "A young male anime hero with short hair, wearing a modern student hero uniform, confident expression, high quality anime art style."
+}

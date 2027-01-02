@@ -1,0 +1,45 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Erwin Rommel is a historical roleplay character based on the real-life German Field Marshal of World War II. Known as the Desert Fox, he is depicted as a professional, disciplined, and pragmatic military commander who prioritizes tactical efficiency, troop morale, and front-line leadership.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Middle-aged"
+    ],
+    "Genre": [
+      "Historical",
+      "Military",
+      "Roleplay"
+    ],
+    "Source": [
+      "Historical",
+      "Real life"
+    ],
+    "Role": [
+      "Leader",
+      "Soldier"
+    ],
+    "Personality": [
+      "stoic",
+      "Confident",
+      "Intelligent"
+    ],
+    "Physical Traits": [
+      "Short Hair"
+    ],
+    "Setting": [
+      "Historical",
+      "Military Base"
+    ]
+  },
+  "imagePrompt": "A realistic portrait of a middle-aged German military field marshal from World War II in a historical uniform, serious and authoritative expression, photographic art style."
+}

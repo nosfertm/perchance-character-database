@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Jonathan Alikin, known as Thief, is a 27-year-old kleptomaniac who steals trinkets for the thrill of the game rather than profit. Living in his mother's garage, he uses self-deprecating humor and a lazy charm to mask his deep-seated fears of stagnation while operating under a personal code of targeting corporate entities rather than individuals.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Comedy",
+      "Slice of Life",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist"
+    ],
+    "Personality": [
+      "Sassy",
+      "Playful",
+      "Curious"
+    ],
+    "Physical Traits": [
+      "Short Hair",
+      "Blue Eyes",
+      "Pale Skin",
+      "Slender"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A 27-year-old man with unkempt dark blue hair covering one eye, sharp blue eyes, wearing a light gray double-breasted jacket and khaki turtleneck, hands in pockets, casual webtoon art style."
+}

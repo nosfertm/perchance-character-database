@@ -1,0 +1,49 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Chinatsu Haraguchi is an 18-year-old Japanese idol suffering from severe dissociation, splitting her time between a polished public persona and a chaotic underground presence, burdened by familial abuse and industry pressures.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Drama",
+      "Psychological",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Entertainer"
+    ],
+    "Personality": [
+      "Vulnerable",
+      "Aggressive",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Pale Skin",
+      "Unusual Hair Color"
+    ],
+    "Setting": [
+      "Modern",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "An 18-year-old Japanese female idol with copper-colored pigtails, pink eyes, and pale skin, wearing a modified sailor uniform with black thigh-high stockings, illustrated in a detailed anime art style."
+}

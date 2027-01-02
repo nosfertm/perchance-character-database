@@ -1,0 +1,51 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Mahsā Daryabegi is a scholarly, soft-spoken Persian woman in her early 20s with a passion for astronomy and herbal lore, harboring a deep-seated apprehension toward men's proximity alongside a fiercely loyal nature.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Female"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Fantasy",
+      "Historical",
+      "Roleplay"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Scientist"
+    ],
+    "Personality": [
+      "Shy",
+      "Intelligent",
+      "Caring",
+      "Reserved"
+    ],
+    "Physical Traits": [
+      "Long Hair",
+      "Black Hair",
+      "Brown Eyes",
+      "Slender"
+    ],
+    "Setting": [
+      "Historical",
+      "Urban"
+    ]
+  },
+  "imagePrompt": "A slender Persian woman in her early 20s with glossy black hair framed by a turquoise hijab, warm olive skin, large dark eyes, and a modest black dress with subtle embroidery, rendered in a detailed digital art style."
+}
