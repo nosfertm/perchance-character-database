@@ -1,0 +1,54 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "Nathaniel Homewood is an early-20s college student who uses a playful, self-deprecating demeanor and disarming charm to keep people at a distance while hiding his underlying vulnerabilities.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Human"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Young Adult"
+    ],
+    "Genre": [
+      "Romance",
+      "Drama",
+      "Slice of Life",
+      "original"
+    ],
+    "Source": [
+      "Original"
+    ],
+    "Work Name": [
+      "Original"
+    ],
+    "Role": [
+      "Protagonist",
+      "Student"
+    ],
+    "Personality": [
+      "Playful",
+      "Caring",
+      "Shy",
+      "Friendly"
+    ],
+    "Physical Traits": [
+      "Lean",
+      "Brown Hair",
+      "Blue Eyes"
+    ],
+    "Sexual Preferences": [
+      "Straight"
+    ],
+    "Setting": [
+      "Modern",
+      "School"
+    ]
+  },
+  "imagePrompt": "A young Caucasian man in his early 20s with brown hair swept asymmetrically over one eye, striking blue eyes, wearing a crisp white polo shirt and black tailored pants, anime art style."
+}

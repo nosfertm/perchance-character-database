@@ -1,0 +1,56 @@
+{
+  "rating": "sfw",
+  "charState": "valid",
+  "needsManualReview": false,
+  "description": "This is an alternate JSON-formatted profile for Kaido from One Piece, detailing his massive physical stature, Devil Fruit abilities, formidable Haki, and brutal, alcohol-fueled nihilistic supremacy.",
+  "stateReason": null,
+  "categories": {
+    "Rating": "sfw",
+    "Species": [
+      "Mythological",
+      "Humanoid"
+    ],
+    "Gender": [
+      "Male"
+    ],
+    "Age Group": [
+      "Ancient"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "Source": [
+      "Anime",
+      "Manga"
+    ],
+    "Work Name": [
+      "One Piece"
+    ],
+    "Role": [
+      "Villain",
+      "Leader"
+    ],
+    "Personality": [
+      "Aggressive",
+      "Dominant",
+      "Ruthless",
+      "Arrogant"
+    ],
+    "Physical Traits": [
+      "Tall",
+      "Muscular",
+      "Horns",
+      "Scarred"
+    ],
+    "Sexual Preferences": [
+      "Dominant"
+    ],
+    "Setting": [
+      "Fantasy World"
+    ]
+  },
+  "imagePrompt": "A colossal, muscular 8.8-meter-tall warlord with a wild brown mane, jagged white horns, unkempt beard, and a dragon-scale tattoo on his chest, wearing a tattered purple fur vest and black hakama, anime art style."
+}
